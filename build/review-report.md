@@ -80,7 +80,7 @@
 
 ## gesundheitsoekonomie (66 Fragen, 1 zur Prüfung)
 - **Katalog:** Hinweis: Heading printed as "GESUNDHEITSÖKONOMIE" / "Übungsaufgaben"; Lösungsbogen "GESUNDHEITSÖKONOMIE Lösungen" covers 1-66, matching all questions.
-- GESUNDHEITSÖKONOMIE, Übungsaufgaben Nr. 58: Unklar im Original: Hint printed as "[Anzahl der korrekten Antworten: 1|" - closing bracket looks like "|" (possibly obscured by watermark); written as "]".
+- GESUNDHEITSÖKONOMIE, Übungsaufgaben Nr. 58: Unklar im Original: Schließende Klammer der Angabe „[Anzahl der korrekten Antworten: 1]“ im Original evtl. durch das Wasserzeichen verdeckt (sieht aus wie „|“) – als „]“ übernommen
 
 ## patho-onko (40 Fragen, 1 zur Prüfung)
 - **Katalog:** Hinweis: Headings printed as "ALLGEMEINE PATHOLOGIE UND ONKOLOGIE" + "Übungsaufgaben" / "Übungsaufgaben Zuordnung"; matched to "Lösungen zu den Übungsaufgaben" / "Lösungen zu den Übungsaufgaben Zuordnung".
@@ -120,7 +120,7 @@
 
 ## haut-ppk (20 Fragen, 1 zur Prüfung)
 - **Katalog:** Hinweis: Überschrift 'HAUT' über dem Abschnitt; Lösungsbogen-Abschnitt 'Krankheitslehre und Therapie, Lösungen zu den Übungsaufgaben' (1–20) vollständig.
-- Krankheitslehre und Therapie, Übungsaufgaben Nr. 14: Unklar im Original: Stem-Ende: Auslassungszeichen als '…' gelesen; könnte auch '...' (drei Punkte) sein
+- Krankheitslehre und Therapie, Übungsaufgaben Nr. 14: Unklar im Original: Ende der Einleitungszeile: Auslassungszeichen als „…“ gelesen, im Original evtl. drei einzelne Punkte „...“
 
 ## resp-nmg (30 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Beide Abschnitte unter der Überschrift 'Respirationstrakt'; Seitenzählung der Zuordnungen beginnt neu bei 1 (PNG-Seiten 6–7).
