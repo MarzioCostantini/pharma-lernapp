@@ -30,9 +30,8 @@ export default function SettingsPage() {
       </section>
 
       <section className="card space-y-2 p-5">
-        <div className="label">Weitere Funktionen</div>
+        <div className="label">Hilfe</div>
         <div className="flex flex-wrap gap-2">
-          <Link to="/import" className="btn-outline">Neue PDFs importieren</Link>
           <Link to="/" className="btn-outline" onClick={() => setTimeout(startTour, 400)}>Einführungstour</Link>
         </div>
       </section>

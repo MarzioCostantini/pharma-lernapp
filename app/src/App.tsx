@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react'
+import { useEffect } from 'react'
 import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import clsx from 'clsx'
 import { useContent } from './lib/store'
@@ -10,8 +10,6 @@ import ExamSetup from './pages/ExamSetup'
 import SettingsPage from './pages/SettingsPage'
 import LoginPage from './pages/LoginPage'
 import { Icon } from './components/Icon'
-
-const ImportPage = lazy(() => import('./pages/ImportPage'))
 
 const NAV = [
   { to: '/', label: 'Lernen', icon: 'home' as const, end: true, tour: 'nav-lernen' },
@@ -76,7 +74,6 @@ export default function App() {
             <Route path="/thema/:topic" element={<TopicPage />} />
             <Route path="/lernen" element={<SessionPage />} />
             <Route path="/pruefung" element={<ExamSetup />} />
-            <Route path="/import" element={<Suspense fallback={<div className="text-muted">Lädt …</div>}><ImportPage /></Suspense>} />
             <Route path="/einstellungen" element={<SettingsPage />} />
           </Routes>
         )}
