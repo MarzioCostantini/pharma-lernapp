@@ -1,0 +1,1635 @@
+{
+ "id": "mikro-nmg",
+ "sections": [
+  {
+   "name": "Naturwissenschaftlich-Medizinische Grundlagen, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aussage zur Mikrobiologie ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pilze gewinnen ihre Energie aus der Photosynthese."
+      },
+      {
+       "l": "b",
+       "text": "Viren sind elektronenmikroskopisch kleine Auslöser von Krankheiten."
+      },
+      {
+       "l": "c",
+       "text": "Pilze gehören zu den obligat intrazellulären Parasiten."
+      },
+      {
+       "l": "d",
+       "text": "Bakterien haben einen Zellkern."
+      },
+      {
+       "l": "e",
+       "text": "Bakterien gehören zu den Eukaryonten."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen zur Mikrobiologie sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Pilzmyzel ist ein Geflecht aus Hyphen."
+      },
+      {
+       "l": "b",
+       "text": "Bakterien gehören zu den Eukaryonten."
+      },
+      {
+       "l": "c",
+       "text": "Bakteriophagen sind bakteriopathogene Viren."
+      },
+      {
+       "l": "d",
+       "text": "Bakterien haben keine Ribosomen."
+      },
+      {
+       "l": "e",
+       "text": "Plasmide sind extrachromosomale DNA."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf Bakterien zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie können teilweise sowohl aerob als auch anaerob existieren."
+      },
+      {
+       "l": "b",
+       "text": "Sie besitzen Mitochondrien."
+      },
+      {
+       "l": "c",
+       "text": "Alle Bakterien besitzen eine Zellwand aus Zellulose."
+      },
+      {
+       "l": "d",
+       "text": "Sie haben einen Zellkern."
+      },
+      {
+       "l": "e",
+       "text": "Es gibt zellwandlose Formen von Bakterien."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche der folgenden Merkmale sind für die Klassifizierung von Bakterien von Bedeutung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Verhalten gegenüber Kohlendioxyd (aerob oder anaerob)"
+      },
+      {
+       "l": "b",
+       "text": "Anfärbbarkeit (z.B. Gram-Färbung)"
+      },
+      {
+       "l": "c",
+       "text": "Energieumsatz bei der Vermehrung"
+      },
+      {
+       "l": "d",
+       "text": "Aufbau der Zellwand"
+      },
+      {
+       "l": "e",
+       "text": "Vorhandensein von Nucleus"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussage zur Vermehrung von Bakterien ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bakterienzellen vermehren sich durch Bildung von Endosporen."
+      },
+      {
+       "l": "b",
+       "text": "Voraussetzung für die Vermehrung von Bakterien ist die Verschmelzung weiblicher und männlicher Endosporen."
+      },
+      {
+       "l": "c",
+       "text": "Bakterienzellen vermehren sich asexuell d.h. ungeschlechtlich durch Zellteilung."
+      },
+      {
+       "l": "d",
+       "text": "Bakterienzellen vermehren sich sexuell durch direkten Kontakt und horizontalen Gentransfer (Konjugation)."
+      },
+      {
+       "l": "e",
+       "text": "Für die Vermehrung von Bakterienzellen ist die Ausbildung von Sexpili notwendig."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zu Bakteriensporen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei manchen Bakterien entstehen außerhalb der Zellen Sporen, die man als Endosporen bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "Bakteriensporen dienen der Vermehrung der Bakterien."
+      },
+      {
+       "l": "c",
+       "text": "Bakteriensporen sind besonders widerstandsfähig gegenüber äußeren Bedingungen wie z.B. gegenüber Temperaturen von 100°C sowie - 273°C."
+      },
+      {
+       "l": "d",
+       "text": "Bakteriensporen als Überdauerungseinheiten der Bakterien ermöglichen das Überdauern ungünstiger Lebens- und Wachstumsbedingungen."
+      },
+      {
+       "l": "e",
+       "text": "Bakteriensporen werden bei allen Bakterienspezies gebildet, weil sie für das Überleben der Bakterien notwendig sind."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zur Zellwand der Bakterien sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Biochemisch handelt es sich bei der Zellwand von Bakterien um eine Phospholipiddoppelschicht mit eingelagerten Proteinen."
+      },
+      {
+       "l": "b",
+       "text": "Die Zellwand der Bakterien kann durch das Lysozym gespalten werden."
+      },
+      {
+       "l": "c",
+       "text": "Gramnegative Bakterien haben eine besonders dicke Zellwand."
+      },
+      {
+       "l": "d",
+       "text": "Bei grampositiven Kokken fehlt die Zellwand."
+      },
+      {
+       "l": "e",
+       "text": "Die Zellwand schützt die Bakterien vor allem gegen osmotische Druckunterschiede."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Option a: 'Phospholipid-/doppelschicht' am Zeilenende getrennt; ohne Bindestrich zusammengefügt (Wort erscheint sonst ungetrennt, z.B. Frage 8e)."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Die bakterielle Zellwand ist komplex aufgebaut. Welche Aussage ist richtig?",
+     "stem": "Für die Rigidität (= mechanische Stabilität) verantwortlich ist vor allem …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Gallertkapsel."
+      },
+      {
+       "l": "b",
+       "text": "die Mureinschicht."
+      },
+      {
+       "l": "c",
+       "text": "die Lipopolysaccharidschicht."
+      },
+      {
+       "l": "d",
+       "text": "die Zytoplasmamembran."
+      },
+      {
+       "l": "e",
+       "text": "die Phospholipiddoppelschicht."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussagen zu gramnegativen Bakterien sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine dicke, mehrschichtige Mureinschicht ist charakteristisch."
+      },
+      {
+       "l": "b",
+       "text": "Die äußere Membran ist mit Lipopolysaccharidfragmenten (Endotoxinen) ausgestattet."
+      },
+      {
+       "l": "c",
+       "text": "Die Zelle besitzt keine Zytoplasmamembran."
+      },
+      {
+       "l": "d",
+       "text": "Die Zelle enthält nur Zytosol."
+      },
+      {
+       "l": "e",
+       "text": "Charakteristisch ist eine dünnere Zellwand aus nur einer Mureinschicht (im Vergleich zu grampositiven Bakterien)."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Was bedeutet fakultativ anaerob?",
+     "stem": "Es handelt sich um Bakterien, die …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "nur unter Sauerstoff stoffwechselaktiv sind."
+      },
+      {
+       "l": "b",
+       "text": "nur bei Abwesenheit von Sauerstoff stoffwechselaktiv sind."
+      },
+      {
+       "l": "c",
+       "text": "auch bei Abwesenheit von Sauerstoff stoffwechselaktiv sind."
+      },
+      {
+       "l": "d",
+       "text": "obligat aerob sind."
+      },
+      {
+       "l": "e",
+       "text": "als Stoffwechselfunktion nur Gärung beherrschen."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Option e im Entwurf fehlend, ergänzt (Buchstabe 'e)' im PDF fett gedruckt)."
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welches Bakterium ist gramnegativ?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Clostridium"
+      },
+      {
+       "l": "b",
+       "text": "Helicobacter"
+      },
+      {
+       "l": "c",
+       "text": "Staphylokokkus"
+      },
+      {
+       "l": "d",
+       "text": "Streptokokkus"
+      },
+      {
+       "l": "e",
+       "text": "Enterokokkus"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Bakterien sind grampositiv?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Streptococcus pneumoniae"
+      },
+      {
+       "l": "b",
+       "text": "Hämophilus influenzae"
+      },
+      {
+       "l": "c",
+       "text": "Clostridium tetani"
+      },
+      {
+       "l": "d",
+       "text": "Neisseria meningitidis"
+      },
+      {
+       "l": "e",
+       "text": "Escherichia coli"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussagen zu obligat anaeroben Bakterien sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diese Bakterien brauchen unbedingt Sauerstoff für ihr Wachstum."
+      },
+      {
+       "l": "b",
+       "text": "Bakterienwachstum ist nicht vom Sauerstoffgehalt der Umgebung abhängig."
+      },
+      {
+       "l": "c",
+       "text": "Obligat anaerobe Bakterien wachsen auf oberflächlichen Wunden."
+      },
+      {
+       "l": "d",
+       "text": "Diese Bakterien können durch Kontakt mit Sauerstoff getötet werden."
+      },
+      {
+       "l": "e",
+       "text": "Obligat anaerobe Bakterien wachsen ausschließlich in einem Milieu ohne Sauerstoff."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche dieser Beschreibungen treffen auf Pneumokokken zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pneumokokken sind grampositiv."
+      },
+      {
+       "l": "b",
+       "text": "Pneumokokken sind anaerob."
+      },
+      {
+       "l": "c",
+       "text": "Pneumokokken sind Hefepilze."
+      },
+      {
+       "l": "d",
+       "text": "Pneumokokken rufen vornehmlich Harnwegsinfekte hervor."
+      },
+      {
+       "l": "e",
+       "text": "Pneumokokken rufen vornehmlich Atemwegsinfektionen hervor."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussage zu Mycoplasmen ist richtig?",
+     "stem": "Mycoplasmen",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "sind Viren"
+      },
+      {
+       "l": "b",
+       "text": "haben keine Zellwand"
+      },
+      {
+       "l": "c",
+       "text": "besitzen einen Zellkern"
+      },
+      {
+       "l": "d",
+       "text": "besitzen keine DNA"
+      },
+      {
+       "l": "e",
+       "text": "vermehren sich sexuell"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zum Lebenszyklus der Viren sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Vermehrung der Viren kann außerhalb von Wirtszellen erfolgen."
+      },
+      {
+       "l": "b",
+       "text": "Die Virusvermehrung beginnt mit der Phase des sog. Uncoating d.h. das Virus befreit sich von seinem Proteinmantel und setzt sein Genom frei."
+      },
+      {
+       "l": "c",
+       "text": "Der Lebenszyklus der Viren erfolgt in verschiedenen Phasen in entsprechenden Wirtszellen."
+      },
+      {
+       "l": "d",
+       "text": "Das Assembly (Zusammenbau viraler Proteine, DNA oder RNA) viraler Partikel erfolgt außerhalb der Wirtszellen."
+      },
+      {
+       "l": "e",
+       "text": "Die Freisetzung viraler Partikel aus den Wirtszellen erfolgt durch Lyse der Zellen oder Sprossung (budding)."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussagen über Retroviren sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Retroviren sind DNA-Viren."
+      },
+      {
+       "l": "b",
+       "text": "Retroviren integrieren ihre Erbinformation ins Wirtsgenom."
+      },
+      {
+       "l": "c",
+       "text": "Retroviren besitzen eine reverse Transkriptase."
+      },
+      {
+       "l": "d",
+       "text": "Retroviren kommen bei Prokaryonten und Eukaryonten vor."
+      },
+      {
+       "l": "e",
+       "text": "Retroviren können menschliche Zellen infizieren."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Beschreibung trifft auf Bakteriophagen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Phagozytierende Bakterien"
+      },
+      {
+       "l": "b",
+       "text": "Bakterien, deren Wirt ein Virus ist"
+      },
+      {
+       "l": "c",
+       "text": "Bakterien, deren Wirt ein anderes Bakterium ist"
+      },
+      {
+       "l": "d",
+       "text": "Viren, deren Wirt ein Bakterium ist"
+      },
+      {
+       "l": "e",
+       "text": "Viren, deren Wirt ein anderes Virus ist"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Was sind Protozoen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Einzeller"
+      },
+      {
+       "l": "b",
+       "text": "Mehrzeller"
+      },
+      {
+       "l": "c",
+       "text": "Prokaryonten"
+      },
+      {
+       "l": "d",
+       "text": "Viren"
+      },
+      {
+       "l": "e",
+       "text": "Prionen"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Aussagen zu Pilzen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pilze zeigen morphologisch und physiologisch keine Unterschiede zu Pflanzen und Tieren."
+      },
+      {
+       "l": "b",
+       "text": "Pilze sind als Bestandteil der Normalflora des Körpers für den Menschen nicht pathogen."
+      },
+      {
+       "l": "c",
+       "text": "Pilze vermehren sich wie Bakterien durch Bildung von Endosporen."
+      },
+      {
+       "l": "d",
+       "text": "Pilze gehören zu den Eukaryonten."
+      },
+      {
+       "l": "e",
+       "text": "Pilze können in verzweigter Fadenform (Hyphenpilze), als kugelige Einzelzellen (Hefe-, Sprosspilze) oder auch als dimorphe Pilze in beiden Formen vorkommen."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Dermatophyten sind",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sprosspilze"
+      },
+      {
+       "l": "b",
+       "text": "Schimmelpilze"
+      },
+      {
+       "l": "c",
+       "text": "Fadenpilze"
+      },
+      {
+       "l": "d",
+       "text": "stets pathogene Pilze"
+      },
+      {
+       "l": "e",
+       "text": "Ständerpilze"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zu Arthropoden sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Arthropoden besitzen einen mehr oder weniger segmentierten Körperbau mit einem Außenskelett."
+      },
+      {
+       "l": "b",
+       "text": "In der Gruppe der Arthropoden findet man Insekten und Spinnentiere."
+      },
+      {
+       "l": "c",
+       "text": "Arthropoden werden anhand ihrer Fortbewegung in verschiedene Untergruppen eingeteilt."
+      },
+      {
+       "l": "d",
+       "text": "Die Benennung der Arthropoden-Arten erfolgt nach der binären Nomenklatur nach Linné."
+      },
+      {
+       "l": "e",
+       "text": "Neben toxinbedingten und allergischen Erkrankungen, die Arthropoden auslösen können, sind einige bedeutsam als Vektoren von Infektionskrankheiten."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussagen zu Helminthen (Würmer) sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Würmer gehören zu den einzelligen, eukaryotischen Parasiten des Menschen."
+      },
+      {
+       "l": "b",
+       "text": "Würmer können in vielen Körperorganen des Menschen vorkommen."
+      },
+      {
+       "l": "c",
+       "text": "Würmer befallen am häufigsten den Gastrointestinaltrakt des Menschen."
+      },
+      {
+       "l": "d",
+       "text": "Würmer können nur auf direktem Weg auf den Menschen übertragen werden."
+      },
+      {
+       "l": "e",
+       "text": "Würmer werden grundsätzlich indirekt über Vektoren auf den Menschen übertragen."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Aussage zu Prionen ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Prionen lösen bei Tieren lokale Entzündungsreaktionen aus."
+      },
+      {
+       "l": "b",
+       "text": "Prionen gehören zu den eukaryotischen Infektionserregern."
+      },
+      {
+       "l": "c",
+       "text": "Prionen sind besonders empfindlich gegenüber verschiedenen Desinfektions- und Sterilisationsverfahren."
+      },
+      {
+       "l": "d",
+       "text": "Prionen leiten sich von Wirt-Glykoproteinen ab."
+      },
+      {
+       "l": "e",
+       "text": "Prionen als unbelebte infektiöse Nukleinsäurepartikel lösen eine starke Immunreaktion beim Menschen und Tier aus."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche der hier genannten Mikroorganismen sind biologisch betrachtet keine „lebendigen Organismen“?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bakterien"
+      },
+      {
+       "l": "b",
+       "text": "Sporozoen"
+      },
+      {
+       "l": "c",
+       "text": "Flagellaten"
+      },
+      {
+       "l": "d",
+       "text": "Dermatophyten"
+      },
+      {
+       "l": "e",
+       "text": "Viren"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welche Beschreibungen über das Zusammenleben von Organismen treffen auf die Definition der „Symbiose“ zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Organismen haben einen gegenseitigen Nutzen."
+      },
+      {
+       "l": "b",
+       "text": "Der Wirt wird geschädigt."
+      },
+      {
+       "l": "c",
+       "text": "Der kleinere Organismus nutzt den Nahrungsüberschuss des größeren Organismus."
+      },
+      {
+       "l": "d",
+       "text": "Symbiose ist das Zusammenleben von artverschiedenen Organismen."
+      },
+      {
+       "l": "e",
+       "text": "Es liegt keine ausgeprägte gegenseitige Abhängigkeit vor."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche Beschreibungen treffen auf den Begriff „Kommensalismus“ zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Wirtsorganismus wird nicht geschädigt."
+      },
+      {
+       "l": "b",
+       "text": "Die Verbindung nutzt nur einem von beiden Organismen."
+      },
+      {
+       "l": "c",
+       "text": "Dauerhafte Verbindung zwischen zwei Organismen"
+      },
+      {
+       "l": "d",
+       "text": "Es liegt eine stark ausgeprägte gegenseitige Abhängigkeit vor."
+      },
+      {
+       "l": "e",
+       "text": "Organismen haben gleichwertigen Nutzen."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Welche Aussage zur Pathogenität ist richtig?",
+     "stem": "Unter Pathogenität versteht man",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Toxinbildung von Bakterien."
+      },
+      {
+       "l": "b",
+       "text": "die Fähigkeit eines Erregers, Krankheiten hervorzurufen."
+      },
+      {
+       "l": "c",
+       "text": "die Toxinbildung von Viren."
+      },
+      {
+       "l": "d",
+       "text": "das Überleben sensibler Keime bei einer antibiotischen Therapie."
+      },
+      {
+       "l": "e",
+       "text": "die Bildung von Resistenzplasmiden."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Was versteht man unter Resistenz?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein Krankheitserreger ist resistent, wenn er von einem bestimmten Arzneimittel nicht angegriffen wird."
+      },
+      {
+       "l": "b",
+       "text": "Ein Krankheitserreger ist resistent, wenn er nur von Antibiotika angegriffen wird."
+      },
+      {
+       "l": "c",
+       "text": "Ein Krankheitserreger ist resistent, wenn er nur mit alkoholischen Desinfektionsmitteln abzutöten ist."
+      },
+      {
+       "l": "d",
+       "text": "Ein Krankheitserreger ist resistent, wenn er nur vorbeugend behandelt werden kann."
+      },
+      {
+       "l": "e",
+       "text": "Ein Krankheitserreger ist resistent, wenn er irreversible Schäden hervorruft."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 30,
+     "type": "mc",
+     "text": "Welche Aussagen treffen zu?",
+     "stem": "Die Resistenzausprägung bei Bakterien …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "kann durch die Meiose im Bakterienchromosom entstehen."
+      },
+      {
+       "l": "b",
+       "text": "kann bei Antibiotikagabe zur Selektion resistenter Bakterien führen."
+      },
+      {
+       "l": "c",
+       "text": "lässt sich durch niedrige Antibiotikadosierung minimieren."
+      },
+      {
+       "l": "d",
+       "text": "kann durch Übertragung des Resistenzfaktors mit einem Plasmid entstehen."
+      },
+      {
+       "l": "e",
+       "text": "drückt sich z. B. durch die Bildung von bestimmten Triglyceriden aus."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Option a: im PDF steht ein doppeltes Leerzeichen zwischen 'Meiose' und 'im'; als einfaches Leerzeichen übernommen."
+    },
+    {
+     "num": 31,
+     "type": "mc",
+     "text": "Welche Aussage über Mutationen ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Mutation bezeichnet man die Veränderung der Erbinformation."
+      },
+      {
+       "l": "b",
+       "text": "Bakterien sind von Mutationen nicht betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Mutationen können eine gesunde Zelle in eine Tumorzelle umwandeln."
+      },
+      {
+       "l": "d",
+       "text": "Eine Mutation lässt sich mithilfe einer DNA-Sequenzierung feststellen."
+      },
+      {
+       "l": "e",
+       "text": "Röntgenstrahlen können Mutationen verursachen."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 32,
+     "type": "mc",
+     "text": "Auf welchen Mechanismen kann eine Resistenz mancher Bakterien gegenüber Antibiotika beruhen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Auf die Inaktivierung des Enzyms Cephalosporinasen."
+      },
+      {
+       "l": "b",
+       "text": "Auf der Änderung der Angriffspunkte bzw. Zielmoleküle."
+      },
+      {
+       "l": "c",
+       "text": "Auf der mitotischen Zellteilung der Bakterien."
+      },
+      {
+       "l": "d",
+       "text": "Auf der Änderung der Zellproliferation die zur Unempfindlichkeit führen kann."
+      },
+      {
+       "l": "e",
+       "text": "Auf der Ausbildung von Effluxmechanismen d.h. Bildung besonderer Transportermoleküle (Multi Drug Resistance-Proteine)."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 33,
+     "type": "mc",
+     "text": "Ein Antibiotikum ähnelt einer bestimmten tRNA und stört so die Protein-Biosynthese eines Bakteriums. Welche Aussage dazu ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Bakterium kann gar keine Proteine mehr herstellen."
+      },
+      {
+       "l": "b",
+       "text": "Das Bakterium hat Probleme bei der Transkription."
+      },
+      {
+       "l": "c",
+       "text": "Auf die Translation hat dies keine Auswirkungen."
+      },
+      {
+       "l": "d",
+       "text": "Es kommt zur Produktion von fehlerhaften Proteinen."
+      },
+      {
+       "l": "e",
+       "text": "Ein solches Antibiotikum verursacht DNA-Mutationen im Bakterium."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 34,
+     "type": "mc",
+     "text": "Die Wirkungsweise einiger Antibiotika beruht auf dem gezielten Angriff an bakteriellen Ribosomen. Welche Aussage dazu ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Menschliche Zellen besitzen keine Ribosomen."
+      },
+      {
+       "l": "b",
+       "text": "Bakterielle Ribosomen verwenden keine tRNA zur Proteinsynthese."
+      },
+      {
+       "l": "c",
+       "text": "Bakterielle Ribosomen verwenden keine mRNA zur Proteinsynthese."
+      },
+      {
+       "l": "d",
+       "text": "Bakterielle Ribosomen sind anders aufgebaut als menschliche."
+      },
+      {
+       "l": "e",
+       "text": "Bakterielle Ribosomen enthalten keine rRNA."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 35,
+     "type": "mc",
+     "text": "Viren als infektiöse Partikel weisen besondere Charakteristika bezüglich ihrer Morphologie auf. Welche Aussagen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Viren bestehen grundsätzlich aus einem kleinen DNA-Doppelstrang, die von einem Kapsid umgeben ist."
+      },
+      {
+       "l": "b",
+       "text": "Einige Viren tragen eine Phospholipiddoppelschicht-Hülle (Envelope) um das Kapsid."
+      },
+      {
+       "l": "c",
+       "text": "Das Kapsid der Viren ist aus sog. Kapsomeren aufgebaut, die Lipiduntereinheiten darstellen."
+      },
+      {
+       "l": "d",
+       "text": "Viren tragen oberflächlich sog. Spike-Proteine (Anheftungsproteine)."
+      },
+      {
+       "l": "e",
+       "text": "Viren kann man im Allgemeinen unter dem Lichtmikroskop gut erkennen."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 36,
+     "type": "mc",
+     "text": "Welche Aussagen zur Gallertkapsel (Schleimkapsel) der Bakterien sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Manchen Bakterien bilden eine Gallertkapsel aus."
+      },
+      {
+       "l": "b",
+       "text": "Die Schleimkapsel besteht aus Murein, dass auch als Peptidoglykan bezeichnet wird."
+      },
+      {
+       "l": "c",
+       "text": "Die Schleimkapsel gibt den Bakterienzellen die Möglichkeit zur Phagozytose."
+      },
+      {
+       "l": "d",
+       "text": "Die Schleimkapsel besteht aus hochmolekularen Polysacchariden und /oder Polypeptiden."
+      },
+      {
+       "l": "e",
+       "text": "Eine Gallertkapsel bei Bakterienzellen stellt lediglich eine Artefaktbildung dar."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Option a: 'Manchen Bakterien' wie gedruckt (Tippfehler belassen); Option b: 'dass' wie gedruckt."
+    },
+    {
+     "num": 37,
+     "type": "mc",
+     "text": "Einige Bakterien weisen fädige Anhänge aus Protein auf, die in unterschiedlicher Anzahl und Länge vorkommen können, sogenannte Fimbrien oder Pili. Welche Aussagen sind richtig?",
+     "stem": "Fimbrien/Pili…",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "dienen als Fortbewegungsorganellen."
+      },
+      {
+       "l": "b",
+       "text": "dienen dem Anheften von Bakterien an Grenzflächen."
+      },
+      {
+       "l": "c",
+       "text": "können einen Bakterien-Viren-Antikomplex ausbilden."
+      },
+      {
+       "l": "d",
+       "text": "werden als Fertilitätspili bezeichnet, wenn sie der Konjugation d.h. dem horizontalen Gentransfer dienen."
+      },
+      {
+       "l": "e",
+       "text": "stellen ein Charakteristikum sich teilender Bakterienzellen dar."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Naturwissenschaftlich-Medizinische Grundlagen, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Aussagen der Liste 1 die richtigen Mikroorganismen der Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "verursachen z.B. Tuberkulose"
+      },
+      {
+       "n": 2,
+       "text": "infizieren keine menschlichen Zellen"
+      },
+      {
+       "n": 3,
+       "text": "verursachen z.B. Malaria"
+      },
+      {
+       "n": 4,
+       "text": "verursachen z.B. Rhinitis acuta"
+      },
+      {
+       "n": 5,
+       "text": "vermehren sich teilweise über Exosporen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Viren"
+      },
+      {
+       "l": "b",
+       "text": "Phagen"
+      },
+      {
+       "l": "c",
+       "text": "Bakterien"
+      },
+      {
+       "l": "d",
+       "text": "Protozoen"
+      },
+      {
+       "l": "e",
+       "text": "Pilze"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2b",
+      "3d",
+      "4a",
+      "5e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Begriffen aus dem Bereich der Infektionslehre in Liste 1 die richtigen Definitionen aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Kontamination"
+      },
+      {
+       "n": 2,
+       "text": "Infektion"
+      },
+      {
+       "n": 3,
+       "text": "Epidemie"
+      },
+      {
+       "n": 4,
+       "text": "Endemie"
+      },
+      {
+       "n": 5,
+       "text": "Pandemie"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Übertragung, Eindringen und Vermehrung von Krankheitserregern in einen/m Organismus"
+      },
+      {
+       "l": "b",
+       "text": "Weltweite Verbreitung einer bestimmten Infektionskrankheit"
+      },
+      {
+       "l": "c",
+       "text": "Zeitlich unbegrenzte, jedoch örtlich begrenzte Ausbreitung einer bestimmten Infektionskrankheit"
+      },
+      {
+       "l": "d",
+       "text": "Örtlich und zeitlich begrenzte Ausbreitung einer bestimmten Infektionskrankheit"
+      },
+      {
+       "l": "e",
+       "text": "Verunreinigung von Gegenständen, Nahrungsmittel oder Pharmaka"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2a",
+      "3d",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Lösung im Entwurf als unlesbar markiert; aus dem Lösungsbogen-Bild gelesen."
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in der Medizin gebräuchlichen Methoden in Liste 1 die Begriffe aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Methode, im Mikroskop Bakterien zu unterscheiden"
+      },
+      {
+       "n": 2,
+       "text": "Methode zum Nachweis eines immobilisierten Antigens mit Hilfe eines spezifischen Antikörpers, der zur Visualisierung der positiven Reaktion an ein Enzym gekoppelt ist"
+      },
+      {
+       "n": 3,
+       "text": "Methode, die Resistenzsituation bei bakteriellen Infektionen zu klären"
+      },
+      {
+       "n": 4,
+       "text": "Methode zur Vervielfältigung und Nachweis spezifischer DNA-Fragmente"
+      },
+      {
+       "n": 5,
+       "text": "Methode zur Vervielfältigung und Nachweis spezifischer RNA-Fragmente"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Hemmhoftest"
+      },
+      {
+       "l": "b",
+       "text": "PCR (polymerase chain reaction)"
+      },
+      {
+       "l": "c",
+       "text": "Gram-Färbung"
+      },
+      {
+       "l": "d",
+       "text": "ELISA (enzyme linked immunosorbend assay)"
+      },
+      {
+       "l": "e",
+       "text": "RT-PCR (reverse transcriptase-polymerase chain reaction)"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Die Zuordnungen beginnen auf Seite 9 mit eigener Seitennummer 1 und eigener Nummerierung 1–3.",
+  "Lösungsbogen-Überschriften: 'Naturwissenschaftlich-Medizinische Grundlagen, Lösungen' (MC) und 'Naturwissenschaftliche, Med. Grundlagen / Lösungen zu den Zuordnungen'.",
+  "Auslassungspunkte in Stems (Fragen 8, 10, 30, 37) als '…' wiedergegeben; ob im PDF '…' oder '...' steht, ist im Bild nicht sicher unterscheidbar."
+ ]
+}

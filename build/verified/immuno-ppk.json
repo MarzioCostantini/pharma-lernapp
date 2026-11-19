@@ -1,0 +1,1011 @@
+{
+ "id": "immuno-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Was ist kein Charakteristikum einer Entzündung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anschwellung durch Exsudation"
+      },
+      {
+       "l": "b",
+       "text": "Überwärmung"
+      },
+      {
+       "l": "c",
+       "text": "Konstriktion der Kapillaren"
+      },
+      {
+       "l": "d",
+       "text": "Erregung von Schmerzrezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "Rötung"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welches Symptom ist kein allgemeines Entzündungszeichen eines systemischen inflammatorischen Response-Syndroms (SIRS)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Fieber"
+      },
+      {
+       "l": "b",
+       "text": "Leukozytose"
+      },
+      {
+       "l": "c",
+       "text": "Proteinurie"
+      },
+      {
+       "l": "d",
+       "text": "Tachykardie"
+      },
+      {
+       "l": "e",
+       "text": "Tachypnoe"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [
+      "Bindestrich in „Response-Syndroms“ evtl. als Halbgeviertstrich (–) gesetzt; als „-“ übernommen"
+     ],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussagen zu einer Entzündung sind richtig?",
+     "stem": "Eine Entzündung …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "hemmt das Immunsystem vor autoimmunologischen Reaktionen."
+      },
+      {
+       "l": "b",
+       "text": "ist das Schlüsselelement des unspezifischen Immunsystems."
+      },
+      {
+       "l": "c",
+       "text": "kann zur Gewebsschädigung führen, aber nicht lebensbedrohlich sein."
+      },
+      {
+       "l": "d",
+       "text": "dient der Eingrenzung und Bekämpfung von Infektionserregern."
+      },
+      {
+       "l": "e",
+       "text": "kann nur in Zusammenhang mit einer aktiven Impfung auftreten."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Unter einer Agranulozytose versteht man …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine Veränderung des roten Blutbildes."
+      },
+      {
+       "l": "b",
+       "text": "eine starke Verminderung der Granulozyten."
+      },
+      {
+       "l": "c",
+       "text": "eine starke Erhöhung der Granulozyten."
+      },
+      {
+       "l": "d",
+       "text": "ein Symptom bei Eisenmangelanämie."
+      },
+      {
+       "l": "e",
+       "text": "ein Symptom bei Polyglobulie."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussagen sind richtig?",
+     "stem": "Ursache einer Agranulozytose kann eine … sein.",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "b",
+       "text": "unerwünschte Nebenwirkung eines Arzneimittels"
+      },
+      {
+       "l": "c",
+       "text": "eine allergische Reaktion"
+      },
+      {
+       "l": "d",
+       "text": "perniziöse Anämie"
+      },
+      {
+       "l": "e",
+       "text": "Polyglobulie"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Blutzellen sind direkt an einem allergischen Geschehen beteiligt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ausgewählte Erythrozyten"
+      },
+      {
+       "l": "b",
+       "text": "Thrombozyten"
+      },
+      {
+       "l": "c",
+       "text": "Erythrozyten"
+      },
+      {
+       "l": "d",
+       "text": "T-Lymphozyten"
+      },
+      {
+       "l": "e",
+       "text": "Basophile Granulozyten"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zu Allergenen treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es sind ausschließlich körperfremde Substanzen."
+      },
+      {
+       "l": "b",
+       "text": "Sie rufen im Organismus die massive Bildung von unspezifischen IgM-Antikörpern hervor."
+      },
+      {
+       "l": "c",
+       "text": "Sie verfügen in der Regel über mehrere Strukturen, die antigene Reaktionen hervorrufen können (antigene Determinanten)."
+      },
+      {
+       "l": "d",
+       "text": "Im Allgemeinen sind Allergene kleine Moleküle."
+      },
+      {
+       "l": "e",
+       "text": "Allergene sind typischerweise Proteine."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Allergische Reaktionen werden in vier Typen unterteilt (Typ I bis Typ IV). Welche Aussage trifft insbesondere auf den Typ I zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Antikörper abhängige Zytolyse ist charakteristisch."
+      },
+      {
+       "l": "b",
+       "text": "Die Immunantwort tritt verzögert auf."
+      },
+      {
+       "l": "c",
+       "text": "Der Antikörper IgG ist an der Mastzellendegranulation beteiligt."
+      },
+      {
+       "l": "d",
+       "text": "Der kleinste Antikörper löst diese Immunreaktion aus."
+      },
+      {
+       "l": "e",
+       "text": "Der Antikörper IgE ist an der Mastzellendegranulation beteiligt."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Begriffe bezeichnen den gleichen Allergietyp?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Allergie vom Immunkomplextyp"
+      },
+      {
+       "l": "b",
+       "text": "Allergie vom anaphylaktischen Typ"
+      },
+      {
+       "l": "c",
+       "text": "Allergie vom IgF1-Typ"
+      },
+      {
+       "l": "d",
+       "text": "Allergie vom Soforttyp"
+      },
+      {
+       "l": "e",
+       "text": "Allergie vom zytotoxischen Typ"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Option c „IgF1-Typ“ so gedruckt (vermutlich Tippfehler für IgE), unverändert übernommen."
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussage trifft nicht auf Heuschnupfen (allergische Rhinitis) zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Antikörper IgE löst die Reaktion aus."
+      },
+      {
+       "l": "b",
+       "text": "Verstärkte Sekretbildung ist charakteristisch."
+      },
+      {
+       "l": "c",
+       "text": "Juckreiz und Niesen treten auf."
+      },
+      {
+       "l": "d",
+       "text": "Eine Hypotonie geht mit der Reaktion einher."
+      },
+      {
+       "l": "e",
+       "text": "Voraussetzung ist eine Sensibilisierung des Immunsystems."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Eine Pollenallergie kann typischerweise folgende klinische Bilder zeigen:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Glomerulonephritis"
+      },
+      {
+       "l": "b",
+       "text": "Hämolyse"
+      },
+      {
+       "l": "c",
+       "text": "Sinusitis"
+      },
+      {
+       "l": "d",
+       "text": "Psoriasis"
+      },
+      {
+       "l": "e",
+       "text": "Retinitis"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welches klinische Bild kann eine Allergie vom Soforttyp zeigen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Allergisches Asthma"
+      },
+      {
+       "l": "b",
+       "text": "Allergische Vasculitis"
+      },
+      {
+       "l": "c",
+       "text": "Allergische Neuropathie"
+      },
+      {
+       "l": "d",
+       "text": "Allergische Urticaria"
+      },
+      {
+       "l": "e",
+       "text": "Allergisches Kontaktekzem"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Überempfindlichkeitsreaktion wird auch als Typ III-Reaktion (Arthus-Reaktion) bezeichnet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anaphylaktische Reaktion"
+      },
+      {
+       "l": "b",
+       "text": "Zytotoxische Reaktion"
+      },
+      {
+       "l": "c",
+       "text": "Immunkomplexreaktion an Gefäßwänden"
+      },
+      {
+       "l": "d",
+       "text": "T-Zell-vermittelte Immunreaktion"
+      },
+      {
+       "l": "e",
+       "text": "B-Zell-vermittelte Immunreaktion"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussagen zu allergischen Nebenwirkungen treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei allergischen Nebenwirkungen vom Typ-1 sind vor allem IgM-Antikörper beteiligt."
+      },
+      {
+       "l": "b",
+       "text": "Das Quincke-Ödem zählt zu den allergischen Nebenwirkungen vom Typ-1."
+      },
+      {
+       "l": "c",
+       "text": "Kontaktallergien zählen zu den allergischen Nebenwirkungen vom Typ-3."
+      },
+      {
+       "l": "d",
+       "text": "Zytotoxische Reaktionen zählen zu den allergischen Nebenwirkungen vom Typ-2."
+      },
+      {
+       "l": "e",
+       "text": "Zirkulierende Antigen-Antikörper-Komplexe werden auch als Immunsuppressiva bezeichnet."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Ein anaphylaktischer Schock ist lebensbedrohlich. Welche der folgenden Maßnahmen sollten sofort ergriffen werden?",
+     "stem": "Gabe von…",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beta-2-Sympathomimetika (i.v.)"
+      },
+      {
+       "l": "b",
+       "text": "Plasma-Ersatzflüssigkeit"
+      },
+      {
+       "l": "c",
+       "text": "Glukokortikoid"
+      },
+      {
+       "l": "d",
+       "text": "Diuretika"
+      },
+      {
+       "l": "e",
+       "text": "Sedativa"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zu Autoimmunkrankheiten sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei Verlust der Immuntoleranz können Antigene gegen körpereigene Substanzen oder Gewebe gebildet werden."
+      },
+      {
+       "l": "b",
+       "text": "Morbus Bechterew ist eine Autoimmunerkrankung der Leber."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Behandlung werden Glukokortikoide mit Immunstimulanzien kombiniert."
+      },
+      {
+       "l": "d",
+       "text": "Bei der Behandlung werden Glukokortikoide gegebenenfalls mit anderen Immunsuppressiva kombiniert."
+      },
+      {
+       "l": "e",
+       "text": "Oftmals ist eine lebenslange Behandlung notwendig."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussagen zu Autoimmunerkrankungen treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Morbus Cushing ist eine Autoimmunerkrankung der Leber."
+      },
+      {
+       "l": "b",
+       "text": "Der Morbus Basedow ist eine organspezifische Autoimmunerkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Die rheumatoide Arthritis gehört zu den lokalen Autoimmunerkrankungen."
+      },
+      {
+       "l": "d",
+       "text": "Bei der Behandlung werden oftmals Immunmodulatoren eingesetzt."
+      },
+      {
+       "l": "e",
+       "text": "Nur eine hochdosierte Therapie führt zu Heilung."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Bei welcher Erkrankung liegt keine Autoimmunpathogenese vor?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diabetes mellitus Typ 1"
+      },
+      {
+       "l": "b",
+       "text": "Morbus Crohn"
+      },
+      {
+       "l": "c",
+       "text": "Pyelonephritis"
+      },
+      {
+       "l": "d",
+       "text": "Hashimoto-Thyreoiditis"
+      },
+      {
+       "l": "e",
+       "text": "Multiple Sklerose"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Bei welcher Erkrankung liegt keine Autoimmunpathogenese vor?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Psoriasis vulgaris"
+      },
+      {
+       "l": "b",
+       "text": "Diabetes mellitus Typ 2"
+      },
+      {
+       "l": "c",
+       "text": "Morbus Bechterew"
+      },
+      {
+       "l": "d",
+       "text": "Morbus Addison"
+      },
+      {
+       "l": "e",
+       "text": "Rheumatoide Arthritis"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Bei welchen Erkrankungen liegt eine Autoimmunpathogenese vor?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Angina pectoris"
+      },
+      {
+       "l": "b",
+       "text": "Lupus erythematodes"
+      },
+      {
+       "l": "c",
+       "text": "Morbus Basedow"
+      },
+      {
+       "l": "d",
+       "text": "Glaukom"
+      },
+      {
+       "l": "e",
+       "text": "Katarakt"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Wirkstoffe haben immunsuppressive Eigenschaften?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nichtsteroidale Antirheumatika"
+      },
+      {
+       "l": "b",
+       "text": "Steroidale Antirheumatika"
+      },
+      {
+       "l": "c",
+       "text": "Koloniestimulierende Faktoren"
+      },
+      {
+       "l": "d",
+       "text": "Zytostatika"
+      },
+      {
+       "l": "e",
+       "text": "Epidermaler Wachstumsfaktor"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zu Immundefekten sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei Immundefekten handelt es sich um eine angeborene oder erworbene krankhafte Abwehrschwäche."
+      },
+      {
+       "l": "b",
+       "text": "Schwerwiegende Infektionen und gehäuftes Auftreten von Tumoren sind charakteristisch."
+      },
+      {
+       "l": "c",
+       "text": "Immundefekte betreffen nur das spezifische Immunsystem."
+      },
+      {
+       "l": "d",
+       "text": "Die Therapie von Immundefekten wird häufig mit Zytostatika durchgeführt."
+      },
+      {
+       "l": "e",
+       "text": "Eine Therapie von Immundefekten ist bis heute nicht möglich."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Ein Mann benötigt eine neue Niere. Mit welcher der folgenden Untersuchungen kann ein geeigneter Spender gefunden werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vergleich der mitochondrialen DNA"
+      },
+      {
+       "l": "b",
+       "text": "Phänotyp - Vergleich"
+      },
+      {
+       "l": "c",
+       "text": "HLA - Bestimmung"
+      },
+      {
+       "l": "d",
+       "text": "Fingerabdruck"
+      },
+      {
+       "l": "e",
+       "text": "Blutgruppenbestimmung"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die in Liste 1 beschriebenen Überempfindlichkeitsreaktionen dem richtigen Reaktionstyp aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Antigen verursacht eine Kontaktdermatitis."
+      },
+      {
+       "n": 2,
+       "text": "Antigen-Antikörperkomplexe rufen eine Alveolitis hervor."
+      },
+      {
+       "n": 3,
+       "text": "Als Antigen erkannte Blutzellen werden lysiert."
+      },
+      {
+       "n": 4,
+       "text": "Antigen bewirkt eine Sofortreaktion im Magen-Darm-Trakt."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Typ-I-Reaktion"
+      },
+      {
+       "l": "b",
+       "text": "Typ-II-Reaktion"
+      },
+      {
+       "l": "c",
+       "text": "Typ-III-Reaktion"
+      },
+      {
+       "l": "d",
+       "text": "Typ-IV-Reaktion"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2c",
+      "3b",
+      "4a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Welche Wirkstoffe in Liste 1 gehören zu den Immunmodulatoren bzw. zu den Immunsuppressiva aus Liste 2?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Interferon"
+      },
+      {
+       "n": 2,
+       "text": "Glucocorticoide"
+      },
+      {
+       "n": 3,
+       "text": "Monoklonale Antikörper"
+      },
+      {
+       "n": 4,
+       "text": "Cyclosporin A"
+      },
+      {
+       "n": 5,
+       "text": "Azathioprin"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Immunmodulatoren"
+      },
+      {
+       "l": "b",
+       "text": "Immunsuppressiva"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2b",
+      "3a",
+      "4b",
+      "5b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Haupttitel „IMMUNOLOGIE“ über beiden Abschnitten. Zuordnungen beginnen auf eigener Seite (Seite 6 der Datei, gedruckte Seitenzahl 1)."
+ ]
+}

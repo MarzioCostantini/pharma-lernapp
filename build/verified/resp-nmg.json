@@ -1,0 +1,1262 @@
+{
+ "id": "resp-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aussagen zu den oberen Atemwegen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Riechfähigkeit nimmt mit dem Alter des Menschen zu."
+      },
+      {
+       "l": "b",
+       "text": "Das Septum nasi (Nasenscheidewand) ist nicht knöchern sondern nur knorpelig."
+      },
+      {
+       "l": "c",
+       "text": "Die Rachenmandeln haben keine Funktion und werden deshalb oft entfernt."
+      },
+      {
+       "l": "d",
+       "text": "Die Stimmbänder sind zwischen dem Schildknorpel und dem Stellknorpel ausgespannt."
+      },
+      {
+       "l": "e",
+       "text": "Fremdkörper in der Trachea werden durch einen Hustenstoß nach außen befördert."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussage zu den Atemwegen ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Glottis ist die engste Stelle des Larynx."
+      },
+      {
+       "l": "b",
+       "text": "Die größeren Bronchien sind durch Knorpelspangen versteift."
+      },
+      {
+       "l": "c",
+       "text": "Die Weite der Bronchien wird durch das somatische Nervensystem kontrolliert."
+      },
+      {
+       "l": "d",
+       "text": "Der rechte Lungenflügel besteht aus zwei, der linke aus drei Lungenlappen."
+      },
+      {
+       "l": "e",
+       "text": "Die Lunge besteht aus insgesamt fünf durch tiefe Einschnitte (Fissuren) unterteilte Lungenflügel."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussage für den Respirationstrakt ist nicht richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Rachen heißt in der Fachterminologie Pharynx"
+      },
+      {
+       "l": "b",
+       "text": "Der Rachen ist unterteilt in Larynx und Epiglottis."
+      },
+      {
+       "l": "c",
+       "text": "Im oberen Teil des Pharynx befindet sich die sog. Rachenmandel."
+      },
+      {
+       "l": "d",
+       "text": "Die Innenwand der Trachea und der großen Bronchien ist mit Flimmerhaaren ausgestattet."
+      },
+      {
+       "l": "e",
+       "text": "Die Lungendurchblutung beträgt in Ruhe 5 - 6 l/min."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "'nicht' im Original unterstrichen. Option a ohne Schlusspunkt (wie gedruckt)."
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussagen zur Trachea und zu den Hauptbronchien sind richtig?",
+     "stem": "Trachea und Hauptbronchien besitzen",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ein kubisches Epithel ohne Zilien."
+      },
+      {
+       "l": "b",
+       "text": "ein Knorpelgerüst."
+      },
+      {
+       "l": "c",
+       "text": "scherengitterartig angeordnete, quer gestreifte Muskelzellen."
+      },
+      {
+       "l": "d",
+       "text": "ein einreihiges Flimmerepithel mit Becherzellen."
+      },
+      {
+       "l": "e",
+       "text": "Schleimdrüsen."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussage zum Respirationstrakt ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Luft wird durch Verkleinerung des Brustraumes eingesaugt."
+      },
+      {
+       "l": "b",
+       "text": "Die rechte Lunge wird durch drei tief einschneidende Spalten (Fissuren) in Oberlappen und Unterlappen unterteilt."
+      },
+      {
+       "l": "c",
+       "text": "Die Trachea ist etwa 12 cm lang und liegt vor der Speiseröhre."
+      },
+      {
+       "l": "d",
+       "text": "Der CO₂-Gehalt des Blutes hat keinen Einfluss auf die Atemtiefe."
+      },
+      {
+       "l": "e",
+       "text": "Durch Erweiterung des Brustraumes wird die Luft ausgeatmet."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Option d: die 2 in CO2 ist tiefgestellt, aber in voller Schriftgröße gedruckt; als CO₂ wiedergegeben."
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zum Thema Atmung sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Auch bei stärkster Ausatmung ist es nicht möglich, die gesamte Luft aus der Lunge zu entfernen."
+      },
+      {
+       "l": "b",
+       "text": "Die Einatmung ist ein ausschließlich passiver Vorgang."
+      },
+      {
+       "l": "c",
+       "text": "Unter Tachypnoe versteht man eine verlangsamte Atmung."
+      },
+      {
+       "l": "d",
+       "text": "Die Atmung wird u.a. durch Erhöhung des arteriellen CO₂-Partialdruckes gesteigert."
+      },
+      {
+       "l": "e",
+       "text": "Bestimmte Zellgruppen in dem Präfrontalen Cortex steuern die rhythmische Folge von Inspiration und Exspiration."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zur Atmung sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Gehalt an Kohlendioxid in der Ausatmungsluft beträgt ca. 16%."
+      },
+      {
+       "l": "b",
+       "text": "Ca. 16% der Einatmungsluft besteht aus Sauerstoff."
+      },
+      {
+       "l": "c",
+       "text": "Einatmungs- und Ausatmungsluft besitzen den gleichen Gehalt an Stickstoff."
+      },
+      {
+       "l": "d",
+       "text": "Unter innerer Atmung versteht man den Gasaustausch in den Zellen."
+      },
+      {
+       "l": "e",
+       "text": "Unter äußerer Atmung versteht man den Transport der Atemgase im Blut."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussage zum Respirationstrakt und zur Atmung ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Gasaustausch an den alveolo-kapillären Membranen findet per Diffusion statt."
+      },
+      {
+       "l": "b",
+       "text": "Die normale Einatmung ist ein passiver Vorgang."
+      },
+      {
+       "l": "c",
+       "text": "Die Alveolaroberfläche der Lunge beträgt etwa 300 m²."
+      },
+      {
+       "l": "d",
+       "text": "Bei der Ausatmung flacht sich das Zwerchfell ab."
+      },
+      {
+       "l": "e",
+       "text": "Durch Kontraktion der äußeren Interkostalmuskeln werden die Rippen abgesenkt."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussage zum Respirationstrakt ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der an der Brustkorbwand (an den Rippen) anliegende Teil der Pleura wird als Pleura visceralis bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "Nach der Ausatmung bildet das Diaphragma (Zwerchfell) eine zum Brustraum hin hochgewölbte Fläche."
+      },
+      {
+       "l": "c",
+       "text": "Der Sauerstoffpartialdruck ist im Alveolarraum am niedrigsten."
+      },
+      {
+       "l": "d",
+       "text": "Der linke Lungenflügel besteht aus drei Lappen."
+      },
+      {
+       "l": "e",
+       "text": "Die Knorpelspangen der Trachea bestehen aus elastischem Knorpel."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussage zum Alveolarepithel ist richtig?",
+     "stem": "Das Alveolarepithel",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "besitzt Kinozilien"
+      },
+      {
+       "l": "b",
+       "text": "wird an der Oberfläche vom Surfactant bedeckt"
+      },
+      {
+       "l": "c",
+       "text": "besitzt u.a. Becherzellen"
+      },
+      {
+       "l": "d",
+       "text": "wird von glatter Muskulatur unterlagert"
+      },
+      {
+       "l": "e",
+       "text": "kann nicht regenerieren"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Optionen ohne Schlusspunkt (wie gedruckt)."
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Aussage zu den oberen Luftwegen ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Kehlkopf (Larynx) gehört zu den unteren Atemwegen."
+      },
+      {
+       "l": "b",
+       "text": "Der mittlere Teil des Rachens (Pharynx) ist sowohl Speise- als auch Atemweg."
+      },
+      {
+       "l": "c",
+       "text": "Der Eingang zum Kehlkopf wird vom Kehldeckel (Epiglottis) überwölbt."
+      },
+      {
+       "l": "d",
+       "text": "Das Dach der Nasenhöhle entspricht dem harten und dem weichen Gaumen."
+      },
+      {
+       "l": "e",
+       "text": "Durch Erregung der Riechzellen (z.B. durch den Geruch von Speisen) kommt es zur vermehrten Sekretion von Salzsäure im Magen."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussage zum Respirationstrakt ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Surfactants“ sind Substanzen, die die Oberflächenspannung in den Alveolen herabsetzen."
+      },
+      {
+       "l": "b",
+       "text": "Unter dem Einfluss des Sympathikus kommt es in der Inspirationsphase zu einer Dilatation der glatten Bronchialmuskulatur."
+      },
+      {
+       "l": "c",
+       "text": "Das normale Atemzugvolumen ist kleiner als das Residualvolumen."
+      },
+      {
+       "l": "d",
+       "text": "Die Totalkapazität ist größer als die Vitalkapazität."
+      },
+      {
+       "l": "e",
+       "text": "Ein Absinken des arteriellen pH-Wertes unter 7,36 wird im Organismus mit einer Hypoventilation beantwortet."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussage zum Surfactant ist nicht richtig?",
+     "stem": "Surfactant (Antiatelektase-Faktor)",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "kleidet die Oberfläche der Bronchien aus."
+      },
+      {
+       "l": "b",
+       "text": "ist ein Gemisch aus Phospholipiden mit einem hohen Gehalt an Lezithin."
+      },
+      {
+       "l": "c",
+       "text": "vermindert die alveoläre Oberflächenspannung."
+      },
+      {
+       "l": "d",
+       "text": "schützt die Lungenbläschen vor dem Kollabieren am Ende der Ausatmung."
+      },
+      {
+       "l": "e",
+       "text": "kann aus Rinderlungen gewonnen werden."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "'nicht' im Original unterstrichen."
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Was versteht man im Zusammenhang mit den Blutgaswerten unter „Hyperkapnie“?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erniedrigter CO₂-Partialdruck"
+      },
+      {
+       "l": "b",
+       "text": "erhöhter O₂-Partialdruck"
+      },
+      {
+       "l": "c",
+       "text": "erniedrigter O₂- Partialdruck"
+      },
+      {
+       "l": "d",
+       "text": "erhöhter CO₂- Partialdruck"
+      },
+      {
+       "l": "e",
+       "text": "normotoner CO₂-/O₂- Partialdruck"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Leerzeichen nach Bindestrich in c, d, e wie gedruckt."
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Was versteht man im Zusammenhang mit den Blutgaswerten unter „Hypoxie“?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erniedrigter Sauerstoff-Partialdruck"
+      },
+      {
+       "l": "b",
+       "text": "erhöhter Sauerstoff- Partialdruck"
+      },
+      {
+       "l": "c",
+       "text": "erniedrigter Kohlendioxid- Partialdruck"
+      },
+      {
+       "l": "d",
+       "text": "erhöhter Kohlendioxid- Partialdruck"
+      },
+      {
+       "l": "e",
+       "text": "erhöhter pH-Wert"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Leerzeichen nach Bindestrich in b, c, d wie gedruckt."
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussage zum Gasaustausch in der Lunge ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sauerstoff und Kohlendioxid werden durch aktiven Transport ausgetauscht."
+      },
+      {
+       "l": "b",
+       "text": "Der Gasaustausch findet in den Bronchien statt."
+      },
+      {
+       "l": "c",
+       "text": "Die Diffusion der Atemgase erfolgt durch einschichtiges Plattenepithelgewebe der Alveolen und der Kapillaren."
+      },
+      {
+       "l": "d",
+       "text": "Das aufgenommene Kohlendioxid wird fast vollständig am Hämoglobin gebunden."
+      },
+      {
+       "l": "e",
+       "text": "Ein geringer Sauerstoffpartialdruck verbessert den Gasaustausch."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Die Tonsillen liegen im Bereich des Rachens. Welche bilden den lymphatischen Rachenring mit?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Gaumenmandeln"
+      },
+      {
+       "l": "b",
+       "text": "die Kehlkopfmandeln"
+      },
+      {
+       "l": "c",
+       "text": "die Zungenmandeln"
+      },
+      {
+       "l": "d",
+       "text": "die Wangenmandeln"
+      },
+      {
+       "l": "e",
+       "text": "die Kiefermandeln"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf den Totraum des Atemtraktes nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er erwärmt und reinigt die Atemluft."
+      },
+      {
+       "l": "b",
+       "text": "Er sättigt die Atemluft mit Wasserdampf."
+      },
+      {
+       "l": "c",
+       "text": "Ca. 30% des Totraums nehmen am Gasaustausch der Lunge teil."
+      },
+      {
+       "l": "d",
+       "text": "Sein Volumen beträgt ca. 150 ml."
+      },
+      {
+       "l": "e",
+       "text": "Er besitzt in seinen unteren Abschnitten Flimmerepithel."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "'nicht' im Original unterstrichen."
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussage zu den unteren Luftwegen ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Luftröhre (Trachea) wird durch U-förmige Knorpelspangen versteift."
+      },
+      {
+       "l": "b",
+       "text": "Die Bronchioli weisen reichlich quergestreifte Muskulatur auf."
+      },
+      {
+       "l": "c",
+       "text": "Durch Reizung des Sympathikus oder durch Dämpfung des Parasympathikus kann man spasmolytische Wirkung an den Bronchioli erreichen."
+      },
+      {
+       "l": "d",
+       "text": "Beide Lungenflügel zusammen haben etwa 500 Millionen Alveolen."
+      },
+      {
+       "l": "e",
+       "text": "Der Atemrhythmus wird sowohl nerval als auch chemisch gesteuert."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Stoffe werden bei der menschlichen Atmung für gewöhnlich gegeneinander ausgetauscht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kohlendioxid"
+      },
+      {
+       "l": "b",
+       "text": "Kohlenmonoxid"
+      },
+      {
+       "l": "c",
+       "text": "Sauerstoff"
+      },
+      {
+       "l": "d",
+       "text": "Methan"
+      },
+      {
+       "l": "e",
+       "text": "Ozon"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Aussagen über die Atemmechanik sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Elastische Fasern unterstützen die Ausatmung."
+      },
+      {
+       "l": "b",
+       "text": "Durch das Heben der Rippen wird das Lungenvolumen vergrößert."
+      },
+      {
+       "l": "c",
+       "text": "Die äußere Zwischenrippenmuskulatur unterstützt aktiv die Exspiration."
+      },
+      {
+       "l": "d",
+       "text": "Die innere Zwischenrippenmuskulatur hebt die Rippen."
+      },
+      {
+       "l": "e",
+       "text": "Bei der Expiration kommt es zu einer Abflachung des Diaphragmas."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Option e: 'Expiration' (ohne s) wie gedruckt."
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zur Atemmechanik sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei der Exspiration kontrahiert sich das Zwerchfell."
+      },
+      {
+       "l": "b",
+       "text": "Bei der Expiration zieht sich die Lunge ihrer Elastizität folgend zusammen."
+      },
+      {
+       "l": "c",
+       "text": "Durch Kontraktion der externen Interkostalmuskeln werden die Rippen gehoben. Dabei nimmt der Brustraum an Größe zu."
+      },
+      {
+       "l": "d",
+       "text": "Durch Kontraktion der Bauchmuskeln (Bauchpresse) kann die Inspiration verstärkt werden."
+      },
+      {
+       "l": "e",
+       "text": "Die Atembewegungen werden von der Hypothalamus-Hypophysen-Achse gesteuert."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Option b: 'Expiration' wie gedruckt."
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Ein Spirometer ist eine Apparatur zur Messung der/des",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Totalkapazität."
+      },
+      {
+       "l": "b",
+       "text": "Vitalkapazität."
+      },
+      {
+       "l": "c",
+       "text": "Residualvolumens."
+      },
+      {
+       "l": "d",
+       "text": "Zusammensetzung der Einatmungsluft."
+      },
+      {
+       "l": "e",
+       "text": "Zusammensetzung der Ausatmungsluft."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "In der Physiologie versteht man unter der Ein-Sekunden-Kapazität ein Maß zur Beurteilung",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "der Lungenfunktion."
+      },
+      {
+       "l": "b",
+       "text": "des Herzzeitvolumens."
+      },
+      {
+       "l": "c",
+       "text": "des Ultrakurzzeitgedächtnisses."
+      },
+      {
+       "l": "d",
+       "text": "der Kreatinin-Clearance."
+      },
+      {
+       "l": "e",
+       "text": "des Muskeltonus."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen sind richtig?",
+     "stem": "Husten ...",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ist ein Schutzreflex des Körpers."
+      },
+      {
+       "l": "b",
+       "text": "ist ein Symptom der chronischen Bronchitis."
+      },
+      {
+       "l": "c",
+       "text": "ist eine Erkrankung der unteren Atemwege."
+      },
+      {
+       "l": "d",
+       "text": "wird über das Telencephalon gesteuert."
+      },
+      {
+       "l": "e",
+       "text": "dient der Reinigung der oberen Atemwege."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnung",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Die Graphik skizziert verschiedene Vorgänge im Zusammenhang mit der Atmung. Benennen Sie die skizzierten Vorgänge richtig.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Exspiration"
+      },
+      {
+       "n": 2,
+       "text": "Blutgastransport der inneren Atmung"
+      },
+      {
+       "n": 3,
+       "text": "Blutgastransport der äußeren Atmung"
+      },
+      {
+       "n": 4,
+       "text": "Inspiration"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1b",
+      "2d",
+      "3c",
+      "4a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = Beschriftungen A–D in der Grafik (Alveolen – C – Blut – D – Gewebe; A/B Pfeile an den Alveolen); in der Grafik Großbuchstaben."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Organen des Respirationstraktes aus Liste 1 ihre Lokalisation im Respirationstrakt aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Nasenhöhle"
+      },
+      {
+       "n": 2,
+       "text": "Rachen"
+      },
+      {
+       "n": 3,
+       "text": "Luftröhre"
+      },
+      {
+       "n": 4,
+       "text": "Kehlkopf"
+      },
+      {
+       "n": 5,
+       "text": "Lunge"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "untere Atemwege"
+      },
+      {
+       "l": "b",
+       "text": "obere Atemwege"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2b",
+      "3a",
+      "4a",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den histologischen Strukturen aus Liste 1 eine Lokalisation im Respirationstrakt aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Knorpelspangen"
+      },
+      {
+       "n": 2,
+       "text": "Pneumozyt Typ I"
+      },
+      {
+       "n": 3,
+       "text": "Knorpelplättchen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Nasenhöhle"
+      },
+      {
+       "l": "b",
+       "text": "Pharynx"
+      },
+      {
+       "l": "c",
+       "text": "Trachea"
+      },
+      {
+       "l": "d",
+       "text": "große Bronchiolen"
+      },
+      {
+       "l": "e",
+       "text": "Alveolen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2e",
+      "3d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt unterschiedliche Atemvolumina eines Menschen. Ordnen Sie den aufgeführten Fachbegriffen die richtigen Buchstaben aus der Abbildung zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Residualvolumen"
+      },
+      {
+       "n": 2,
+       "text": "Vitalkapazität"
+      },
+      {
+       "n": 3,
+       "text": "inspiratorisches Reservevolumen"
+      },
+      {
+       "n": 4,
+       "text": "exspiratorisches Reservevolumen"
+      },
+      {
+       "n": 5,
+       "text": "Atemzugvolumen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2e",
+      "3a",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = Beschriftungen A–E im Spirogramm (Großbuchstaben in der Abbildung)."
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Fachausdrücken in Liste 1 die entsprechenden Erklärungen aus Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Eupnoe"
+      },
+      {
+       "n": 2,
+       "text": "Tachypnoe"
+      },
+      {
+       "n": 3,
+       "text": "Dyspnoe"
+      },
+      {
+       "n": 4,
+       "text": "Bradypnoe"
+      },
+      {
+       "n": 5,
+       "text": "Apnoe"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Atemstillstand"
+      },
+      {
+       "l": "b",
+       "text": "verlangsamte, träge Atmung"
+      },
+      {
+       "l": "c",
+       "text": "Atemnot, unregelmäßige Atmung"
+      },
+      {
+       "l": "d",
+       "text": "normale, ruhige Atmung"
+      },
+      {
+       "l": "e",
+       "text": "beschleunigte Atmung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2e",
+      "3c",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Beide Abschnitte unter der Überschrift 'Respirationstrakt'; Seitenzählung der Zuordnungen beginnt neu bei 1 (PNG-Seiten 6–7).",
+  "Lösungsbogen enthält alle 25 MC- und 5 Zuordnungslösungen; keine Abweichungen in der Anzahl."
+ ]
+}

@@ -1,0 +1,1342 @@
+{
+ "id": "resp-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aussage zur Rhinitis ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Trockene Nasenschleimhaut kann ihre Ursache im Abusus von Nasensprays haben."
+      },
+      {
+       "l": "b",
+       "text": "Die akute Rhinitis ist eine Virusinfektion."
+      },
+      {
+       "l": "c",
+       "text": "Zum Abschwellen der Nasenschleimhaut werden Alpha-Sympatholytika lokal angewendet."
+      },
+      {
+       "l": "d",
+       "text": "Zur Therapie der Rhinitis allergica kommt unter anderem Cromoglycinsäure zum Einsatz."
+      },
+      {
+       "l": "e",
+       "text": "Eine virale Rhinitis ist durch dünnflüssigen Schleim gekennzeichnet."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen zur Rhinitis sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei einer atrophischen Rhinitis findet man häufig eine bakterielle Infektion."
+      },
+      {
+       "l": "b",
+       "text": "Die akute Rhinitis dauert meistens drei Wochen."
+      },
+      {
+       "l": "c",
+       "text": "Bei einer perennialen allergischen Rhinitis treten die Symptome vorwiegend im Frühsommer auf."
+      },
+      {
+       "l": "d",
+       "text": "Zur Prophylaxe der Rhinitis allergica kann eine spezifische Immuntherapie (Hyposensibilisierung) durchgeführt werden."
+      },
+      {
+       "l": "e",
+       "text": "Eine idiopathische Rhinitis kann im Rahmen von Autoimmunerkrankungen, aber auch bei chronischem Cocain-Abusus auftreten."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussage zur chronischen Bronchitis ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die chronische Bronchitis gehört zu den restriktiven Ventilationsstörungen."
+      },
+      {
+       "l": "b",
+       "text": "Bei der chronischen Bronchitis kommt es zum weitgehenden Verlust der Flimmerhaare."
+      },
+      {
+       "l": "c",
+       "text": "Luftverschmutzung und wiederholte Infektionen sind auslösende Ursachen."
+      },
+      {
+       "l": "d",
+       "text": "Im fortgeschrittenen Stadium kommt es zur Verkleinerung der Bronchialvolumina u.a. durch Schleimablagerungen."
+      },
+      {
+       "l": "e",
+       "text": "Akute Schübe bei chronischer Bronchitis bedürfen einer konsequenten Behandlung."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussagen zu einer dentogenen Sinusitis maxillaris sind nicht richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dentogene Kieferhöhlenentzündungen werden durch über die Mundhöhle eindringende Keime ausgelöst."
+      },
+      {
+       "l": "b",
+       "text": "Anhaltende Entzündungen im Wurzelbereich der Backenzähne, eine Periimplantitis oder Zysten im Oberkiefer können Ursache sein."
+      },
+      {
+       "l": "c",
+       "text": "Zahnextraktionen, Wurzelspitzenresektionen oder das Setzen eines Implantats können Auslöser sein."
+      },
+      {
+       "l": "d",
+       "text": "Eine erfolgreiche Therapie setzt die Behandlung der zugrundeliegenden Zahnproblematik voraus."
+      },
+      {
+       "l": "e",
+       "text": "Parodontitis und Gingivitis bergen das höchste Risiko für das Auslösen einer dentogenen Sinusitis maxillaris."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche medizinische Fachbezeichnung kennzeichnet die Entzündung des Kehlkopfs?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Otitis"
+      },
+      {
+       "l": "b",
+       "text": "Stomatitis"
+      },
+      {
+       "l": "c",
+       "text": "Sinusitis"
+      },
+      {
+       "l": "d",
+       "text": "Rhinitis"
+      },
+      {
+       "l": "e",
+       "text": "Laryngitis"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Nach den auslösenden Ursachen unterscheidet man verschiedene Asthmaformen. Welche auslösenden Ursachen gibt es?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dyssomnie"
+      },
+      {
+       "l": "b",
+       "text": "Infekte"
+      },
+      {
+       "l": "c",
+       "text": "Antipyretika"
+      },
+      {
+       "l": "d",
+       "text": "chemisch-toxische Reize"
+      },
+      {
+       "l": "e",
+       "text": "Wärmeexposition"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Ein Patient leidet an einer viralen Rhinitis. Zur Abschwellung der Nasenschleimhaut wendet er Nasentropfen mit dem Wirkstoff Xylometazolin an.",
+     "stem": "Xylometazolin ist ein",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Alpha-1-Sympathomimetikum"
+      },
+      {
+       "l": "b",
+       "text": "Beta-2- Sympathomimetikum"
+      },
+      {
+       "l": "c",
+       "text": "Antihistaminikum"
+      },
+      {
+       "l": "d",
+       "text": "Parasympathomimetikum"
+      },
+      {
+       "l": "e",
+       "text": "Parasympatholytikum"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Option b mit Leerzeichen gedruckt: \"Beta-2- Sympathomimetikum\"."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussage zum Asthma bronchiale ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Asthma bronchiale gehört zu den restriktiven Ventilationsstörungen."
+      },
+      {
+       "l": "b",
+       "text": "Ein typisches Symptom ist die Hyperventilation."
+      },
+      {
+       "l": "c",
+       "text": "Ein typisches Symptom ist die Hypoventilation."
+      },
+      {
+       "l": "d",
+       "text": "Die Sympathikusaktivierung unterstützt das Asthma bronchiale."
+      },
+      {
+       "l": "e",
+       "text": "Der Tiffeneau-Test fällt unter die Norm."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf eine Patientin mit Asthma bronchiale zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nachts treten die Anfälle besonders häufig auf."
+      },
+      {
+       "l": "b",
+       "text": "Nachts ist die Sympathikusaktivität besonders hoch."
+      },
+      {
+       "l": "c",
+       "text": "Die Cortisol-Ausschüttung erreicht am frühen Morgen ihr Minimum."
+      },
+      {
+       "l": "d",
+       "text": "Die bronchokonstriktorischen Effekte des Histamins sind nachts besonders stark."
+      },
+      {
+       "l": "e",
+       "text": "Es empfiehlt sich, die höhere Dosis von Beta-2-Sympatholytika am Abend zu geben."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche medikamentösen Therapieoptionen werden bei der Behandlung des Asthma bronchiale empfohlen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Subkutan Glukokortikoide"
+      },
+      {
+       "l": "b",
+       "text": "inhalative Beta-2-Sympatholytika"
+      },
+      {
+       "l": "c",
+       "text": "inhalative Anticholinergika"
+      },
+      {
+       "l": "d",
+       "text": "Leukotrienantagonisten"
+      },
+      {
+       "l": "e",
+       "text": "H2-Blocker"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Fragen muss der Hausarzt klären, um differentialdiagnostisch eine chronische Bronchitis vom akuten allergischen Asthma bronchiale zu unterscheiden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Seit wann und wie oft hat der Patient den Husten?"
+      },
+      {
+       "l": "b",
+       "text": "Kommt es während eines Hustenanfalls zu Sehstörungen?"
+      },
+      {
+       "l": "c",
+       "text": "Ist der Husten mit Abdominalschmerzen verbunden?"
+      },
+      {
+       "l": "d",
+       "text": "Leidet der Patient häufig unter schmerzhaften Entzündungen der Mundschleimhaut?"
+      },
+      {
+       "l": "e",
+       "text": "Tritt der Husten in bestimmten Situationen auf?"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Wirkstoffgruppe gehört zu den Bronchospasmolytika?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Alpha-1-Sympathomimetika"
+      },
+      {
+       "l": "b",
+       "text": "Alpha-2-Sympathomimetika"
+      },
+      {
+       "l": "c",
+       "text": "Beta-1-Sympathomimetika"
+      },
+      {
+       "l": "d",
+       "text": "Beta -2-Sympathomimetika"
+      },
+      {
+       "l": "e",
+       "text": "Parasympathomimetika"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Option d mit Leerzeichen gedruckt: \"Beta -2-Sympathomimetika\"."
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Ein Glottisödem ist eine Schwellung der Kehlkopfschleimhaut. Durch welche Ursachen kann es ausgelöst werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rhinitis"
+      },
+      {
+       "l": "b",
+       "text": "Medikamente"
+      },
+      {
+       "l": "c",
+       "text": "Diphtherie"
+      },
+      {
+       "l": "d",
+       "text": "Pneumonie"
+      },
+      {
+       "l": "e",
+       "text": "Allergien"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Ein Patient berichtet seinem Hausarzt über einen belastenden Husten, Schmerzen in der Brust und Abnahme der körperlichen Belastbarkeit. Welche Untersuchungen sollte der Hausarzt veranlassen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "EKG"
+      },
+      {
+       "l": "b",
+       "text": "Blutbild bestimmen"
+      },
+      {
+       "l": "c",
+       "text": "Spirometrie"
+      },
+      {
+       "l": "d",
+       "text": "EEG"
+      },
+      {
+       "l": "e",
+       "text": "NMR"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Wirkstoffgruppen gehören nicht zu den Bronchospasmolytika?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Xanthin-Derivate"
+      },
+      {
+       "l": "b",
+       "text": "Beta-Sympathomimetika"
+      },
+      {
+       "l": "c",
+       "text": "Parasympatholytika"
+      },
+      {
+       "l": "d",
+       "text": "Expektorantien"
+      },
+      {
+       "l": "e",
+       "text": "Antitussiva"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Die Mukoviszidose (CF = Cystische Fibrose) betrifft auch die Atemwege. Welche Therapieoptionen bezogen auf die Atemwege werden eingesetzt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "inhalative Antibiotika"
+      },
+      {
+       "l": "b",
+       "text": "Beta-1-Rezeptorantagonisten"
+      },
+      {
+       "l": "c",
+       "text": "Langwirkende Beta-2-Sympatholytika"
+      },
+      {
+       "l": "d",
+       "text": "Antihistaminika"
+      },
+      {
+       "l": "e",
+       "text": "Mukolytika (z.B. Ambroxol)"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Auf welche der unten aufgeführten Krankheiten lassen die Befundergebnisse schließen?",
+     "stem": "Die Befunde eines Patienten sind: • Ein-Sekunden-Kapazität (FEV 1) unter 70% • Rasselgeräusche • EKG ohne Befund • Röntgen ohne Befund • Patient raucht • Husten mit Auswurf",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "saisonale allergische Rhinitis"
+      },
+      {
+       "l": "b",
+       "text": "exogenes Asthma"
+      },
+      {
+       "l": "c",
+       "text": "Pneumonie"
+      },
+      {
+       "l": "d",
+       "text": "COPD"
+      },
+      {
+       "l": "e",
+       "text": "akute Bronchitis"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussage ist falsch?",
+     "stem": "Eine COPD (Chronisch-Obstruktive-Pulmonale-Erkrankung (Disease)) ist charakterisiert durch:",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Auswurf"
+      },
+      {
+       "l": "b",
+       "text": "Husten"
+      },
+      {
+       "l": "c",
+       "text": "Parasympathikusaktivierung"
+      },
+      {
+       "l": "d",
+       "text": "Verlust an funktionsfähigem Flimmerepithel"
+      },
+      {
+       "l": "e",
+       "text": "Atemnot"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Womit können chronisch obstruktive Atemwegserkrankungen behandelt werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beta-4-Sympathomimetika"
+      },
+      {
+       "l": "b",
+       "text": "Histaminika"
+      },
+      {
+       "l": "c",
+       "text": "Mukolytika"
+      },
+      {
+       "l": "d",
+       "text": "Leukotrienagonisten"
+      },
+      {
+       "l": "e",
+       "text": "Sekretolytika"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "\"Beta-4-Sympathomimetika\" so gedruckt."
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Folgeerkrankungen können durch eine chronisch obstruktive Lungenerkrankung (COPD) entstehen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Emphysem"
+      },
+      {
+       "l": "b",
+       "text": "Trikuspidalklappeninsuffiziens"
+      },
+      {
+       "l": "c",
+       "text": "Mitralklappeninsuffizienz"
+      },
+      {
+       "l": "d",
+       "text": "pulmonale Hypotonie"
+      },
+      {
+       "l": "e",
+       "text": "Herzrhythmusstörungen"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "\"Trikuspidalklappeninsuffiziens\" (Tippfehler) so gedruckt."
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Was ist ein Cor pulmonale?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine Lungenerkrankung"
+      },
+      {
+       "l": "b",
+       "text": "eine Linksherzinsuffizienz"
+      },
+      {
+       "l": "c",
+       "text": "Reaktion des Herzens auf Drucksteigerung im Aortenbogen"
+      },
+      {
+       "l": "d",
+       "text": "Sonderform der Rechtsherzinsuffizienz"
+      },
+      {
+       "l": "e",
+       "text": "Folge einer COPD (chronisch-obstruktive Lungenerkrankung)"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zum Cor pulmonale sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist durch eine akute oder chronische Drucksteigerung im Lungenkreislauf entstanden."
+      },
+      {
+       "l": "b",
+       "text": "Es kann zu einem lebensbedrohlichen Linksherzversagen führen."
+      },
+      {
+       "l": "c",
+       "text": "Ursache kann eine Aortenstenose sein."
+      },
+      {
+       "l": "d",
+       "text": "Ursache kann ein Emphysem sein."
+      },
+      {
+       "l": "e",
+       "text": "Ursache kann eine Linksherzinsuffizienz sein."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussagen zur Lobärpneumonie treffen zu?",
+     "stem": "Die Lobärpneumonie …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "führt zu Emesis."
+      },
+      {
+       "l": "b",
+       "text": "hat serösen Auswurf zur Folge."
+      },
+      {
+       "l": "c",
+       "text": "kann durch Impfung verhindert werden."
+      },
+      {
+       "l": "d",
+       "text": "kann zur Sepsis führen."
+      },
+      {
+       "l": "e",
+       "text": "ist häufig eine Staphylokokken-Pneumonie."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Aussage zu Expektorantien ist richtig?",
+     "stem": "Expektorantien sind …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Substanzen, die den Auswurf von Bronchialsekret hemmen"
+      },
+      {
+       "l": "b",
+       "text": "Substanzen, die die Exspiration fördern"
+      },
+      {
+       "l": "c",
+       "text": "indiziert bei trockenem Reizhusten"
+      },
+      {
+       "l": "d",
+       "text": "Arzneimittel wie Acetylcystein"
+      },
+      {
+       "l": "e",
+       "text": "Arzneimittel wie Acetylsalicylsäure"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Rhinitiden haben unterschiedliche Ursachen und erfordern unterschiedliche Therapien. Welche Aussagen zu Rhinitiden sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Trockene Nasenschleimhaut kann ihre Ursache im Abusus von Nasensprays haben."
+      },
+      {
+       "l": "b",
+       "text": "Die akute Rhinitis ist eine Virusinfektion."
+      },
+      {
+       "l": "c",
+       "text": "Zum Abschwellen der Nasenschleimhaut werden Alpha-Sympatholytika lokal angewendet."
+      },
+      {
+       "l": "d",
+       "text": "Zur kausalen Therapie der Rhinitis allergica kommen H1-Antihistaminika zum Einsatz."
+      },
+      {
+       "l": "e",
+       "text": "Eine virale Rhinitis ist durch dünnflüssigen Schleim gekennzeichnet."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welchen Aussage zur Rhinitis sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei einer idiopathischen Rhinitis findet man häufig eine bakterielle Infektion."
+      },
+      {
+       "l": "b",
+       "text": "Die akute Rhinitis dauert meistens drei Wochen."
+      },
+      {
+       "l": "c",
+       "text": "Bei einer perennialen allergischen Rhinitis treten die Symptome vorwiegend im Frühsommer auf."
+      },
+      {
+       "l": "d",
+       "text": "Zur Prophylaxe der Rhinitis allergica kann eine spezifische Immuntherapie (Hyposensibilisierung) durchgeführt werden."
+      },
+      {
+       "l": "e",
+       "text": "Eine trockene Rhinitis kann im Rahmen von Autoimmunerkrankungen, aber auch bei chronischem Cocain-Abusus auftreten."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "\"Welchen Aussage\" (Tippfehler) so gedruckt."
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche der folgenden Erkrankungen kann Komplikation einer Zahnwurzelentzündung der oberen Backenzähne sein?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gingivitis"
+      },
+      {
+       "l": "b",
+       "text": "Sinusitis maxillaris"
+      },
+      {
+       "l": "c",
+       "text": "Sinusitis ethmoidalis"
+      },
+      {
+       "l": "d",
+       "text": "Sinusitis sphenoidalis"
+      },
+      {
+       "l": "e",
+       "text": "Parodontitis"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Therapieformen der Liste 2 den Behandlungsmöglichkeiten beim Asthma in Liste 1 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Bronchospasmolyse"
+      },
+      {
+       "n": 2,
+       "text": "Allergenkarenz"
+      },
+      {
+       "n": 3,
+       "text": "Hyposensibilisierung"
+      },
+      {
+       "n": 4,
+       "text": "Blockade der Mediatorfreisetzung"
+      },
+      {
+       "n": 5,
+       "text": "Antiphlogistische Therapie"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "kausale Therapie"
+      },
+      {
+       "l": "b",
+       "text": "symptomatische Therapie"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3a",
+      "4b",
+      "5b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Entzündungen der Nasennebenhöhlen in Liste 1 den jeweiligen Bereich aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Sinusitis frontalis"
+      },
+      {
+       "n": 2,
+       "text": "Sinusitis sphenoidalis"
+      },
+      {
+       "n": 3,
+       "text": "Sinusitis maxillaris"
+      },
+      {
+       "n": 4,
+       "text": "Sinusitis ethmoidalis"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Kieferhöhlen"
+      },
+      {
+       "l": "b",
+       "text": "Siebbeinzellen"
+      },
+      {
+       "l": "c",
+       "text": "Stirnhöhlen"
+      },
+      {
+       "l": "d",
+       "text": "Keilbeinhöhlen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Erkrankungen der Atemwege in Liste 1 die Beschreibungen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Asthma bronchiale"
+      },
+      {
+       "n": 2,
+       "text": "Silikose"
+      },
+      {
+       "n": 3,
+       "text": "Sarkoidose (Morbus Boeck)"
+      },
+      {
+       "n": 4,
+       "text": "chronische Bronchitis"
+      },
+      {
+       "n": 5,
+       "text": "Lungenemphysem"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "exzessive Schleimproduktion in den Atemwegen"
+      },
+      {
+       "l": "b",
+       "text": "Überblähung der Lunge nach Verlust von elastischen Fasern und Alveolarsepten"
+      },
+      {
+       "l": "c",
+       "text": "Entstehung durch eingeatmeten Quarzstaub"
+      },
+      {
+       "l": "d",
+       "text": "Anfälle von Atemnot mit besonders erschwerter Ausatmung"
+      },
+      {
+       "l": "e",
+       "text": "knotenartige Veränderung im Lungengewebe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2c",
+      "3e",
+      "4a",
+      "5b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Erkrankungen der Atemwege in Liste 1 die richtige Bezeichnung der Ventilationsstörung aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Asthma bronchiale"
+      },
+      {
+       "n": 2,
+       "text": "Chronische Bronchitis"
+      },
+      {
+       "n": 3,
+       "text": "Pneumonie"
+      },
+      {
+       "n": 4,
+       "text": "Lungenfibrose"
+      },
+      {
+       "n": 5,
+       "text": "Lungenemphysem"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "restriktive Ventilationsstörung"
+      },
+      {
+       "l": "b",
+       "text": "obstruktive Ventilationsstörung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2b",
+      "3a",
+      "4a",
+      "5b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Substanzen zur Behandlung obstruktiver Ventilationsstörungen in Liste 1 die richtige Indikationsgruppe aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ipratropiumbromid"
+      },
+      {
+       "n": 2,
+       "text": "Ambroxol"
+      },
+      {
+       "n": 3,
+       "text": "Theophyllin"
+      },
+      {
+       "n": 4,
+       "text": "Salbutamol"
+      },
+      {
+       "n": 5,
+       "text": "Cromoglicinsäure"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Xanthin-Derivate"
+      },
+      {
+       "l": "b",
+       "text": "Membranstabilisierende Stoffe"
+      },
+      {
+       "l": "c",
+       "text": "Beta-Sympathomimetika"
+      },
+      {
+       "l": "d",
+       "text": "Mukolytika"
+      },
+      {
+       "l": "e",
+       "text": "Parasympatholytika"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2d",
+      "3a",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Beide Abschnitte unter der Überschrift \"RESPIRATIONSTRAKT\". Lösungsbogen: \"Krankheitslehre und Therapie, Lösungen\" (1–27) und \"…, Lösungen zu den Zuordnungen\" (1–5); vollständig, passt zu allen Fragen."
+ ]
+}

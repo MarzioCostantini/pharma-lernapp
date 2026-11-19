@@ -1,0 +1,1265 @@
+{
+ "id": "blut-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Hb-Konzentration entspricht bei Frauen am ehesten der Norm?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "4 mmol/l (entspricht 7 g/dl)"
+      },
+      {
+       "l": "b",
+       "text": "8 mmol/l (entspricht 14 g/dl)"
+      },
+      {
+       "l": "c",
+       "text": "13 mmol/l (entspricht 23 g/dl)"
+      },
+      {
+       "l": "d",
+       "text": "18 mmol/l (entspricht 32 g/dl)"
+      },
+      {
+       "l": "e",
+       "text": "22 mmol/l (entspricht 39 g/dl)"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen zur Anämie sind richtig?",
+     "stem": "Anämie",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "bezeichnet eine Veränderung des roten Blutbildes."
+      },
+      {
+       "l": "b",
+       "text": "bezeichnet eine Verminderung der Hämoglobinkonzentration unter den Normbereich."
+      },
+      {
+       "l": "c",
+       "text": "kann eine Erhöhung der Erythrozytenzahl über den Normbereich bedeuten."
+      },
+      {
+       "l": "d",
+       "text": "führt zur Erhöhung des Hämatokrits."
+      },
+      {
+       "l": "e",
+       "text": "führt zur Abnahme der Herzfrequenz."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Bei welcher Erkrankung erfolgt ein beschleunigter Abbau der Erythrozyten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eisenmangelanämie"
+      },
+      {
+       "l": "b",
+       "text": "perniziöse Anämie"
+      },
+      {
+       "l": "c",
+       "text": "aplastische Anämie"
+      },
+      {
+       "l": "d",
+       "text": "renale Anämie"
+      },
+      {
+       "l": "e",
+       "text": "hämolytische Anämie"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Bei welchen Anämieformen treten keine vergrößerten Erythrozyten auf?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vitamin B₁₂-Mangel-Anämie"
+      },
+      {
+       "l": "b",
+       "text": "Renale Anämie"
+      },
+      {
+       "l": "c",
+       "text": "Folsäuremangel-Anämie"
+      },
+      {
+       "l": "d",
+       "text": "Eisenmangel-Anämie"
+      },
+      {
+       "l": "e",
+       "text": "Vitamin K-Mangel-Anämie"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Anämieformen bezeichnet man als makrozytär?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Folsäuremangelanämie"
+      },
+      {
+       "l": "b",
+       "text": "Eisenmangelanämie"
+      },
+      {
+       "l": "c",
+       "text": "hämolytische Anämie"
+      },
+      {
+       "l": "d",
+       "text": "Vitamin-B₁₂-Mangelanämie"
+      },
+      {
+       "l": "e",
+       "text": "renale Anämie"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Eine Patientin sucht wegen einer anhaltenden körperlichen Leistungsschwäche einen Arzt auf. Eine große Blutuntersuchung bei der Patientin ergibt als besonderes Merkmal eine deutlich verringerte Hb-Konzentration sowie eine auffällige Vergrößerung der Erythrozyten. Alle anderen Blutparameter liegen im Normbereich. Welches Krankheitsbild passt am ehesten zu den soweit erhobenen Befunden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hyperämie"
+      },
+      {
+       "l": "b",
+       "text": "Ischämie"
+      },
+      {
+       "l": "c",
+       "text": "Eisenmangelanämie"
+      },
+      {
+       "l": "d",
+       "text": "Makrozytäre Anämie"
+      },
+      {
+       "l": "e",
+       "text": "Koagulopathie"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zur perniziösen Anämie treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es liegt keine Beeinträchtigung der Erythropoese vor."
+      },
+      {
+       "l": "b",
+       "text": "Es ist eine mikrozytäre Anämie."
+      },
+      {
+       "l": "c",
+       "text": "Sie ist die Folge eines langfristigen Mangels an Cobalamin."
+      },
+      {
+       "l": "d",
+       "text": "Die Bildung des intrinsic factor in der Magenschleimhaut ist meist gestört."
+      },
+      {
+       "l": "e",
+       "text": "Die Therapie besteht ausschließlich in der oralen Applikation von Vitamin-B₁₂-Präparaten."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Ursachen einer Anämie können sein:",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "b",
+       "text": "chronische Niereninsuffizienz"
+      },
+      {
+       "l": "c",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "d",
+       "text": "gestörter Vitamin-B₁₂-Stoffwechsel"
+      },
+      {
+       "l": "e",
+       "text": "Polyurie"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Bei einer Thrombozytopenie ist die Zahl der Blutplättchen …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöht."
+      },
+      {
+       "l": "b",
+       "text": "erniedrigt."
+      },
+      {
+       "l": "c",
+       "text": "konstant."
+      },
+      {
+       "l": "d",
+       "text": "entweder erhöht oder erniedrigt."
+      },
+      {
+       "l": "e",
+       "text": "ständig schwankend."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Was versteht man unter einer hämorrhagischen Diathese?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Erhöhte Blutungsneigung"
+      },
+      {
+       "l": "b",
+       "text": "Vermehrte Zahl der Blutplättchen"
+      },
+      {
+       "l": "c",
+       "text": "Transfusion von Thrombozytenkonzentraten"
+      },
+      {
+       "l": "d",
+       "text": "Substitution von Gerinnungsfaktoren"
+      },
+      {
+       "l": "e",
+       "text": "Stoffwechselerkrankung"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Was löst keine Thrombenbildung im Gefäß aus?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "durch verlangsamte Blutströmung"
+      },
+      {
+       "l": "b",
+       "text": "durch eine Schädigung der Gefäßwand"
+      },
+      {
+       "l": "c",
+       "text": "durch Mangel an Erythropoetin (EPO)"
+      },
+      {
+       "l": "d",
+       "text": "durch die regelmäßige Einnahme von oralen Kontrazeptiva"
+      },
+      {
+       "l": "e",
+       "text": "durch einen erhöhten Hämatokrit-Wert"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen zur primären Blutstillung/Blutgerinnung treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei der primären Hämostase entsteht ein roter Thrombus."
+      },
+      {
+       "l": "b",
+       "text": "Aktivierte Blutplättchen neigen zur Aggregation."
+      },
+      {
+       "l": "c",
+       "text": "Heparin inaktiviert Antithrombin III und wirkt damit hemmend auf die Gerinnung."
+      },
+      {
+       "l": "d",
+       "text": "Acetylsalicylsäure wirkt als Vitamin-K-Antagonist."
+      },
+      {
+       "l": "e",
+       "text": "Thrombin fördert die Umwandlung von Fibrinogen in Fibrin."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Hauptwirkung zeigt Acetylsalicylsäure beim prophylaktischen Einsatz bei thromboembolischen Erkrankungen?",
+     "stem": "Acetylsalicylsäure wirkt als …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Antikoagulans."
+      },
+      {
+       "l": "b",
+       "text": "Heparin-Antagonist."
+      },
+      {
+       "l": "c",
+       "text": "Thrombin-Antagonist."
+      },
+      {
+       "l": "d",
+       "text": "Thrombozytenaggregationshemmer."
+      },
+      {
+       "l": "e",
+       "text": "Fibrinolytikum."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussagen zum Heparin treffen zu?",
+     "stem": "Heparin…",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ist eine körpereigene Substanz, die in Gewebsmastzellen vorkommt."
+      },
+      {
+       "l": "b",
+       "text": "wird aus Schweinemastzellen gewonnen."
+      },
+      {
+       "l": "c",
+       "text": "ist zur Bluthochdruckprophylaxe geeignet."
+      },
+      {
+       "l": "d",
+       "text": "kann oral zugeführt werden."
+      },
+      {
+       "l": "e",
+       "text": "bedeutet im Gegensatz zu den Cumarinen keine Blutungsgefahr."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": "Heparin hemmt in Verbindung mit Antithrombin III …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "direkt die Thrombozytenaggregation."
+      },
+      {
+       "l": "b",
+       "text": "die Synthese von Prothrombin."
+      },
+      {
+       "l": "c",
+       "text": "die Synthese von Fibrinogen."
+      },
+      {
+       "l": "d",
+       "text": "die Umwandlung von Fibrinogen zu Fibrin."
+      },
+      {
+       "l": "e",
+       "text": "die Umwandlung von Prothrombin zu Thrombin."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf Streptokinase im Zusammenhang mit der Blutgerinnung zu?",
+     "stem": "Streptokinase …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "hemmt die Bildung von Gerinnungsfaktoren in der Leber."
+      },
+      {
+       "l": "b",
+       "text": "fördert als Plasminogen-Aktivator die Bildung von Plasmin."
+      },
+      {
+       "l": "c",
+       "text": "hemmt die Blutgerinnung durch Aktivierung von Antithrombin III."
+      },
+      {
+       "l": "d",
+       "text": "wandelt Thrombin in Fibrinogen um."
+      },
+      {
+       "l": "e",
+       "text": "zählt zu den Thrombozytenaggregationshemmern."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf Phenprocoumon im Zusammenhang mit der Blutgerinnung zu?",
+     "stem": "Phenprocoumon …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "hemmt die Bildung von Gerinnungsfaktoren in der Leber."
+      },
+      {
+       "l": "b",
+       "text": "fördert als Plasminogen-Aktivator die Bildung von Plasmin."
+      },
+      {
+       "l": "c",
+       "text": "hemmt die Blutgerinnung durch Aktivierung von Antithrombin III."
+      },
+      {
+       "l": "d",
+       "text": "wandelt Thrombin in Fibrinogen um."
+      },
+      {
+       "l": "e",
+       "text": "zählt zu den Thrombozytenaggregationshemmern."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welcher dieser Stoffe eignet sich nicht zur Thromboseprophylaxe?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "b",
+       "text": "Heparin"
+      },
+      {
+       "l": "c",
+       "text": "Vitamin K"
+      },
+      {
+       "l": "d",
+       "text": "Hirudin"
+      },
+      {
+       "l": "e",
+       "text": "Cumarinderivat"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "In der Behandlung des ACS (akutes Koronarsyndrom) werden auch Medikamente eingesetzt, die direkt die Thrombozytenaggregation oder deren Aktivierung hemmen. Welche der unten aufgeführten Substanzklassen gehören zu dieser Gruppe?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "b",
+       "text": "ADP-Hemmstoffe (z.B. Clopidogrel)"
+      },
+      {
+       "l": "c",
+       "text": "Fibrinolytika (z.B. Gewebsplasminogen-Aktivator)"
+      },
+      {
+       "l": "d",
+       "text": "direkte Thrombinhemmer (z.B. Bivalirudin)"
+      },
+      {
+       "l": "e",
+       "text": "Statine (z.B. Simvastatin)"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Maßnahmen zählen zur Thromboseprophylaxe?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bewegungsübungen"
+      },
+      {
+       "l": "b",
+       "text": "Kompressionsstrümpfe"
+      },
+      {
+       "l": "c",
+       "text": "Verabreichung von Streptokinase"
+      },
+      {
+       "l": "d",
+       "text": "Diuretika"
+      },
+      {
+       "l": "e",
+       "text": "Verabreichung von Vitamin K"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Aussagen zur Phlebothrombose und Thrombophlebitis sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Thrombophlebitis ist eine Thrombose der tiefen Beinvenen."
+      },
+      {
+       "l": "b",
+       "text": "Eine Phlebothrombose ist eine Thrombose der oberflächlichen Beinvenen."
+      },
+      {
+       "l": "c",
+       "text": "Eine Phlebothrombose ist gefährlicher als eine Thrombophlebitis."
+      },
+      {
+       "l": "d",
+       "text": "Männer sind von beiden Erkrankungen häufiger betroffen als Frauen."
+      },
+      {
+       "l": "e",
+       "text": "Eine Verlangsamung der venösen Blutströmung kann für beide Erkrankungen ursächlich sein."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussage zu einer Sepsis trifft nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ursache kann eine konstante oder periodische Aussaat von Mikroorganismen in die Blutbahn sein."
+      },
+      {
+       "l": "b",
+       "text": "Ursache für die Sepsis sind häufiger Viren als Bakterien."
+      },
+      {
+       "l": "c",
+       "text": "Der Sepsisherd kann z.B. der Urogenitaltrakt sein."
+      },
+      {
+       "l": "d",
+       "text": "Ein typisches Symptom ist hohes, intermittierendes Fieber."
+      },
+      {
+       "l": "e",
+       "text": "Bei frühzeitiger Diagnose kann die Prognose günstig sein."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Um welche Schockform handelt es sich bei der folgenden Beschreibung? „Das Blutvolumen ist durch großen Flüssigkeitsverlust stark verringert.“",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "anaphylaktischer Schock"
+      },
+      {
+       "l": "b",
+       "text": "septischer Schock"
+      },
+      {
+       "l": "c",
+       "text": "kardiogener Schock"
+      },
+      {
+       "l": "d",
+       "text": "hypovolämischer Schock"
+      },
+      {
+       "l": "e",
+       "text": "endokriner Schock"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Ödeme können verschiedene Ursachen haben. Welche treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hyperproteinämien"
+      },
+      {
+       "l": "b",
+       "text": "Leberzirrhose"
+      },
+      {
+       "l": "c",
+       "text": "Herzinsuffizienz"
+      },
+      {
+       "l": "d",
+       "text": "Hyperglykämie"
+      },
+      {
+       "l": "e",
+       "text": "Diabetes mellitus"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf den Morbus Hodgkin zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es handelt sich um eine bösartige Erkrankung des Knochengewebes."
+      },
+      {
+       "l": "b",
+       "text": "Typisch ist das Auftreten mehrkerniger Riesenzellen in dem betreffenden Gewebe."
+      },
+      {
+       "l": "c",
+       "text": "Es handelt sich um eine bösartig verlaufende Erkrankung im lymphatischen Gewebe."
+      },
+      {
+       "l": "d",
+       "text": "Es handelt sich um eine maligne Erkrankung des Epithelgewebes."
+      },
+      {
+       "l": "e",
+       "text": "Es handelt sich um einen benignen Tumor im Fettgewebe."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welche Aussagen zu den Blutfetten treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "LDL dienen dem Cholesterinabbau in den Gefäßen."
+      },
+      {
+       "l": "b",
+       "text": "Das Gesamtcholesterin des Blutes sollte höchstens 350mg/dl betragen."
+      },
+      {
+       "l": "c",
+       "text": "Eine Hyperlipoproteinämie begünstigt Arteriosklerose."
+      },
+      {
+       "l": "d",
+       "text": "HDL verteilen Cholesterin im Körper."
+      },
+      {
+       "l": "e",
+       "text": "VLDL verteilen Triglyceride im Körper."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "In der Therapie der thromboembolischen Erkrankungen werden verschiedene Wirkstoffgruppen eingesetzt. Ordnen Sie den Wirkmechanismen der Liste 1 die Wirkstoffgruppen der Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Sie hemmen durch die Aktivierung von Antithrombin."
+      },
+      {
+       "n": 2,
+       "text": "Sie hemmen direkt das Thrombin."
+      },
+      {
+       "n": 3,
+       "text": "Sie hemmen den enzymatischen Umbau der Arachidonsäure."
+      },
+      {
+       "n": 4,
+       "text": "Sie hemmen direkt einen Rezeptor an der Oberfläche der Thrombozyten."
+      },
+      {
+       "n": 5,
+       "text": "Sie hemmen die Thrombokinase, auch als Faktor Xa bezeichnet."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Heparine"
+      },
+      {
+       "l": "b",
+       "text": "Hirudine"
+      },
+      {
+       "l": "c",
+       "text": "Cyclooxygenasehemmstoffe"
+      },
+      {
+       "l": "d",
+       "text": "ADP-Hemmstoffe"
+      },
+      {
+       "l": "e",
+       "text": "Xabane"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2b",
+      "3c",
+      "4d",
+      "5e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in Liste 1 genannten Wirkstoffen bzw. Wirkstoffgruppen aus den Bereichen Blutgerinnung und Thrombose die in Liste 2 genannten Wirkungen richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ticlopidin"
+      },
+      {
+       "n": 2,
+       "text": "Heparin"
+      },
+      {
+       "n": 3,
+       "text": "Plasmin"
+      },
+      {
+       "n": 4,
+       "text": "Vitamin-K-Antagonisten"
+      },
+      {
+       "n": 5,
+       "text": "Urokinase"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Fibrinolyse/Thrombolyse"
+      },
+      {
+       "l": "b",
+       "text": "Thrombozytenaggregationshemmung"
+      },
+      {
+       "l": "c",
+       "text": "Antikoagulation"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3a",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den medizinischen Fachbegriffen der Liste 1 die Erklärungen der Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Leukopenie"
+      },
+      {
+       "n": 2,
+       "text": "Leukozytose"
+      },
+      {
+       "n": 3,
+       "text": "Leukotaxie"
+      },
+      {
+       "n": 4,
+       "text": "Leukose"
+      },
+      {
+       "n": 5,
+       "text": "Leukopoese"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "amöboide Richtungsbewegung von Leukozyten"
+      },
+      {
+       "l": "b",
+       "text": "Bildung weißer Blutkörperchen"
+      },
+      {
+       "l": "c",
+       "text": "bösartige Vermehrung der Leukozyten"
+      },
+      {
+       "l": "d",
+       "text": "erhöhte Zahl weißer Blutkörperchen über Normwert"
+      },
+      {
+       "l": "e",
+       "text": "verminderte Zahl weißer Blutkörperchen unter Normwert"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2d",
+      "3a",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Blutparametern der Liste 1 die möglichen Erkrankungen/Symptome der Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "erhöhte Blutkörperchensenkungsgeschwindigkeit"
+      },
+      {
+       "n": 2,
+       "text": "erhöhter HbA1c-Wert"
+      },
+      {
+       "n": 3,
+       "text": "erniedrigter Hämatokrit-Wert"
+      },
+      {
+       "n": 4,
+       "text": "Fehlen des Blutgerinnungsfaktors VIII"
+      },
+      {
+       "n": 5,
+       "text": "Fehlen von Protein C und Protein S"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Entzündung"
+      },
+      {
+       "l": "b",
+       "text": "Diabetes mellitus"
+      },
+      {
+       "l": "c",
+       "text": "Anämie"
+      },
+      {
+       "l": "d",
+       "text": "Hämophilie A"
+      },
+      {
+       "l": "e",
+       "text": "erhöhte Thromboseneigung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2b",
+      "3c",
+      "4d",
+      "5e"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "„HbA1c“ ist im PDF ohne Tiefstellung gedruckt und so übernommen."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Lösungsbogen-Abschnitt 'Krankheitslehre und Therapie, Lösungen zu den Zuordnungsaufgaben' ↔ 'Zuordnungen'.",
+  "Zuordnung 2 hat in Liste 2 nur drei Einträge (a–c); Lösung verwendet c und a mehrfach (1b, 2c, 3a, 4c, 5a).",
+  "Seitenzahlen: Zuordnungen auf PDF-Seiten 7–8 (gedruckt als 1–2)."
+ ]
+}

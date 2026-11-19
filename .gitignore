@@ -1,0 +1,9 @@
+node_modules/
+app/dist/
+build/pages/
+build/clean/
+build/ocr/
+build/solrows/
+tools/extract/ocr
+.DS_Store
+quellen/

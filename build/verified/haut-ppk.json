@@ -1,0 +1,784 @@
+{
+ "id": "haut-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche der Krankheitssymptome der Haut zählen zu den Primäreffloreszenzen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Blase (Bulla)"
+      },
+      {
+       "l": "b",
+       "text": "Erosion (Erosio)"
+      },
+      {
+       "l": "c",
+       "text": "Mitesser (Komedo)"
+      },
+      {
+       "l": "d",
+       "text": "Schuppe (Squama)"
+      },
+      {
+       "l": "e",
+       "text": "Gewebsuntergang (Nekrose)"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche der Krankheitssymptome der Haut zählen zu den Sekundäreffloreszenzen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Quaddel (Urtica)"
+      },
+      {
+       "l": "b",
+       "text": "Papel (Papula)"
+      },
+      {
+       "l": "c",
+       "text": "Fleck (Macula)"
+      },
+      {
+       "l": "d",
+       "text": "Kruste (Crusta)"
+      },
+      {
+       "l": "e",
+       "text": "Schrunde (Rhagade)"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Was versteht man unter Dekubitus?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Mitesser in talgdrüsenreichen Bezirken wie Gesicht, Nacken, Brust und Rücken"
+      },
+      {
+       "l": "b",
+       "text": "das Ohrschmalz im Gehörgang"
+      },
+      {
+       "l": "c",
+       "text": "ein Druckgeschwür, von dem insbesondere bettlägerige Patienten betroffen sind"
+      },
+      {
+       "l": "d",
+       "text": "die Unterhaut"
+      },
+      {
+       "l": "e",
+       "text": "die Streifen (kleine Risse der Dermis) bei einigen Frauen während der Schwangerschaft"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussagen sind nicht richtig?",
+     "stem": "Die Neurodermitis ...",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "gehört zu den exogenen Ekzemen."
+      },
+      {
+       "l": "b",
+       "text": "zeichnet sich durch Mitbeteiligung eines allergischen Syndroms aus."
+      },
+      {
+       "l": "c",
+       "text": "kann schon in früher Kindheit auftreten."
+      },
+      {
+       "l": "d",
+       "text": "nimmt nach der Menopause oftmals an Intensität zu."
+      },
+      {
+       "l": "e",
+       "text": "hat als Hauptsymptom den quälenden Juckreiz besonders mit nächtlichen Pruritusattacken."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche der folgenden Hauterkrankungen gehören nicht zu den Dermatomykosen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tinea"
+      },
+      {
+       "l": "b",
+       "text": "Karbunkel"
+      },
+      {
+       "l": "c",
+       "text": "Soor"
+      },
+      {
+       "l": "d",
+       "text": "Warzen"
+      },
+      {
+       "l": "e",
+       "text": "Candidose"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Um welchen Erreger handelt es sich bei Candida albicans?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dermatophyt"
+      },
+      {
+       "l": "b",
+       "text": "Hefepilz"
+      },
+      {
+       "l": "c",
+       "text": "Schimmelpilz"
+      },
+      {
+       "l": "d",
+       "text": "Humanpathogenes Virus"
+      },
+      {
+       "l": "e",
+       "text": "Bakterium (ein typischer Eitererreger auf der Haut)"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Das Auftreten von Soor kann begünstigt werden durch die Einnahme von:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Glucocorticoiden"
+      },
+      {
+       "l": "b",
+       "text": "Diuretika"
+      },
+      {
+       "l": "c",
+       "text": "Immunsuppressiva"
+      },
+      {
+       "l": "d",
+       "text": "Alpha-Blockern"
+      },
+      {
+       "l": "e",
+       "text": "Beta-Blockern"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussage ist nicht richtig?",
+     "stem": "Die Psoriasis vulgaris ist",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine Dermatose."
+      },
+      {
+       "l": "b",
+       "text": "eine multifaktorielle Autoimmunerkrankung."
+      },
+      {
+       "l": "c",
+       "text": "eine häufige Hauterkrankung (Prävalenz 3 - 5%)."
+      },
+      {
+       "l": "d",
+       "text": "in nicht wenigen Fällen mit einer Arthropathie kombiniert."
+      },
+      {
+       "l": "e",
+       "text": "bei Kleinkindern besonders häufig."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welchen Aussagen zu Hautkrankheiten stimmen Sie nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pyodermien werden durch Staphylokokken und/oder Streptokokken hervorgerufen."
+      },
+      {
+       "l": "b",
+       "text": "Entzündliche Erkrankungen der Talgdrüsenfollikel-Einheit werden als Akne bezeichnet."
+      },
+      {
+       "l": "c",
+       "text": "Neurodermitis wird auch nummuläres Ekzem genannt."
+      },
+      {
+       "l": "d",
+       "text": "Bei Verbrennungen 2. Grades der Haut steht die Blasenbildung im Vordergrund."
+      },
+      {
+       "l": "e",
+       "text": "Infektiöse Warzen werden durch Pilze hervorgerufen."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussage zu Hautkrankheiten ist nicht richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Definitionsgemäß ist der Abszess eine Eiteransammlung in einer nicht präformierten Höhle."
+      },
+      {
+       "l": "b",
+       "text": "Beim Karbunkel, auch Eiterbeule genannt, liegt eine tiefe, schmerzhafte Entzündung mehrerer benachbarter Haarfollikel vor."
+      },
+      {
+       "l": "c",
+       "text": "Neurodermitis gehört zu den endogenen Ekzemen."
+      },
+      {
+       "l": "d",
+       "text": "Als Paronychie bezeichnet man die Entzündung der Talgdrüsen-Haarfollikel-Einheit."
+      },
+      {
+       "l": "e",
+       "text": "Beim Seborrhoischen Ekzem kommt es zu einer übermäßigen Talgproduktion."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Aussagen zu Dermatosen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Sekundäreffloreszenzen beim Ekzem findet man Erythem, Papeln und Bläschen."
+      },
+      {
+       "l": "b",
+       "text": "An der Entstehung der Akne sind Propionibakterien beteiligt."
+      },
+      {
+       "l": "c",
+       "text": "Humane Papillomviren können Warzen verursachen."
+      },
+      {
+       "l": "d",
+       "text": "Pyodermien werden meist durch E.coli hervorgerufen."
+      },
+      {
+       "l": "e",
+       "text": "Das Kontaktekzem ist eine Variante der Psoriasis."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen zur Lyme-Borreliose treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie ist eine Viruserkrankung."
+      },
+      {
+       "l": "b",
+       "text": "Als Frühsymptom kann sich ein Erythema migrans zeigen."
+      },
+      {
+       "l": "c",
+       "text": "Später kann sich eine Arthritis entwickeln."
+      },
+      {
+       "l": "d",
+       "text": "Sie kann durch einen Mücke übertragen werden."
+      },
+      {
+       "l": "e",
+       "text": "Therapie der Wahl ist alpha-Interferon."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Ein Patient leidet seit mehreren Jahren an einem chronisch allergischen Ekzem. Der Arzt verschreibt ihm eine Cortisonsalbe. Nach fünf Tagen kommt der Patient mit verschlechtertem Krankheitsbild und Pustelbildung. Was ist die Ursache der Pustelbildung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Salbe wurde nicht regelmäßig angewendet."
+      },
+      {
+       "l": "b",
+       "text": "Das Cortison war zu schwach dosiert."
+      },
+      {
+       "l": "c",
+       "text": "Das Ekzem war bakteriell infiziert."
+      },
+      {
+       "l": "d",
+       "text": "Das Ekzem wurde durch eine Mykose überlagert."
+      },
+      {
+       "l": "e",
+       "text": "Die Salbe wurde zu oft angewendet."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Definition für Phlegmone ist richtig?",
+     "stem": "Eine Phlegmone ist eine …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "mit Ödemflüssigkeit ausgefüllte natürliche Körperhöhle."
+      },
+      {
+       "l": "b",
+       "text": "mit Eiter ausgefüllte natürliche Körperhöhle."
+      },
+      {
+       "l": "c",
+       "text": "mit Eiter ausgefüllte künstlich entstandene Körperhöhle."
+      },
+      {
+       "l": "d",
+       "text": "Eiterbildung, die stets eine Verbindung zu einem Kanalsystem hat."
+      },
+      {
+       "l": "e",
+       "text": "infiltrierende, sich flächenhaft ausbreitende eitrige Entzündung in den unteren Schichten der oder unter der Haut oder Schleimhaut."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [
+      "Stem-Ende: Auslassungszeichen als '…' gelesen; könnte auch '...' (drei Punkte) sein"
+     ],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zu Herpes zoster treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine bakterielle Erkrankung."
+      },
+      {
+       "l": "b",
+       "text": "Es ist eine Pilzerkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Die Erreger persistieren unter anderem in den Spinalganglien."
+      },
+      {
+       "l": "d",
+       "text": "Es ist zum Teil mit sehr heftigen brennenden Schmerzen verbunden."
+      },
+      {
+       "l": "e",
+       "text": "Es klingt in der Regel – auch unbehandelt – nach einigen Tagen ab."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Ein 38-jähriger Patient beobachtet seit einiger Zeit eine Veränderung seiner Haut besonders auf den Streckseiten der Extremitäten mit Rötung und Schuppung. Die Entzündungen zeigen scharfe Begrenzungen. Zusätzlich erkennt der Arzt Tüpfelnägel. Um welche Hauterkrankung handelt es sich wahrscheinlich?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Akne vulgaris"
+      },
+      {
+       "l": "b",
+       "text": "Pityriasis versicolor"
+      },
+      {
+       "l": "c",
+       "text": "Neurodermitis"
+      },
+      {
+       "l": "d",
+       "text": "Psoriasis vulgaris"
+      },
+      {
+       "l": "e",
+       "text": "Impetigo contagiosa"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussage zu Lupus erythematodes trifft nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Autoimmunkrankheit."
+      },
+      {
+       "l": "b",
+       "text": "Es werden verschiedene Autoantikörper gebildet."
+      },
+      {
+       "l": "c",
+       "text": "Die kutane Manifestation zeigt sich als \"schmetterlingsförmiges Erythem\"."
+      },
+      {
+       "l": "d",
+       "text": "Neben der Haut können auch andere Organe (z. B. Niere, Gehirn, Herz) betroffen sein."
+      },
+      {
+       "l": "e",
+       "text": "Männer erkranken häufiger als Frauen."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Was kann nicht das Effluvium und die Alopeziebildung stimulieren?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "psychischer Stress"
+      },
+      {
+       "l": "b",
+       "text": "genetische Faktoren"
+      },
+      {
+       "l": "c",
+       "text": "Zytostatika"
+      },
+      {
+       "l": "d",
+       "text": "seltenes Haarewaschen"
+      },
+      {
+       "l": "e",
+       "text": "hormonelle Schwankungen"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussage zur pharmakologischen Therapie der Haut ist nicht richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "In entzündeten Hautgebieten ist die Resorption erniedrigt."
+      },
+      {
+       "l": "b",
+       "text": "Das Stratum corneum kann ein Wirkstoffreservoir sein."
+      },
+      {
+       "l": "c",
+       "text": "Harnstoffhaltige Zubereitungen verbessern die Resorption."
+      },
+      {
+       "l": "d",
+       "text": "Dermatika, die sowohl wasser- als auch fettlösliche Anteile besitzen, werden kutan gut resorbiert."
+      },
+      {
+       "l": "e",
+       "text": "Die kutane Resorbierbarkeit ist unter anderem vom Lebensalter abhängig."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche therapeutische Option werden die Dermatologen bei der Therapie einer entzündlichen Hauterkrankung eher nicht berücksichtigen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Antibiotika"
+      },
+      {
+       "l": "b",
+       "text": "Antipruriginosa"
+      },
+      {
+       "l": "c",
+       "text": "Paracetamol"
+      },
+      {
+       "l": "d",
+       "text": "Antimykotika"
+      },
+      {
+       "l": "e",
+       "text": "Glucocorticoide"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Überschrift 'HAUT' über dem Abschnitt; Lösungsbogen-Abschnitt 'Krankheitslehre und Therapie, Lösungen zu den Übungsaufgaben' (1–20) vollständig."
+ ]
+}

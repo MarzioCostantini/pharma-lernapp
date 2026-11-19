@@ -1,0 +1,1371 @@
+{
+ "id": "bew-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aussagen zum Bewegungsapparat sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bänder und Gelenke gehören zum aktiven Bewegungsapparat."
+      },
+      {
+       "l": "b",
+       "text": "Die Skelettmuskulatur wird zur glatten Muskulatur gerechnet."
+      },
+      {
+       "l": "c",
+       "text": "Knochen gehören zum passiven Bewegungsapparat."
+      },
+      {
+       "l": "d",
+       "text": "Die Patella gehört zum passiven Bewegungsapparat."
+      },
+      {
+       "l": "e",
+       "text": "Das Steißbein gehört nicht zur Wirbelsäule."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf das Siebbein zu?",
+     "stem": "Das Siebbein",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "ist ein Fußwurzelknochen"
+      },
+      {
+       "l": "b",
+       "text": "ist ein Handwurzelknochen"
+      },
+      {
+       "l": "c",
+       "text": "ist ein Röhrenknochen"
+      },
+      {
+       "l": "d",
+       "text": "ist Teil des Kehlkopfes"
+      },
+      {
+       "l": "e",
+       "text": "wird durch Fasern des Nervus olfactorius durchzogen"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussagen zum Bewegungsapparat sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Muskeln bilden den aktiven Bewegungsapparat."
+      },
+      {
+       "l": "b",
+       "text": "Weiches Knochengewebe (Osteoid) wird durch Einlagerung von Kalksalzen hart."
+      },
+      {
+       "l": "c",
+       "text": "Synarthrosen gehören zum aktiven Bewegungsapparat."
+      },
+      {
+       "l": "d",
+       "text": "Der Oberschenkelknochen Os femoris ist mit dem Hüftbein verbunden."
+      },
+      {
+       "l": "e",
+       "text": "An das Steißbein schließen sich beidseits über echte Gelenke die Hüftbeine an."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welcher der aufgelisteten Zellen bzw. Stoffe ist kein Bestandteil des Knochens?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kollagen"
+      },
+      {
+       "l": "b",
+       "text": "Calciumsalze"
+      },
+      {
+       "l": "c",
+       "text": "Osteoblasten"
+      },
+      {
+       "l": "d",
+       "text": "Keratin"
+      },
+      {
+       "l": "e",
+       "text": "Osteoklasten"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Die Drehung der Handfläche nach unten nennt man:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Abduktion."
+      },
+      {
+       "l": "b",
+       "text": "Innenrotation."
+      },
+      {
+       "l": "c",
+       "text": "Adduktion."
+      },
+      {
+       "l": "d",
+       "text": "Supination."
+      },
+      {
+       "l": "e",
+       "text": "Pronation."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen zur Knochenbildung sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Knochen entwickeln sich aus dem embryonalen Bindegewebe."
+      },
+      {
+       "l": "b",
+       "text": "Die Knochenmasse nimmt in den ersten 20 Lebensjahren zu, danach ab."
+      },
+      {
+       "l": "c",
+       "text": "Für die Resorption von Calcium aus der Nahrung wird nicht Vitamin D benötigt."
+      },
+      {
+       "l": "d",
+       "text": "Durch Einlagerung von Knorpel wird der weiche Knochen (Osteoid) hart."
+      },
+      {
+       "l": "e",
+       "text": "Durch Einlagerung von Calciumphosphat wird der weiche Knochen (Osteoid) hart."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zu Haften sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Haften besitzen eine Gelenkkapsel."
+      },
+      {
+       "l": "b",
+       "text": "Haften sind keine unechten Gelenke."
+      },
+      {
+       "l": "c",
+       "text": "Die Symphyse wird zu den Knorpelhaften gerechnet."
+      },
+      {
+       "l": "d",
+       "text": "Zu den Bandhaften zählt z.B. die distale Verbindung zwischen Schien- und Wadenbein."
+      },
+      {
+       "l": "e",
+       "text": "Die Epiphysenfuge im jugendlichen Röhrenknochen stellt eine Knochenhaft dar."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen zum Knorpelgewebe im Kniegelenk sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im Gelenk befindet sich hyalines Knorpelgewebe."
+      },
+      {
+       "l": "b",
+       "text": "Im Gelenk befindet sich elastisches Knorpelgewebe."
+      },
+      {
+       "l": "c",
+       "text": "Die Menisken bestehen aus elastischem Knorpel."
+      },
+      {
+       "l": "d",
+       "text": "Die Menisken bestehen aus hyalinem Knorpel."
+      },
+      {
+       "l": "e",
+       "text": "Das Knorpelgewebe im Gelenk ist nicht gut regenerierfähig."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussage zum Knochengewebe und Knochenaufbau ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Knochenschaft wird als Metaphyse bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "Die Knochenhaut wird als Periost bezeichnet."
+      },
+      {
+       "l": "c",
+       "text": "Das Periost ist mit Knochenmark gefüllt."
+      },
+      {
+       "l": "d",
+       "text": "Die Diaphysenfuge dient dem Längenwachstum des Knochens."
+      },
+      {
+       "l": "e",
+       "text": "Der schwammartig aufgebaute Knochen in Epi- und Metaphyse wird als Kompakta bezeichnet."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussagen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bänder verlaufen von Knochen zu Muskeln."
+      },
+      {
+       "l": "b",
+       "text": "Bänder verlaufen von Muskeln zu Knochen."
+      },
+      {
+       "l": "c",
+       "text": "Sehnen verlaufen zwischen Muskeln und Knochen."
+      },
+      {
+       "l": "d",
+       "text": "Bänder verlaufen von Knochen zu Knochen."
+      },
+      {
+       "l": "e",
+       "text": "Bänder verlaufen von Muskel zu Muskel."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Funktionen hat die Synovialflüssigkeit?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Versorgung der Synovialis"
+      },
+      {
+       "l": "b",
+       "text": "Verminderung der Reibung im Gelenk"
+      },
+      {
+       "l": "c",
+       "text": "Versorgung des Knochens"
+      },
+      {
+       "l": "d",
+       "text": "Versorgung des Gelenkknorpels"
+      },
+      {
+       "l": "e",
+       "text": "Verhinderung des „Knackens“ im Gelenk"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussage zur Wirbelsäule ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lordosen und Skoliosen sind die physiologischen Krümmungen der Wirbelsäule."
+      },
+      {
+       "l": "b",
+       "text": "Der erste Halswirbel heißt Axis, der zweite Atlas."
+      },
+      {
+       "l": "c",
+       "text": "Jeder Brustwirbel besteht aus Körper, Bogen, einem Dornfortsatz, zwei Querfortsätzen und vier Gelenkfortsätzen."
+      },
+      {
+       "l": "d",
+       "text": "Bandscheiben finden sich zwischen allen Wirbeln oberhalb des Kreuzbeins."
+      },
+      {
+       "l": "e",
+       "text": "Die Brustwirbelsäule zeigt eine Lordose."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussagen zur Skelettmuskulatur sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Skelettmuskulatur bildet den aktiven Teil des Bewegungsapparates."
+      },
+      {
+       "l": "b",
+       "text": "Die bei einer Gelenkbewegung gleichsinnig wirkenden Muskeln werden als Synergisten, die gegensinnig wirkenden Muskeln als Antagonisten bezeichnet."
+      },
+      {
+       "l": "c",
+       "text": "Lichtmikroskopisch zeichnet sich die Skelettmuskulatur dadurch aus, dass längs zur Faserrichtung dunkle und helle Streifenerkennbar sind."
+      },
+      {
+       "l": "d",
+       "text": "Am Muskel unterscheidet man den aus kontraktilen Elementen bestehenden Mittelteil und Bänder."
+      },
+      {
+       "l": "e",
+       "text": "Die Skelettmuskulatur macht etwa 20% der Gesamtkörpermasse aus."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Option c: \"Streifenerkennbar\" ohne Leerzeichen wie gedruckt übernommen."
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Wie heißt die kleinste sich longitudinal wiederholende funktionelle Grundeinheit des Muskels?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Myofibrille"
+      },
+      {
+       "l": "b",
+       "text": "Sarkomer"
+      },
+      {
+       "l": "c",
+       "text": "Filament"
+      },
+      {
+       "l": "d",
+       "text": "Sarkolemm"
+      },
+      {
+       "l": "e",
+       "text": "Sarkoplasmatisches Retikulum"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zur Skelettmuskulatur sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Skelettmuskel besteht aus quergestreiften Spindelfasern."
+      },
+      {
+       "l": "b",
+       "text": "Sarkolemm ist die Bezeichnung für die Intrazellularsubstanz der Muskelfaser."
+      },
+      {
+       "l": "c",
+       "text": "Die kleinste Einheit einer Muskelfaser wird durch die M-Bänder begrenzt."
+      },
+      {
+       "l": "d",
+       "text": "Die kontraktilen Elemente der Muskelfaser heißen Myofibrillen."
+      },
+      {
+       "l": "e",
+       "text": "Jede Myofibrille besteht aus vielen parallel gelagerten dicken und dünnen Filamenten."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zur Skelettmuskulatur sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Durch die Muskelkontraktion freiwerdende Energie wird in Form von ATP gespeichert."
+      },
+      {
+       "l": "b",
+       "text": "Eine willkürliche Muskelkontraktion ist immer aus zahlreichen, rasch aufeinander folgenden Einzelkontraktionen zusammengesetzt."
+      },
+      {
+       "l": "c",
+       "text": "Als Muskeltonus wird jene Spannung bezeichnet, welche entsteht, wenn der Muskel maximal kontrahiert ist."
+      },
+      {
+       "l": "d",
+       "text": "Die mimische Muskulatur setzt im Allgemeinen nicht am Knochen, sondern in der Haut an."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "Nur 4 Antwortmöglichkeiten (a–d) gedruckt."
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Durch welches Ion wird das Filamentgleiten im Sarkomer ausgelöst?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ca⁺⁺"
+      },
+      {
+       "l": "b",
+       "text": "Mg⁺⁺"
+      },
+      {
+       "l": "c",
+       "text": "Na⁺"
+      },
+      {
+       "l": "d",
+       "text": "K⁺"
+      },
+      {
+       "l": "e",
+       "text": "Cl⁻"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussagen zur quergestreiften Muskulatur sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Jedes Motoneuron beeinflusst mehrere Muskelfasern."
+      },
+      {
+       "l": "b",
+       "text": "Das Sarkoplasmatische Retikulum entspricht dem glatten Endoplasmatischen Retikulum in der Muskelzelle und speichert Calciumionen."
+      },
+      {
+       "l": "c",
+       "text": "Der Ursprung eines Skelettmuskels ist der bewegte Knochen, der Ansatz liegt am unbewegten Knochen."
+      },
+      {
+       "l": "d",
+       "text": "Jede einzelne Myofibrille enthält zahlreiche Muskelfasern."
+      },
+      {
+       "l": "e",
+       "text": "Die motorische Endplatte wird mit Adrenalin stimuliert."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussage ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Glatte Muskulatur besteht aus spindelförmigen Zellen mit zahlreichen am Rande gelegenen Kernen."
+      },
+      {
+       "l": "b",
+       "text": "Die Skelettmuskulatur besteht aus langen Fasern mit in der Mitte gelegenen länglichen Kernen."
+      },
+      {
+       "l": "c",
+       "text": "Das von Myofibrillen umschlossenen Sarkolemm ist reich an Sarkoplasma."
+      },
+      {
+       "l": "d",
+       "text": "Das vegetative Nervensystem steuert die glatte Muskulatur durch Vermittlung chemischer Substanzen wie Acetylcholin und Histamin."
+      },
+      {
+       "l": "e",
+       "text": "Der normale Reiz für den Skelettmuskel ist der Nervenimpuls des zerebrospinalen Nervensystems. Er löst an der motorischen Endplatte die Freisetzung von Acetylcholin aus."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnung",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Teilen des Skeletts in Liste 1 die Knochen a) bis e) der Abbildung richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ulna"
+      },
+      {
+       "n": 2,
+       "text": "Os ischii"
+      },
+      {
+       "n": 3,
+       "text": "Sternum"
+      },
+      {
+       "n": 4,
+       "text": "Humerus"
+      },
+      {
+       "n": 5,
+       "text": "Os femoris"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2a",
+      "3b",
+      "4c",
+      "5e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Liste 2 nur als Beschriftungen in der Skelett-Abbildung; dort als Großbuchstaben A–E gedruckt."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Gelenktypen in Liste 1 die entsprechende Anzahl von Freiheitsgraden aus Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Scharniergelenk"
+      },
+      {
+       "n": 2,
+       "text": "Kugelgelenk"
+      },
+      {
+       "n": 3,
+       "text": "Eigelenk"
+      },
+      {
+       "n": 4,
+       "text": "Sattelgelenk"
+      },
+      {
+       "n": 5,
+       "text": "planes Gelenk"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "kein Freiheitsgrad"
+      },
+      {
+       "l": "b",
+       "text": "ein Freiheitsgrad"
+      },
+      {
+       "l": "c",
+       "text": "zwei Freiheitsgrade"
+      },
+      {
+       "l": "d",
+       "text": "drei Freiheitsgrade"
+      },
+      {
+       "l": "e",
+       "text": "vier Freiheitsgrade"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2d",
+      "3c",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Gelenktypen in Liste 1 die entsprechenden Beispiele in Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Scharniergelenk"
+      },
+      {
+       "n": 2,
+       "text": "Kugelgelenk"
+      },
+      {
+       "n": 3,
+       "text": "Eigelenk"
+      },
+      {
+       "n": 4,
+       "text": "Sattelgelenk"
+      },
+      {
+       "n": 5,
+       "text": "Zapfen- bzw. Radgelenk"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Interphalangealgelenk"
+      },
+      {
+       "l": "b",
+       "text": "Daumenwurzelgelenk"
+      },
+      {
+       "l": "c",
+       "text": "Handgelenk"
+      },
+      {
+       "l": "d",
+       "text": "Schultergelenk"
+      },
+      {
+       "l": "e",
+       "text": "distales Radioulnargelenk"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2d",
+      "3c",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Grundtypen von Knochen in Liste 1 die richtigen Beispiele in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "kurze Knochen"
+      },
+      {
+       "n": 2,
+       "text": "platte Knochen"
+      },
+      {
+       "n": 3,
+       "text": "Röhrenknochen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Hand- und Fußwurzelknochen"
+      },
+      {
+       "l": "b",
+       "text": "Fußwurzelknochen und Hüftbein"
+      },
+      {
+       "l": "c",
+       "text": "Schulterblatt und Rippen"
+      },
+      {
+       "l": "d",
+       "text": "Elle und Schienbein"
+      },
+      {
+       "l": "e",
+       "text": "Mittelhandknochen und Schädelknochen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Knochentyp eines Erwachsenen in Liste 1 der richtigen Markart in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Diaphyse des Röhrenknochens"
+      },
+      {
+       "n": 2,
+       "text": "Darmbeinschaufel"
+      },
+      {
+       "n": 3,
+       "text": "Schädelknochen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Rotes Knochenmark"
+      },
+      {
+       "l": "b",
+       "text": "Gelbes Knochenmark"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Als Haften bezeichnet man feststehende Knochenverbindungen. Ordnen Sie die verschiedenen Haftarten in Liste 1 den Beispielen in Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Bandhaft"
+      },
+      {
+       "n": 2,
+       "text": "Knorpelhaft"
+      },
+      {
+       "n": 3,
+       "text": "Knochenhaft"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Kreuzbein"
+      },
+      {
+       "l": "b",
+       "text": "Fontanellen"
+      },
+      {
+       "l": "c",
+       "text": "Gelenk zwischen 1. Rippe und Brustbein"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Begriffe in Liste 1 den Bewegungen der Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Flexion"
+      },
+      {
+       "n": 2,
+       "text": "Extension"
+      },
+      {
+       "n": 3,
+       "text": "Adduktion"
+      },
+      {
+       "n": 4,
+       "text": "Abduktion"
+      },
+      {
+       "n": 5,
+       "text": "Außenrotation"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Drehung von der Körpermitte weg"
+      },
+      {
+       "l": "b",
+       "text": "Streckung"
+      },
+      {
+       "l": "c",
+       "text": "Wegführen vom Körper"
+      },
+      {
+       "l": "d",
+       "text": "Heranziehen an den Körper"
+      },
+      {
+       "l": "e",
+       "text": "Beugung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2b",
+      "3d",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Knorpelarten in Liste 1 die richtigen Beispiele aus Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "hyaliner Knorpel"
+      },
+      {
+       "n": 2,
+       "text": "elastischer Knorpel"
+      },
+      {
+       "n": 3,
+       "text": "Faserknorpel"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Kehldeckel und Ohrknorpel"
+      },
+      {
+       "l": "b",
+       "text": "Trachealringe und Kehldeckel"
+      },
+      {
+       "l": "c",
+       "text": "Ohrknorpel und Menisken"
+      },
+      {
+       "l": "d",
+       "text": "Menisken und Bandscheiben"
+      },
+      {
+       "l": "e",
+       "text": "Trachealringe und Gelenkflächenüberzug"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2a",
+      "3d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "zuordnung",
+     "text": "Zum Verständnis verschiedener Angaben der Knochen- und Muskellehre sind einige Begriffsbestimmungen nötig. Ordnen Sie die deutschen Beschreibungen in Liste 2 den einzelnen Begriffen in Liste 1 korrekt zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "cervical"
+      },
+      {
+       "n": 2,
+       "text": "occipital"
+      },
+      {
+       "n": 3,
+       "text": "lumbal"
+      },
+      {
+       "n": 4,
+       "text": "sakral"
+      },
+      {
+       "n": 5,
+       "text": "thorakal"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "zum Kreuzbeinbereich gehörend"
+      },
+      {
+       "l": "b",
+       "text": "zum Lendenbereich gehörend"
+      },
+      {
+       "l": "c",
+       "text": "zum Hals gehörend"
+      },
+      {
+       "l": "d",
+       "text": "zum Hinterhaupt gehörend"
+      },
+      {
+       "l": "e",
+       "text": "zur Brust gehörend"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3b",
+      "4a",
+      "5e"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "zuordnung",
+     "text": "Die Muskelbewegung der Skelettmuskulatur erfolgt über Innervation, Kontraktion und Relaxation.",
+     "stem": "Ordnen Sie die Vorgänge in Liste 2 den einzelnen Begriffen in Liste 1 korrekt zu.",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Innervation"
+      },
+      {
+       "n": 2,
+       "text": "Kontraktion"
+      },
+      {
+       "n": 3,
+       "text": "Relaxation"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Freisetzung von Ca²⁺-Ionen aus dem sarkoplasmatischen Retikulum"
+      },
+      {
+       "l": "b",
+       "text": "Reizübermittlung durch Motoneurone"
+      },
+      {
+       "l": "c",
+       "text": "Transport von Ca²⁺-Ionen in das sarkoplasmatische Retikulum"
+      },
+      {
+       "l": "d",
+       "text": "Einstrom von K⁺-Ionen in das Sarkoplasma (Zytosol)"
+      },
+      {
+       "l": "e",
+       "text": "Ausstrom von Na⁺-Ionen aus dem Sarkoplasma"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3c"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "zuordnung",
+     "text": "Die Kontraktion der Skelettmuskulatur ist ein komplexer Vorgang.",
+     "stem": "Ordnen Sie die Fachbegriffe dem zeitlichen Ablauf entsprechend in das Schema ein.",
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Bildung des Aktin-Myosin-Komplexes"
+      },
+      {
+       "l": "b",
+       "text": "Bindung von Acetylcholin an seinen Rezeptor"
+      },
+      {
+       "l": "c",
+       "text": "Einstrom von Kalziumionen ins Zytosol (Sarkoplasma)"
+      },
+      {
+       "l": "d",
+       "text": "Verkürzung der Muskelfaser unter ATP-Verbrauch"
+      },
+      {
+       "l": "e",
+       "text": "Aktivierung des Motoneurons"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1e",
+      "2b",
+      "3c",
+      "4a",
+      "5d"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. nur als Kästchen im Schema (1. → 2. → 3. → 4. → 5.)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Lösungsbogen hat 19 MC-Lösungen und 11 Zuordnungs-Lösungen, passend zu den Fragen; die Draft-Lösungsdatei enthielt fälschlich Einträge 12 und 13 sowie falsche/fehlende Schlüssel für Zuordnung 2, 9, 10, 11 (korrigiert nach Lösungsbogen).",
+  "Zuordnungs-Teil hat eigene Seitennummerierung 1–5 (PDF-Seiten 5–9); pages verweisen auf PDF-Seiten."
+ ]
+}

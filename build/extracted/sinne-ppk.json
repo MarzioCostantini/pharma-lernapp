@@ -1,0 +1,726 @@
+{
+ "id": "sinne-ppk",
+ "topic": "Sinnesorgane",
+ "subtopic": "Sinnesorgane PPK",
+ "qFile": "Übungsaufgaben Sinnesorgane PPK, MC und Zuordnung V3.pdf",
+ "lFile": "Lösungsbogen Sinnesorgane PPK, MC und Zuordnung V3.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "text",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "title": "SINNESORGANE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche der genannten Augenerkrankungen ist auf einen erhöhten Augeninnendruck zurückzuführen?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1589,
+     "y1": 0.2981,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ablatio retinae"
+      },
+      {
+       "l": "b",
+       "text": "Glaukom"
+      },
+      {
+       "l": "c",
+       "text": "Katarakt"
+      },
+      {
+       "l": "d",
+       "text": "Keratitis"
+      },
+      {
+       "l": "e",
+       "text": "Konjunktivitis"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welcher Vitaminmangel führt beim Menschen zur sogenannten „Nachtblindheit\" (Hemeralopie)?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.3154,
+     "y1": 0.4566,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vitamin A"
+      },
+      {
+       "l": "b",
+       "text": "Vitamin C"
+      },
+      {
+       "l": "c",
+       "text": "Vitamin D"
+      },
+      {
+       "l": "d",
+       "text": "Vitamin E"
+      },
+      {
+       "l": "e",
+       "text": "Vitamin K"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Welche Aussagen treffen bei Weitsichtigkeit zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4759,
+     "y1": 0.5989,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Weitsichtigkeit wird mithilfe einer Sammellinse korrigiert."
+      },
+      {
+       "l": "b",
+       "text": "Beim Blick in die Nähe besitzt das Auge zu wenig Brechkraft."
+      },
+      {
+       "l": "c",
+       "text": "Beim Blick in die Ferne hat das Auge zu wenig Brechkraft."
+      },
+      {
+       "l": "d",
+       "text": "Weitsichtigkeit wird mithilfe einer Zerstreuungslinse korrigiert."
+      },
+      {
+       "l": "e",
+       "text": "Ursache der Weitsichtigkeit kann ein zu langer Augapfel sein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche der folgenden Aussagen zu Erkrankungen des Auges ist richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6182,
+     "y1": 0.7731,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Rot-Grün-Sehschwäche tritt häufiger bei Frauen als bei Männern auf."
+      },
+      {
+       "l": "b",
+       "text": "Die Rot-Grün-Sehschwäche beruht auf einem genetischen Defekt in den Zapfen der Netzhaut."
+      },
+      {
+       "l": "c",
+       "text": "Die Rot-Grün-Sehschwäche bessert sich mit zunehmendem Alter."
+      },
+      {
+       "l": "d",
+       "text": "Eine Blausehschwäche kommt nicht vor."
+      },
+      {
+       "l": "e",
+       "text": "Eine Rot-Grün-Blindheit lässt sich mit bestimmten Brillen oder Kontaktlinsen kausal behandeln."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Aussagen zur diabetischen Retinopathie sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1121,
+     "y1": 0.2823,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die diabetische Retinopathie kann über den Verlust der Sehsinneszellen in der Regenbogenhaut zur Erblindung führen."
+      },
+      {
+       "l": "b",
+       "text": "Bei der diabetischen Makulopathie wird der Punkt des schärfsten Sehens geschädigt."
+      },
+      {
+       "l": "c",
+       "text": "Die dauerhaft gute Einstellung des Blutzuckerprofils kann vor der Entwicklung einer diabetischen Retinopathie schützen."
+      },
+      {
+       "l": "d",
+       "text": "Die diabetische Retinopathie entwickelt sich über eine Schädigung der größeren Blutgefäße."
+      },
+      {
+       "l": "e",
+       "text": "Eine Erhöhung der Blutfette ist für die Entwicklung der Retinopathie kein Risikofaktor."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Welche Aussagen zur Katarakt sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.3016,
+     "y1": 0.4408,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Katarakt wird auch als Grüner Star bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "Es kommt zu einem sich langsam entwickelnden Verlust der Sehschärfe."
+      },
+      {
+       "l": "c",
+       "text": "Streptokokken-Infektion während der Schwangerschaft kann beim Kind zu einer Katarakt führen."
+      },
+      {
+       "l": "d",
+       "text": "Eine Therapie mit Glukokortikoiden kann als Nebenwirkung zu einer Katarakt führen."
+      },
+      {
+       "l": "e",
+       "text": "Die Erkrankung lässt sich gut mit regelmäßiger Einnahme von Osmodiuretika behandeln."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussagen zu Sehschwächen sind nicht richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.4597,
+     "y1": 0.6302,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei der Ametropie (Fehlsichtigkeit) werden durch unzureichende Adaption der glatten Muskulatur in der Iris nah oder fern gelegene Objekte nicht scharf auf der Netzhaut abgebildet."
+      },
+      {
+       "l": "b",
+       "text": "Die Korrektur des Astigmatismus erfolgt durch Zylindergläser."
+      },
+      {
+       "l": "c",
+       "text": "Durch die refraktive Chirurgie wird die Fehlsichtigkeit durch Veränderung der Hornhautkrümmung oder Linsentransplantat korrigiert."
+      },
+      {
+       "l": "d",
+       "text": "Die Presbyopie (Alterssichtigkeit) kann durch eine Sammellinse korrigiert werden."
+      },
+      {
+       "l": "e",
+       "text": "Bei Kurzsichtigkeit (Myopie) verschlechtert sich das Sehvermögen im Nahbereich."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Aussagen im Zusammenhang mit einer „Anosmie\" sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.6497,
+     "y1": 0.7839,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Infektion mit dem Virus SARS-CoV-2 kann eine Ursache sein."
+      },
+      {
+       "l": "b",
+       "text": "Es handelt sich um einen Verlust des Geschmackssinns."
+      },
+      {
+       "l": "c",
+       "text": "Es kann sich ursächlich um eine Störung des 7. Hirnnerven (Nervus facialis) handeln."
+      },
+      {
+       "l": "d",
+       "text": "Anosmie kann Folge eines Schädelbasisbruchs sein."
+      },
+      {
+       "l": "e",
+       "text": "Exzessiver intranasaler Cocain-Missbrauchs kann ausgeschlossen werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche medizinische Fachbezeichnung kennzeichnet die Entzündung des Mittelohrs?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.1121,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Otitis media"
+      },
+      {
+       "l": "b",
+       "text": "Stomatitis"
+      },
+      {
+       "l": "c",
+       "text": "Sinusitis frontalis"
+      },
+      {
+       "l": "d",
+       "text": "Sinusitis maxillaris"
+      },
+      {
+       "l": "e",
+       "text": "Rhinitis"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Wann entsteht eine Schallleitungsstörung?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2541,
+     "y1": 0.3771,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "bei Verlegung des Gehörganges durch Cerumen"
+      },
+      {
+       "l": "b",
+       "text": "bei Mittelohrentzündung"
+      },
+      {
+       "l": "c",
+       "text": "bei Schädigung der Cochlea"
+      },
+      {
+       "l": "d",
+       "text": "bei Schädigung des 8. Hirnerven"
+      },
+      {
+       "l": "e",
+       "text": "bei Schädigung des Hörzentrums im Gehirn"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussagen zum Begriff „Tinnitus\" sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.3953,
+     "y1": 0.535,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Tinnitus ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "ist ein Geräusch im Ohr, das nur vom Patienten wahrgenommen wird."
+      },
+      {
+       "l": "b",
+       "text": "ist eine Verlegung des äußeren Gehörganges."
+      },
+      {
+       "l": "c",
+       "text": "Kann nur einseitig wahrgenommen werden."
+      },
+      {
+       "l": "d",
+       "text": "kann in der Folge eines Discobesuchs auftreten."
+      },
+      {
+       "l": "e",
+       "text": "entsteht häufig durch einen Verschluss der Eustachischen Röhre."
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "title": "SINNESORGANE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie den Sehanomalien unter den Abbildungen 1 die Linsen zu deren Korrektur aus den Abbildungen 2 richtig zu! Abbildungen 1: Abbildungen 2:",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1511,
+     "y1": 0.2529,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": ""
+      }
+     ],
+     "flags": [
+      "1 Antwortmöglichkeiten statt 5",
+      "leere Antwortmöglichkeit",
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie den Erkrankungen des Auges in Liste 1 die richtige Übersetzung/Erläuterung aus Liste 2 zu:",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.3924,
+     "y1": 0.6149,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Katarakt"
+      },
+      {
+       "n": 2,
+       "text": "Glaukom"
+      },
+      {
+       "n": 3,
+       "text": "Myopie"
+      },
+      {
+       "n": 4,
+       "text": "Strabismus"
+      },
+      {
+       "n": 5,
+       "text": "Astigmatismus"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "krankhafte Steigerung des intraokulären Drucks"
+      },
+      {
+       "l": "b",
+       "text": "Linsentrübung Kurzsichtigkeit"
+      },
+      {
+       "l": "d",
+       "text": "Schielen infolge unregelmäßiger Krümmung der Hornhaut keine punktförmigen Abbildungen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Überprüfen Sie folgende Aussagen auf ihre Richtigkeit:",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.6294,
+     "y1": 0.8663,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ein Explosionstrauma kann durch einen hohen Schalldruck zu einer Verletzung von Trommelfell und Mittelohr führen."
+      },
+      {
+       "n": 2,
+       "text": "Eine Lärmschwerhörigkeit ist eine durch chronische Lärmeinwirkung (z.B. bei Fabrik-, Flugfeld-Arbeitern) entstandene Schallleitungsschwerhörigkeit."
+      },
+      {
+       "n": 3,
+       "text": "Schädigung der Haarzellen im Mittelohr kann zu Tinnitus führen."
+      },
+      {
+       "n": 4,
+       "text": "In seltenen Fällen kann die virale Entzündung der Ohrspeicheldrüse (Mumps) zu einer Innenohrschwerhörigkeit führen."
+      },
+      {
+       "n": 5,
+       "text": "Die bei Alterschwerhörigkeit (Presbyakusis) verwendeten Hörgeräte sind Schalldruckverstärker."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "richtig"
+      },
+      {
+       "l": "b",
+       "text": "nicht richtig"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Mit dem Fachbegriff Dysästhesien bezeichnet man verschiedene Empfindungsstörungen. Ordnen Sie den Begriffen in Liste 1 die richtige Erklärung aus Liste 2 zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1032,
+     "y1": 0.3401,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Parästhesie"
+      },
+      {
+       "n": 2,
+       "text": "Hypoästhesie"
+      },
+      {
+       "n": 3,
+       "text": "Anasthesie"
+      },
+      {
+       "n": 4,
+       "text": "Hyperasthesie"
+      },
+      {
+       "n": 5,
+       "text": "Hypalgesie"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "b",
+       "text": "Verminderung des Berührungsempfindens Störung der Schmerzwahrnehmung"
+      },
+      {
+       "l": "d",
+       "text": "Uberempfindlichkeit gegen mechanische Reizung der Haut komplette Gefühllosigkeit"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1a",
+      "2b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2a",
+      "3c",
+      "4d",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1a",
+      "2b",
+      "3b",
+      "4a",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1a",
+      "2b",
+      "3e",
+      "4d",
+      "5c"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [],
+   "source": "ocr"
+  }
+ ]
+}

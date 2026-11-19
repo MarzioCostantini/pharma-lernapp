@@ -1,0 +1,1289 @@
+{
+ "id": "bew-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Faktoren begünstigen eine Arthrose?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nicht-Chronische Synovitis"
+      },
+      {
+       "l": "b",
+       "text": "Orthostatische Dysregulation"
+      },
+      {
+       "l": "c",
+       "text": "Gelenkfehlstellung"
+      },
+      {
+       "l": "d",
+       "text": "Arthritis"
+      },
+      {
+       "l": "e",
+       "text": "Paroxysmale Tachykardien"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen zur Arthrose treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Primäre Ursachen sind Auto-Antikörper gegen die Synovialmembran der Gelenkkapsel."
+      },
+      {
+       "l": "b",
+       "text": "Es ist eine degenerative Gelenkerkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Im Röntgenbild sieht man eine Gelenkspaltveränderung."
+      },
+      {
+       "l": "d",
+       "text": "Typischerweise ist der Rheumafaktor erhöht."
+      },
+      {
+       "l": "e",
+       "text": "Schmerzen zu Beginn des Bewegungsablaufs (Anlaufschmerz) sind atypisch."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche der Aussagen zur Coxarthrose treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Autoimmunerkrankung."
+      },
+      {
+       "l": "b",
+       "text": "Es ist keine Arthrose des Hüftgelenks."
+      },
+      {
+       "l": "c",
+       "text": "Im fortgeschrittenen Stadium findet man einen deutlichen Knorpelabbau und Randzackenbildungen."
+      },
+      {
+       "l": "d",
+       "text": "Es ist eine typische Erkrankung junger Frauen."
+      },
+      {
+       "l": "e",
+       "text": "NSAR (NSAID) können bei aktivierter Coxarthrose therapeutisch eingesetzt werden."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussagen zum systemischen Lupus erythematodes treffen nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Autoimmunkrankheit."
+      },
+      {
+       "l": "b",
+       "text": "Die kutane Manifestation zeigt sich als „schmetterlingförmiges Erythem.“"
+      },
+      {
+       "l": "c",
+       "text": "Es kann zu Gelenk- und Muskelschmerzen und Gelenkdeformierungen kommen."
+      },
+      {
+       "l": "d",
+       "text": "Es werden charakteristische Autoantikörper (antinukleäre Antikörper) gebildet."
+      },
+      {
+       "l": "e",
+       "text": "Männer erkranken häufiger als Frauen."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussagen zur Spondylitis ankylosans sind richtig?",
+     "stem": "Die Spondylitis ankylosans",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "zählt zum degenerativen Rheuma."
+      },
+      {
+       "l": "b",
+       "text": "zählt zum entzündlichen Rheuma."
+      },
+      {
+       "l": "c",
+       "text": "ist eine chronische, rheumatische Erkrankung im Bereich der Wirbel- und der Sakroiliakalgelenke."
+      },
+      {
+       "l": "d",
+       "text": "betrifft bevorzugt junge Frauen."
+      },
+      {
+       "l": "e",
+       "text": "frühzeitig entwickelt sich eine verstärkte Kyphose der Brustwirbelsäule."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zur Spondylitis ankylosans (Morbus Bechterew) sind richtig?",
+     "stem": "Die Spondylitis ankylosans",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "zählt zum entzündlichen Rheuma."
+      },
+      {
+       "l": "b",
+       "text": "zählt zum degenerativen Rheuma."
+      },
+      {
+       "l": "c",
+       "text": "kann mit Tumornekrosefaktor-beta-Blockern behandelt werden."
+      },
+      {
+       "l": "d",
+       "text": "ist eine Post-Streptokokkeninfekt-Erkrankung."
+      },
+      {
+       "l": "e",
+       "text": "schreitet innerhalb der Wirbelsäule meist von unten nach oben fort."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Lead-in 'Die Spondylitis ankylosans' is printed between question and the [Anzahl …] line (not after it); stored as stem."
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welches Symptom ist nicht typisch für eine rheumatoide Arthritis?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Morgensteifigkeit in den betroffenen Gelenken"
+      },
+      {
+       "l": "b",
+       "text": "Symmetrischer Befall der rechten und linken kleinen Fingergelenke"
+      },
+      {
+       "l": "c",
+       "text": "Nachweis spezifischer Antikörper im Blut"
+      },
+      {
+       "l": "d",
+       "text": "Erhöhter CRP (C-reaktives Protein)-Spiegel im Blut"
+      },
+      {
+       "l": "e",
+       "text": "Erhöhter Harnsäurespiegel im Blut"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Bei welchen Erkrankungen liegt eine Autoimmunpathogenese vor?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tendovaginitis"
+      },
+      {
+       "l": "b",
+       "text": "Coxarthrose"
+      },
+      {
+       "l": "c",
+       "text": "Psoriasis-Arthritis"
+      },
+      {
+       "l": "d",
+       "text": "Morbus Bechterew"
+      },
+      {
+       "l": "e",
+       "text": "Kniegelenksdistorsion"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Stoffgruppen finden Anwendung in der Therapie der chronischen Polyarthritis?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "MTX (Methotrexat)"
+      },
+      {
+       "l": "b",
+       "text": "NSAR/ NSAID (Nicht steroidale Antirheumatika/ nicht steroidale antiinflammatorische Drugs)"
+      },
+      {
+       "l": "c",
+       "text": "TNF-alpha-Aktivatoren"
+      },
+      {
+       "l": "d",
+       "text": "topische Glukokortikoide"
+      },
+      {
+       "l": "e",
+       "text": "Antimykotika"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Stoffgruppen finden Anwendung in der Therapie der rheumatoiden Arthritis?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Folsäureantagonisten"
+      },
+      {
+       "l": "b",
+       "text": "Platinkomplexe"
+      },
+      {
+       "l": "c",
+       "text": "Mitose-Hemmer"
+      },
+      {
+       "l": "d",
+       "text": "TNF- α- Hemmer"
+      },
+      {
+       "l": "e",
+       "text": "Anthrazykline"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Eine 57-jährige Patientin kommt mit Schmerzen in den Fingern (Gelenken), mit Deformation und einer frühmorgendlichen Bewegungseinschränkung zum Arzt.",
+     "stem": "Um welche Erkrankung wird es sich aller Wahrscheinlichkeit nach handeln?",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Muskelkater nach starker Beanspruchung"
+      },
+      {
+       "l": "b",
+       "text": "Chronische Polyarthritis (CP)"
+      },
+      {
+       "l": "c",
+       "text": "Morbus Bechterew"
+      },
+      {
+       "l": "d",
+       "text": "Tendovaginitis"
+      },
+      {
+       "l": "e",
+       "text": "Sehnenruptur"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Herr Müller, 57 Jahre, kommt mit folgenden Symptomen in die Hausarztpraxis:\n- geschwollene Fingergelenke\n- Bewegungseinschränkungen\n- bei Belastung Schmerzen in den Fingern\n- Müdigkeit\n- Temperaturerhöhung am Abend\n- beginnende Deformation der Gelenke\nWelches Krankheitsbild passt zu diesen Symtomen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gicht"
+      },
+      {
+       "l": "b",
+       "text": "Chronische Polyarthritis"
+      },
+      {
+       "l": "c",
+       "text": "Arthrose"
+      },
+      {
+       "l": "d",
+       "text": "Morbus Bechterew (Spondylitis ankylosans)"
+      },
+      {
+       "l": "e",
+       "text": "Osteoporose"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Symptom list kept as separate lines (\\n). 'Symtomen' is a typo in the original, kept."
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welcher Wirkstoff ist kein Basistherapeutikum bei chronischer Polyarthritis (cP)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1)",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ibuprofen"
+      },
+      {
+       "l": "b",
+       "text": "D-Penicillamin"
+      },
+      {
+       "l": "c",
+       "text": "Chloroquin"
+      },
+      {
+       "l": "d",
+       "text": "Sulfasalazin"
+      },
+      {
+       "l": "e",
+       "text": "TNF-alpha-Hemmer"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Hint printed with closing ')' instead of ']' in the original; kept as printed."
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Therapien und Medikationen sind bei rheumatoider Arthritis angezeigt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kryotherapie"
+      },
+      {
+       "l": "b",
+       "text": "steroidale Antirheumatika"
+      },
+      {
+       "l": "c",
+       "text": "Platin-Präparate"
+      },
+      {
+       "l": "d",
+       "text": "Protonenpumpen-Inhibitoren"
+      },
+      {
+       "l": "e",
+       "text": "Bismut-Verbindungen"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Arthritis urica beruht auf einer Störung im Stoffwechsel von",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aminosäuren"
+      },
+      {
+       "l": "b",
+       "text": "Vitaminen"
+      },
+      {
+       "l": "c",
+       "text": "Ribosomen"
+      },
+      {
+       "l": "d",
+       "text": "Purinen"
+      },
+      {
+       "l": "e",
+       "text": "Proteinen"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zur Gicht treffen nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Leitsymptom der Gichterkrankung ist der akute Gichtanfall."
+      },
+      {
+       "l": "b",
+       "text": "Am häufigsten sind die Fingergelenke betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Neben einer erblichen Komponente sind auch exogene Faktoren (z.B. Alkoholabusus) bedeutend."
+      },
+      {
+       "l": "d",
+       "text": "Der Erkrankung liegt eine Hypourikämie zugrunde."
+      },
+      {
+       "l": "e",
+       "text": "Die Gicht wird auch Arthritis urica genannt."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welches Therapeutikum gegen Gicht gehört zu den Urikosurika?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Colchicin"
+      },
+      {
+       "l": "b",
+       "text": "Benzbromaron"
+      },
+      {
+       "l": "c",
+       "text": "Indometacin"
+      },
+      {
+       "l": "d",
+       "text": "Allopurinol"
+      },
+      {
+       "l": "e",
+       "text": "Glucocorticoide"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welcher Arzneistoff eignet sich nicht zur Therapie der Gicht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cyclophosphamid"
+      },
+      {
+       "l": "b",
+       "text": "Allopurinol"
+      },
+      {
+       "l": "c",
+       "text": "Benzbromaron"
+      },
+      {
+       "l": "d",
+       "text": "Colchicin"
+      },
+      {
+       "l": "e",
+       "text": "Probenecid"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Substanz kann bei einem akuten Gichtanfall eingesetzt werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Clofibrat"
+      },
+      {
+       "l": "b",
+       "text": "Clonidin"
+      },
+      {
+       "l": "c",
+       "text": "Clotrimazol"
+      },
+      {
+       "l": "d",
+       "text": "Colchicin"
+      },
+      {
+       "l": "e",
+       "text": "Colestyramin"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Aussagen zur Lordose der Wirbelsäule treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Lordose der Lendenwirbelsäule ist physiologisch."
+      },
+      {
+       "l": "b",
+       "text": "Eine verstärkte Lordose der Lendenwirbelsäule wird auch Hohlkreuz genannt."
+      },
+      {
+       "l": "c",
+       "text": "Die Lordose ist eine nach ventral konkav verlaufende Krümmung der Wirbelsäule."
+      },
+      {
+       "l": "d",
+       "text": "Das Gegenteil der Lordose ist die Skoliose."
+      },
+      {
+       "l": "e",
+       "text": "Beim Rundrücken liegt eine Hyperlordose der Brustwirbelsäule vor."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Extraartikuläre Rheumaformen werden als Weichteilrheuma bezeichnet. Welches Krankheitsbild gehört eindeutig nicht dazu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pannikulitis"
+      },
+      {
+       "l": "b",
+       "text": "Fibromyalgie"
+      },
+      {
+       "l": "c",
+       "text": "Myositis"
+      },
+      {
+       "l": "d",
+       "text": "Spondylitis ankylosans"
+      },
+      {
+       "l": "e",
+       "text": "Myogelosen"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zur Kyphose der Wirbelsäule treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Kyphose der Brustwirbelsäule kann sich bei Osteoporose nicht entwickeln."
+      },
+      {
+       "l": "b",
+       "text": "Die Kyphose der Brustwirbelsäule ist pathologisch."
+      },
+      {
+       "l": "c",
+       "text": "Eine Hyperkyphosierung der Brustwirbelsäule kann zu einer Verringerung des Atemvolumens führen."
+      },
+      {
+       "l": "d",
+       "text": "Das Gegenteil der Kyphose ist die Lordose."
+      },
+      {
+       "l": "e",
+       "text": "Eine Hyperkyphosierung der Brustwirbelsäule entsteht zum Beispiel durch Osteoporose-bedingte Abbrüche der Dornfortsätze."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Ein 16-jähriger Patient leidet immer wieder unter einer eitrigen Streptokokkenangina. Folgende Komplikationen sind möglich:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tonsillarabszess"
+      },
+      {
+       "l": "b",
+       "text": "Rheumatischer Herzeutel"
+      },
+      {
+       "l": "c",
+       "text": "rheumatoide Arthritis"
+      },
+      {
+       "l": "d",
+       "text": "rheumatisches Fieber"
+      },
+      {
+       "l": "e",
+       "text": "akute Pyelonephritis"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "'Herzeutel' (option b) is a typo in the original, kept."
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Bei einer 60-jährigen Patientin wird durch Röntgen der Wirbelsäule und eine Knochendichtemessung eine manifeste Osteoporose diagnostiziert. Welche Befunde sind typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rundrücken"
+      },
+      {
+       "l": "b",
+       "text": "chronische Schmerzen des Brustkorbs"
+      },
+      {
+       "l": "c",
+       "text": "Abnahme der Körpergröße durch Wirbelkörpereinbrüche"
+      },
+      {
+       "l": "d",
+       "text": "erhöhter Estrogenspiegel im Blut"
+      },
+      {
+       "l": "e",
+       "text": "Knochenmassezunahme"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Zur Osteoporose-Therapie gehört nicht nur die Schmerzlinderung, sondern auch das Anhalten der Progression des Knochenverlustes, um Frakturen vorzubeugen. Welche Arzneistoffe werden eingesetzt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Heparin"
+      },
+      {
+       "l": "b",
+       "text": "Bisphosphonate"
+      },
+      {
+       "l": "c",
+       "text": "Selektive Estrogen-Modulatoren (SERM)"
+      },
+      {
+       "l": "d",
+       "text": "Interleukin-6-Agonisten"
+      },
+      {
+       "l": "e",
+       "text": "Methotrexat"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Wo tritt eine Schleimbeutelentzündung (Bursitis) häufig auf?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schulter"
+      },
+      {
+       "l": "b",
+       "text": "Ellenbogen"
+      },
+      {
+       "l": "c",
+       "text": "Wirbelsäule"
+      },
+      {
+       "l": "d",
+       "text": "Mittelfuß"
+      },
+      {
+       "l": "e",
+       "text": "Großzehe"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche Aussagen zum Bandscheibenvorfall treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Hyalinknorpelring der Bandscheibe ist gerissen."
+      },
+      {
+       "l": "b",
+       "text": "Die am häufigsten betroffenen Wirbel sind die Steißbeinwirbeln."
+      },
+      {
+       "l": "c",
+       "text": "Es können Rückenschmerzen mit oder ohne Ausstrahlung in Beine oder in Arme auftreten."
+      },
+      {
+       "l": "d",
+       "text": "Untersuchungsmethode der Wahl ist das MRT (Magnetresonanztomographie)."
+      },
+      {
+       "l": "e",
+       "text": "Bandscheibenvorfälle sind typische Erkrankungen des hohen Lebensalters."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zusatz-Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Erkrankungen in Liste 1 den betroffenen Skelettabschnitten in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Morbus Bechterew"
+      },
+      {
+       "n": 2,
+       "text": "Chronische Polyarthritis"
+      },
+      {
+       "n": 3,
+       "text": "Gicht"
+      },
+      {
+       "n": 4,
+       "text": "Coxarthrose"
+      },
+      {
+       "n": 5,
+       "text": "Gonarthrose"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Finger- und Zehengrund- und -mittelgelenke"
+      },
+      {
+       "l": "b",
+       "text": "Großzehengrundgelenk"
+      },
+      {
+       "l": "c",
+       "text": "Wirbelsäule"
+      },
+      {
+       "l": "d",
+       "text": "Kniegelenk"
+      },
+      {
+       "l": "e",
+       "text": "Hüftgelenk"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2a",
+      "3b",
+      "4e",
+      "5d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Substanzen in Liste 1 der richtigen Aussage in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Glucocorticoide"
+      },
+      {
+       "n": 2,
+       "text": "Colchicin"
+      },
+      {
+       "n": 3,
+       "text": "Adalimumab"
+      },
+      {
+       "n": 4,
+       "text": "Allopurinol"
+      },
+      {
+       "n": 5,
+       "text": "Bisphosphonate"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "geeignet zur akuten Therapie des Gichtanfalls"
+      },
+      {
+       "l": "b",
+       "text": "werden als Basistherapeutikum bei chronischer Polyarthritis eingesetzt"
+      },
+      {
+       "l": "c",
+       "text": "sind geeignet zur symptomatischen Behandlung der chronischen Polyarthritis."
+      },
+      {
+       "l": "d",
+       "text": "sind geeignet zur Dauertherapie bei Arthritis urica."
+      },
+      {
+       "l": "e",
+       "text": "sind geeignet zur Therapie bei Osteoporose."
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2a",
+      "3b",
+      "4d",
+      "5e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Verletzungen in Liste 1 die deutschen Bezeichnungen aus Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Luxation"
+      },
+      {
+       "n": 2,
+       "text": "Distorsion"
+      },
+      {
+       "n": 3,
+       "text": "Ruptur"
+      },
+      {
+       "n": 4,
+       "text": "Kommotion"
+      },
+      {
+       "n": 5,
+       "text": "Fraktur"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Bruch"
+      },
+      {
+       "l": "b",
+       "text": "Verrenkung"
+      },
+      {
+       "l": "c",
+       "text": "Verdrehung"
+      },
+      {
+       "l": "d",
+       "text": "Riss"
+      },
+      {
+       "l": "e",
+       "text": "Erschütterung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3d",
+      "4e",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche der folgenden Verfahren werden zur Diagnose der rheumatoiden Arthritis eingesetzt?",
+     "stem": "1. Röntgenaufnahmen\n2. Befund der „Morgensteifigkeit“\n3. Sonographie\n4. Funktionsmessung\n5. Nachweis von Anti-CCP-Antikörpern",
+     "hint": null,
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur 1, 2 und 3 sind richtig."
+      },
+      {
+       "l": "b",
+       "text": "Nur 2, 3 und 4 sind richtig."
+      },
+      {
+       "l": "c",
+       "text": "Nur 1 und 4 sind richtig."
+      },
+      {
+       "l": "d",
+       "text": "alle sind richtig."
+      },
+      {
+       "l": "e",
+       "text": "alle sind falsch."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Combination-type MC (numbered statements 1–5 in stem, options a–e). No '[Anzahl der korrekten Antworten]' line printed; hint=null, k=1 inferred from the format (single letter in Lösungsbogen)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Section 2 'Zusatz-Übungsaufgaben' Q4 is a combination MC (Aussagenkombination), not a Zuordnung; the draft had merged options into liste1.",
+  "Solution section headings: 'Krankheitslehre und Therapie, Lösungen zu den Übungsaufgaben' and 'Krankheitslehre und Therapie Lösungen, Zusatz-Übungsaufgaben'."
+ ]
+}

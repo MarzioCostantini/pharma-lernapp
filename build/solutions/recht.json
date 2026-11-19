@@ -1,0 +1,1067 @@
+{
+ "id": "recht",
+ "sections": [
+  {
+   "name": "Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "16": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "19": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "26": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 1
+    },
+    "27": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "28": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "29": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "30": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "31": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "32": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "33": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "34": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "35": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "36": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "37": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "38": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "39": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "40": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "41": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "42": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "43": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "44": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "45": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "46": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "47": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "48": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "49": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "50": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "51": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "52": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 2
+    },
+    "53": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "54": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "55": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "56": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "57": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "58": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "59": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "60": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "61": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "62": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "63": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "64": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "65": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "66": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "67": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "68": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "69": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "70": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 2
+    },
+    "71": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "72": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "73": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "74": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "75": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "76": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "77": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "78": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "79": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "80": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "81": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "82": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "83": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "84": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "85": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "86": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "87": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "88": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "89": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "90": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "91": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "92": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "93": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "94": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "95": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "96": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "97": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "98": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "99": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "100": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "101": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "102": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "103": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "104": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "105": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "106": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "107": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 3
+    },
+    "108": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "109": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 3
+    },
+    "110": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 3
+    },
+    "111": {
+     "key": null,
+     "how": "conflict",
+     "flags": [
+      "OCR \"a,e\" ≠ Glyphen \"d,e\""
+     ],
+     "page": 3
+    }
+   }
+  },
+  {
+   "name": "Lösungen, Zuordnungen",
+   "entries": {
+    "0": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 4
+    },
+    "1": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 4
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 4
+    },
+    "3": {
+     "key": [
+      "1c",
+      "2a",
+      "3d",
+      "4b",
+      "5e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 4
+    },
+    "4": {
+     "key": [
+      "1b",
+      "2a",
+      "3a",
+      "4b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 4
+    },
+    "5": {
+     "key": [
+      "1c",
+      "2d",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 4
+    },
+    "6": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 4
+    },
+    "7": {
+     "key": [
+      "1a",
+      "2b",
+      "3a",
+      "4a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 4
+    },
+    "8": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 4
+    },
+    "9": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 4
+    },
+    "10": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 4
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1309 @@
+{
+ "id": "herz-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Erkrankung liegt am ehesten vor, wenn ein Arzt folgende Symptome diagnostiziert: Extrasystolen Rasselgeräusche über der Lunge Starke Veränderungen der ST-Strecke im EKG",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cor pulmonale"
+      },
+      {
+       "l": "b",
+       "text": "Akute Herzinsuffizienz"
+      },
+      {
+       "l": "c",
+       "text": "Kardiogener Schock"
+      },
+      {
+       "l": "d",
+       "text": "Lungenödem"
+      },
+      {
+       "l": "e",
+       "text": "Myokardinfarkt"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Auf welche Erkrankung deuten die Befunde hin? Eine Patientin (56 Jahre) erscheint mit folgenden Symptomen in der Praxis: Herzbeschwerden, Atemnot, rasche Ermüdbarkeit. Eine eingehende Untersuchung ergibt folgende Befunde: Linksventrikuläre Dilatation Ruhe-EKG und Belastungs-EKG unauffällig Blutdruck 170/100 mmHg Labor: keine Entzündungszeichen",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Koronarinsuffizienz"
+      },
+      {
+       "l": "b",
+       "text": "Myokarditis"
+      },
+      {
+       "l": "c",
+       "text": "Cor pulmonale"
+      },
+      {
+       "l": "d",
+       "text": "Herzrhythmusstörungen"
+      },
+      {
+       "l": "e",
+       "text": "Herzinsuffizienz"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Der Sinusknoten fällt aus. Der AV-Knoten wird zum Erregungsbildungszentrum. Welche Auswirkung ist nicht zu erwarten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Vorhof wird jetzt vom AV-Knoten erregt."
+      },
+      {
+       "l": "b",
+       "text": "Die Vena jugularis pulsiert."
+      },
+      {
+       "l": "c",
+       "text": "Die P-Zacke im EKG fehlt."
+      },
+      {
+       "l": "d",
+       "text": "Vorhof- und Kammermuskulatur werden gleichzeitig erregt."
+      },
+      {
+       "l": "e",
+       "text": "Bei der Vorhofkontraktion ist die Trikuspidalklappe geöffnet."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Erkrankungen führen eher nicht zu einer Hypertonie?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Magengeschwüre"
+      },
+      {
+       "l": "b",
+       "text": "Phaeochromozytom (Tumor des Nebennierenmarks)"
+      },
+      {
+       "l": "c",
+       "text": "Hypothyreose"
+      },
+      {
+       "l": "d",
+       "text": "Arteriosklerose"
+      },
+      {
+       "l": "e",
+       "text": "Nierenarterienstenose"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Ursachen können zu einer Hypotonie führen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypervolämie"
+      },
+      {
+       "l": "b",
+       "text": "Arteriosklerose"
+      },
+      {
+       "l": "c",
+       "text": "Aortenklappenstenose"
+      },
+      {
+       "l": "d",
+       "text": "Fieber"
+      },
+      {
+       "l": "e",
+       "text": "Schilddrüsenüberfunktion"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Symptome kennzeichnen eine Rechtsherzinsuffizienz?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Halsvenenstauung"
+      },
+      {
+       "l": "b",
+       "text": "Atemnot"
+      },
+      {
+       "l": "c",
+       "text": "Rasselgeräusche in der Lunge"
+      },
+      {
+       "l": "d",
+       "text": "Stauungsgastritis"
+      },
+      {
+       "l": "e",
+       "text": "Gewichtsabnahme"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Ein Herzinfarkt kann folgende unmittelbare Ursachen haben:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Koronarsklerose/Koronarthrombose"
+      },
+      {
+       "l": "b",
+       "text": "Hypercholesterinämie"
+      },
+      {
+       "l": "c",
+       "text": "Rauchen"
+      },
+      {
+       "l": "d",
+       "text": "Koronarspasmus"
+      },
+      {
+       "l": "e",
+       "text": "Bewegungsmangel"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Ursachen können unmittelbar zu einer akuten Linksherzinsuffizienz führen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Herzinfarkt"
+      },
+      {
+       "l": "b",
+       "text": "Lungenembolie"
+      },
+      {
+       "l": "c",
+       "text": "Schlaganfall"
+      },
+      {
+       "l": "d",
+       "text": "hypertensive Krise"
+      },
+      {
+       "l": "e",
+       "text": "hypoglykämischer Schock"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Mögliche Ursachen eines kardiogenen Schocks sind:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Abfall des systolischen Blutdrucks"
+      },
+      {
+       "l": "b",
+       "text": "Anstieg des Schlagvolumens aufgrund einer erhöhten Adrenalinfreisetzung"
+      },
+      {
+       "l": "c",
+       "text": "Initial: Weitstellung der peripheren Arterien"
+      },
+      {
+       "l": "d",
+       "text": "Aufrechterhaltung der Nierendurchblutung in der Zentralisationsphase"
+      },
+      {
+       "l": "e",
+       "text": "Myokardinfarkt"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Eine endokrine Hypertonie kann folgende Ursachen haben:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Arteriosklerose"
+      },
+      {
+       "l": "b",
+       "text": "Cushing-Syndrom"
+      },
+      {
+       "l": "c",
+       "text": "Verstärkte Kochsalz-Zufuhr"
+      },
+      {
+       "l": "d",
+       "text": "„Heißer Knoten“ in der Schilddrüse"
+      },
+      {
+       "l": "e",
+       "text": "Gastrin-bildender Tumor"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Was sind paroxysmale supraventrikuläre Tachykardien?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kammerflimmern"
+      },
+      {
+       "l": "b",
+       "text": "Paradoxe Tachykardien"
+      },
+      {
+       "l": "c",
+       "text": "Anfallsweise auftretende Synkopen"
+      },
+      {
+       "l": "d",
+       "text": "Andauernde Herzfrequenz über 120 Schläge/Minute"
+      },
+      {
+       "l": "e",
+       "text": "Anfallsweise auftretende Herzfrequenzen über 120 Schläge/Minute"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Wie kann man klinisch einen Koronararterienverschluss diagnostizieren?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Perkussion"
+      },
+      {
+       "l": "b",
+       "text": "EKG ableiten und interpretieren"
+      },
+      {
+       "l": "c",
+       "text": "Blutdruckmessung"
+      },
+      {
+       "l": "d",
+       "text": "Auskultation"
+      },
+      {
+       "l": "e",
+       "text": "Koronarangiographie"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Zu der Ursache einer sekundären Hypertonie gehört nicht:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nierenarterienstenose"
+      },
+      {
+       "l": "b",
+       "text": "Conn-Syndrom"
+      },
+      {
+       "l": "c",
+       "text": "Hypothyreose"
+      },
+      {
+       "l": "d",
+       "text": "Phäochromozytom"
+      },
+      {
+       "l": "e",
+       "text": "Cushing-Syndrom"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussage zur Herzinsuffizienz ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei akuter Herzinsuffizienz reichen die Kompensationsmechanismen des Kreislaufes nicht aus, um dem Organismus genügend Sauerstoff zur Verfügung zu stellen."
+      },
+      {
+       "l": "b",
+       "text": "Eine Herzfrequenzsteigerung ist für das insuffiziente Herz gut zu kompensieren."
+      },
+      {
+       "l": "c",
+       "text": "Eine Globalinsuffizienz wird dem Schweregrad I nach NYHA (New York Heart Association) zugeordnet."
+      },
+      {
+       "l": "d",
+       "text": "Eine Herzklappeninsuffizienz kann keine Herzinsuffizienz zur Folge haben."
+      },
+      {
+       "l": "e",
+       "text": "Jegliche Atemnot ist Zeichen einer akuten Herzinsuffizienz."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche dieser Krankheitszeichen sind eindeutig einer isolierten Linksherzinsuffizienz zuzuordnen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Halsvenenstauung"
+      },
+      {
+       "l": "b",
+       "text": "Aszites"
+      },
+      {
+       "l": "c",
+       "text": "Lippencyanose"
+      },
+      {
+       "l": "d",
+       "text": "Apnoe"
+      },
+      {
+       "l": "e",
+       "text": "Lungenödem"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zu Herzrhythmusstörungen sind nicht nichtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ektope Erregungsbildungsstörungen gehen stets vom primären Schrittmacherzentrum aus."
+      },
+      {
+       "l": "b",
+       "text": "Die nomotopen Erregungsbildungsstörungen können aufgrund ihres Entstehungsortes in supraventrikuläre und ventrikuläre Störungen eingeteilt werden."
+      },
+      {
+       "l": "c",
+       "text": "Sinusbradykardien ergeben sich bei Leistungssportlern physiologisch."
+      },
+      {
+       "l": "d",
+       "text": "Eine Überdosierung von herzwirksamen Glykosiden kann zu Erregungsleitungsstörungen führen."
+      },
+      {
+       "l": "e",
+       "text": "Beim Vorhofflattern bzw. Vorhofflimmern transportiert das Herz zu wenig Blut."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "„nicht nichtig“ wie gedruckt (vermutlich Tippfehler für „nicht richtig“)."
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Erkrankung ist Teil des sogenannten „Akuten Koronarsyndroms“?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypertonie"
+      },
+      {
+       "l": "b",
+       "text": "stabile Angina pectoris"
+      },
+      {
+       "l": "c",
+       "text": "instabile Angina pectoris"
+      },
+      {
+       "l": "d",
+       "text": "Perikarderguss"
+      },
+      {
+       "l": "e",
+       "text": "akute Herzinsuffizienz"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Ein Patient hat einen Herzinfarkt überstanden und soll vor einem Reinfarkt geschützt werden. Welche medikamentösen bzw. chirurgischen Maßnahmen sind geeignet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Stent-Implantation"
+      },
+      {
+       "l": "b",
+       "text": "Paracetamol"
+      },
+      {
+       "l": "c",
+       "text": "Diuretika (Thiazid)"
+      },
+      {
+       "l": "d",
+       "text": "Thrombozytenaggregationshemmer"
+      },
+      {
+       "l": "e",
+       "text": "MAO-Hemmer"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche pharmakologischen Therapiemöglichkeiten (auch in Kombination) wird der Arzt bei einem Patienten mit der Diagnose einer Herzinsuffizienz eher nicht einsetzen?",
+     "stem": "Gabe von",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ACE-Hemmern"
+      },
+      {
+       "l": "b",
+       "text": "Beta-Rezeptorenblockern"
+      },
+      {
+       "l": "c",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "d",
+       "text": "Diuretika"
+      },
+      {
+       "l": "e",
+       "text": "Alpha-Sympathomimetika"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Ein 55-jähriger Mann leidet unter einer leichten Rechtsherzinsuffizienz mit Beinödemen. Der Hausarzt verschreibt ein Diuretikum zur Ödemausschwemmung. Welche Diuretika sind am ehesten geeignet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Thiazid-Diuretikum"
+      },
+      {
+       "l": "b",
+       "text": "Aldosteronantagonisten"
+      },
+      {
+       "l": "c",
+       "text": "Schleifendiuretikum"
+      },
+      {
+       "l": "d",
+       "text": "kaliumsparendes Diuretikum"
+      },
+      {
+       "l": "e",
+       "text": "Natriumkanalblocker"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Wirkung zeigen ACE-Hemmer nicht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie dämpfen den Sympathikotonus."
+      },
+      {
+       "l": "b",
+       "text": "Sie senken die Nachlast des Herzens."
+      },
+      {
+       "l": "c",
+       "text": "Sie haben eine starke diuretische Wirkung."
+      },
+      {
+       "l": "d",
+       "text": "Sie wirken bei Herzinsuffizienz organprotektiv."
+      },
+      {
+       "l": "e",
+       "text": "Sie wirken bei Niereninsuffizienz organprotektiv."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "In der Behandlung des ACS (Akutes-Coronar-Syndrom) werden auch Medikamente eingesetzt, die direkt die Thrombozytenaggregation oder deren Aktivierung hemmen. Welche der unten aufgeführten Substanzklassen gehören zu dieser Gruppe?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "b",
+       "text": "ADP-Hemmstoffe (z.B. Clopidogrel)"
+      },
+      {
+       "l": "c",
+       "text": "Fibrinolytika"
+      },
+      {
+       "l": "d",
+       "text": "Direkte Thrombinhemmer (z.B. Bivaluridin)"
+      },
+      {
+       "l": "e",
+       "text": "Statine"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Ein Patient leidet unter tachykarden Herzrhythmusstörungen und Bronchialasthma. Welche Wirkstoffgruppe ist zur Behandlung nicht indiziert?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Natriumkanalblocker Klasse I"
+      },
+      {
+       "l": "b",
+       "text": "Natriumkanalblocker Klasse IA"
+      },
+      {
+       "l": "c",
+       "text": "Kaiumkanalblocker"
+      },
+      {
+       "l": "d",
+       "text": "Calciumkanalblocker"
+      },
+      {
+       "l": "e",
+       "text": "Beta-Rezeptorenblocker"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Option c „Kaiumkanalblocker“ wie gedruckt (Tippfehler). „nicht“ im Original unterstrichen."
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Ein Patient hat eine Linksherzinsuffizienz. Welche pharmakologische Therapiemöglichkeit wird der Arzt hierfür nicht einsetzen?",
+     "stem": "Gabe von …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diuretika"
+      },
+      {
+       "l": "b",
+       "text": "AT1-Rezeptor-Antagonisten"
+      },
+      {
+       "l": "c",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "d",
+       "text": "ACE-Hemmer"
+      },
+      {
+       "l": "e",
+       "text": "Herzwirksame Glykoside (z.B. Digitoxin)"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche Aussagen zu den herzwirksamen Glykosiden (z.B. Digoxin, Digitoxin) treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie unterscheiden sich in ihren pharmakodynamischen Eigenschaften."
+      },
+      {
+       "l": "b",
+       "text": "Sie unterscheiden sich in ihren pharmakokinetischen Eigenschaften."
+      },
+      {
+       "l": "c",
+       "text": "Sie haben eine große therapeutische Breite."
+      },
+      {
+       "l": "d",
+       "text": "Sie sind bei Hypokaliämie besonders indiziert."
+      },
+      {
+       "l": "e",
+       "text": "Sie sind bei der Behandlung der Herzinsuffizienz nicht mehr Mittel der ersten Wahl."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zusatz-Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Antiarrhythmika der Liste 1 die Klassen I bis IV der Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Betarezeptoren-Blocker"
+      },
+      {
+       "n": 2,
+       "text": "Kaliumkanal-Blocker"
+      },
+      {
+       "n": 3,
+       "text": "Natriumkanal-Blocker"
+      },
+      {
+       "n": 4,
+       "text": "Calciumantagonisten"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Klasse I"
+      },
+      {
+       "l": "b",
+       "text": "Klasse II"
+      },
+      {
+       "l": "c",
+       "text": "Klasse III"
+      },
+      {
+       "l": "d",
+       "text": "Klasse IV"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3a",
+      "4d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Antihypertensiva der Liste 2 dem Wirkort in Liste 1 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "RAA-System"
+      },
+      {
+       "n": 2,
+       "text": "Blutgefäße"
+      },
+      {
+       "n": 3,
+       "text": "Herz"
+      },
+      {
+       "n": 4,
+       "text": "Niere"
+      },
+      {
+       "n": 5,
+       "text": "Zentrale Alpha-2-Rezeptoren"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Prazosin"
+      },
+      {
+       "l": "b",
+       "text": "Propranolol"
+      },
+      {
+       "l": "c",
+       "text": "Clonidin"
+      },
+      {
+       "l": "d",
+       "text": "Captopril"
+      },
+      {
+       "l": "e",
+       "text": "Furosemid"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2a",
+      "3b",
+      "4e",
+      "5c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Die genannten Antihypertonika gehören zu verschiedenen Arzneistoffgruppen. Ordnen Sie der Liste 1 die Arzneistoffe aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "selektiver Beta-Rezeptoren-Blocker"
+      },
+      {
+       "n": 2,
+       "text": "Angiotensin-II-Rezeptorantagonist"
+      },
+      {
+       "n": 3,
+       "text": "Diuretikum"
+      },
+      {
+       "n": 4,
+       "text": "Calciumionenkanal-Blocker"
+      },
+      {
+       "n": 5,
+       "text": "Angiotensin-Converting-Enzymhemmer"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Captopril"
+      },
+      {
+       "l": "b",
+       "text": "Verapamil"
+      },
+      {
+       "l": "c",
+       "text": "Metoprolol"
+      },
+      {
+       "l": "d",
+       "text": "Irbesartan"
+      },
+      {
+       "l": "e",
+       "text": "Hydrochlorothiazid"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3e",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die in Liste 2 beschriebenen primären Wirkungen den in Liste 1 aufgeführten Substanzklassen zur Therapie Koronarer Herzkrankheiten richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Nitrate"
+      },
+      {
+       "n": 2,
+       "text": "Ca⁺⁺-Antagonisten"
+      },
+      {
+       "n": 3,
+       "text": "Beta-Rezeptorenblocker"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Steigerung der Kontraktionskraft"
+      },
+      {
+       "l": "b",
+       "text": "Senkung des O₂-Bedarfs"
+      },
+      {
+       "l": "c",
+       "text": "Vorlast-/Nachlastsenkung"
+      },
+      {
+       "l": "d",
+       "text": "Diurese"
+      },
+      {
+       "l": "e",
+       "text": "Steigerung der Herzfrequenz"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2b",
+      "3b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Lösung ordnet 2 und 3 beide b zu (wie im Lösungsbogen)."
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Bei der Entstehung einer Arteriosklerose (z.B. Koronarsklerose) werden in den lokalen Herden (Plaques) verschiedene Stadien durchlaufen. Ordnen Sie die folgenden Zustandsbilder in der richtigen Reihenfolge ihrer zeitlichen Entwicklung (1-4) zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Fibröse Plaques mit dünner Deckplatte"
+      },
+      {
+       "l": "b",
+       "text": "Lipid-Plaques"
+      },
+      {
+       "l": "c",
+       "text": "Thrombus"
+      },
+      {
+       "l": "d",
+       "text": "Ulzerierte Plaques"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3d",
+      "4c"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Reihenfolgeaufgabe; Positionen gedruckt als „1 → 2 → 3 → 4“."
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen sind korrekt:",
+     "stem": "Aussage 1: Bei der essenziellen Hypertonie ist die Ursache unbekannt, Verknüpfung: weil Aussage 2: die essenzielle Hypertonie in der Regel erst nach dem 30. Lebensjahr manifest wird.",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Kein „[Anzahl der korrekten Antworten: k]“ gedruckt; hint/k daher null (Lösung hat 1 Buchstaben)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Fragen-PDF Seiten 7–8 (Zusatz-Übungsaufgaben) tragen eigene Seitenzahlen 1–2; hier fortlaufend als pages 7–8 gezählt.",
+  "Alle Lösungen aus dem Lösungsbogen vorhanden, keine überzähligen Einträge."
+ ]
+}

@@ -1,0 +1,1526 @@
+{
+ "id": "herz-nmg",
+ "topic": "Herz und Kreislauf",
+ "subtopic": "Herz-Kreislauf NMG",
+ "qFile": "Übungsaufgaben Herz-Kreislauf NMG, MC und Zuordnung, V3.pdf",
+ "lFile": "Lösungsbogen Herz-Kreislauf NMG, MC und Zuordnung, V3.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text"
+ ],
+ "sModes": [
+  "ocr",
+  "text"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "HERZ - KREISLAUF",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche Aussage zu Aufbau und Funktion des Herzens trifft zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1446,
+     "y1": 0.2679,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Der Sinusknoten",
+     "options": [
+      {
+       "l": "a",
+       "text": "liegt am Übergang der Vena cava inferior in den rechten Vorhof."
+      },
+      {
+       "l": "b",
+       "text": "liegt an der Rückwand des linken Vorhofes."
+      },
+      {
+       "l": "c",
+       "text": "liegt an der Einmündungsstelle der Vena cava superior in den rechten Vorhof."
+      },
+      {
+       "l": "d",
+       "text": "wird innerviert vom Atrioventrikularknoten."
+      },
+      {
+       "l": "e",
+       "text": "wird in den meisten Fällen von einem Ast der linken Arteria coronaria versorgt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche Rezeptoren dominieren bei der Aktivierung des Herzens?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.2873,
+     "y1": 0.3945,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "cholinerge Rezeptoren"
+      },
+      {
+       "l": "b",
+       "text": "adrenerge Rezeptoren"
+      },
+      {
+       "l": "c",
+       "text": "dopaminerge Rezeptoren"
+      },
+      {
+       "l": "d",
+       "text": "muscarinerge Rezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "nikotinerge Rezeptoren"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "In welcher Reihenfolge - von außen nach innen - sind die Gewebeschichten im Bereich des Herzens angeordnet?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4141,
+     "y1": 0.5373,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Endokard - Myokard - Epikard - Perikard"
+      },
+      {
+       "l": "b",
+       "text": "Epikard - Myokard - Perikard - Endokard"
+      },
+      {
+       "l": "c",
+       "text": "Myokard - Epikard - Endokard - Perikard"
+      },
+      {
+       "l": "d",
+       "text": "Perikard - Epikard - Myokard - Endokard"
+      },
+      {
+       "l": "e",
+       "text": "Perikard - Endokard - Myokard - Epikard"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussage zu den Gewebeschichten des Herzens ist richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.5568,
+     "y1": 0.6797,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Epikard und das bindegewebige Perikard bilden den Herzbeutel."
+      },
+      {
+       "l": "b",
+       "text": "Die Schichten der Herzwand von innen nach außen sind: Endokard - Epikard - Myokard - Perikard."
+      },
+      {
+       "l": "c",
+       "text": "Das Myokard besteht aus glatter Muskulatur."
+      },
+      {
+       "l": "d",
+       "text": "Das Myokard besteht aus quergestreifter Muskulatur, deren Zellen viele peripher gelegene Zellkerne besitzen."
+      },
+      {
+       "l": "e",
+       "text": "Die Dicke der Herzwand ist in den Vorhöfen stärker als in den Ventrikeln."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Aussagen zur Blutdruckregulierung im Körper sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6992,
+     "y1": 0.8075,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Pressorezeptoren befinden sich vorwiegend im Aortenbogen und im Karotissinus."
+      },
+      {
+       "l": "b",
+       "text": "Der arterielle Blutdruck steigt an, wenn der arterielle Gefäßwiderstand abfällt."
+      },
+      {
+       "l": "c",
+       "text": "Das Blut fließt am schnellsten in der Pfortader."
+      },
+      {
+       "l": "d",
+       "text": "Der Anteil des Muskelgewebes ist in der Gefäßwand der Koronararterien am größten."
+      },
+      {
+       "l": "e",
+       "text": "In den herznahen großen Venen liegt der Blutdruck normalerweise bei 0 – 5 mmHg."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Bei der Blutdruckregulation wird zwischen kurzfristigen und längerfristigen Mechanismen unterschieden. Welche Mechanismen bei der Blutdruckregulation gehören zu den kurzfristigen?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.104,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Freisetzung von Renin"
+      },
+      {
+       "l": "b",
+       "text": "Aktivierung des Sympathikus über Druckrezeptoren"
+      },
+      {
+       "l": "c",
+       "text": "Freisetzung von ADH (Antidiuretisches Hormon)"
+      },
+      {
+       "l": "d",
+       "text": "Aktivierung des Sympathikus über Chemorezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "Freisetzung von ANP (Atriales Natriuretisches Peptid)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussagen zur Regulation der Durchblutung einzelner Organe sind falsch?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.2625,
+     "y1": 0.4482,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine schlechte Belüftung eines Lungenläppchens hat die Vasodilatation der entsprechenden Lungenarteriole zur Folge."
+      },
+      {
+       "l": "b",
+       "text": "Die Autoregulation dient dazu, bei wechselndem Blutdruck die Organdurchblutung konstant zu halten (zum Beispiel Niere)."
+      },
+      {
+       "l": "c",
+       "text": "Die lokale Kreislaufsteuerung sorgt dafür, dass die Durchblutung den Aktivitätsänderungen des Organs angepasst wird (z.B. Herzmuskel)."
+      },
+      {
+       "l": "d",
+       "text": "Die Erhöhung der lokalen Konzentration von Stoffwechselprodukten wie Kohlendioxyd und Wasserstoffionen hat eine Durchblutungsminderung zur Folge."
+      },
+      {
+       "l": "e",
+       "text": "Histamin und Angiotensin II sind vasoaktive Substanzen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Klappen sind während der Austreibungsphase des Herzens nicht geöffnet?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.4676,
+     "y1": 0.5748,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Trikuspidalklappe"
+      },
+      {
+       "l": "b",
+       "text": "Mitralklappe"
+      },
+      {
+       "l": "c",
+       "text": "Aortenklappe"
+      },
+      {
+       "l": "d",
+       "text": "Pulmonalklappe"
+      },
+      {
+       "l": "e",
+       "text": "Taschenklappen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche Klappenmechaniken sind am Ende der Systole der Vorhöfe in der linken Herzhälfte zu beobachten?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.5942,
+     "y1": 0.7177,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Mitralklappe beginnt sich zu schließen."
+      },
+      {
+       "l": "b",
+       "text": "Die Trikuspidalklappe ist geöffnet."
+      },
+      {
+       "l": "c",
+       "text": "Die Pulmonalklappe ist geschlossen."
+      },
+      {
+       "l": "d",
+       "text": "Die Pulmonalklappe ist geöffnet."
+      },
+      {
+       "l": "e",
+       "text": "Die Aortenklappe ist geschlossen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Welche Folgen hat eine verminderte Dehnung von herznahen Anteilen des Niederdrucksystems?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.7371,
+     "y1": 0.8603,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Steigerung des Sympathikustonus"
+      },
+      {
+       "l": "b",
+       "text": "Verminderte Freisetzung von ADH"
+      },
+      {
+       "l": "c",
+       "text": "Vermehrte Freisetzung von Angiotensin II"
+      },
+      {
+       "l": "d",
+       "text": "Vasodilatation"
+      },
+      {
+       "l": "e",
+       "text": "Verminderte Wasserretention in der Niere"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussage zu den Koronararterien ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.104,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Koronararterien",
+     "options": [
+      {
+       "l": "a",
+       "text": "liegen überwiegend innerhalb des Myokards."
+      },
+      {
+       "l": "b",
+       "text": "enthalten sauerstoffarmes Blut."
+      },
+      {
+       "l": "c",
+       "text": "können durch den Parasympathikus weit gestellt werden."
+      },
+      {
+       "l": "d",
+       "text": "haben eine Koronarreserve, die ca. 5 mal größer ist als die Ruhedurchblutungskapazität."
+      },
+      {
+       "l": "e",
+       "text": "sind bei einem Hinterwandinfarkt nicht betroffen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Welcher Vorgang führt unmittelbar zu einer Blutdruckerhöhung?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2625,
+     "y1": 0.3854,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bradykardie"
+      },
+      {
+       "l": "b",
+       "text": "Diurese"
+      },
+      {
+       "l": "c",
+       "text": "Blutverlust"
+      },
+      {
+       "l": "d",
+       "text": "Vasodilatation"
+      },
+      {
+       "l": "e",
+       "text": "Vasokonstriktion"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Der Rückstrom des Blutes in den Venen wird durch verschiedene Mechanismen gefördert. Welche Organteile/Vorgänge spielen dabei eine Rolle?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.4048,
+     "y1": 0.5443,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Arterienklappen"
+      },
+      {
+       "l": "b",
+       "text": "„Muskelpumpen“"
+      },
+      {
+       "l": "c",
+       "text": "Arteriovenöse Kopplung"
+      },
+      {
+       "l": "d",
+       "text": "Windkesselfunktion"
+      },
+      {
+       "l": "e",
+       "text": "Frank-Starling-Mechanismus"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Wozu führte der Frank-Starling-Mechanismus des Herzens?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.5639,
+     "y1": 0.6872,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Er führt zu",
+     "options": [
+      {
+       "l": "a",
+       "text": "einer Aktivierung des Sinusknotens."
+      },
+      {
+       "l": "b",
+       "text": "einer Verbesserung der Reizleitung am Herzen."
+      },
+      {
+       "l": "c",
+       "text": "einer geringeren Auswurfleistung des Herzens bei verstärkter Kammerfüllung."
+      },
+      {
+       "l": "d",
+       "text": "einem venösen Blutstau."
+      },
+      {
+       "l": "e",
+       "text": "einer erhöhten Auswurfleistung des Herzens bei erhöhtem venösem Rückstrom."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussage zum venösen System ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.7066,
+     "y1": 0.8137,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das venöse System heißt auch Hochdrucksystem."
+      },
+      {
+       "l": "b",
+       "text": "Die Kapazitätsgefäße sind Venen und Venolen."
+      },
+      {
+       "l": "c",
+       "text": "Etwa ein Viertel des Blutvolumens befindet sich im venösen Teil des Kreislaufsystems."
+      },
+      {
+       "l": "d",
+       "text": "Venen haben quer gestreifte Muskelzellen in der Media."
+      },
+      {
+       "l": "e",
+       "text": "Im venösen System fließt stets sauerstoffreiches Blut."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussage ist richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.104,
+     "y1": 0.2435,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Reizbildung im Herzen nimmt ihren Ausgang",
+     "options": [
+      {
+       "l": "a",
+       "text": "von den Pressorezeptoren."
+      },
+      {
+       "l": "b",
+       "text": "vom Sinusknoten."
+      },
+      {
+       "l": "c",
+       "text": "von den Purkinjefasern."
+      },
+      {
+       "l": "d",
+       "text": "vom HIS-Bündel."
+      },
+      {
+       "l": "e",
+       "text": "vom AV-Knoten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Welche der folgenden Aussagen beschreibt den Begriff “Perfusionsdruck“ richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.2593,
+     "y1": 0.3858,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "endsystolische Belastung des Herzens"
+      },
+      {
+       "l": "b",
+       "text": "Widerstand bei Kammerentleerung"
+      },
+      {
+       "l": "c",
+       "text": "Volumenbelastung des Herzens"
+      },
+      {
+       "l": "d",
+       "text": "Druckdifferenz im Kapillargebiet"
+      },
+      {
+       "l": "e",
+       "text": "enddiastolischer Druck"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zusatz-Übungsaufgaben",
+   "title": "HERZ - KREISLAUF",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie den genannten Strukturen in Liste 1 die gekennzeichneten Areale a) - e) aus der Abbildung des Herzens richtig zu.",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1446,
+     "y1": 0.2841,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Linkes Atrium"
+      },
+      {
+       "n": 2,
+       "text": "Linker Ventrikel"
+      },
+      {
+       "n": 3,
+       "text": "Septum"
+      },
+      {
+       "n": 4,
+       "text": "Rechter Ventrikel"
+      },
+      {
+       "n": 5,
+       "text": "Rechtes Atrium"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Die Abbildung zeigt schematisch die Ventilebene des Herzens. Ordnen Sie den genannten Klappen in Liste 1 die Buchstaben a) - e) aus der Abbildung richtig zu.",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.5207,
+     "y1": 0.6445,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Mitralklappe"
+      },
+      {
+       "n": 2,
+       "text": "Pulmonalklappe"
+      },
+      {
+       "n": 3,
+       "text": "Aortenklappe"
+      },
+      {
+       "n": 4,
+       "text": "Trikuspidalklappe"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Ordnen Sie den genannten Strukturen in Liste 1 die gekennzeichneten Areale in der Abbildung des Herzens richtig zu.",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.104,
+     "y1": 0.2439,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Aorta"
+      },
+      {
+       "n": 2,
+       "text": "Pulmonalklappe"
+      },
+      {
+       "n": 3,
+       "text": "Mitralklappe"
+      },
+      {
+       "n": 4,
+       "text": "Septum"
+      },
+      {
+       "n": 5,
+       "text": "Trikuspidalklappe"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Ordnen Sie die einzelnen Strukturen des kardialen Reizleitungssystems a)- e) von der Herzbasis bis zur Herzspitze in richtiger Reihenfolge.",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.4741,
+     "y1": 0.6148,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tawara-Schenkel"
+      },
+      {
+       "l": "b",
+       "text": "HIS-Bündel"
+      },
+      {
+       "l": "c",
+       "text": "Sinusknoten"
+      },
+      {
+       "l": "d",
+       "text": "Purkinjefasern"
+      },
+      {
+       "l": "e",
+       "text": "AV-Knoten 1 2 3 4 5"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Ordnen Sie den Beschreibungen in Liste 1 die richtigen Qualitäten der Herzarbeit in Liste 2 richtig zu.",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.6326,
+     "y1": 0.8354,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Kontraktionskraft"
+      },
+      {
+       "n": 2,
+       "text": "Schlagfrequenz"
+      },
+      {
+       "n": 3,
+       "text": "Erregbarkeit"
+      },
+      {
+       "n": 4,
+       "text": "Überleitungsgeschwindigkeit"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Heterotropie"
+      },
+      {
+       "l": "b",
+       "text": "Dromotropie"
+      },
+      {
+       "l": "c",
+       "text": "Bathmotropie"
+      },
+      {
+       "l": "d",
+       "text": "Chronotropie"
+      },
+      {
+       "l": "e",
+       "text": "Inotropie"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Ordnen Sie den in Liste 1 genannten Herzklappen die Merkmale der Liste 2 richtig zu.",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.104,
+     "y1": 0.2906,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Trikuspidalklappe"
+      },
+      {
+       "n": 2,
+       "text": "Mitralklappe"
+      },
+      {
+       "n": 3,
+       "text": "Pulmonalklappe"
+      },
+      {
+       "n": 4,
+       "text": "Aortenklappe"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Diese Segelklappe ist dem größten Blutdruck ausgesetzt."
+      },
+      {
+       "l": "b",
+       "text": "Von hier strömt das Blut in Richtung Gehirn und Körper."
+      },
+      {
+       "l": "c",
+       "text": "Durch diese Segelklappen fließt CO2-reiches Blut."
+      },
+      {
+       "l": "d",
+       "text": "Diese Segelklappe steuert den Zufluss zu den Koronarien."
+      },
+      {
+       "l": "e",
+       "text": "Durch diese Taschenklappe strömt sauerstoffarmes Blut."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Die Abbildung zeigt den schematischen Ablauf eines Aktionspotentials des Herzmuskels. Ordnen Sie die Vorgänge an der Herzmuskelzelle den richtigen Positionen zu.",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.3101,
+     "y1": 0.6817,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "K+- Ausstrom"
+      },
+      {
+       "l": "b",
+       "text": "K+-Einstrom"
+      },
+      {
+       "l": "c",
+       "text": "Na+- Ausstrom"
+      },
+      {
+       "l": "d",
+       "text": "Na+- Einstrom"
+      },
+      {
+       "l": "e",
+       "text": "Ca2+- Einstrom und K+-Ausstrom 2. Spannuna 1. Zeit"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 8,
+     "text": "Ordnen Sie die angegebenen Phasen des Herzzyklus in Liste 2 den Phasen des Kammerzyklus des Herzens in Liste 1 richtig zu.",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.7046,
+     "y1": 0.876,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Anspannungsphase"
+      },
+      {
+       "n": 2,
+       "text": "Füllungsphase"
+      },
+      {
+       "n": 3,
+       "text": "Entspannungsphase"
+      },
+      {
+       "n": 4,
+       "text": "Austreibungsphase"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Systole"
+      },
+      {
+       "l": "b",
+       "text": "Diastole"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Beschreiben Sie den Weg eines Erythrozyten durch das Gefäßsystem des Körpers in der richtigen Reihenfolge. Welche Strukturen werden beginnend vom rechten Vorhof durchlaufen?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.104,
+     "y1": 0.2273,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Trikuspidalklappe"
+      },
+      {
+       "l": "b",
+       "text": "Pulmonalarterie"
+      },
+      {
+       "l": "c",
+       "text": "Mitralklappe"
+      },
+      {
+       "l": "d",
+       "text": "Linker Vorhof"
+      },
+      {
+       "l": "e",
+       "text": "Aorta 1 2 3 4 5"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Ein Pharmakon wird oral verabreicht und soll an den Herzkranzgefäßen wirken. In welcher Reihenfolge werden die folgenden Stationen durchlaufen?",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.2468,
+     "y1": 0.3881,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Linker Vorhof"
+      },
+      {
+       "l": "b",
+       "text": "Untere Hohlvene"
+      },
+      {
+       "l": "c",
+       "text": "Lunge"
+      },
+      {
+       "l": "d",
+       "text": "Rechte Kammer"
+      },
+      {
+       "l": "e",
+       "text": "Pfortader 1 2 3 4 5"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Blut wird in der Lunge mit Sauerstoff angereichert. In welcher Reihenfolge werden die folgenden Orte vom Blut durchlaufen?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.4058,
+     "y1": 0.5291,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Atrium"
+      },
+      {
+       "l": "b",
+       "text": "Ventrikel"
+      },
+      {
+       "l": "c",
+       "text": "Aorta"
+      },
+      {
+       "l": "d",
+       "text": "Lungenarterie"
+      },
+      {
+       "l": "e",
+       "text": "Hohlvene 1 2 3 4 5"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 12,
+     "text": "Ordnen Sie den Schichten der Herzwand in Liste 1 die richtigen Beschreibungen der Liste 2 zu.",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.5486,
+     "y1": 0.7195,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Endokard"
+      },
+      {
+       "n": 2,
+       "text": "Myokard"
+      },
+      {
+       "n": 3,
+       "text": "Epikard"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Es bildet die Herzklappen."
+      },
+      {
+       "l": "b",
+       "text": "Es überzieht das Herz als äußerlichen Abschluss."
+      },
+      {
+       "l": "c",
+       "text": "Es ist maßgeblich für Größe und Gestalt des Herzens."
+      },
+      {
+       "l": "d",
+       "text": "Es bezeichnet die Herzklappen."
+      },
+      {
+       "l": "e",
+       "text": "Es besteht aus Knorpelzellen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Bei Volumenverlust werden von den Dehnungsrezeptoren im Niederdrucksystem hormonale Mechanismen der Blutdruckregulation ausgelöst. Bringen Sie die Begriffe/Schritte in die richtige Reihenfolge.",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.7391,
+     "y1": 0.8943,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "gesteigerte Freisetzung von Renin"
+      },
+      {
+       "l": "b",
+       "text": "gesteigerte Retention von Na+ und Wasser"
+      },
+      {
+       "l": "c",
+       "text": "vermehrte Bildung von Angiotensin II"
+      },
+      {
+       "l": "d",
+       "text": "vermehrte Bildung von Angiotensin I"
+      },
+      {
+       "l": "e",
+       "text": "vermehrte Freisetzung von Aldosteron 1 2 3 4 5"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 14,
+     "text": "Welche Aussagen sind korrekt: Aussage 1: Eine gewisse Anpassung der Herzarbeit bei konstanter Herzfrequenz ist bei Durchtrennung der Herznerven möglich, Verknüpfung: weil Aussage 2: ein erhöhtes venöses Blutangebot vom Herzen mit einer Abnahme des Schlagvolumens beantwortet wird (Frank-Starling-Mechanismus).",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.104,
+     "y1": 0.3078,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen bezüglich der Blutgefäße sind richtig?",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.3268,
+     "y1": 0.5446,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Die kleinsten Blutgefäße werden als Arteriolen bezeichnet."
+      },
+      {
+       "n": 2,
+       "text": "Die Venenklappen dienen der Richtungssteuerung des Blutstroms. Sie sind vor allem in den Gliedmaßen zu finden."
+      },
+      {
+       "n": 3,
+       "text": "Kapillaren zählen zu den Mikrozirkulationsgefäßen."
+      },
+      {
+       "n": 4,
+       "text": "Die großen herznahen Arterien zählen zu den „Arterien vom elastischen Typ“."
+      },
+      {
+       "n": 5,
+       "text": "Die tiefen Venen liegen unterhalb der Muskelfaszie größtenteils zwischen der Muskulatur eingebettet. a)  Nur 1, 2, 4 und 5 sind richtig. b)  Nur 2, 4 und 5 sind richtig. c)  Nur 2, 3 und 5 sind richtig. d)  Nur 2, 3, 4 und 5 sind richtig. e)  alle sind richtig."
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {
+    "2": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "5": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "9": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "16": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1b",
+      "2c",
+      "3d",
+      "4a",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2e",
+      "3d",
+      "4c"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1e",
+      "2c",
+      "3b",
+      "4d",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1c",
+      "2e",
+      "3b",
+      "4a",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1e",
+      "2d",
+      "3c",
+      "4b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "6": {
+     "key": [
+      "1c",
+      "2a",
+      "3e",
+      "4b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "7": {
+     "key": [
+      "1d",
+      "2e",
+      "3a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "8": {
+     "key": [
+      "1a",
+      "2b",
+      "3b",
+      "4a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "9": {
+     "key": [
+      "1a",
+      "2b",
+      "3d",
+      "4c",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "10": {
+     "key": [
+      "1e",
+      "2b",
+      "3d",
+      "4c",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "11": {
+     "key": [
+      "1a",
+      "2b",
+      "3c",
+      "4e",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "12": {
+     "key": [
+      "1a",
+      "2c",
+      "3b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "13": {
+     "key": [
+      "1a",
+      "2d",
+      "3c",
+      "4e",
+      "5b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "14": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "15": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  }
+ ]
+}

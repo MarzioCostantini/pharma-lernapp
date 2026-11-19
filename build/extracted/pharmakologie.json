@@ -1,0 +1,1716 @@
+{
+ "id": "pharmakologie",
+ "topic": "Pharmazie und Allgemeine Pharmakologie",
+ "subtopic": "Allgemeine Pharmakologie",
+ "qFile": "Übungsaufgaben Allg. Pharmakologie, MC und Zuordnung, V4.pdf",
+ "lFile": "Lösungsbogen Allg. Pharmakologie, MC und Zuordnung, V4.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Übungsaufgaben",
+   "title": "ALLGEMEINE PHARMAKOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche Aussagen zur Pharmakokinetik sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1445,
+     "y1": 0.284,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Die Pharmakokinetik beschreibt,",
+     "options": [
+      {
+       "l": "a",
+       "text": "was ein Organismus mit dem Pharmakon macht."
+      },
+      {
+       "l": "b",
+       "text": "was ein Pharmakon mit dem Organismus macht."
+      },
+      {
+       "l": "c",
+       "text": "die zeitlichen Konzentrationsveränderungen von Pharmaka im Organismus."
+      },
+      {
+       "l": "d",
+       "text": "die Wirkmechanismen eines Pharmakons."
+      },
+      {
+       "l": "e",
+       "text": "stoffspezifische Arzneimittelwirkungen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussagen sind nicht richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.3034,
+     "y1": 0.4425,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Pharmakodynamische Untersuchungen",
+     "options": [
+      {
+       "l": "a",
+       "text": "beschäftigen sich mit der Wirkungsart."
+      },
+      {
+       "l": "b",
+       "text": "beschäftigen sich mit dem Wirkungsort."
+      },
+      {
+       "l": "c",
+       "text": "beschäftigen sich mit der Wirkstärke."
+      },
+      {
+       "l": "d",
+       "text": "beschäftigen sich mit dem Ausscheidungsmechanismus."
+      },
+      {
+       "l": "e",
+       "text": "ermitteln ihre Ergebnisse u.a. aus Dosis-Wirkungs-Kurven."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Welche Aussagen zu Applikation und Resorption von Arzneistoffen treffen zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4621,
+     "y1": 0.6163,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hydrophile Wirkstoffe lassen sich gut über die Haut resorbieren."
+      },
+      {
+       "l": "b",
+       "text": "Intramuskuläre Applikationen zählen zu den parenteralen Applikationen."
+      },
+      {
+       "l": "c",
+       "text": "Bei Resorption über dem Jejunum wird der First-Pass-Effekt vermieden."
+      },
+      {
+       "l": "d",
+       "text": "Bei Resorption von Arzneistoffen über die Lunge kann gegenüber der Gabe per os mit einem langsameren Wirkungseintritt gerechnet werden."
+      },
+      {
+       "l": "e",
+       "text": "Bei Haut- und Schleimhautapplikationen ist das Ausmaß der Resorption unter anderem von der Durchblutung abhängig."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussage trifft zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6353,
+     "y1": 0.7744,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Resorptionsquote berechnet sich aus",
+     "options": [
+      {
+       "l": "a",
+       "text": "dem Produkt von verteilter und metabolisierter Arzneistoffmenge."
+      },
+      {
+       "l": "b",
+       "text": "der Differenz von applizierter und resorbierter Arzneistoffmenge."
+      },
+      {
+       "l": "c",
+       "text": "der Differenz von applizierter und ausgeschiedener Arzneistoffmenge."
+      },
+      {
+       "l": "d",
+       "text": "dem Quotienten von resorbierter zu applizierter Arzneistoffmenge."
+      },
+      {
+       "l": "e",
+       "text": "dem Quotienten von applizierter zu resorbierter Arzneistoffmenge."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welcher Faktor besitzt keinen Einfluss auf die Resorptionsgeschwindigkeit eines Wirkstoffes im menschlichen Organismus ab?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1039,
+     "y1": 0.2434,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Arzneiform"
+      },
+      {
+       "l": "b",
+       "text": "First-Pass-Effekt"
+      },
+      {
+       "l": "c",
+       "text": "Applikationsort"
+      },
+      {
+       "l": "d",
+       "text": "Zerfallszeit der Arzneiform"
+      },
+      {
+       "l": "e",
+       "text": "Teilchengröße des Wirkstoffes"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Welche Aussage zur Bindung von Arzneistoffen an Plasmaproteine ist richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.2629,
+     "y1": 0.4019,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Eiweißbindung",
+     "options": [
+      {
+       "l": "a",
+       "text": "ist für hydrophile Arzneistoffe größer als für lipophile."
+      },
+      {
+       "l": "b",
+       "text": "ist für hydrophobe Arzneistoffe kleiner als für lipophobe."
+      },
+      {
+       "l": "c",
+       "text": "ist umso stärker, je größer die Affinität des Arzneistoffes zu dem Protein ist."
+      },
+      {
+       "l": "d",
+       "text": "ist von der Applikationsart abhängig."
+      },
+      {
+       "l": "e",
+       "text": "beeinflusst den Wirkungsmechanismus."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussagen zu einer hohen Plasmaeiweißbindung eines Wirkstoffes treffen zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.4215,
+     "y1": 0.5447,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Clearance des Wirkstoffes ist erhöht."
+      },
+      {
+       "l": "b",
+       "text": "Der Wirkungseintritt ist verzögert."
+      },
+      {
+       "l": "c",
+       "text": "Die Wirkungsstärke des Wirkstoffes bleibt unverändert."
+      },
+      {
+       "l": "d",
+       "text": "Die Eliminationshalbwertszeit des Wirkstoffes ist verkürzt."
+      },
+      {
+       "l": "e",
+       "text": "Die Kumulationsgefahr ist erhöht."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Um welche Interaktion handelt es sich bei der gegenseitigen Verdrängung von Arzneistoffen aus der Plasmaproteinbindung?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.5643,
+     "y1": 0.7033,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Resorption"
+      },
+      {
+       "l": "b",
+       "text": "Elimination"
+      },
+      {
+       "l": "c",
+       "text": "Biotransformation"
+      },
+      {
+       "l": "d",
+       "text": "Distribution"
+      },
+      {
+       "l": "e",
+       "text": "Applikation"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche Aussage zur Biotransformation trifft zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.7228,
+     "y1": 0.877,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Leber spielt eine untergeordnete Funktion für die Biotransformation."
+      },
+      {
+       "l": "b",
+       "text": "Die Biotransformation in der Leber wird in vier Phasen eingeteilt."
+      },
+      {
+       "l": "c",
+       "text": "Unter Biotransformation versteht man den biochemischen Umbau von Pharmaka."
+      },
+      {
+       "l": "d",
+       "text": "Bei der Biotransformation kann es niemals zum Auftreten giftiger Stoffwechselprodukte (Giftung) kommen."
+      },
+      {
+       "l": "e",
+       "text": "Die Biotransformation beinhaltet z. B. als Phase I-Reaktionen Desaminierungs- und Decarboxylierungsreaktionen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Welche chemischen Reaktionen gehören zu den Phase-I-Reaktionen bei der Biotransformation in der Leber?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Redoxreaktion"
+      },
+      {
+       "l": "b",
+       "text": "Hydrolyse"
+      },
+      {
+       "l": "c",
+       "text": "Esterbindung"
+      },
+      {
+       "l": "d",
+       "text": "Konjugation mit Glucuronsäure"
+      },
+      {
+       "l": "e",
+       "text": "Konjugation mit aktivierter Essigsäure"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Die Eliminationshalbwertszeit für ein Pharmakon beträgt 40 Minuten. Wie viel Prozent dieses Pharmakons werden nach intravenöser Applikation innerhalb von 80 Minuten in etwa ausgeschieden?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2624,
+     "y1": 0.4177,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "90%"
+      },
+      {
+       "l": "b",
+       "text": "75%"
+      },
+      {
+       "l": "c",
+       "text": "55%"
+      },
+      {
+       "l": "d",
+       "text": "40%"
+      },
+      {
+       "l": "e",
+       "text": "25%"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Für einen bestimmten Wirkstoff soll die Clearance ermittelt werden. Es zeigt sich, dass in jeweils zehn Minuten ca. 1 Liter Blut von dem Wirkstoff befreit wird. Welche Aussage ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.4371,
+     "y1": 0.5923,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Clearance für diesen Wirkstoff beträgt deshalb ca.",
+     "options": [
+      {
+       "l": "a",
+       "text": "1 ml/Minute"
+      },
+      {
+       "l": "b",
+       "text": "5 ml/Minute"
+      },
+      {
+       "l": "c",
+       "text": "10 ml/Minute"
+      },
+      {
+       "l": "d",
+       "text": "100 ml/Minute"
+      },
+      {
+       "l": "e",
+       "text": "500 ml/Minute"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Welche Aussagen zur Bioverfügbarkeit von Arzneistoffen treffen zu?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.6118,
+     "y1": 0.8132,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter der Bioverfügbarkeit eines Arzneistoffes versteht man, wie schnell und mit welchen Konzentrationen der Arzneistoff nach oraler Einnahme an seinen Wirkort gelangt."
+      },
+      {
+       "l": "b",
+       "text": "Die Bioverfügbarkeit von Arzneistoffen ist im Allgemeinen kleiner als 50%."
+      },
+      {
+       "l": "c",
+       "text": "Die Bioverfügbarkeit von Arzneistoffen wird z.B. durch Messungen von Blutplasmaspiegeln ermittelt."
+      },
+      {
+       "l": "d",
+       "text": "Die Bioverfügbarkeit von Arzneistoffen beträgt bei intravenöser Gabe per Definition 75%."
+      },
+      {
+       "l": "e",
+       "text": "Die Bioverfügbarkeit von Arzneistoffen ist bei oraler Applikation größer als bei intravenöser Applikation."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Welche Aussage zur Bioäquivalenz ist richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.1039,
+     "y1": 0.3219,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Zwei Arzneimittel werden bioäquivalent genannt, wenn diese bei",
+     "options": [
+      {
+       "l": "a",
+       "text": "gleichen Wirkstoffmengen eine nahezu gleiche oder eine gering unterschiedliche (< 20%) Bioverfügbarkeit haben."
+      },
+      {
+       "l": "b",
+       "text": "gleichen Wirkstoffmengen die gleiche oder eine bis zu 50% unterschiedliche Bioverfügbarkeit haben."
+      },
+      {
+       "l": "c",
+       "text": "verschiedenen Wirkstoffen die gleiche oder nur eine geringe unterschiedliche (<20%) Bioverfügbarkeit haben."
+      },
+      {
+       "l": "d",
+       "text": "verschiedenen Wirkstoffen die gleiche oder oder eine bis zu 50% unterschiedliche Bioverfügbarkeit haben."
+      },
+      {
+       "l": "e",
+       "text": "verschiedenen Applikationsformen die gleiche oder eine bis zu 50% unterschiedliche Bioverfügbarkeit haben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen treffen auf Dosis-Wirkungs-Kurven (DWK) zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.3415,
+     "y1": 0.4804,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Je flacher die DWK verläuft, desto größer ist das mögliche Dosisspektrum."
+      },
+      {
+       "l": "b",
+       "text": "DWK stellen den zeitlichen Verlauf der Wirkstoffkonzentration im Blut dar."
+      },
+      {
+       "l": "c",
+       "text": "DWK haben im Bereich der ED50 ihre geringste Steigung."
+      },
+      {
+       "l": "d",
+       "text": "DWK starten in etwa bei der Schwellendosis."
+      },
+      {
+       "l": "e",
+       "text": "Auch im Bereich der Sättigungsdosen bewirkt eine weitere Dosiserhöhung eine deutliche Wirkungssteigerung."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussagen über die Dosis-Wirkungs-Beziehungen treffen nicht zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.5,
+     "y1": 0.6385,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Je niedriger die ED50 eines Pharmakons ist, desto wirksamer ist das Pharmakon."
+      },
+      {
+       "l": "b",
+       "text": "Ein therapeutischer Index von 1 ist ein Hinweis auf eine große therapeutische Breite."
+      },
+      {
+       "l": "c",
+       "text": "LD5/ED95 bezeichnet man als therapeutischen Index."
+      },
+      {
+       "l": "d",
+       "text": "Je niedriger die Schwellendosis eines Pharmakons ist, desto weniger potent ist das Pharmakon."
+      },
+      {
+       "l": "e",
+       "text": "Dosis-Wirkungs-Kurven und Dosis-Letalitäts-Kurven können sich partiell überlappen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Bei welcher Effektivdosis (ED) verläuft im Allgemeinen die Dosis-Wirkungskurve am flachsten?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.6579,
+     "y1": 0.7808,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "ED15"
+      },
+      {
+       "l": "b",
+       "text": "ED30"
+      },
+      {
+       "l": "c",
+       "text": "ED80"
+      },
+      {
+       "l": "d",
+       "text": "ED75"
+      },
+      {
+       "l": "e",
+       "text": "ED95"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 18,
+     "text": "Welche Aussagen zu Rezeptoren sind nicht richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Rezeptoren versteht man u.a. membranständige Eiweiße."
+      },
+      {
+       "l": "b",
+       "text": "An Rezeptoren können sich Stoffe nach dem Schlüssel-Schloss-Prinzip anlagern."
+      },
+      {
+       "l": "c",
+       "text": "Durch Bindung eines Agonisten an einen Rezeptor kann ein pharmakologischer Effekt hervorgerufen werden."
+      },
+      {
+       "l": "d",
+       "text": "Die Rezeptorendichte bleibt bei steigender bzw. fallender Ligandenzahl konstant."
+      },
+      {
+       "l": "e",
+       "text": "Die Bindung eines kompetitiven Liganden an den Rezeptor ist reversibel."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 19,
+     "text": "Welche Aussagen zu den Rezeptoren einer Zelle treffen zu?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.2624,
+     "y1": 0.3852,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rezeptoren lipophiler Wirkstoffe sind immer extrazellulär lokalisiert."
+      },
+      {
+       "l": "b",
+       "text": "Rezeptoren können aufgrund übermäßig starker Aktivierung desensibilisieren."
+      },
+      {
+       "l": "c",
+       "text": "Eine Abnahme der Rezeptorzahl bezeichnet man als Up-Regulation."
+      },
+      {
+       "l": "d",
+       "text": "Ein einzelner Rezeptortyp besitzt oft mehrere Rezeptor-Subtypen."
+      },
+      {
+       "l": "e",
+       "text": "Rezeptoren können durch nicht-kompetitive Antagonisten reversibel blockiert werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Welche Aussage zu Agonisten bzw. Antagonisten ist falsch?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.4048,
+     "y1": 0.5437,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Agonisten besitzen intrinsic activity und eine Affinität zum Rezeptor."
+      },
+      {
+       "l": "b",
+       "text": "Körpereigene Stoffe sind ausschließlich Agonisten."
+      },
+      {
+       "l": "c",
+       "text": "Antagonisten können wichtige Notfallmedikamente sein."
+      },
+      {
+       "l": "d",
+       "text": "Antagonisten besitzen Affinität zum Rezeptor und unter Umständen auch partielle intrinsic activity."
+      },
+      {
+       "l": "e",
+       "text": "Antagonisten hemmen den durch den Agonisten ausgelösten Effekt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Welcher Antagonismus könnte aus der Veränderung der Rezeptorstruktur durch ein Pharmakon resultieren?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.5633,
+     "y1": 0.7028,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "chemischer Antagonismus"
+      },
+      {
+       "l": "b",
+       "text": "physiologischer Antagonismus"
+      },
+      {
+       "l": "c",
+       "text": "nicht kompetitiver Antagonismus"
+      },
+      {
+       "l": "d",
+       "text": "kompetitiver Antagonismus"
+      },
+      {
+       "l": "e",
+       "text": "funktioneller Antagonismus"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 22,
+     "text": "Wie heißt die Art des Antagonismus, bei der hemmende und erregende Rezeptoren an einer Zelle gleichzeitig aktiviert werden?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.7223,
+     "y1": 0.8613,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "chemischer Antagonismus"
+      },
+      {
+       "l": "b",
+       "text": "physiologischer Antagonismus"
+      },
+      {
+       "l": "c",
+       "text": "nicht-kompetitiver Antagonismus"
+      },
+      {
+       "l": "d",
+       "text": "kompetitiver Antagonismus"
+      },
+      {
+       "l": "e",
+       "text": "funktioneller Antagonismus"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 23,
+     "text": "Die folgende Abbildung zeigt eine schematische Darstellung einer Pharmakon-Rezeptor-Wechselwirkung. Welche Wirkungsweise liegt hier vor, wenn der Agonist (schwarz) vom Antagonisten (grau) verdrängt wird?",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.1039,
+     "y1": 0.5171,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "keine Signaltransduktion kein Effekt",
+     "options": [
+      {
+       "l": "a",
+       "text": "Agonismus"
+      },
+      {
+       "l": "b",
+       "text": "physiologischer Antagonismus"
+      },
+      {
+       "l": "c",
+       "text": "nicht-kompetitiver Antagonismus"
+      },
+      {
+       "l": "d",
+       "text": "funktioneller Antagonismus"
+      },
+      {
+       "l": "e",
+       "text": "kompetitiver Antagonismus"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 24,
+     "text": "Wie beeinflusst ein kompetitiver Antagonist die Wirkung des Agonisten?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.5365,
+     "y1": 0.6593,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er fördert die Wirkung des Agonisten."
+      },
+      {
+       "l": "b",
+       "text": "Er bewirkt eine Rechtsverschiebung der Dosis-Wirkungs-Kurve des Agonisten."
+      },
+      {
+       "l": "c",
+       "text": "Er neutralisiert den Agonisten durch Komplexbildung."
+      },
+      {
+       "l": "d",
+       "text": "Er bewirkt einen steileren Anstieg der Dosis-Wirkungs-Kurve des Agonisten."
+      },
+      {
+       "l": "e",
+       "text": "Er reduziert die maximal mögliche Wirkung des Agonisten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 25,
+     "text": "Wie beeinflusst ein nicht-kompetitiver Antagonist die Wirkung des Agonisten?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.6789,
+     "y1": 0.8017,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er fördert die Wirkung des Agonisten."
+      },
+      {
+       "l": "b",
+       "text": "Er kann durch den Agonisten vom Rezeptor wieder verdrängt werden."
+      },
+      {
+       "l": "c",
+       "text": "Er neutralisiert den Agonisten durch Komplexbildung."
+      },
+      {
+       "l": "d",
+       "text": "Er hat keinen Einfluss auf den Verlauf der Dosis-Wirkungskurve des Agonisten."
+      },
+      {
+       "l": "e",
+       "text": "Er reduziert insbesondere die maximal mögliche Wirkung des Agonisten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 26,
+     "text": "Die Abbildung zeigt eine schematische Darstellung einer Pharmakon-Rezeptor-Wechselwirkung. Welche Wirkungsweise ist bei Bindung des Pharmakons (schwarz) an den Rezeptor dargestellt?",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.1039,
+     "y1": 0.5385,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Effekt Signaltransduktion",
+     "options": [
+      {
+       "l": "a",
+       "text": "Agonismus"
+      },
+      {
+       "l": "b",
+       "text": "kompetitiver Antagonismus"
+      },
+      {
+       "l": "c",
+       "text": "nicht kompetitiver Antagonismus"
+      },
+      {
+       "l": "d",
+       "text": "funktioneller Antagonismus"
+      },
+      {
+       "l": "e",
+       "text": "physiologischer Antagonismus"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 27,
+     "text": "Welche Aussagen zur therapeutischen Breite einer Substanz sind richtig?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.5579,
+     "y1": 0.7122,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die therapeutische Breite ist ein Maß für die Sicherheit von Arzneimitteln."
+      },
+      {
+       "l": "b",
+       "text": "Ein Medikament ist in seiner Dosierung umso kritischer, je größer seine therapeutische Breite ist."
+      },
+      {
+       "l": "c",
+       "text": "Die therapeutische Breite ist definiert als Quotient aus ED50/LD50."
+      },
+      {
+       "l": "d",
+       "text": "Die therapeutische Breite ermöglicht es, die Konzentration, bei der das Letalitätsrisiko beginnt, exakt abzuschätzen."
+      },
+      {
+       "l": "e",
+       "text": "Eine Aussage über die therapeutische Breite eines Arzneistoffes liefert die Bestimmung seiner Dosis-Wirkungs-Kurve im Vergleich zu seiner Dosis-Letalitäts-Kurve."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 28,
+     "text": "Bei gleichzeitiger Verabreichung zweier oder mehrerer Arzneistoffe kann es zu Wechselwirkungen kommen. Welche Mechanismen kommen hierbei in Betracht?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.7317,
+     "y1": 0.8708,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "verminderter Abbau eines Arzneistoffes durch Enzymhemmung"
+      },
+      {
+       "l": "b",
+       "text": "Addition der Wirkungen zweier Arzneistoffe"
+      },
+      {
+       "l": "c",
+       "text": "Konkurrenz um die Esterbindung"
+      },
+      {
+       "l": "d",
+       "text": "Bildung löslicher Chelate"
+      },
+      {
+       "l": "e",
+       "text": "verminderter Abbau eines Arzneistoffes durch Enzyminduktion"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 29,
+     "text": "Wie wird die Herxheimer-Reaktion definiert?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.1039,
+     "y1": 0.2434,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Es handelt sich um eine",
+     "options": [
+      {
+       "l": "a",
+       "text": "allergische Nebenwirkung"
+      },
+      {
+       "l": "b",
+       "text": "sekundäre Nebenwirkung"
+      },
+      {
+       "l": "c",
+       "text": "Nebenwirkung infolge der Hauptwirkung eines Pharmakons"
+      },
+      {
+       "l": "d",
+       "text": "Idiosynkrasie"
+      },
+      {
+       "l": "e",
+       "text": "Tachyphylaxie"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 30,
+     "text": "Welche Aussage zur Pharmakognosie (Drogenkunde) trifft zu? Pharmakognosie beschäftigt sich mit",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.2629,
+     "y1": 0.4019,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "der Herstellung von Arzneimitteln"
+      },
+      {
+       "l": "b",
+       "text": "der Erkennung und Bewertung von Arzneipflanzen"
+      },
+      {
+       "l": "c",
+       "text": "der Applikation von Arzneimitteln"
+      },
+      {
+       "l": "d",
+       "text": "Dosis-Wirkungs-Kurven"
+      },
+      {
+       "l": "e",
+       "text": "der Galenik"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 31,
+     "text": "Welche Aussagen zur Chronopharmakologie sind richtig?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.4215,
+     "y1": 0.6076,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter den zeitlich bedingten Rhythmen sind die zirkadianen Rhythmen von Bedeutung."
+      },
+      {
+       "l": "b",
+       "text": "Bei Schichtarbeitern stellt sich ein Handicap bezüglich der Adaptation ein, da zirkadiane Rhythmen leicht veränderbar sind."
+      },
+      {
+       "l": "c",
+       "text": "Fieber wird von biologischen Rhythmen nicht beeinflusst."
+      },
+      {
+       "l": "d",
+       "text": "In Tierversuchen (z.B. bei Nagern) zeigen Toxizitätsuntersuchungen eine Abhängigkeit von der Tageszeit."
+      },
+      {
+       "l": "e",
+       "text": "Die physiologische Freisetzung von Cortison ist bei Menschen in den Abendstunden am höchsten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 32,
+     "text": "Welche Aussage umfasst nicht die Definition von Pharmakovigilanz nach der Weltgesundheitsorganisation (WHO)?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.627,
+     "y1": 0.7818,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Förderung der rationalen Therapie mit Arzneimitteln"
+      },
+      {
+       "l": "b",
+       "text": "Analyse und Abwehr von Arzneimittelrisiken"
+      },
+      {
+       "l": "c",
+       "text": "Vermittlung von Arzneimittelinformationen"
+      },
+      {
+       "l": "d",
+       "text": "Aktivitäten zur Vorbeugung von unerwünschten Arzneimittelwirkungen vor der Zulassung"
+      },
+      {
+       "l": "e",
+       "text": "Die laufende und systematische Überwachung der Sicherheit eines Fertigarzneimittels für Mensch oder Tier"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Übungsaufgaben Zuordnung",
+   "title": "ALLGEMEINE PHARMAKOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Die Abbildung zeigt schematisch die pharmakokinetische Phase nach oraler Gabe eines Arzneimittels. Ordnen Sie den Vorgängen in Liste 1 die Buchstaben a - d des Schemas richtig (b beschreibt die Vorgänge nach dem „first-pass-Effekt\"). Appikror ฿eu2:bdeº°s: 2:ldA:2 100r.cn Lene: P-tacsk g0e elhues :.20-0 Harongeeel: Fresekedymele Phuse xichWikg Tor*: Vih:rg (Wirscke!",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.1424,
+     "y1": 0.6499,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Verteilung"
+      },
+      {
+       "n": 2,
+       "text": "Biotransformation"
+      },
+      {
+       "n": 3,
+       "text": "Speicherung"
+      },
+      {
+       "n": 4,
+       "text": "Ausscheidung"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "OCR unsicher: \"Appikror\"",
+      "OCR unsicher: \"฿eu2:bdeº°s:\"",
+      "OCR unsicher: \"2:ldA:2\"",
+      "OCR unsicher: \"100r.cn\"",
+      "OCR unsicher: \"Lene:\"",
+      "OCR unsicher: \"P-tacsk g0e elhues\"",
+      "OCR unsicher: \":.20-0\"",
+      "OCR unsicher: \"Harongeeel:\"",
+      "OCR unsicher: \"Fresekedymele Phuse\"",
+      "OCR unsicher: \"xichWikg Tor*: Vih:rg\"",
+      "OCR unsicher: \"(Wirscke!\"",
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie die pharmakologischen Fachgebiete aus Liste 2 den Begriffen der Liste 1 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.6656,
+     "y1": 0.8532,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Kumulation"
+      },
+      {
+       "n": 2,
+       "text": "AUC (Area-Under-the-Curve) Dosiswirkungsbeziehung"
+      },
+      {
+       "n": 4,
+       "text": "Rezeptorbindungsaffinität"
+      },
+      {
+       "n": 5,
+       "text": "Tachyphylaxie"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "b",
+       "text": "Pharmakokinetik"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [1, 2, 4, 5]"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Ordnen Sie die pharmakologischen Fachgebiete aus Liste 2 den Begriffen aus Liste 1 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.1032,
+     "y1": 0.2922,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Plasmaeiweißbindung"
+      },
+      {
+       "n": 2,
+       "text": "Toxizitat"
+      },
+      {
+       "n": 3,
+       "text": "Potenzierung"
+      },
+      {
+       "n": 4,
+       "text": "Bioäquivalenz"
+      },
+      {
+       "n": 5,
+       "text": "Steady-state"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Pharmakodynamik"
+      },
+      {
+       "l": "b",
+       "text": "Pharmakokinetik"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Ordnen Sie richtig zu, bei welchen der genannten Applikationsarten in Liste 1 eine Resorption stattfindet und bei welchen keine Resorption stattfindet.",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.3081,
+     "y1": 0.4971,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "intrakutan"
+      },
+      {
+       "n": 2,
+       "text": "intramuskulär"
+      },
+      {
+       "n": 3,
+       "text": "intrathekal"
+      },
+      {
+       "n": 4,
+       "text": "intravenös"
+      },
+      {
+       "n": 5,
+       "text": "intraperitoneal"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "mit Resorptionsprozess"
+      },
+      {
+       "l": "b",
+       "text": "ohne Resorptionsprozess"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Ordnen Sie die pharmakologischen Begriffe der Liste 2 der jeweils richtigen Definition der Liste 1 zu.",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.5174,
+     "y1": 0.7689,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Kopplungsreaktion, durch die hydrophile Ausscheidungsprodukte entstehen."
+      },
+      {
+       "n": 2,
+       "text": "Vorgänge, die zu einer Wirkungsverstärkung des Pharmakons führen. Biologische inaktive Substanz, die z.B. durch enzymatische Vorgänge im Organismus in ihre aktive Form umgewandelt wird."
+      },
+      {
+       "n": 4,
+       "text": "Vorgänge, die zu einem Wirkungsverlust des Pharmakons führen."
+      },
+      {
+       "n": 5,
+       "text": "Enzymkomplex aus Monooxygenasen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Enzyminhibition"
+      },
+      {
+       "l": "b",
+       "text": "Enzyminduktion"
+      },
+      {
+       "l": "c",
+       "text": "Prodrug"
+      },
+      {
+       "l": "d",
+       "text": "Cytochrom P-450"
+      },
+      {
+       "l": "e",
+       "text": "Konjugation"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [1, 2, 4, 5]"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Ordnen Sie die Dosierungsbegriffe der Liste 1 den richtigen Definitionen der Liste 2 zu. Tödliche Dosis",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.1032,
+     "y1": 0.3227,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 2,
+       "text": "Kleinste Dosis, bei der ein Effekt sichtbar wird"
+      },
+      {
+       "n": 3,
+       "text": "Dosis, die zu Beginn einer Therapie verabreicht wird t. Dosis, die zur Aufrechterhaltung eines therapeutischen Wirkspiegels verabreicht wirc Zeitraum zwischen zwei Arzneimittelapplikationer"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Initialdosis"
+      },
+      {
+       "l": "b",
+       "text": "Erhaltungsdosis •Letale Dosis"
+      },
+      {
+       "l": "d",
+       "text": "Schwellendosis Dosierungsintervall"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [2, 3]"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Die Wirkstoffmenge einer Tablette beträgt 0,5 mg. Die tägliche Dosierungsanweisung lautet: morgens, mittags und abends jeweils 1 bis 3 Tabletten. Ordnen Sie der Liste 1 die entsprechenden Wirkstoffmengen aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.3401,
+     "y1": 0.5625,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Minimale Einzeldosis • Maximale Einzeldosis"
+      },
+      {
+       "n": 3,
+       "text": "Tagesmaximaldosis"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "0,5 mg"
+      },
+      {
+       "l": "b",
+       "text": "1mg 1,5 mg"
+      },
+      {
+       "l": "d",
+       "text": "4,5 mg 6 mg"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [1, 3]"
+     ]
+    },
+    {
+     "num": 8,
+     "text": "Ordnen Sie den pharmakodynamischen Begriffen der Liste 1 die richtige Definition aus",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.5798,
+     "y1": 0.8154,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Affinität"
+      },
+      {
+       "n": 2,
+       "text": "intrinsische Aktivität"
+      },
+      {
+       "n": 3,
+       "text": "Synergist"
+      },
+      {
+       "n": 4,
+       "text": "Antagonist Ligand"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Substanz, die mit dem Rezeptor einen Komplex eingeht."
+      },
+      {
+       "l": "b",
+       "text": "Bindungsfreudigkeit einer Substanz an einen Rezeptor. Substanz, die eine Wirkungsverstärkung hervorruft."
+      },
+      {
+       "l": "d",
+       "text": "Fähigkeit einer Substanz, durch Bindung an einen Rezeptor eine Zellantwort auszulösen."
+      },
+      {
+       "l": "e",
+       "text": "Substanz, die eine Wirkungsverminderung hervorruft"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Lösungen zu den Übungsaufgaben single",
+   "entries": {},
+   "unnumbered": [
+    {
+     "key": "d",
+     "y": 0.18168604674939515,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.21802325631334862,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.23691860519900754,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.2906976747085672,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.34738372113773974,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.3633720931835036,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.40261627893812735,
+     "page": 1
+    },
+    {
+     "key": "e",
+     "y": 0.4578488370939684,
+     "page": 1
+    },
+    {
+     "key": "b, d",
+     "y": 0.49273255818372763,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.510174419031372,
+     "page": 1
+    },
+    {
+     "key": "e",
+     "y": 0.5494186045358289,
+     "page": 1
+    },
+    {
+     "key": "e",
+     "y": 0.5683139535910615,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.5828488377571469,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.6220930231404801,
+     "page": 1
+    },
+    {
+     "key": "a, b",
+     "y": 0.6539338654799449,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.6918604648697743,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.7281976750428486,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Lösungen zu den Übungsaufgaben Zuordnung",
+   "entries": {
+    "3": {
+     "key": [
+      "1b",
+      "2a",
+      "3a",
+      "4b",
+      "5b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1a",
+      "2a",
+      "3b",
+      "4b",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1e",
+      "2a",
+      "3c",
+      "4b",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "8": {
+     "key": [
+      "1b",
+      "2d",
+      "3c",
+      "4e",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1b, 2c, 3a, 4d",
+     "y": 0.16277080960106471,
+     "page": 2
+    },
+    {
+     "key": "1b, 2b, 3a, 4a, 5a",
+     "y": 0.18158494858595908,
+     "page": 2
+    },
+    {
+     "key": "1c, 2d, 3a, 4b, 5e",
+     "y": 0.2542026419663166,
+     "page": 2
+    },
+    {
+     "key": "1a, 2c, 3d",
+     "y": 0.2702956253486779,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

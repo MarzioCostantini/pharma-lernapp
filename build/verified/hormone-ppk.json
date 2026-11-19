@@ -1,0 +1,856 @@
+{
+ "id": "hormone-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Was kann Ursache einer endokrinen Hypertonie sein?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gastrin-bildender Tumor"
+      },
+      {
+       "l": "b",
+       "text": "verstärkte Kochsalz-Zufuhr"
+      },
+      {
+       "l": "c",
+       "text": "Adenom der Zona reticularis"
+      },
+      {
+       "l": "d",
+       "text": "„heißer Knoten“ in der Schilddrüse"
+      },
+      {
+       "l": "e",
+       "text": "Morbus Basedow"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Lösung im Draft fehlend; aus Lösungsbogen ergänzt."
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welches Symptom ist bei einer Hypothyreose nicht zu erwarten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bradykardie"
+      },
+      {
+       "l": "b",
+       "text": "Obstipation"
+      },
+      {
+       "l": "c",
+       "text": "Gewichtsverlust"
+      },
+      {
+       "l": "d",
+       "text": "Neigung zu Hypotonie"
+      },
+      {
+       "l": "e",
+       "text": "Müdigkeit"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "„nicht“ im Original unterstrichen."
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Ursachen einer Hyperthyreose können sein:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine Operation an der Schilddrüse"
+      },
+      {
+       "l": "b",
+       "text": "Entzündungen der Schilddrüse"
+      },
+      {
+       "l": "c",
+       "text": "eine Strahlentherapie der Schilddrüse mit radioaktivem Jod"
+      },
+      {
+       "l": "d",
+       "text": "verstärkte TSH-Freisetzung"
+      },
+      {
+       "l": "e",
+       "text": "zu geringe Zufuhr von Schilddrüsenhormonen"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Bei einem 60-jährigen Patienten wird eine Hyperthyreose mit einem heißen Knoten in der Schilddrüse diagnostiziert. Welche Befunde sind in Bezug auf diese Diagnose typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöhter TRH-Spiegel im Blut"
+      },
+      {
+       "l": "b",
+       "text": "erniedrigter TSH-Spiegel im Blut"
+      },
+      {
+       "l": "c",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "d",
+       "text": "Zunahme des Körpergewichts"
+      },
+      {
+       "l": "e",
+       "text": "Histologisch wurde ein Adenom festgestellt."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussagen sind richtig?",
+     "stem": "Eine euthyreote Struma ist …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "vorwiegend eine endemische Jodmangelstruma."
+      },
+      {
+       "l": "b",
+       "text": "eine Hyperthyreose."
+      },
+      {
+       "l": "c",
+       "text": "eine Hypothyreose."
+      },
+      {
+       "l": "d",
+       "text": "eine Autoimmunerkrankung."
+      },
+      {
+       "l": "e",
+       "text": "die häufigste Schilddrüsenerkrankung in Deutschland."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zum Morbus Basedow treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine immunogene Hypothyreose."
+      },
+      {
+       "l": "b",
+       "text": "Meistens findet man einen Exophthalmus."
+      },
+      {
+       "l": "c",
+       "text": "Der Grundumsatz ist erniedrigt."
+      },
+      {
+       "l": "d",
+       "text": "Zu Plasmazellen umgewandelte ß-Lymphozyten bilden Thyreoidea-stimulierende Immunglobuline."
+      },
+      {
+       "l": "e",
+       "text": "Bei gutem Appetit wird eine Gewichtsabnahme vermieden."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Aussagen zum Morbus Basedow treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es liegt eine Hyperthyreose vor."
+      },
+      {
+       "l": "b",
+       "text": "Typisch ist eine Bradykardie."
+      },
+      {
+       "l": "c",
+       "text": "Im Schilddrüsenszintigramm zeigt sich ein heißer Knoten."
+      },
+      {
+       "l": "d",
+       "text": "Ein niedriger T₃/T₄-Spiegel besteht."
+      },
+      {
+       "l": "e",
+       "text": "Typisch ist eine Gesamtvergrößerung der Schilddrüse."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Folgen kann ein Jodmangel haben?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Abfall des TRH-Spiegels"
+      },
+      {
+       "l": "b",
+       "text": "Anstieg des TSH-Spiegels"
+      },
+      {
+       "l": "c",
+       "text": "Anstieg des T₃/T₄-Spiegels"
+      },
+      {
+       "l": "d",
+       "text": "Schilddrüsenhyperplasie"
+      },
+      {
+       "l": "e",
+       "text": "erhöhte Stoffwechsellage"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welches Hormon erhöht nicht den Blutzuckerspiegel?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Adrenalin"
+      },
+      {
+       "l": "b",
+       "text": "Glukagon"
+      },
+      {
+       "l": "c",
+       "text": "Wachstumshormon"
+      },
+      {
+       "l": "d",
+       "text": "Insulin"
+      },
+      {
+       "l": "e",
+       "text": "Cortisol"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussage zu Glucocorticoiden ist nicht richtig?",
+     "stem": "Glucocorticoide …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöhen den Blut-Glucosespiegel."
+      },
+      {
+       "l": "b",
+       "text": "wirken lipolytisch."
+      },
+      {
+       "l": "c",
+       "text": "fördern die Proteinbiosynthese."
+      },
+      {
+       "l": "d",
+       "text": "begünstigen die Entstehung einer Osteoporose."
+      },
+      {
+       "l": "e",
+       "text": "wirken antiphlogistisch/antiinflammatorisch."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Bei einem Patienten wird ein Tumor in der rechten Nebenniere mit vermehrter Cortisolbildung diagnostiziert. Welche Befunde sind typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöhter CRH-Spiegel im Blut"
+      },
+      {
+       "l": "b",
+       "text": "erniedrigter ACTH-Spiegel im Blut"
+      },
+      {
+       "l": "c",
+       "text": "Morbus Addison"
+      },
+      {
+       "l": "d",
+       "text": "Blutdruckabfall"
+      },
+      {
+       "l": "e",
+       "text": "Atrophie der linken Nebenniere"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Bei einem Patienten wird ein Tumor in der linken Nebenniere mit vermehrter Cortisolbildung diagnostiziert. Welche Befunde sind typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöhter ACTH-Spiegel im Blut"
+      },
+      {
+       "l": "b",
+       "text": "Cushing Syndrom"
+      },
+      {
+       "l": "c",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "d",
+       "text": "Neigung zu Hypoglykämie"
+      },
+      {
+       "l": "e",
+       "text": "erhöhte Aldosteronfreisetzung"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Bei einer Patientin wird eine primäre Nebennierenrindeninsuffizienz diagnostiziert. Welche Befunde sind typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "erniedrigter ACTH-Spiegel im Blut"
+      },
+      {
+       "l": "b",
+       "text": "Cushing-Syndrom"
+      },
+      {
+       "l": "c",
+       "text": "Hypertonie"
+      },
+      {
+       "l": "d",
+       "text": "Neigung zur Hypoglykämie"
+      },
+      {
+       "l": "e",
+       "text": "Hyperpigmentierung der Haut und Schleimhäute"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Lösung im Draft fehlend; aus Lösungsbogen ergänzt."
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Ein Patient bekommt wegen einer rheumatischen Erkrankung seit Jahren hohe Dosen Cortison. Welche negativen Folgen muss er befürchten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Muskelschwäche"
+      },
+      {
+       "l": "b",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "c",
+       "text": "Osteoporose"
+      },
+      {
+       "l": "d",
+       "text": "Gewichtsabnahme"
+      },
+      {
+       "l": "e",
+       "text": "Diabetes mellitus Typ I"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Auswirkung wird eine lang dauernde hochdosierte systemische Therapie mit Glucocorticoiden eher nicht haben?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Striae der Haut"
+      },
+      {
+       "l": "b",
+       "text": "Beeinträchtigung der Infektabwehr"
+      },
+      {
+       "l": "c",
+       "text": "Atrophie der Haut"
+      },
+      {
+       "l": "d",
+       "text": "vermehrte ACTH-Sekretion"
+      },
+      {
+       "l": "e",
+       "text": "Katarakt (Grauer Star)"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Ursachen eines Morbus Cushing/Cushing-Syndroms können sein:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypophysenvorderlappenadenom"
+      },
+      {
+       "l": "b",
+       "text": "Hypophysenhinterlappenadenom"
+      },
+      {
+       "l": "c",
+       "text": "geringe Zufuhr von Glucocortikoiden"
+      },
+      {
+       "l": "d",
+       "text": "Nebennierenrindentumor"
+      },
+      {
+       "l": "e",
+       "text": "Nebennierenmarktumor"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "Lösung im Draft fehlend; aus Lösungsbogen ergänzt."
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussagen zum RAA-System treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Angiotensinogen wird von der äußeren Nebennierenrinde (Zona glomerulosa) gebildet."
+      },
+      {
+       "l": "b",
+       "text": "Angiotensin II erhöht den Blutdruck."
+      },
+      {
+       "l": "c",
+       "text": "Angiotensin II wirkt über den AT1-Rezeptor blutdrucksteigernd."
+      },
+      {
+       "l": "d",
+       "text": "Angiotensin II vermindert die Freisetzung von Aldosteron."
+      },
+      {
+       "l": "e",
+       "text": "ACE-Hemmer hemmen die Abspaltung von Angiotensin I von Angiotensinogen."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den endokrinen Erkrankungen in Liste 1 die entsprechenden Hormonstörungen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Morbus Basedow"
+      },
+      {
+       "n": 2,
+       "text": "Conn-Syndrom"
+      },
+      {
+       "n": 3,
+       "text": "Phäochromozytom"
+      },
+      {
+       "n": 4,
+       "text": "Cushing-Syndrom"
+      },
+      {
+       "n": 5,
+       "text": "Gigantismus"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "erhöhter Aldosteron-Spiegel"
+      },
+      {
+       "l": "b",
+       "text": "erhöhter Adrenalin-Spiegel"
+      },
+      {
+       "l": "c",
+       "text": "erhöhter Cortisol-Spiegel"
+      },
+      {
+       "l": "d",
+       "text": "erhöhter T₃/T₄-Spiegel"
+      },
+      {
+       "l": "e",
+       "text": "erhöhter STH-Spiegel"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2a",
+      "3b",
+      "4c",
+      "5e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in Liste 1 aufgeführten Thyreostatika die richtige Wirkungsweise aus der Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Perchlorationen"
+      },
+      {
+       "n": 2,
+       "text": "Thiouracil"
+      },
+      {
+       "n": 3,
+       "text": "¹³¹Jod"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Zerstörung von Schilddrüsengewebe durch radioaktive Strahlung"
+      },
+      {
+       "l": "b",
+       "text": "Hemmung der Aufnahme von Iodidionen in die Schilddrüse"
+      },
+      {
+       "l": "c",
+       "text": "Blockierung der Oxidation von Iodidionen zu Iod"
+      },
+      {
+       "l": "d",
+       "text": "Dehydratation von kalten Knoten"
+      },
+      {
+       "l": "e",
+       "text": "Decarboxylierung der thyreoidalen DNA"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt in vereinfachter Darstellung Zusammenhänge wichtiger Krankheiten der Nebennierenrinde mit ihren primären Folgen. Ordnen Sie den folgenden sekundären Folgen die richtigen Stellen des Schemas zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "verstärkte Glukoneogenese"
+      },
+      {
+       "n": 2,
+       "text": "verminderte Reninfreisetzung"
+      },
+      {
+       "n": 3,
+       "text": "Hypoglykämie"
+      },
+      {
+       "n": 4,
+       "text": "Virilisierung"
+      },
+      {
+       "n": 5,
+       "text": "Hyperkaliämie"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2c",
+      "3b",
+      "4e",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = Positionen a)–e) im Schema: Nebennierenrinde → M. Addison (a) Aldosteronmangel, b) Cortisolmangel), M. Conn (c) Aldosteronüberschuss), M. Cushing (d) Cortisolüberschuss), Adrenogenitales Syndrom (e) Androgenüberschuss)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Haupttitel 'HORMONE' über beiden Abschnitten.",
+  "Lösungsbogen-Abschnitte: 'Krankheitslehre und Therapie, Lösungen' ↔ Übungsaufgaben; '… Lösungen zu den Zuordnungen' ↔ Zuordnungen."
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "nerven-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Iherapie, Losungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1b",
+      "2a",
+      "3d",
+      "4c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1c",
+      "2c",
+      "3a",
+      "4b",
+      "5c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

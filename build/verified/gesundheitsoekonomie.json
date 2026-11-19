@@ -1,0 +1,2561 @@
+{
+ "id": "gesundheitsoekonomie",
+ "sections": [
+  {
+   "name": "GESUNDHEITSÖKONOMIE, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Wie definiert die Weltgesundheitsorganisation (WHO) den Begriff „Gesundheit“ in ihrer Verfassung von 1948?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gesundheit ist die Abwesenheit von Krankheit und Gebrechen."
+      },
+      {
+       "l": "b",
+       "text": "Gesundheit ist der Zustand körperlichen Wohlbefindens."
+      },
+      {
+       "l": "c",
+       "text": "Gesundheit ist der Zustand vollkommenen körperlichen, geistigen und sozialen Wohlbefindens."
+      },
+      {
+       "l": "d",
+       "text": "Gesundheit ist die Abwesenheit von Schmerzen und seelischem Ungleichgewicht."
+      },
+      {
+       "l": "e",
+       "text": "Gesundheit ist die vollständige Funktionsfähigkeit des Organismus."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Ein Arzt, der im medizinischen Dienst des Gesundheitsamtes tätig ist, betreibt zusätzlich eine kleine privatärztliche internistische Praxis. In welchem Berufsverband kann er nicht Mitglied sein?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hartmannbund"
+      },
+      {
+       "l": "b",
+       "text": "Marburger Bund"
+      },
+      {
+       "l": "c",
+       "text": "Ärztekammer"
+      },
+      {
+       "l": "d",
+       "text": "Kassenärztliche Vereinigung"
+      },
+      {
+       "l": "e",
+       "text": "Virchow-Bund"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "In ländlichen Gebieten kommt es seit einiger Zeit immer häufiger dazu, dass niedergelassene Ärzte aus Altersgründen ihre Praxis aufgeben und keinen Nachfolger finden. In welchem Gesetz werden Maßnahmen beschrieben, die dem entgegenwirken sollen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "GKV-Bedarfsplanungsgesetz"
+      },
+      {
+       "l": "b",
+       "text": "GKV-Versorgungsstrukturgesetz"
+      },
+      {
+       "l": "c",
+       "text": "Niederlassungssicherungsgesetz"
+      },
+      {
+       "l": "d",
+       "text": "Krankenkassensicherstellungsgesetz"
+      },
+      {
+       "l": "e",
+       "text": "Vertragsarztversorgungsgesetz"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Funktion erfüllt die Kassenärztliche Vereinigung? Die Kassenärztliche Vereinigung …",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "regelt das ärztliche Berufsrecht."
+      },
+      {
+       "l": "b",
+       "text": "führt ärztliche Fortbildungen durch."
+      },
+      {
+       "l": "c",
+       "text": "regelt die Hygienebestimmungen."
+      },
+      {
+       "l": "d",
+       "text": "regelt die Weiterbildung zum Facharzt."
+      },
+      {
+       "l": "e",
+       "text": "führt Wirtschaftlichkeitsprüfungen bei Vertragsärzten durch."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Im Sozialgesetzbuch Fünftes Buch (SGB V) ist der Umfang der Wirtschaftlichkeitsprüfung festgelegt. Demgemäß erstreckt sich die Überprüfung eines Vertragsarztes auf seine",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Personalstärke der Praxis"
+      },
+      {
+       "l": "b",
+       "text": "Häufigkeit der „Abendsprechstunden“ und Bereitschaft dazu"
+      },
+      {
+       "l": "c",
+       "text": "Behandlungs- und Versorgungsleistungen"
+      },
+      {
+       "l": "d",
+       "text": "Verordnungsweise"
+      },
+      {
+       "l": "e",
+       "text": "technische Ausstattung der Praxis"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Was sagt das im SGB V niedergelegte Wirtschaftlichkeitsprinzip aus?",
+     "stem": "Es besagt, dass alle Leistungen, die ein GKV-Versicherter erhält,",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "als vorrangiges Behandlungsziel die Verhütung einer Verschlimmerung erreichen sollen."
+      },
+      {
+       "l": "b",
+       "text": "das Maß des Notwendigen nicht überschreiten dürfen."
+      },
+      {
+       "l": "c",
+       "text": "den für die Leistung geltenden Festbetrag bei Bedarf überschreiten dürfen."
+      },
+      {
+       "l": "d",
+       "text": "für die Erreichung eines Behandlungszieles geeignet sein müssen."
+      },
+      {
+       "l": "e",
+       "text": "wirtschaftlich sein müssen (im Sinne von ausreichend, zweckmäßig und notwendig)."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "In welchen Einrichtungen kann integrierte Versorgung umgesetzt werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "medizinisches Versorgungszentrum"
+      },
+      {
+       "l": "b",
+       "text": "vernetzte Arztpraxen"
+      },
+      {
+       "l": "c",
+       "text": "Primärarztsystem"
+      },
+      {
+       "l": "d",
+       "text": "dezentraler Zusammenschluss unterschiedlicher Anbieter medizinischer Leistungen"
+      },
+      {
+       "l": "e",
+       "text": "Praxisnetze"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Mit welchen Partnern können gesetzliche Krankenkassen Verträge zur integrierten Versorgung abschließen?",
+     "stem": "Mit",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ambulanten Pflegeeinrichtungen"
+      },
+      {
+       "l": "b",
+       "text": "allen approbierten Ärzten"
+      },
+      {
+       "l": "c",
+       "text": "Sozialämtern"
+      },
+      {
+       "l": "d",
+       "text": "allen stationären Rehabilitationseinrichtungen"
+      },
+      {
+       "l": "e",
+       "text": "pharmazeutischen Unternehmen."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Als sozialversicherungspflichtig Beschäftigter sind Sie an der Finanzierung des Gesundheitswesens beteiligt. Welche Beiträge werden Ihnen bei der monatlichen Gehaltsabrechnung diesbezüglich vom Bruttolohn abgezogen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Arbeitslosenversicherung"
+      },
+      {
+       "l": "b",
+       "text": "Krankenversicherung"
+      },
+      {
+       "l": "c",
+       "text": "Unfallversicherung"
+      },
+      {
+       "l": "d",
+       "text": "Rentenversicherung"
+      },
+      {
+       "l": "e",
+       "text": "Pflegeversicherung"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aufgaben/Pflichten haben die Beteiligten in der Solidargemeinschaft der Gesetzlichen Krankenversicherung (GKV)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Arzt hat darauf zu achten, dass er Kassenleistungen wirtschaftlich erbringt."
+      },
+      {
+       "l": "b",
+       "text": "Das Bundesgesundheitsministerium soll die Präventivmedizin fördern."
+      },
+      {
+       "l": "c",
+       "text": "Die Krankenkasse bemisst die Beiträge nach dem persönlichen Krankheitsrisiko der Versicherten."
+      },
+      {
+       "l": "d",
+       "text": "Die Krankenkasse hat in ihren Verwaltungsangelegenheiten sparsam und wirtschaftlich zu verfahren."
+      },
+      {
+       "l": "e",
+       "text": "Die Krankenkasse ist verpflichtet bei Bedarf Zusatzbeiträge zu erheben, um ihre Ausgaben zu decken."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Eine Regelung des Gesundheitsfonds sieht die Rückerstattung bzw. den kassenindividuellen Zusatzbeitrag vor. Welche Aussage dazu ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Entsteht bei einer gesetzlichen Krankenkasse eine Lücke zwischen Ausgaben und Einnahmen aus dem Gesundheitsfonds, kann von den Versicherten ein Zusatzbeitrag gefordert werden."
+      },
+      {
+       "l": "b",
+       "text": "Wenn eine gesetzliche Krankenkasse besonders gut wirtschaftet, kann sie ihren Mitgliedern eine 8 € nicht übersteigende Rückerstattung auszahlen."
+      },
+      {
+       "l": "c",
+       "text": "Wenn eine gesetzliche Krankenkasse besonders gut wirtschaftet, fließen die gesparten Kosten (Rückerstattung) anteilig dem Gesundheitsfonds und den Arbeitgebern zu."
+      },
+      {
+       "l": "d",
+       "text": "Wenn eine gesetzliche Krankenkasse von ihren Versicherten einen kassenindividuellen Zusatzbeitrag erhebt, kann der Arbeitgeber des Versicherten den Wechsel der Kasse verlangen."
+      },
+      {
+       "l": "e",
+       "text": "Der kassenindividuelle maximale Zusatzbeitrag beträgt ein Prozent des Einkommens, jedoch mindestens 35 € monatlich."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Die gesetzlichen Krankenkassen werden durch den Gesundheitsfonds finanziert. Wie hoch ist der Beitrag (in Prozent), den ein gesetzlich versicherter Rentner dafür zu entrichten hat?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "15,5 % des Einkommens bis zur Beitragsbemessungsgrenze"
+      },
+      {
+       "l": "b",
+       "text": "14,9 % des Einkommens bis zur Beitragsbemessungsgrenze"
+      },
+      {
+       "l": "c",
+       "text": "7,9 % des Einkommens bis zur Beitragsbemessungsgrenze"
+      },
+      {
+       "l": "d",
+       "text": "7,75 % des Einkommens bis zur Beitragsbemessungsgrenze"
+      },
+      {
+       "l": "e",
+       "text": "7,3 % des Einkommens bis zur Beitragsbemessungsgrenze"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Options printed with alignment spacing before \"%\"; normalized to single spaces."
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Auswirkungen hat die Anhebung der Beitragsbemessungsgrenze?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Steigerung der Beitragssätze."
+      },
+      {
+       "l": "b",
+       "text": "Abwanderung der gesetzlich Krankenversicherten (GKV) in die Private Krankenversicherung (PKV)."
+      },
+      {
+       "l": "c",
+       "text": "Erhöhung der Grundlohnsumme."
+      },
+      {
+       "l": "d",
+       "text": "Erhöhung der Einnahmen der gesetzlichen Krankenversicherung."
+      },
+      {
+       "l": "e",
+       "text": "Erhöhung der Anzahl der freiwillig Versicherten."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Die gesetzlichen Krankenkassen werden durch den Gesundheitsfonds finanziert. Durch welche Maßnahme wird gewährleistet, dass die einzelnen Krankenkassen ihrem Bedarf entsprechend Gelder aus diesem Gesundheitsfonds erhalten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "kostenorientierter Risikostrukturausgleich"
+      },
+      {
+       "l": "b",
+       "text": "letalitätsorientierter Risikostrukturausgleich"
+      },
+      {
+       "l": "c",
+       "text": "mortalitätsorientierter Risikostrukturausgleich"
+      },
+      {
+       "l": "d",
+       "text": "einkommensorientierter Risikostrukturausgleich"
+      },
+      {
+       "l": "e",
+       "text": "morbiditätsorientierter Risikostrukturausgleich"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche der folgenden Faktoren verändern bzw. beeinflussen die Einnahmesituation der Gesetzlichen Krankenkassen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "IGeL-Angebote"
+      },
+      {
+       "l": "b",
+       "text": "Bundeszuschuss aus Steuermitteln"
+      },
+      {
+       "l": "c",
+       "text": "Zusatzbeiträge der Versicherten"
+      },
+      {
+       "l": "d",
+       "text": "kostenorientierter Risikostrukturausgleich"
+      },
+      {
+       "l": "e",
+       "text": "verringerte Verwaltungskosten"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Im Rahmen der relevanten Maßnahmen zur Kostensenkung im Bereich der gesetzlichen Krankenversicherung wurden Rabattverträge genehmigt. Welche der nachfolgenden Personengruppen ist nicht von diesen Verträgen betroffen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pharmazeutische Großhändler"
+      },
+      {
+       "l": "b",
+       "text": "Ambulanter Pflegedienst"
+      },
+      {
+       "l": "c",
+       "text": "Ärzte und Apotheker"
+      },
+      {
+       "l": "d",
+       "text": "Patienten"
+      },
+      {
+       "l": "e",
+       "text": "Pharmareferenten"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Partner schließen Rabattverträge im Rahmen der Arzneimittelversorgung in der gesetzlichen Krankenversicherung (GKV)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die KV (Kassenärztliche Vereinigung) mit den gesetzlichen Krankenkassen im Rahmen des BMV-Ä (Bundesmantelvertrag-Ärzte)."
+      },
+      {
+       "l": "b",
+       "text": "Der Bundesverband der pharmazeutischen Industrie mit den gesetzlichen Krankenkassen."
+      },
+      {
+       "l": "c",
+       "text": "Die gesetzlichen Krankenkassen mit den pharmazeutischen Unternehmern."
+      },
+      {
+       "l": "d",
+       "text": "Der Arzt mit dem Pharmareferenten."
+      },
+      {
+       "l": "e",
+       "text": "Medizinische Versorgungszentren mit dem pharmazeutischen Unternehmen."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Nach welchen Kriterien wird das preisgünstigste Arzneimittel ausgewählt?",
+     "stem": "Gleiche/r",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hersteller"
+      },
+      {
+       "l": "b",
+       "text": "Wirkstärke"
+      },
+      {
+       "l": "c",
+       "text": "Packungsgröße"
+      },
+      {
+       "l": "d",
+       "text": "Nebenwirkungen"
+      },
+      {
+       "l": "e",
+       "text": "GKV-Zugehörigkeit"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Arzneimittel werden gemäß SGB V als unwirtschaftlich angesehen?",
+     "stem": "Arzneimittel,",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "die bei einer bestimmten Erkrankung Therapiekosten von mehr als 2500 € pro Jahr und Patient verursachen."
+      },
+      {
+       "l": "b",
+       "text": "die zur Minderung von Risiken weitere erforderliche Bestandteile enthalten."
+      },
+      {
+       "l": "c",
+       "text": "die die Kosten vergleichbarer Präparate um das Zweifache übersteigen."
+      },
+      {
+       "l": "d",
+       "text": "die für das Therapieziel nicht die erforderlichen Bestandteile enthalten."
+      },
+      {
+       "l": "e",
+       "text": "deren therapeutischer Nutzen nicht nachgewiesen ist."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Der Spitzenverband Bund der Krankenkassen setzt den jeweiligen Festbetrag für Arznei- und Verbandmittel fest. Welche Aussagen dazu sind richtig?",
+     "stem": "Die Festbeträge …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "sollen eine wirtschaftliche sowie in der Qualität gesicherte Versorgung gewährleisten."
+      },
+      {
+       "l": "b",
+       "text": "sind mindestens einmal im Quartal zu prüfen."
+      },
+      {
+       "l": "c",
+       "text": "sollen einen wirksamen Preiswettbewerb auslösen."
+      },
+      {
+       "l": "d",
+       "text": "sind in festgelegten Zeitabständen an eine unveränderte Marktlage anzupassen."
+      },
+      {
+       "l": "e",
+       "text": "haben sich an möglichst umfangreichen Versorgungsmöglichkeiten auszurichten."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche finanziellen Situationen können für einen GKV-Versicherten im Rahmen der Abgabe eines rezeptierten Arzneimittels in der Apotheke auftreten?",
+     "stem": "Der GKV-Versicherte …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "zahlt den halben Betrag, da die Gesetzliche Krankenkasse 50% der Kosten übernimmt."
+      },
+      {
+       "l": "b",
+       "text": "leistet nur die reguläre Zuzahlung von mindestens 4,49 €."
+      },
+      {
+       "l": "c",
+       "text": "leistet nur die reguläre Zuzahlung von maximal 8,99 €."
+      },
+      {
+       "l": "d",
+       "text": "muss nur einen ermäßigten Betrag zahlen."
+      },
+      {
+       "l": "e",
+       "text": "muss gar nichts zahlen."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Ein Kassenpatient kommt mit einem Rezept über das Originalpräparat einer Diuretika-Kombination „Urofix®, N3“ in die Apotheke. Die Packung hat einen Apothekenverkaufspreis von 60,10 Euro. Wieviel Zuzahlung hat der Patient zu leisten, wenn kein Rabattvertrag geschlossen worden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "5,00 €"
+      },
+      {
+       "l": "b",
+       "text": "6,00 €"
+      },
+      {
+       "l": "c",
+       "text": "6,01 €"
+      },
+      {
+       "l": "d",
+       "text": "6,10 €"
+      },
+      {
+       "l": "e",
+       "text": "10,00 €"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche finanzielle Situation kann für einen PKV-Versicherten im Rahmen der Abgabe eines Arzneimittels in der Apotheke auftreten?",
+     "stem": "Der PKV-Versicherte …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "zahlt den vollen Betrag."
+      },
+      {
+       "l": "b",
+       "text": "leistet nur die reguläre Zuzahlung von mindestens 5 €."
+      },
+      {
+       "l": "c",
+       "text": "leistet nur die reguläre Zuzahlung von maximal 10 €."
+      },
+      {
+       "l": "d",
+       "text": "muss nur einen ermäßigten Betrag zahlen."
+      },
+      {
+       "l": "e",
+       "text": "muss gar nichts zahlen."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Der GKV-Spitzenverband veröffentlicht eine Liste zuzahlungsbefreiter Arzneimittel (die sogenannte „Befreiungsliste“) auf seiner Homepage. Wer darf auf diese Liste zugreifen bzw. wer bekommt die Daten in elektronischer Form bereitgestellt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "nur GKV-Vertragsärzte"
+      },
+      {
+       "l": "b",
+       "text": "alle öffentlichen Apotheken"
+      },
+      {
+       "l": "c",
+       "text": "nur approbierte Ärzte"
+      },
+      {
+       "l": "d",
+       "text": "nur GKV-Versicherte"
+      },
+      {
+       "l": "e",
+       "text": "jeder Bürger"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welcher der folgenden Faktoren hat keinen Einfluss auf die Einnahmehöhe der gesetzlichen Krankenversicherung (GKV)?",
+     "stem": "Die",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "gesamtwirtschaftliche Entwicklung"
+      },
+      {
+       "l": "b",
+       "text": "Beitragsbemessungsgrenze"
+      },
+      {
+       "l": "c",
+       "text": "Zuschüsse des Bundesgesundheitsministeriums"
+      },
+      {
+       "l": "d",
+       "text": "Morbidität der Versicherten"
+      },
+      {
+       "l": "e",
+       "text": "Höhe des Beitragssatzes."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Wozu dient das Solidaritätsprinzip in der Gesetzlichen Krankenversicherung (GKV)?",
+     "stem": "Das Solidaritätsprinzip beinhaltet …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "einen höheren Beitrag gutverdienender Versicherter."
+      },
+      {
+       "l": "b",
+       "text": "eine Abgabe für den Aufbau Ost."
+      },
+      {
+       "l": "c",
+       "text": "einen höheren Beitrag für Risikostrukturausgleich."
+      },
+      {
+       "l": "d",
+       "text": "eine Finanzierung der Therapie kranker Versicherter."
+      },
+      {
+       "l": "e",
+       "text": "die gezielte Absicherung der Krankheitskosten im Alter."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Nach welchem Prinzip werden die Leistungen der privaten Krankenversicherung (PKV) in Deutschland erbracht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sachleistungsprinzip"
+      },
+      {
+       "l": "b",
+       "text": "Dienstleistungsprinzip"
+      },
+      {
+       "l": "c",
+       "text": "Gewährleistungsprinzip"
+      },
+      {
+       "l": "d",
+       "text": "Kostenerstattungsprinzip"
+      },
+      {
+       "l": "e",
+       "text": "Rehabilitationsleistungsprinzip"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Im Rahmen der sogenannten IGeL (individuellen Gesundheitsleistungen) bestehen seitens des Leistungserbringers diverse Pflichten. Welche Pflichten sind einzuhalten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Arzt muss die mündliche Zustimmung des Patienten zu dieser Leistung schriftlich dokumentieren."
+      },
+      {
+       "l": "b",
+       "text": "Der Arzt muss die IGeL außerhalb der normalen kassenärztlichen Sprechzeit als Privatleistung erbringen."
+      },
+      {
+       "l": "c",
+       "text": "Besteht eine Behandlungsalternative, die von der GKV finanziert wird, ist der Patient darauf hinzuweisen."
+      },
+      {
+       "l": "d",
+       "text": "Dem Patienten muss ein Attest über die erbrachte Leistung incl. Ergebnis schriftlich ausgehändigt werden."
+      },
+      {
+       "l": "e",
+       "text": "Der Arzt muss gesetzlich versicherte Patienten insbesondere darüber informieren, dass die GKV die Kosten der Behandlung nicht übernimmt."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Durch wen erfolgt die Richtgrößenprüfung des Arztes bezogen auf dessen Arznei- und Heilmittel-Verordnungstätigkeit?",
+     "stem": "Die Prüfung erfolgt durch",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Bundesversicherungsamt (BVA) und das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)."
+      },
+      {
+       "l": "b",
+       "text": "das Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWIG) und das Deutsche Institut für medizinische Dokumentation und Information (DIMDI)."
+      },
+      {
+       "l": "c",
+       "text": "den Gemeinsamen Bundesausschuss (GBA) und das Bundesministerium für Gesundheit (BMG)."
+      },
+      {
+       "l": "d",
+       "text": "die akkreditierten Patientenverbände und die Kassenärztliche Bundesvereinigung (KBV)."
+      },
+      {
+       "l": "e",
+       "text": "die Kassenärztliche Vereinigung (KV) und die Verbände der Krankenkassen."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 30,
+     "type": "mc",
+     "text": "Welche Aussagen sind richtig? Überschreitet ein Arzt die Richtgrößensumme um mehr als",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "10 %, wird sein Verordnungsverhalten geprüft."
+      },
+      {
+       "l": "b",
+       "text": "15 %, aber bis zu maximal 25 %, erfolgt eine Beratung."
+      },
+      {
+       "l": "c",
+       "text": "25 %, droht ihm ein Regress, sofern die Überschreitung nicht durch Praxisbesonderheiten gerechtfertigt ist."
+      },
+      {
+       "l": "d",
+       "text": "50 %, erfolgt zwingend ein Regress, auch wenn die Überschreitung durch Praxisbesonderheiten gerechtfertigt ist."
+      },
+      {
+       "l": "e",
+       "text": "100 %, droht das vorübergehende Ruhen der Kassenzulassung des Arztes."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 31,
+     "type": "mc",
+     "text": "Ein Arzt argumentiert gegenüber dem Pharmaberater, er könne das angebotene Arzneimittel auf Grund eines Regresses nicht länger verschreiben. Was kann die Ursache für den Regress sein?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Arzt hat ohne passende Diagnose verordnet."
+      },
+      {
+       "l": "b",
+       "text": "Die Facharzt-Kollegen verordnen 5 % weniger Arzneimittel."
+      },
+      {
+       "l": "c",
+       "text": "Der Arzt hat die erforderlichen Fortbildungspunkte nicht erreicht."
+      },
+      {
+       "l": "d",
+       "text": "Der Arzt rechnet zu viele Leistungen ab."
+      },
+      {
+       "l": "e",
+       "text": "Der Arzt verordnet zu viele Arzneimittel."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 32,
+     "type": "mc",
+     "text": "Aufgrund der Tatsache, dass der Euro-Betrag im Rahmen der Richtgröße auch für Patienten gilt, die nur einmal im Quartal zu ihrem Arzt gehen und nichts verschrieben bekommen, kann der Arzt - vorausgesetzt, erhält sein Richtgrößenvolumen ein - anderen Patienten",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "bis zu 25% mehr verordnen, als die Richtgröße vorsieht"
+      },
+      {
+       "l": "b",
+       "text": "bis zu 50% mehr verordnen, als die Richtgröße vorsieht"
+      },
+      {
+       "l": "c",
+       "text": "maximal das Doppelte der Richtgröße verordnen"
+      },
+      {
+       "l": "d",
+       "text": "mehr verordnen, als die Richtgröße vorsieht"
+      },
+      {
+       "l": "e",
+       "text": "nicht mehr verordnen, als die Richtgröße vorsieht"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 33,
+     "type": "mc",
+     "text": "Wer vereinbart gemäß § 84 SGB V jährlich arztgruppenspezifische Richtgrößen für Mitglieder und Familienversicherte sowie für Rentner?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Kassenärztlichen Vereinigungen (Kven) und die Krankenkassen"
+      },
+      {
+       "l": "b",
+       "text": "Der Gemeinsame Bundesausschuss (G-BA) und das Bundesministerium für Gesundheit (BMG)"
+      },
+      {
+       "l": "c",
+       "text": "das Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen (IQWiG) und das Deutsche Institut für Medizinische Dokumentation und Information (DIMDI)"
+      },
+      {
+       "l": "d",
+       "text": "die akkreditierten Patientenverbände und die Kassenärztliche Bundesvereinigung (KBV)"
+      },
+      {
+       "l": "e",
+       "text": "das Bundesversicherungsamt (BVA) und das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 34,
+     "type": "mc",
+     "text": "Die Richtgröße bezeichnet den Euro-Betrag, der …",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "für Arznei- und Verbandmittel (inklusive Sprechstundenbedarf) sowie Heilmittelverordnungen pro Patient und je Quartal im Durchschnitt zur Verfügung steht."
+      },
+      {
+       "l": "b",
+       "text": "für Arzneimittel (inklusive Sprechstundenbedarf) pro Patient und je Quartal im Durchschnitt zur Verfügung steht."
+      },
+      {
+       "l": "c",
+       "text": "für Verbandmittel sowie Heilmittelverordnungen pro Patient und Jahr im Durchschnitt zur Verfügung steht."
+      },
+      {
+       "l": "d",
+       "text": "für Arznei- und Verbandmittel (inklusive Sprechstundenbedarf) sowie Heilmittelverordnungen pro Patient und je Halbjahr im Durchschnitt zur Verfügung steht."
+      },
+      {
+       "l": "e",
+       "text": "für Heilmittelverordnungen pro Patient je Quartal im Durchschnitt zur Verfügung steht."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 35,
+     "type": "mc",
+     "text": "Wie oft erfolgt die sogenannte Richtgrößenprüfung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "monatlich"
+      },
+      {
+       "l": "b",
+       "text": "vierteljährlich"
+      },
+      {
+       "l": "c",
+       "text": "halbjährlich"
+      },
+      {
+       "l": "d",
+       "text": "jährlich"
+      },
+      {
+       "l": "e",
+       "text": "alle 2 Jahre"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 36,
+     "type": "mc",
+     "text": "Um einen Regress zu vermeiden, ist bei Überschreitung der Richtgröße für einen bestimmten Patienten entscheidend, dass der Arzt …",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "in der Summe nicht mehr als das Doppelte der Richtgröße für diesen Patienten pro Quartal verordnet."
+      },
+      {
+       "l": "b",
+       "text": "seine jährliche Richtgrößensumme einhält."
+      },
+      {
+       "l": "c",
+       "text": "vorher die Zustimmung der Krankenkasse des Patienten einholt."
+      },
+      {
+       "l": "d",
+       "text": "den Patienten in ein Disease-Managementprogramm (DMP) einordnet."
+      },
+      {
+       "l": "e",
+       "text": "die Überschreitung unter Hinweis auf die gültigen Leitlinien begründet."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 37,
+     "type": "mc",
+     "text": "Welche Folgen kann der fehlende Nachweis vorgeschriebener Fortbildungspunkte bei der Kassenärztlichen Vereinigung (KV) nach sich ziehen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Einem säumigen Arzt kann das Honorar im zweiten Jahr nach dem Ende des Nachweiszeitraums um 25% gekürzt werden."
+      },
+      {
+       "l": "b",
+       "text": "Ein betroffener Arzt hat nach der erfolgten Honorarkürzung zwei Jahre Zeit, entsprechende Fortbildungsnachweise zu liefern."
+      },
+      {
+       "l": "c",
+       "text": "Ein betroffener Arzt kann die erforderlichen noch fehlenden Fortbildungsnachweise durch eine Zahlung von 10% seines Honorars kompensieren."
+      },
+      {
+       "l": "d",
+       "text": "Sollte ein Arzt dauerhaft vorgeschriebene Fortbildungspunkte nicht nachweisen können, droht der Entzug der Approbation."
+      },
+      {
+       "l": "e",
+       "text": "Ein betroffener Arzt kann die erforderlichen noch fehlenden Fortbildungsnachweise durch die nachgewiesene Ausbildung einer MFA in seiner Praxis kompensieren."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 38,
+     "type": "mc",
+     "text": "Welche Prüfung kann gemäß Sozialgesetzbuch Fünftes Buch (SGB V) hinsichtlich ärztlich erbrachter bzw. verordneter Leistungen nicht durchgeführt werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Zufälligkeitsprüfung"
+      },
+      {
+       "l": "b",
+       "text": "Durchschnittsprüfung"
+      },
+      {
+       "l": "c",
+       "text": "Richtgrößenprüfung"
+      },
+      {
+       "l": "d",
+       "text": "Stichprobenprüfung"
+      },
+      {
+       "l": "e",
+       "text": "Summenprüfung"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 39,
+     "type": "mc",
+     "text": "Welche Aussagen zu DRGs (Diagnosis Related Groups = Diagnose bezogene Fallgruppen) sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die genaue Höhe der Fallpauschale bestimmt sich nach der Bewertungsrelation und dem bundeslandspezifischen Preis je Behandlungsfall."
+      },
+      {
+       "l": "b",
+       "text": "Die DRG-Pauschalen dienen der Kostenerfassung und der Preisbildung nach den tatsächlichen betriebswirtschaftlichen Kosten der Behandlung."
+      },
+      {
+       "l": "c",
+       "text": "Die Fallgruppenpauschalen werden nach dem für die Behandlung notwendigen Umfang und der tatsächlichen Dauer des Aufenthalts abgerechnet."
+      },
+      {
+       "l": "d",
+       "text": "Die Fallgruppenpauschalen werden im Vorfeld auf zwei Jahre festgelegt."
+      },
+      {
+       "l": "e",
+       "text": "Die (auf) DRG (reduzierten) Pauschalen stellen ein konsensbasiertes Umlagemodell dar."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 40,
+     "type": "mc",
+     "text": "Wird ein Patient stationär behandelt, erfolgt die Entgeltabrechnung für den Behandlungsfall über das DRG-System. Für welche Behandlungen trifft dies nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Krankenhausaufenthalt"
+      },
+      {
+       "l": "b",
+       "text": "Rehabilitationsaufenthalt"
+      },
+      {
+       "l": "c",
+       "text": "Kuraufenthalt"
+      },
+      {
+       "l": "d",
+       "text": "Pflegeaufenthalt"
+      },
+      {
+       "l": "e",
+       "text": "Wellnessaufenthalt"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 41,
+     "type": "mc",
+     "text": "Werden Patienten stationär im Krankenhaus behandelt, gelten für die Abrechnung der angefallenen Kosten mit den entsprechenden Krankenkassen bestimmte Regeln. Welche Aussagen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Abrechnung erfolgt für gesetzlich versicherte Patienten über den EBM."
+      },
+      {
+       "l": "b",
+       "text": "Die Abrechnung erfolgt für privat versicherte Patienten über die GOÄ."
+      },
+      {
+       "l": "c",
+       "text": "Die Abrechnung erfolgt für alle Patienten über das DRG-System."
+      },
+      {
+       "l": "d",
+       "text": "Die Abrechnung richtet sich nach festgelegten Fallgruppenpauschalen."
+      },
+      {
+       "l": "e",
+       "text": "Die Abrechnung richtet sich nach verhandelten Tagespauschalen."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 42,
+     "type": "mc",
+     "text": "Unter Einheitlichem Bewertungsmaßstab (EBM) versteht man im deutschen Gesundheitswesen",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ein Verzeichnis, nach dem vertragsärztlich erbrachte ambulante Leistungen mit der gesetzlichen Krankenversicherung abgerechnet werden."
+      },
+      {
+       "l": "b",
+       "text": "ein Vergütungssystem der stationären Versorgung in Deutschland."
+      },
+      {
+       "l": "c",
+       "text": "einen auf dem fünften Buch Sozialgesetzbuch (SGB V) fußenden Bewertungsmaßstab, der den Inhalt der abrechnungsfähigen Leistungen und ihr wertmäßiges, in Punkten ausgedrücktes Verhältnis zueinander bestimmt."
+      },
+      {
+       "l": "d",
+       "text": "ein Verzeichnis, nach dem vertragsärztlich erbrachte Leistungen einer Klinik mit der Gesetzlichen Krankenversicherung gemäß drittem Buch Sozialgesetzbuch (SGB III) abgerechnet werden."
+      },
+      {
+       "l": "e",
+       "text": "ein Vergütungssystem der klinischen Versorgung in Deutschland, gestaffelt nach Qualifizierungsgraden der abrechnenden Krankenhäuser."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 43,
+     "type": "mc",
+     "text": "Die gesetzlichen Vorschriften für die Sozialhilfe finden sich im",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sechsten Buch Sozialgesetzbuch (SGB VI)"
+      },
+      {
+       "l": "b",
+       "text": "Siebten Buch Sozialgesetzbuch (SGB VII)"
+      },
+      {
+       "l": "c",
+       "text": "Neunten Buch Sozialgesetzbuch (SGB IX)"
+      },
+      {
+       "l": "d",
+       "text": "Elften Buch Sozialgesetzbuch (SGB XI)"
+      },
+      {
+       "l": "e",
+       "text": "Zwölften Buch Sozialgesetzbuch (SGB XII)"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 44,
+     "type": "mc",
+     "text": "Welche Inhalte regelt das Sozialgesetzbuch Fünftes Buch (SGB V)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Eigenbeteiligung der gesetzlich Versicherten"
+      },
+      {
+       "l": "b",
+       "text": "die Leistungen der gesetzlichen Krankenversicherungen (GKV)"
+      },
+      {
+       "l": "c",
+       "text": "die Einteilung der gesetzlichen Pflegegrade"
+      },
+      {
+       "l": "d",
+       "text": "das Arbeitslosengeld II"
+      },
+      {
+       "l": "e",
+       "text": "die gesetzliche Regelung zur Altersteilzeit"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 45,
+     "type": "mc",
+     "text": "Die Leitlinien der Wissenschaftlichen Medizinischen Fachgesellschaften werden in drei (Entwicklungs-) Stufen eingeteilt.",
+     "stem": "Leitlinien der Stufe 2 werden",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "aus formal (Evidence-Level) bewerteten Aussagen der wissenschaftlichen Literatur entwickelt."
+      },
+      {
+       "l": "b",
+       "text": "in einem der bewährten formalen Konsensusverfahren mit repräsentativer Beteiligung aller betroffenen Fachgebiete beraten und verabschiedet."
+      },
+      {
+       "l": "c",
+       "text": "durch eine repräsentativ zusammengesetzte Expertengruppe einer deutschen Fachgesellschaft erarbeitet."
+      },
+      {
+       "l": "d",
+       "text": "im informellen Konsens als Empfehlung, die vom Vorstand der Fachgesellschaft verabschiedet wurde, in Kraft gesetzt."
+      },
+      {
+       "l": "e",
+       "text": "nach Logik-, Entscheidungs- und „Outcome“-Analyse im repräsentativen Konsensusverfahren verabschiedet."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 46,
+     "type": "mc",
+     "text": "Für welche Krankheiten existieren strukturierte Behandlungsprogramme (Disease-Management-Programme/DMP)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Chronisch obstruktive Lungenerkrankung (COPD)"
+      },
+      {
+       "l": "b",
+       "text": "Psoriasis"
+      },
+      {
+       "l": "c",
+       "text": "Legasthenie"
+      },
+      {
+       "l": "d",
+       "text": "Koronare Herzkrankheit (KHK)"
+      },
+      {
+       "l": "e",
+       "text": "Refluxösophagitis"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 47,
+     "type": "mc",
+     "text": "Die Teilnahme eines gesetzlich versicherten Kassenpatienten an einem Disease Management Programm (DMP)",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "erfordert eine gesicherte Diagnose und die Einwilligung des Patienten in die Erhebung, Verarbeitung und Nutzung seiner Daten."
+      },
+      {
+       "l": "b",
+       "text": "ist freiwillig und für den Versicherten kostenlos."
+      },
+      {
+       "l": "c",
+       "text": "erfolgt im Auftrag der jeweils zuständigen Landesärztekammer/Krankenkassen/KV."
+      },
+      {
+       "l": "d",
+       "text": "kann dazu führen, dass für den Fall einer DMP-Teilnahme die gesetzliche Krankenkasse einen Zusatzbeitrag für den Versicherten erhebt."
+      },
+      {
+       "l": "e",
+       "text": "ist für den Versicherten verbindlich."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 48,
+     "type": "mc",
+     "text": "Welche Definition zur Evidenzbasierten Medizin (EBM) im Rahmen der Evidence-based individual decision (EBID) ist korrekt?",
+     "stem": "EBM ist",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "der wohlüberlegte Gebrauch der jeweils besten Informationen für Entscheidungen in der Versorgung eines einzelnen Patienten."
+      },
+      {
+       "l": "b",
+       "text": "die durch allgemeine ärztliche Leitlinien festgelegte Versorgung eines definierten Patientenkollektivs."
+      },
+      {
+       "l": "c",
+       "text": "die durch die Kassenärztliche Vereinigung (KV) in Studien ermittelte und festgelegte Versorgung chronisch kranker Patienten."
+      },
+      {
+       "l": "d",
+       "text": "die durch das SGB V festgelegte Versorgung grundsicherungsbedürftiger Rentnerinnen und Rentner."
+      },
+      {
+       "l": "e",
+       "text": "der je nach Bundesland von den jeweiligen Versorgungsämtern unterschiedlich zu beurteilende Anspruch einzelner Patienten."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      12
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 49,
+     "type": "mc",
+     "text": "Welche Definition zur Evidenz basierten Medizin (EBM) im Rahmen der Evidenz basierten Gesundheitsversorgung (EBHC) ist korrekt?",
+     "stem": "EBM ist:",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "der wohlüberlegte Gebrauch der jeweils besten Informationen für Entscheidungen in der Versorgung eines einzelnen Patienten."
+      },
+      {
+       "l": "b",
+       "text": "die durch allgemeine ärztliche Leitlinien festgelegte Versorgung eines definierten Patientenkollektivs."
+      },
+      {
+       "l": "c",
+       "text": "die durch die Kassenärztliche Vereinigung (KV) in Studien ermittelte und festgelegte Versorgung chronisch kranker Patienten."
+      },
+      {
+       "l": "d",
+       "text": "die durch das SGB V festgelegte Versorgung grundsicherungsbedürftiger Rentnerinnen und Rentner."
+      },
+      {
+       "l": "e",
+       "text": "der je nach Bundesland von den jeweiligen Versorgungsämtern unterschiedlich zu beurteilende Anspruch einzelner Patienten."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      12
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 50,
+     "type": "mc",
+     "text": "Im GKV-Versorgungsstrukturgesetz (VStG) werden Verbesserungen der Versorgungsstrukturen in der gesetzlichen Krankenversicherung angestrebt. Welche Maßnahmen sind hierin enthalten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "festgelegte, fixe Ausgestaltung der Bedarfsplanung"
+      },
+      {
+       "l": "b",
+       "text": "Reform des vertragsärztlichen Vergütungssystems"
+      },
+      {
+       "l": "c",
+       "text": "Sicherstellung individueller ärztlicher Versorgung"
+      },
+      {
+       "l": "d",
+       "text": "Stärkung der stationären Rehabilitation"
+      },
+      {
+       "l": "e",
+       "text": "ambulante spezialfachärztliche Versorgung"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      12
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 51,
+     "type": "mc",
+     "text": "Der Gemeinsame Bundesausschuss (G-BA) wurde 2004 gegründet und spielt bei der komplizierten Entscheidungsfindung im deutschen Gesundheitswesen eine große Rolle. Seine wichtigste Aufgabe besteht darin, „einheitliche und verbindliche Vorgaben für die konkrete Umsetzung der medizinischen Versorgung in der Praxis zu beschließen“. Die Zusammensetzung des G-BA erfolgt nach paritätischen Richtlinien. Welche „Teilnehmer am Gesundheitswesen“ sind im G-BA vertreten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kassenärztliche Bundesvereinigung"
+      },
+      {
+       "l": "b",
+       "text": "Bundesärztekammer"
+      },
+      {
+       "l": "c",
+       "text": "GKV- und PKV-Spitzenverband"
+      },
+      {
+       "l": "d",
+       "text": "Deutsche Krankenhausgesellschaft"
+      },
+      {
+       "l": "e",
+       "text": "Verband forschender Arzneimittel-Unternehmen"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      13
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 52,
+     "type": "mc",
+     "text": "Der gemeinsame Bundesausschuss (G-BA) wurde 2004 gegründet und spielt bei der komplizierten Entscheidungsfindung im deutschen Gesundheitswesen eine große Rolle. Seine wichtigste Aufgabe besteht darin, „einheitliche und verbindliche Vorgaben für konkrete Umsetzung der medizinischen Versorgung in der Praxis zu beschließen“.",
+     "stem": "Welche Aussagen zum G-BA und seinen Beschlüssen sind richtig?",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die verabschiedeten Richtlinien sind innerhalb der GKV rechtlich bindend."
+      },
+      {
+       "l": "b",
+       "text": "Das Bundesgesundheitsministerium besitzt kein Einspruchsrecht bei den Beschlüssen des G-BA."
+      },
+      {
+       "l": "c",
+       "text": "Der G-BA erstellt Vorschläge, welche Diagnose- und Behandlungsmethoden die gesetzliche Krankenversicherung erstatten kann."
+      },
+      {
+       "l": "d",
+       "text": "Der G-BA entscheidet, welche Arzneimittel nicht zu Lasten der gesetzlichen Krankenversicherung verordnet werden dürfen."
+      },
+      {
+       "l": "e",
+       "text": "Der G-BA nimmt eine Nutzenbewertung neuer Arzneimittel vor, welche jedoch keinen Einfluss auf die Preisbildung hat."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      13
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 53,
+     "type": "mc",
+     "text": "Die deutsche Rentenversicherung (DRV) erbringt Leistungen nach dem Grundsatz „Rehabilitation vor Rente“. In diesem Zusammenhang gehören auch Entwöhnungsprogramme für Suchtkranke zum Rehabilitationsangebot. Bei welchen Suchtformen werden die Entwöhnungsprogramme der DRV angeboten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Medikamentensucht"
+      },
+      {
+       "l": "b",
+       "text": "Nikotinsucht"
+      },
+      {
+       "l": "c",
+       "text": "Alkoholsucht"
+      },
+      {
+       "l": "d",
+       "text": "Spielsucht"
+      },
+      {
+       "l": "e",
+       "text": "Kaufsucht"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      13
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 54,
+     "type": "mc",
+     "text": "Durch jahrelanges Heben und Umbetten von Patienten bestehen bei einer Pflegefachfrau schwere Wirbelsäulenprobleme. Bei der Rehabilitation wird u.a. der notwendige Berufswechsel diskutiert. Sie soll zur Pharmaberaterin weitergebildet werden, um eine frühzeitige Berentung aufgrund Berufsunfähigkeit abzuwenden. Wer ist gesetzlich verpflichtet, für die Kosten dieser Weiterbildung aufzukommen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Krankenkasse"
+      },
+      {
+       "l": "b",
+       "text": "Deutsche Rentenversicherung Bund"
+      },
+      {
+       "l": "c",
+       "text": "früherer Arbeitgeber"
+      },
+      {
+       "l": "d",
+       "text": "Agentur für Arbeit"
+      },
+      {
+       "l": "e",
+       "text": "Betroffene selbst"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      14
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 55,
+     "type": "mc",
+     "text": "Durch das Arzneimittelmarkt-Neuordnungsgesetz (AMNOG) wurden zahlreiche Maßnahmen zur Kostendämpfung im Gesundheitswesen eingeführt.",
+     "stem": "Für den Bereich der Arzneimittelpreise gelten seit Januar 2011 insgesamt folgende Regeln:",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der pharmazeutische Unternehmer gewährt einen Abschlag von 10 % für verschreibungspflichtige Arzneimittel ohne Festbetragsregelung."
+      },
+      {
+       "l": "b",
+       "text": "Der Großhandel erhebt einen Höchstzuschlag von 3,15 % auf den Herstellerabgabepreis + 0,70 Euro für verschreibungspflichtige Fertigarzneimittel."
+      },
+      {
+       "l": "c",
+       "text": "Der Großhandel erhebt einen Höchstzuschlag von 15 % auf den Abgabepreis des Fertigarzneimittels an die Apotheke."
+      },
+      {
+       "l": "d",
+       "text": "Die Apotheke gewährt einen Krankenkassenabschlag von 2,30 € bei verschreibungspflichtigen Arzneimitteln für GKV-Versicherte."
+      },
+      {
+       "l": "e",
+       "text": "Unabhängig von Höchst- oder Mindestbeträgen entrichtet der PKV-Versicherte eine Zuzahlung von 3 % des Apothekenverkaufspreises."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      14
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 56,
+     "type": "mc",
+     "text": "Durch das Arzneimittelmarkt-Neuordnungsgesetz (AMNOG) wurden zahlreiche Maßnahmen zur Kostendämpfung im Gesundheitswesen eingeführt. Für den Bereich der Arzneimittelpreise gelten seit Januar 2011 insgesamt folgende Regeln:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Großhandel gewährt einen Abschlag von 12,50 € auf alle verschreibungspflichtigen Fertigarzneimittel."
+      },
+      {
+       "l": "b",
+       "text": "Der pharmazeutische Unternehmer gewährt einen Abschlag von 10 % für verschreibungspflichtige Arzneimittel ohne Festbetragsregelung."
+      },
+      {
+       "l": "c",
+       "text": "Die Apotheke gewährt einen Krankenkassenabschlag von 1,77 € bei verschreibungspflichtigen Arzneimitteln für GKV-Versicherte."
+      },
+      {
+       "l": "d",
+       "text": "Unabhängig von Höchst- oder Mindestbeträgen entrichtet der GKV-Versicherte eine Zuzahlung von 3 % des Apothekenverkaufspreises."
+      },
+      {
+       "l": "e",
+       "text": "Der Großhandel erhebt einen Höchstzuschlag von 15 % auf den Abgabepreis des Fertigarzneimittels an die Apotheke."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      14
+     ],
+     "unclear": [],
+     "notes": "Line-break hyphens joined in b) \"verschreibungs-/pflichtige\" and e) \"Fertig-/arzneimittels\"."
+    },
+    {
+     "num": 57,
+     "type": "mc",
+     "text": "Ein deutsches pharmazeutisches Unternehmen bringt ein innovatives Arzneimittel auf den deutschen Markt. Die Preisgestaltung erfolgt in Zusammenarbeit mit dem G-BA. Welche den Herstellerabgabepreis (HAP) beeinflussenden gesundheitspolitischen Maßnahmen können das Unternehmen bezüglich des innovativen Arzneimittels treffen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei Arzneimitteln mit erwiesenem Zusatznutzen verhandeln der GKV-Spitzenverband und das jeweilige pharmazeutische Unternehmen innerhalb von sechs Monaten einen Erstattungsbetrag für die GKV als Rabatt auf den ursprünglichen durch das Unternehmen selbst festgelegten Abgabepreis."
+      },
+      {
+       "l": "b",
+       "text": "Das Unternehmen wird von keinen Maßnahmen getroffen, da der HAP für die Dauer des Schutzes durch die Zweitanmelderegelung (nach AMG) frei gestaltet werden kann."
+      },
+      {
+       "l": "c",
+       "text": "Das Unternehmen muss den HAP ein Jahr nach Ausbietung des Arzneimittels um 15 % senken."
+      },
+      {
+       "l": "d",
+       "text": "Das Unternehmen muss den HAP ein Jahr nach Ausbietung des Arzneimittels um 25 % senken."
+      },
+      {
+       "l": "e",
+       "text": "Kommt der G-BA zu dem Ergebnis, dass das Arzneimittel gegenüber der zweckmäßigen Vergleichstherapie keinen Zusatznutzen aufweist, wird es nach Markteinführung innerhalb von sechs Monaten in das Festbetragssystem überführt."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      15
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 58,
+     "type": "mc",
+     "text": "Ein pharmazeutisches Unternehmen vertreibt auf dem deutschen Markt ein innovatives Arzneimittel mit nachgewiesenem Zusatznutzen. Welche Aussage zum Herstellerabgabepreis (HAP) ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der HAP ist für die Dauer des Schutzes durch die Zweitanmelderregelung (nach AMG) durch das pharmazeutische Unternehmen frei zu gestalten."
+      },
+      {
+       "l": "b",
+       "text": "Das Unternehmen muss den HAP ein Jahr nach Ausbietung des Arzneimittels um 15 % senken."
+      },
+      {
+       "l": "c",
+       "text": "Das Unternehmen muss den HAP ein Jahr nach Ausbietung des Arzneimittels um 25 % senken."
+      },
+      {
+       "l": "d",
+       "text": "Das Unternehmen muss mit dem GKV-Spitzenverband Verhandlungen aufnehmen, um den HAP gemeinsam festzulegen."
+      },
+      {
+       "l": "e",
+       "text": "Der HAP wird ein Jahr nach Ausbietung auf das generische Preisniveau der indikativen Mitbewerber gesenkt."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      15
+     ],
+     "unclear": [
+      "Hint printed as \"[Anzahl der korrekten Antworten: 1|\" - closing bracket looks like \"|\" (possibly obscured by watermark); written as \"]\"."
+     ],
+     "notes": ""
+    },
+    {
+     "num": 59,
+     "type": "mc",
+     "text": "Seit dem 1. Oktober 2016 ist die Vereinbarung eines bundeseinheitlichen Medikationsplans (BMP) in Kraft. Welche Aussage zum BMP ist nicht korrekt?",
+     "stem": "Der BMP",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "ist ein Dokument für den Patienten."
+      },
+      {
+       "l": "b",
+       "text": "wird dem Patienten in Papierform oder ggf. (zusätzlich) in elektronischer Form ausgehändigt."
+      },
+      {
+       "l": "c",
+       "text": "umfasst keine Medikationshistorie."
+      },
+      {
+       "l": "d",
+       "text": "ersetzt nicht die Medikationsdokumentation im Rahmen einer Patientenakte."
+      },
+      {
+       "l": "e",
+       "text": "ersetzt die Medikationsanamnese."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      15
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 60,
+     "type": "mc",
+     "text": "Seit dem 1. Oktober 2016 ist die Vereinbarung eines bundeseinheitlichen Medikationsplans (BMP) in Kraft. Was enthält der BMP?",
+     "stem": "Der BMP enthält",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "die verschreibungspflichtigen Arzneimittel, die dem Patienten aktuell verordnet werden."
+      },
+      {
+       "l": "b",
+       "text": "die verschreibungspflichtigen Arzneimittel, die bei früheren langwierigen Erkrankungen verordnet wurden."
+      },
+      {
+       "l": "c",
+       "text": "eine Spalte mit Name und Kontaktdaten des verordnenden Arztes."
+      },
+      {
+       "l": "d",
+       "text": "apothekenpflichtige Arzneimittel, die der Versicherte ohne Verschreibung anwendet, soweit dies aus Sicht der Apotheke pharmazeutisch notwendig ist."
+      },
+      {
+       "l": "e",
+       "text": "Hinweise über vorliegende Patientenverfügungen oder Betreuungsvollmachten."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      16
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 61,
+     "type": "mc",
+     "text": "Wird bei einer Studie gezeigt, um wie viel eine Therapie das Risiko im Verhältnis zu einer Kontrollgruppe senken kann, spricht man folgendem Kriterium:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "ARR (absolute Risikoreduktion)."
+      },
+      {
+       "l": "b",
+       "text": "RRR (relative Risikoreduktion)."
+      },
+      {
+       "l": "c",
+       "text": "RCT (randomisierte Kontrollstudie- randomised controlled trial)."
+      },
+      {
+       "l": "d",
+       "text": "Meta-Analyse."
+      },
+      {
+       "l": "e",
+       "text": "Fallanalyse."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      16
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 62,
+     "type": "mc",
+     "text": "Die Pflegeversicherung gehört zu den Sozialversicherungen und wird laut Gesetz paritätisch vom Versicherten und seinem Arbeitgeber bezahlt. Welche Aussagen zur Pflegeversicherung sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nicht berufstätige Familienmitglieder erhalten nur dann Pflegeleistungen, wenn sie freiwillig Beiträge bezahlt haben."
+      },
+      {
+       "l": "b",
+       "text": "Selbst pflegende Angehörige erhalten eine geringere Pflegeleistung als professionelle Pflegekräfte."
+      },
+      {
+       "l": "c",
+       "text": "Der Beitragssatz ist abhängig vom festgestellten Pflegegrad."
+      },
+      {
+       "l": "d",
+       "text": "Der Versicherte wird beitragsfrei gestellt, wenn eine Pflegeleistung in Anspruch genommen wird."
+      },
+      {
+       "l": "e",
+       "text": "Der Rentenversicherungsträger fungiert im Sinne eines Arbeitgebers."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      16
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 63,
+     "type": "mc",
+     "text": "Welche Kriterien dienen in der Pflegeversicherung der Beurteilung, inwieweit die Selbstständigkeit und einzelnen Fähigkeiten der antragstellenden Person beeinträchtigt sind?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Ausmaß der Mobilität"
+      },
+      {
+       "l": "b",
+       "text": "der Grad der Schwerbehinderung"
+      },
+      {
+       "l": "c",
+       "text": "die Verhaltensweisen und psychischen Problemlagen"
+      },
+      {
+       "l": "d",
+       "text": "das Alter des Versicherten bei Beginn der Pflegebedürftigkeit"
+      },
+      {
+       "l": "e",
+       "text": "die finanziellen Möglichkeiten des Versicherten"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      16
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 64,
+     "type": "mc",
+     "text": "Gemäß dem zweiten Pflegestärkungsgesetz erfolgt die Einstufung in einen der fünf Pflegegrade durch:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "ein Begutachtungsverfahren durch die Kassenärztliche Vereinigung"
+      },
+      {
+       "l": "b",
+       "text": "Ermittlung der Punkte der jeweils zu beurteilenden Kriterien"
+      },
+      {
+       "l": "c",
+       "text": "Gewichtung der Punkte aus den jeweils zu beurteilenden Kriterien"
+      },
+      {
+       "l": "d",
+       "text": "Multiplikation aller ermittelten Punkte zu einer Gesamtpunktzahl"
+      },
+      {
+       "l": "e",
+       "text": "Ermittlungen der voraussichtlich zu erwartenden Kosten"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      17
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 65,
+     "type": "mc",
+     "text": "Der weiter gefasste Pflegebedürftigkeitsbegriff (gemäß zweitem Pflegestärkungsgesetz) soll zu einem gleichberechtigten Zugang zu den Leistungen der Pflegeversicherung führen. Welche Faktoren werden dabei berücksichtigt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "körperliche Einschränkungen"
+      },
+      {
+       "l": "b",
+       "text": "geistige bzw. seelische Beeinträchtigungen"
+      },
+      {
+       "l": "c",
+       "text": "finanzielle Möglichkeiten"
+      },
+      {
+       "l": "d",
+       "text": "Grad der gesunden Lebensführung"
+      },
+      {
+       "l": "e",
+       "text": "Möglichkeit der Pflege durch Familienangehörige"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      17
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 66,
+     "type": "mc",
+     "text": "Durch die Aut-Idem-Regelung sollen Kosten verringert werden, indem Originalmedikamente gegen arzneistoffgleiche und kostengünstigere Generika ausgetauscht werden. Der Gemeinsame Bundesausschuss (G-BA) hat bestimmte Medikamente von dieser Regelung ausgeschlossen. Dies betrifft Arzneistoffe mit enger therapeutischer Breite. Bei welchen Indikationen bzw. Arzneimitteln gilt diese Aut-Idem-Ausnahme?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Epilepsie"
+      },
+      {
+       "l": "b",
+       "text": "Antidepressiva"
+      },
+      {
+       "l": "c",
+       "text": "Blutverdünner mit Phenprocoumon"
+      },
+      {
+       "l": "d",
+       "text": "essentielle Hypertonie"
+      },
+      {
+       "l": "e",
+       "text": "Harnsäure bedingte Nierenschädigung"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      17
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Heading printed as \"GESUNDHEITSÖKONOMIE\" / \"Übungsaufgaben\"; Lösungsbogen \"GESUNDHEITSÖKONOMIE Lösungen\" covers 1-66, matching all questions."
+ ]
+}

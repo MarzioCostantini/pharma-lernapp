@@ -1,0 +1,273 @@
+{
+ "id": "resp-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "16": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "19": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    }
+   }
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1b",
+      "2d",
+      "3c",
+      "4a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1c",
+      "2e",
+      "3d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "4": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1d",
+      "2e",
+      "3c",
+      "4b",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

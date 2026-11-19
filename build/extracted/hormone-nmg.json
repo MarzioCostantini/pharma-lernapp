@@ -1,0 +1,1183 @@
+{
+ "id": "hormone-nmg",
+ "topic": "Hormone",
+ "subtopic": "Anatomie und Physiologie (NMG)",
+ "qFile": "Übungsaufgaben Hormone NMG, MC und Zuordnung.pdf",
+ "lFile": "Lösungsbogen Hormone NMG, MC und Zuordnung.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "HORMONE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Bei welchen der aufgelisteten Drüsen handelt es sich um ausschließlich endokrine Drüsen?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1484,
+     "y1": 0.2747,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "b",
+       "text": "Pankreas"
+      },
+      {
+       "l": "c",
+       "text": "Prostata"
+      },
+      {
+       "l": "d",
+       "text": "Niere"
+      },
+      {
+       "l": "e",
+       "text": "Nebennieren"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', '?', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussage zum Hormonsystem ist richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.295,
+     "y1": 0.4191,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipophile Hormone werden mit Hilfe von Plasmaproteinen im Blut transportiert."
+      },
+      {
+       "l": "b",
+       "text": "Hormone sind von Osteoblasten gebildete chemische Botenstoffe."
+      },
+      {
+       "l": "c",
+       "text": "Die Wirkung von Hormonen ist im Vergleich zu nervalen Reizen schneller und lang anhaltender."
+      },
+      {
+       "l": "d",
+       "text": "Man unterscheidet Gewebshormone, Zellhormone und Pheromone."
+      },
+      {
+       "l": "e",
+       "text": "Hormone werden von exokrinen Drüsen ins Blut abgegeben."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Welche der Aussagen über ACTH sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.4375,
+     "y1": 0.5596,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist ein Steroidhormon."
+      },
+      {
+       "l": "b",
+       "text": "Es hat stimulierende Wirkung auf das Nebennierenmark."
+      },
+      {
+       "l": "c",
+       "text": "Es ist ein glandotropes Hormon."
+      },
+      {
+       "l": "d",
+       "text": "Es hat stimulierende Wirkung auf die Bildung von Oxytocin."
+      },
+      {
+       "l": "e",
+       "text": "Es wird auch als adrenocorticotropes Hormon bezeichnet."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['?', 'b', '?', '?', 'e']"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welche der Aussagen über Corticotropin (ACTH) sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.5798,
+     "y1": 0.7021,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es hat eine stimulierende Wirkung auf die Nebennierenrinde."
+      },
+      {
+       "l": "b",
+       "text": "Es ist ein Proteohormon."
+      },
+      {
+       "l": "c",
+       "text": "Es hat stimulierende Wirkung auf das Nebennierenmark."
+      },
+      {
+       "l": "d",
+       "text": "Es ist ein Steroidhormon."
+      },
+      {
+       "l": "e",
+       "text": "Es hat stimulierende Wirkung auf die Bildung von Oxytocin."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Welche direkte Wirkung besitzt TRH?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.7223,
+     "y1": 0.8475,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anregung der Schilddrüsenzellen zur T3-/T4-Freisetzung"
+      },
+      {
+       "l": "b",
+       "text": "Förderung des Einbaus von Jod in die Vorstufen der Schilddrüsenhormone"
+      },
+      {
+       "l": "c",
+       "text": "Anregung des Schilddrüsenwachstums"
+      },
+      {
+       "l": "d",
+       "text": "Anregung des Hypophysenvorderlappens zur Thyroxin-Freisetzung"
+      },
+      {
+       "l": "e",
+       "text": "Anregung des Hypophysenvorderlappens zur TSH-Freisetzung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Bei welcher Zusammenstellung von Hypophysenhormonen handelt es sich ausschließlich um Hormone des Hypophysenvorderlappens?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1017,
+     "y1": 0.2457,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Adiuretin, Thyreotropin, Somatotropin, Prolaktin"
+      },
+      {
+       "l": "b",
+       "text": "Thyreotropin, Corticotropin, Somatotropin"
+      },
+      {
+       "l": "c",
+       "text": "Lutropin, Oxytocin, Thyreotropin, Somatotropin"
+      },
+      {
+       "l": "d",
+       "text": "Somatotropin, Adiuretin, Thyreotropin, Prolaktin"
+      },
+      {
+       "l": "e",
+       "text": "Adiuretin, Lutropin, Oxytocin, Prolaktin"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Effektorische Hormone lassen sich bestimmten direkten Hauptwirkungen zuordnen. Welche Zuordnung ist richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.2602,
+     "y1": 0.4041,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Uteruskontraktion wird durch Adiuretin hervorgerufen."
+      },
+      {
+       "l": "b",
+       "text": "Die Milchproduktion wird durch Oxytocin ausgelöst."
+      },
+      {
+       "l": "c",
+       "text": "Die Umwandlung der Uterusschleimhaut zur Sekretionsphase erfolgt durch Prolaktin."
+      },
+      {
+       "l": "d",
+       "text": "Die Senkung des Catt-Spiegels im Plasma wird durch Calcitonin hervorgerufen."
+      },
+      {
+       "l": "e",
+       "text": "Eine Steigerung des körperlichen Stoffwechsels erfolgt durch Gestagene."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 8,
+     "text": "Welche Aussagen über Hormonrezeptoren sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.4215,
+     "y1": 0.5596,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hormonrezeptoren können in der Zellmembran oder intrazellulär vorliegen."
+      },
+      {
+       "l": "b",
+       "text": "Die Anzahl der Hormonrezeptoren ist immer gleich."
+      },
+      {
+       "l": "c",
+       "text": "Einige Hormonrezeptoren veranlassen nach Stimulation die Bildung zellinterner Botenstoffe (Second messenger)."
+      },
+      {
+       "l": "d",
+       "text": "Steroidhormonrezeptoren liegen immer extrazellulär vor."
+      },
+      {
+       "l": "e",
+       "text": "Hormonrezeptoren sind generell unspezifisch."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 9,
+     "text": "Welche Aussagen treffen auf „second messenger\" (zweite Boten) zu?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.5784,
+     "y1": 0.7195,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Second messenger\" werden schon vor der Aktivierung eines membranständigen Rezeptors gebildet."
+      },
+      {
+       "l": "b",
+       "text": "„Second messenger\" sind intrazelluläre Botenstoffe."
+      },
+      {
+       "l": "c",
+       "text": "Neurotransmitter sind „second messenger\"."
+      },
+      {
+       "l": "d",
+       "text": "Hormone sind „second messenger\"."
+      },
+      {
+       "l": "e",
+       "text": "Ein wichtiger „second messenger\" ist cAMP."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Welche Rezeptoren sind nicht membranständig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.7369,
+     "y1": 0.8606,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schilddrüsenhormon-Rezeptoren"
+      },
+      {
+       "l": "b",
+       "text": "Angiotensin II-Rezeptoren"
+      },
+      {
+       "l": "c",
+       "text": "Insulin-Rezeptoren"
+      },
+      {
+       "l": "d",
+       "text": "Adrenerge Rezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "Steroidhormon-Rezeptoren"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Hormone werden vom Pankreas abgegeben?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1046,
+     "y1": 0.2282,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Insulin"
+      },
+      {
+       "l": "b",
+       "text": "Glykogen"
+      },
+      {
+       "l": "c",
+       "text": "Pepsin"
+      },
+      {
+       "l": "d",
+       "text": "Gastrin"
+      },
+      {
+       "l": "e",
+       "text": "Glukagon"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 12,
+     "text": "Welche Aussagen zum Pankreas sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2456,
+     "y1": 0.3881,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Das Pankreas ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "gibt mit seinen exokrinen Drüsen Hormone in die Blutbahn ab."
+      },
+      {
+       "l": "b",
+       "text": "gibt mit seinen endokrinen Drüsen Hormone in die Blutbahn ab."
+      },
+      {
+       "l": "c",
+       "text": "bedient mit seinen endokrinen Drüsen die Verdauung."
+      },
+      {
+       "l": "d",
+       "text": "bedient mit seinen exokrinen Drüsen den Glucosestoffwechsel."
+      },
+      {
+       "l": "e",
+       "text": "gibt mit seinen exokrinen Drüsen Enzyme zum Verdauungssaft ab."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['?', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 13,
+     "text": "Welche Aussage zu Insulin ist richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.4055,
+     "y1": 0.5465,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "wird von den A-Zellen der Langerhans-Inseln des Pankreas gebildet."
+      },
+      {
+       "l": "b",
+       "text": "erhöht den Blutzuckerspiegel."
+      },
+      {
+       "l": "c",
+       "text": "fördert die Umwandlung von Glucose in Glykogen in bestimmten Geweben."
+      },
+      {
+       "l": "d",
+       "text": "fördert die Glukoneogenese."
+      },
+      {
+       "l": "e",
+       "text": "wird, durch den Sympathikus gefördert, freigesetzt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Welche physiologischen Prozesse werden von Insulin gesteuert?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.5639,
+     "y1": 0.6876,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aktivierung des Fettsäuren-Abbaus"
+      },
+      {
+       "l": "b",
+       "text": "Aktivierung des Glykogen-Abbaus"
+      },
+      {
+       "l": "c",
+       "text": "Hemmt die Glucose-Aufnahme in Muskelzellen und Fettzellen"
+      },
+      {
+       "l": "d",
+       "text": "Wachstumsförderung"
+      },
+      {
+       "l": "e",
+       "text": "Aktivierung der Proteinbiosynthese"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussage zu Östrogenwirkungen ist richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.7049,
+     "y1": 0.8475,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Östrogene",
+     "options": [
+      {
+       "l": "a",
+       "text": "bewirken im Endometrium die Sekretionsphase."
+      },
+      {
+       "l": "b",
+       "text": "fördern das Längenwachstum."
+      },
+      {
+       "l": "c",
+       "text": "erniedrigen die Viskosität des Zervikalsekretes."
+      },
+      {
+       "l": "d",
+       "text": "Wirken katabol."
+      },
+      {
+       "l": "e",
+       "text": "prägen die sekundären männlichen Geschlechtsmerkmale."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussage zu Cortisol ist richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1046,
+     "y1": 0.2427,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Cortisol ist ein",
+     "options": [
+      {
+       "l": "a",
+       "text": "Peptidhormon"
+      },
+      {
+       "l": "b",
+       "text": "Steroidhormon"
+      },
+      {
+       "l": "c",
+       "text": "Gewebshormon"
+      },
+      {
+       "l": "d",
+       "text": "Aminosäurederivat"
+      },
+      {
+       "l": "e",
+       "text": "Proteohormon"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Cortisol hat ein ausgesprochen breites Wirkungsspektrum. Welche der folgenden physiologischen Wirkungen wird nicht von Cortisol verursacht?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.2602,
+     "y1": 0.4012,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Steigerung der Herztätigkeit"
+      },
+      {
+       "l": "b",
+       "text": "Verengung der Blutgefäße in der Haut und im Verdauungssystem"
+      },
+      {
+       "l": "c",
+       "text": "Hemmung der Glucoseaufnahme in die Zellen"
+      },
+      {
+       "l": "d",
+       "text": "Hemmung der Wasserausscheidung"
+      },
+      {
+       "l": "e",
+       "text": "Hemmung der Magensaftsekretion"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 18,
+     "text": "Die Nieren sind Ausscheidungsorgan und endokrines Organ. Welche Aussagen zur Niere als endokrines Organ sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.4201,
+     "y1": 0.5625,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Nieren produzieren hydrophile Hormone. h) Die Nieren sezernieren Renin ins Tubulussystem."
+      },
+      {
+       "l": "b",
+       "text": "Ein Peptidhormon der Niere wirkt auf das rote Knochenmark."
+      },
+      {
+       "l": "c",
+       "text": "Ein Hormon der Niere spaltet Angiotensin."
+      },
+      {
+       "l": "d",
+       "text": "Ein Hormon der Niere ist an der kurzfristigen Blutdruckregulation beteiligt."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', '?', '?', 'e']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 19,
+     "text": "Welche Aussage zu Histamin ist falsch?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.5798,
+     "y1": 0.7035,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Histamin kontrahiert die Arteriolen."
+      },
+      {
+       "l": "b",
+       "text": "Histamin ist eine Entzündung erregende Substanz."
+      },
+      {
+       "l": "c",
+       "text": "Histamin steigert die Durchlässigkeit der Kapillaren."
+      },
+      {
+       "l": "d",
+       "text": "Histamin spielt eine entscheidende Rolle bei allergischen Reaktionen vom Soforttyp."
+      },
+      {
+       "l": "e",
+       "text": "Histamin findet sich unter anderen in den Mastzellen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Welche Aussage zu T3 (Triiodthyronin) trifft zu?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.7223,
+     "y1": 0.8461,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "al T3 ist ein Aminosäurederivat aus Tryptophan.",
+     "options": [
+      {
+       "l": "a",
+       "text": "T3 erhöht den Grundumsatz."
+      },
+      {
+       "l": "b",
+       "text": "T3 erniedrigt die Herzfrequenz."
+      },
+      {
+       "l": "c",
+       "text": "Die Freisetzung von T3 erfolgt aus der Adenohypophyse."
+      },
+      {
+       "l": "d",
+       "text": "T3 hat eine schwächere Wirkung als T4."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['b', 'c', 'd', '?']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 21,
+     "text": "Welche Wirkung kann Prostaglandinen nicht zugeschrieben werden?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1032,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie steigern die Empfindlichkeit von Nozizeptoren."
+      },
+      {
+       "l": "b",
+       "text": "Sie bewirken eine Bronchodilatation."
+      },
+      {
+       "l": "c",
+       "text": "Sie verbessern die Nierendurchblutung. d Sie erzeugen Fieber."
+      },
+      {
+       "l": "d",
+       "text": "Sie stimulieren die Magensäureproduktion."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'e']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "title": "HORMONE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Die Abbildung zeigt einen hormonellen Regelkreis des Hypothalamus. Ordnen Sie die Hormone den richtigen Orten im Regelkreis zu.",
+     "source": "ocr",
+     "pages": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "y0": 0.1497,
+     "y1": 0.5713,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "ein effektorisches Hormon"
+      },
+      {
+       "n": 2,
+       "text": "ein glandotropes Hormon b"
+      },
+      {
+       "n": 3,
+       "text": "ein Releasing-Hormon a a b Z.rdhenhe deo physenhormnoneteike aut hrmhendrisen, andere halbe selbst einen Efteke."
+      },
+      {
+       "n": 1,
+       "text": "Wachstumshormon (STH) a"
+      },
+      {
+       "n": 2,
+       "text": "Adiuretin (ADH) C"
+      },
+      {
+       "n": 3,
+       "text": "Thyreotropin (TSH) b"
+      },
+      {
+       "n": 4,
+       "text": "Corticotropin (ACTH) b"
+      },
+      {
+       "n": 5,
+       "text": "Melanotropin (MSH) a"
+      },
+      {
+       "n": 1,
+       "text": "Wachstumshormon (STH)"
+      },
+      {
+       "n": 2,
+       "text": "Schilddrüsenhormon (T4)"
+      },
+      {
+       "n": 3,
+       "text": "Prolaktin (PRL)"
+      },
+      {
+       "n": 4,
+       "text": "Aldosteron"
+      },
+      {
+       "n": 5,
+       "text": "Insulin"
+      },
+      {
+       "n": 1,
+       "text": "TSH"
+      },
+      {
+       "n": 2,
+       "text": "Adrenalin"
+      },
+      {
+       "n": 3,
+       "text": "Prostaglandine Wachstumshormon (STH)"
+      },
+      {
+       "n": 2,
+       "text": "Thyroxin (T4)"
+      },
+      {
+       "n": 3,
+       "text": "Insulin"
+      },
+      {
+       "n": 4,
+       "text": "Aldosteron"
+      },
+      {
+       "n": 1,
+       "text": "Gonadotropin-Releasinghormon"
+      },
+      {
+       "n": 2,
+       "text": "Adrenocorticotropes Hormon"
+      },
+      {
+       "n": 3,
+       "text": "Luteinisierendes Hormon (LH)"
+      },
+      {
+       "n": 4,
+       "text": "Vasopressin"
+      },
+      {
+       "n": 5,
+       "text": "Cortisol"
+      },
+      {
+       "n": 1,
+       "text": "Insulin"
+      },
+      {
+       "n": 2,
+       "text": "Glukagon"
+      },
+      {
+       "n": 3,
+       "text": "Progesteron"
+      },
+      {
+       "n": 4,
+       "text": "Testosteron Stressreaktion Regulation des Menstruationszyklus Ausbildung männlicher Geschlechtsorgane d) Erhöhung des Blutzuckerspiegels Senkung des Blutzuckerspiegels"
+      },
+      {
+       "n": 8,
+       "text": "In welcher Reihenfolge wird der Menstruationszyklus durchlaufen? Beginnen Sie mit der Progesteron-Mangelblutung. [1.+[2.+3.[4.+ 5. a) Proliferationsphase b) Sekretionsphase Menstruation d) Ovulation IIschämiephase"
+      },
+      {
+       "n": 9,
+       "text": "Die Abbildung schematisiert den Syntheseweg von Prostaglandinen. Ordnen Sie die fehlenden Begriffe aus Liste 1 der Abbildung richtig zu. Membranphospholipide 3 Arachidonsäure 1 2 Prostaglandin D2 4 Prostaglandin H2 Prostaglandin-Gruppen E, F, D Prostaglandin a) Thromboxan b) Leukotriene c) Cyclooxygenasen d) Lipoxygenase e) Phospholipase"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Effektorisches Hormon des Hypophysenvorderlappens."
+      },
+      {
+       "l": "b",
+       "text": "Glandotropes Hormon des Hypophysenvorderlappens."
+      },
+      {
+       "l": "c",
+       "text": "Effektorisches Hormon des Hypophysenhinterlappens."
+      },
+      {
+       "l": "d",
+       "text": "Glandotropes Hormon des Hypophysenhinterlappens. 3. Ordnen Sie den Hormonen in Liste 1 die entsprechende Hormongruppe aus Liste 2 zu. Peptidhormon"
+      },
+      {
+       "l": "b",
+       "text": "Steroidhormon Aminosäurederivat"
+      },
+      {
+       "l": "d",
+       "text": "Geschlechtshormon Hormon des Nebennierenmarks 4. Ordnen Sie den Hormonen in Liste 1 die Hormongruppen aus Liste 2 richtig zu. Proteo-bzw. Peptidhormone"
+      },
+      {
+       "l": "b",
+       "text": "Derivate der Arachidonsäure"
+      },
+      {
+       "l": "c",
+       "text": "Derivate der Aminosäure Tyrosin 5. Ordnen Sie den Hormonen in Liste 1 die entsprechende Hormondrüse aus Liste 2 richtig zu. Pankreas Hypothalamus"
+      },
+      {
+       "l": "c",
+       "text": "Hypophyse"
+      },
+      {
+       "l": "d",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "e",
+       "text": "Nebennierenrinde 6. Ordnen Sie den Hormonen in Liste 1 ihre jeweilige Wirkung in Liste 2 korrekt zu. Sicherung der Energieversorgung"
+      },
+      {
+       "l": "b",
+       "text": "Auslösen des Eisprungs, Gelbkörperbildung Kontrolle des Wasserhaushalts"
+      },
+      {
+       "l": "d",
+       "text": "Kontrolle der Freisetzung von Cortisol Stimulation der Freisetzung von FSH und LH 7. Ordnen Sie den Hormonen in der Liste 1 ihre jeweilige Wirkung aus der Liste 2 korrekt zu."
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"Z.rdhenhe deo physenhormnoneteike aut hrmhendrisen, andere halbe selbst einen Efteke.\"",
+      "OCR unsicher: \"[1.+[2.+3.[4.+ 5.\"",
+      "Liste 1 Nummerierung unvollständig: [1, 2, 3, 1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 1, 2, 3, 2, 3, 4, 1, 2, 3, 4, 5, 1, 2, 3, 4, 8, 9]"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {},
+   "unnumbered": [
+    {
+     "key": "a, e",
+     "y": 0.16562143673309093,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.18313953504396885,
+     "page": 1
+    },
+    {
+     "key": "a, b",
+     "y": 0.21511627894214613,
+     "page": 1
+    },
+    {
+     "key": "e",
+     "y": 0.2383720932805149,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.2543604651337126,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.27180232554432293,
+     "page": 1
+    },
+    {
+     "key": "a, e",
+     "y": 0.328392246501818,
+     "page": 1
+    },
+    {
+     "key": "a, e",
+     "y": 0.34883720959228814,
+     "page": 1
+    },
+    {
+     "key": "b, e",
+     "y": 0.36482558187424385,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.43750000042672077,
+     "page": 1
+    },
+    {
+     "key": "e",
+     "y": 0.4578488370939684,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.49418604645871844,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.5101744188424184,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "3": {
+     "key": [
+      "1a",
+      "2c",
+      "3a",
+      "4b",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1c",
+      "2d",
+      "3a",
+      "4e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "8": {
+     "key": [
+      "1c",
+      "2a",
+      "3d",
+      "4b",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "9": {
+     "key": [
+      "1c"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1c, 2b, 3a",
+     "y": 0.1627708096192334,
+     "page": 2
+    },
+    {
+     "key": "1a, 2c, 3b, 4b, 5a",
+     "y": 0.1815849485677905,
+     "page": 2
+    },
+    {
+     "key": "1a, 2c, 3b",
+     "y": 0.21784755913665554,
+     "page": 2
+    },
+    {
+     "key": "1e, 2d, 3b, 4c, 5a",
+     "y": 0.2542759406873376,
+     "page": 2
+    },
+    {
+     "key": "1e, 2d, 3b, 4c, 5a",
+     "y": 0.2712897797820868,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

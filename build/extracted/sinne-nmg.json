@@ -1,0 +1,858 @@
+{
+ "id": "sinne-nmg",
+ "topic": "Sinnesorgane",
+ "subtopic": "Sinnesorgane NMG",
+ "qFile": "Übungsaufgaben Sinnesorgane NMG, MC und Zuordnung, V3.pdf",
+ "lFile": "Lösungsbogen Sinnesorgane NMG, MC und Zuordnung, V3.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "SINNESORGANE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche Aussagen zum Auge sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1599,
+     "y1": 0.3479,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Auge befähigt uns zur Wahrnehmung elektromagnetischer Schwingungen einer bestimmten Frequenz."
+      },
+      {
+       "l": "b",
+       "text": "Die glatten Muskelfasern in der Iris werden vom Sympathikus und vom Parasympathikus beeinflusst."
+      },
+      {
+       "l": "c",
+       "text": "Der Ziliarmuskel ermöglicht dem Auge die Akkommodation durch Anpassung der Linsenkrümmung."
+      },
+      {
+       "l": "d",
+       "text": "Die von den Ziliarfäden gehaltene Linse verliert im Alter die Fähigkeit, eine flache Form anzunehmen."
+      },
+      {
+       "l": "e",
+       "text": "Die in der Retina vorhandenen Stäbchen ermöglichen die Wahrnehmung von Farben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussagen zur Anatomie des Auges sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.3648,
+     "y1": 0.5029,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Hülle des Augapfels wird von 5 Augenhäuten gebildet."
+      },
+      {
+       "l": "b",
+       "text": "Im lichtbrechenden Apparat hat die Hornhaut (Cornea) die stärkste Krümmung."
+      },
+      {
+       "l": "c",
+       "text": "An deräußeren Augenhaut setzen vier willkürlich anzusteuernde Muskeln an."
+      },
+      {
+       "l": "d",
+       "text": "Der Glaskörper wird durch zahlreiche zentrale Blutgefäße versorgt."
+      },
+      {
+       "l": "e",
+       "text": "Die Bindehaut (Konjunktiva) überzieht die Rückseite der Augenlider und schlägt auf den vorderen Teil der äußeren Augenhaut um."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'c', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Welche Aussage zur Akkommodation des Auges beim Blick von der Nähe in die Ferne trifft zu?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.5217,
+     "y1": 0.6628,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Linse wird flacher."
+      },
+      {
+       "l": "b",
+       "text": "Die Linse wird ovaler."
+      },
+      {
+       "l": "c",
+       "text": "Die Zonulafasern entspannen sich."
+      },
+      {
+       "l": "d",
+       "text": "Der Ziliarmuskel kontrahiert."
+      },
+      {
+       "l": "e",
+       "text": "Die Brechkraft der Iris wird gesteigert."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welches Vitamin wird beim Menschen für die Produktion des Sehfarbstoffs benötigt?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.6802,
+     "y1": 0.8055,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vitamin A"
+      },
+      {
+       "l": "b",
+       "text": "Vitamin C"
+      },
+      {
+       "l": "c",
+       "text": "Vitamin D"
+      },
+      {
+       "l": "d",
+       "text": "Vitamin E"
+      },
+      {
+       "l": "e",
+       "text": "Vitamin K"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Welche Augenhaut bezeichnet man als Iris?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1119,
+     "y1": 0.234,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Netzhaut"
+      },
+      {
+       "l": "b",
+       "text": "Lederhaut"
+      },
+      {
+       "l": "c",
+       "text": "Regenbogenhaut"
+      },
+      {
+       "l": "d",
+       "text": "Hornhaut"
+      },
+      {
+       "l": "e",
+       "text": "Bindehaut"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Welche Aussagen beschreiben die Adaptation des Auges?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.2543,
+     "y1": 0.4099,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Adaptation versteht man am Auge die Einstellung auf die Helligkeit."
+      },
+      {
+       "l": "b",
+       "text": "Durch den Pupillen-Lichtreflex wird durch Verengung und Erweiterung der Pupille, einer Öffnung innerhallb der Cornea, der Lichteinfall ins Auge geregelt."
+      },
+      {
+       "l": "c",
+       "text": "Durch die Steuerung über den Sympathikus erweitert sich die Pupille (Mydriasis)."
+      },
+      {
+       "l": "d",
+       "text": "Im Rahmen der Dunkeladaptation werden die Sehsinneszellen in der Retina weniger empfindlich."
+      },
+      {
+       "l": "e",
+       "text": "Mit zunehmendem Alter trübt die Pupille durch Ablagerungen ein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Die Akkommodation hat eine große Bedeutung für das Sehen. Prüfen Sie die nachfolgenden Aussagen auf ihre Richtigkeit.",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.4287,
+     "y1": 0.5844,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Akkommodation eines nahen Gegenstandes ist anstrengendes Sehen."
+      },
+      {
+       "l": "b",
+       "text": "Akkommodation eines fernen Gegenstandes ist anstrengendes Sehen."
+      },
+      {
+       "l": "c",
+       "text": "Bei Bildschirmarbeit ist der ringförmige Ziliarmuskel angespannt."
+      },
+      {
+       "l": "d",
+       "text": "Der Ziliarmuskel wird über den Sympathikus gesteuert."
+      },
+      {
+       "l": "e",
+       "text": "Je näher sich ein Objekt vor dem Auge befindet, desto paralleler verlaufen die vom Objekt erzeugten Lichtstrahlen und desto geringer muss die Brechkraft des Auges sein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Aussagen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.6032,
+     "y1": 0.7428,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei der Akkommodation auf einen nahen Gegenstand ist der Ziliarmuskel entspannt."
+      },
+      {
+       "l": "b",
+       "text": "Bei der Akkommodation eines fernen Gegenstandes ist die Linse abgeflacht."
+      },
+      {
+       "l": "c",
+       "text": "Bei Dunkelheit kommt es zu einer Miosis."
+      },
+      {
+       "l": "d",
+       "text": "Bei Dunkelheit sind die vom Sympathikus gesteuerten Muskelfasern der Iris angespannt."
+      },
+      {
+       "l": "e",
+       "text": "Die Akkommodation auf die Ferne ist auf Dauer anstrengender als die Akkommodation auf die Nähe."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche Teile des Ohrs gehören zum Innenohr?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.7616,
+     "y1": 0.8852,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Paukenhöhle"
+      },
+      {
+       "l": "b",
+       "text": "Vorhoftreppe (Scala vestibuli)"
+      },
+      {
+       "l": "c",
+       "text": "Ohrtrompete"
+      },
+      {
+       "l": "d",
+       "text": "Corti-Organ"
+      },
+      {
+       "l": "e",
+       "text": "Steigbügel"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Welche Aussagen zur Schallwahrnehmung des Menschen treffen zu?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1119,
+     "y1": 0.234,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Wellenlänge einer Schallwelle verhält sich umgekehrt proportional zur Frequenz."
+      },
+      {
+       "l": "b",
+       "text": "Schallwahrnehmung erfolgt im Frequenzbereich von ca. 20 Hz bis 40 kHz."
+      },
+      {
+       "l": "c",
+       "text": "Die Schmerzgrenze der Schallwahrnehmung liegt bei ca. 130 dB."
+      },
+      {
+       "l": "d",
+       "text": "Bel Lunahme der Schallfrequenz nimmt die Tonhöhe ab"
+      },
+      {
+       "l": "e",
+       "text": "Je höher die Schallwelle und je kleiner die Wellenlänge, desto leiser ist der Ton."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'a', 'e']"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussagen über das menschliche Ohr treffen zu?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2543,
+     "y1": 0.4085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Innenohr befindet sich im Scheitellappen des Schädelskeletts."
+      },
+      {
+       "l": "b",
+       "text": "Unter dem Mittelohr fasst man die Paukenhöhle und die Paukentreppe zusammen."
+      },
+      {
+       "l": "c",
+       "text": "Die drei Gehörknöchelchen in der Paukenhöhle dienen der Weiterleitung des Schalls und der Schallverstarkung."
+      },
+      {
+       "l": "d",
+       "text": "Der Steigbügel sitzt auf dem Trommelfell auf."
+      },
+      {
+       "l": "e",
+       "text": "Die Weiterleitung der im Corti-Organ aufgenommenen Hörreize verläuft über den achten Hirnnerven, den Nervus vestibulocochlearis."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Welche Aussage zum Gleichgewichtsorgan des Menschen ist nicht richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.4287,
+     "y1": 0.5684,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die drei zueinander senkrecht stehenden Bogengänge enthalten in ihren Ampullen Sinneszellen."
+      },
+      {
+       "l": "b",
+       "text": "In den Bogengängen befindet sich die Endolymphe."
+      },
+      {
+       "l": "c",
+       "text": "Das Vestibularorgan enthält Sinneszellen, die in eine gallertartige Membran eintauchen."
+      },
+      {
+       "l": "d",
+       "text": "Das Vestibularorgan liegt in der Medulla oblongata."
+      },
+      {
+       "l": "e",
+       "text": "Das Vestibularorgan ist mit dem Kleinhirn verbunden."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 13,
+     "text": "Wie heißt der Riechnerv mit Fachbegriff?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.5858,
+     "y1": 0.7093,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nervus vagus (X)"
+      },
+      {
+       "l": "b",
+       "text": "Nervus vestibulocochlearis (VIII)"
+      },
+      {
+       "l": "c",
+       "text": "Nervus trigeminus (V)"
+      },
+      {
+       "l": "d",
+       "text": "Nervus olfactorius (I)"
+      },
+      {
+       "l": "e",
+       "text": "Nervus opticus (II)"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'c', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 14,
+     "text": "Welche Aussagen zum Riechsinn sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.7282,
+     "y1": 0.8837,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Riechen bezeichnet man auch als olfaktorische Wahrnehmung."
+      },
+      {
+       "l": "b",
+       "text": "Die Sinneswahrnehmungen werden auch zum Hypothalamus und dem limbischen System (emotionales Gehirn) weitergeleitet."
+      },
+      {
+       "l": "c",
+       "text": "Die Riechzellen sind zur Wahrnehmung chemischer und akustischer Reize befähigt."
+      },
+      {
+       "l": "d",
+       "text": "Die Riechschleimhaut befindet sich am Grund der Nasenhöhle und hat eine Fläche von ungefähr 5 cm'."
+      },
+      {
+       "l": "e",
+       "text": "Der Mensch kann genau fünf verschiedene Gerüche unterscheiden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen zu den Sinnesorganen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1119,
+     "y1": 0.2573,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Primäre Sinneszellen wandeln chemische oder physikalische Reize in elektrische Signale um, die an das ZNS gesendet werden."
+      },
+      {
+       "l": "b",
+       "text": "Die Netzhaut (Retina) besitzt Haarzellen als Sinnesrezeptoren."
+      },
+      {
+       "l": "c",
+       "text": ")Die Reizerfassung in der Haut wird als Oberflächensensibilität zusammengefassi"
+      },
+      {
+       "l": "d",
+       "text": "1) Das Innenohr ist mit dem oberen Rachenraum durch die Ohrtrompete verbunder"
+      },
+      {
+       "l": "e",
+       "text": "Die Zapfen der Netzhaut sind um ein Vielfaches lichtempfindlicher als die Stäbchen."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', 'e']"
+     ]
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussagen zu den Sinnesorganen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.2747,
+     "y1": 0.4302,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Geschmacksinneszellen können nur zwischen den Geschmacksqualitäten sauer, bitter, salzig und umami unterscheiden."
+      },
+      {
+       "l": "b",
+       "text": "Auf der Zunge befinden sich auch Tast- und Schmerzsensoren."
+      },
+      {
+       "l": "c",
+       "text": "Adäquate Reiz für den Gehörsinn sind Schwingungen der Luftmoleküle bestimmter Intensität und Frequenz."
+      },
+      {
+       "l": "d",
+       "text": "Nozizeptoren reagieren auf Lichtreize."
+      },
+      {
+       "l": "e",
+       "text": "Merkelzellen reagieren auf Schmerzreize."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', 'e']"
+     ]
+    },
+    {
+     "num": 17,
+     "text": "Welche Aussagen zu den Sinneswahrnehmungen bzw. den Sinnesorganen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.4491,
+     "y1": 0.6032,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rezeptoren der Tiefensensibilität befinden sich hauptsächlich im Bewegungsapparat und messen z.B. die Spannung der Muskeln oder Stellung der Gelenke."
+      },
+      {
+       "l": "b",
+       "text": "Die Sinneswahrnehmungen der Tiefensensibilität gelangen über den N. vagus in das Gehirn."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Oberflächensensibilität unterscheidet man Mechano-, Thermo- und Schmerzrezeptoren."
+      },
+      {
+       "l": "d",
+       "text": "Die Hörsinneszellen im Innenohr werden auch Vater-Pacini-Körperchen genannt."
+      },
+      {
+       "l": "e",
+       "text": "Die aufgenommenen Reize der Sinnesorgane werden im Cerebellum verarbeitet."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 18,
+     "text": "Welche Anteile des Nervensystems leiten Informationen nicht zum Gehirn?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.622,
+     "y1": 0.7471,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nervus glossopharyngeus"
+      },
+      {
+       "l": "b",
+       "text": "Nervus opticus"
+      },
+      {
+       "l": "c",
+       "text": "Afferente Nerven"
+      },
+      {
+       "l": "d",
+       "text": "Motorische Nerven"
+      },
+      {
+       "l": "e",
+       "text": "Efferente Nerven"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "title": "SINNESORGANE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie den Fachbegriffen in Liste 1 die korrekte Übersetzung/Erläuterung aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1265,
+     "y1": 0.3637,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Cornea"
+      },
+      {
+       "n": 2,
+       "text": "Konjunktiva"
+      },
+      {
+       "n": 3,
+       "text": "Retina"
+      },
+      {
+       "n": 4,
+       "text": "Choroidea"
+      },
+      {
+       "n": 5,
+       "text": "Macula lutea"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Gelber Fleck, Stelle des schärfsten Sehens ) Hornhaut ) Netzhaut"
+      },
+      {
+       "l": "d",
+       "text": "Aderhaut Bindehaut"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie den Begriffen 1. - 5. die Buchstaben der Abbildung richtig zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.3823,
+     "y1": 0.6177,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ohrtrompete Amboss"
+      },
+      {
+       "n": 3,
+       "text": "Steigbügel"
+      },
+      {
+       "n": 4,
+       "text": "Trommelfell"
+      },
+      {
+       "n": 5,
+       "text": "Hammer d) c) a)"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild",
+      "Liste 1 Nummerierung unvollständig: [1, 3, 4, 5]"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {},
+   "unnumbered": [
+    {
+     "key": "b,c",
+     "y": 0.16424418641054195,
+     "page": 1
+    },
+    {
+     "key": "b, e",
+     "y": 0.18158494850316664,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.20494186081330934,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.22238372068372758,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.36773255863892995,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.38517441910404626,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "2": {
+     "key": [
+      "1a",
+      "2a",
+      "3e",
+      "4b",
+      "5c"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1b, 2e, 3c, 4d, 5a",
+     "y": 0.16909342380800796,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

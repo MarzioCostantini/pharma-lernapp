@@ -1,0 +1,957 @@
+{
+ "id": "blut-nmg",
+ "topic": "Blut, Lymphe, Immunologie",
+ "subtopic": "Blut und Lymphe NMG",
+ "qFile": "Übungsaufgaben Blut und Lymphe NMG, MC und Zusatzfragen V2.pdf",
+ "lFile": "Lösungsbogen Blut und Lymphe NMG, MC und Zusatzfragen V2.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text"
+ ],
+ "sModes": [
+  "ocr",
+  "text"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "BLUT UND LYMPHE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche der folgenden Aussagen zu Blut und Lymphe sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1506,
+     "y1": 0.2891,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Blut besteht aus freien Blutkörperchen und festem Blutplasma."
+      },
+      {
+       "l": "b",
+       "text": "Die Bildung der Lymphe erfolgt durch die unterschiedlichen Druckverhältnisse im arteriellen und venösen Kapillargebiet des Gefäßsystems."
+      },
+      {
+       "l": "c",
+       "text": "Das Blutplasma besteht zu 90% aus Wasser mit darin gelösten kleinen Molekülen und Plasmaproteinen."
+      },
+      {
+       "l": "d",
+       "text": "Die Lymphe wird vollständig über die Nieren nach außen ausgeschieden."
+      },
+      {
+       "l": "e",
+       "text": "Der Proteingehalt der Lymphe liegt deutlich höher als der Proteinanteil des Blutplasmas."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche der folgenden Aussagen zur Hämatopoese sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.3086,
+     "y1": 0.4157,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Hämatopoese findet direkt neben dem roten Knochenmark statt."
+      },
+      {
+       "l": "b",
+       "text": "Die Bildung der Blutbestandteile erfolgt aus pluripotenten Stammzellen."
+      },
+      {
+       "l": "c",
+       "text": "Die Differenzierung wird u.a. über koloniestimulierende Faktoren (CSF) gesteuert."
+      },
+      {
+       "l": "d",
+       "text": "Der Botenstoff EPO steuert die Bildung von Granulozyten."
+      },
+      {
+       "l": "e",
+       "text": "Hämatopoese wird auch Blutmauserung genannt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Welche Eigenschaft von Blutbestandteilen ist richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4353,
+     "y1": 0.5424,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die gut verformbaren Erythrozyten dienen dem Eisentransport im Blut."
+      },
+      {
+       "l": "b",
+       "text": "Bei den Blutproteinen zählt man die Antikörper zu den Albuminen."
+      },
+      {
+       "l": "c",
+       "text": "Die Leukozyten werden im weißen Knochenmark gebildet und sind Abwehrzellen."
+      },
+      {
+       "l": "d",
+       "text": "Bei den Granulozyten kann man anhand des Färbeverhaltens das Alter bestimmen."
+      },
+      {
+       "l": "e",
+       "text": "Die Thrombozyten spielen eine wichtige Rolle beim Abdichten von Wunden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussagen zu Erythrozyten sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.5619,
+     "y1": 0.669,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Erythrozyten sind flexible, bikonvexe Scheiben."
+      },
+      {
+       "l": "b",
+       "text": "Die durchschnittliche Lebensdauer eines Erythrozyten beträgt ca. 120 Tage."
+      },
+      {
+       "l": "c",
+       "text": "Erythrozyten besitzen einen Zellkern, jedoch keine Mitochondrien."
+      },
+      {
+       "l": "d",
+       "text": "Erythrozyten enthalten überwiegend Hämoglobin und einem stark ausgeprägte Spindelapparat."
+      },
+      {
+       "l": "e",
+       "text": "Funktionsuntüchtige Erythrozyten werden hauptsächlich in der Milz abgebaut."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Aussagen zu Erythrozyten sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6885,
+     "y1": 0.7956,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Lebensdauer der Erythrozyten beträgt ca. 360 Tage."
+      },
+      {
+       "l": "b",
+       "text": "Erythrozyten besitzen einen bikonkaven Zellkern."
+      },
+      {
+       "l": "c",
+       "text": "Das Hämoglobin der Erythrozyten dient dem O2-Transport."
+      },
+      {
+       "l": "d",
+       "text": "Die Erythrozyten besitzen keine Mitochondrien."
+      },
+      {
+       "l": "e",
+       "text": "Zur Erythrozytenbildung ist Vitamin K wichtig."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Bei der Erythropoese verliert welche der genannten Zellen ihren Kern?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.8151,
+     "y1": 0.9065,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pluripotente Knochenmarkzelle"
+      },
+      {
+       "l": "b",
+       "text": "Proerythroblast"
+      },
+      {
+       "l": "c",
+       "text": "Erythroblast"
+      },
+      {
+       "l": "d",
+       "text": "Retikulozyt"
+      }
+     ],
+     "flags": [
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Was versteht man unter dem Hämatokrit?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1039,
+     "y1": 0.2273,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Der Hämatokrit beschreibt",
+     "options": [
+      {
+       "l": "a",
+       "text": "das Verhältnis von Erythrozyten zu Leukozyten."
+      },
+      {
+       "l": "b",
+       "text": "die Konzentration der Plasmaproteine."
+      },
+      {
+       "l": "c",
+       "text": "das Verhältnis von jungen zu alten Granulozyten."
+      },
+      {
+       "l": "d",
+       "text": "den Anteil der zellulären Bestandteile am Gesamtblutvolumen."
+      },
+      {
+       "l": "e",
+       "text": "die Blutgerinnungszeit."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche der folgenden Aussagen zum Hämoglobin sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.2467,
+     "y1": 0.3695,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hämoglobin ist ein Protein."
+      },
+      {
+       "l": "b",
+       "text": "Jedes Hämoglobinmolekül enthält fünf Polypeptidketten (Globine)."
+      },
+      {
+       "l": "c",
+       "text": "Jede Polypeptidkette des Hämoglobins hat zwei Häm-Gruppen gebunden."
+      },
+      {
+       "l": "d",
+       "text": "Die Häm-Gruppe enthält ein zweiwertiges Mangan-Ion im Zentrum."
+      },
+      {
+       "l": "e",
+       "text": "Das Mangan-Ion des Hämoglobins kann ein Sauerstoffmolekül binden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche Aussagen zum Hämoglobin sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.3891,
+     "y1": 0.5119,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hämoglobin ist der rote Blutfarbstoff."
+      },
+      {
+       "l": "b",
+       "text": "Jedes Hämoglobin-Molekül bindet acht Sauerstoffmoleküle."
+      },
+      {
+       "l": "c",
+       "text": "Das Hämoglobin- Molekül ist ein α2 β2-Heteropentamer."
+      },
+      {
+       "l": "d",
+       "text": "Hämoglobin mit gebundenem Sauerstoff weist eine dunkelrote Farbe aus."
+      },
+      {
+       "l": "e",
+       "text": "Jedes Hämoglobin-Molekül enthält vier Magnesium-Ionen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Welche Aussagen zum Hämoglobin sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.5314,
+     "y1": 0.6699,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Abbau des Hämoglobins erfolgt ausschließlich in der Leber."
+      },
+      {
+       "l": "b",
+       "text": "Das Hämoglobin spielt eine wesentliche Rolle als Pufferprotein im Blut."
+      },
+      {
+       "l": "c",
+       "text": "Das Hämoglobin wird ohne metabolisiert zu werden über die Nieren ausgeschieden."
+      },
+      {
+       "l": "d",
+       "text": "Das Eisen in der Häm-Gruppe des Hämoglobins kann nicht wiederverwertet werden."
+      },
+      {
+       "l": "e",
+       "text": "Die Globin-Gruppen des Hämoglobins werden in Form von Sterkobilin und Urobilinogen nach außen ausgeschieden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussage zu den Blutgruppen ist richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.6895,
+     "y1": 0.8593,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Menschen mit der Blutgruppe 0 haben in ihrem Plasma keine Agglutinine."
+      },
+      {
+       "l": "b",
+       "text": "Wer die Blutgruppe A hat, besitzt in seinem Blutplasma Agglutinine Anti-A."
+      },
+      {
+       "l": "c",
+       "text": "Wer die Blutgruppe AB hat, besitzt in seinem Blutplasma die Agglutinine Anti-A und Anti-B."
+      },
+      {
+       "l": "d",
+       "text": "Die Agglutinogene als Kennzeichen der Blutgruppen sind an der Oberfläche der Erythrozyten. Die Agglutinine Anti-A und/oder Anti-B liegen bei entsprechender Blutgruppenkonstellation im Blutplasma vor."
+      },
+      {
+       "l": "e",
+       "text": "Nur etwa 15% der Menschen sind Rhesus-positiv."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Was ist unter anderem für die Blutgruppe B typisch?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.1039,
+     "y1": 0.2279,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Ein Mensch mit der Blutgruppe B besitzt …",
+     "options": [
+      {
+       "l": "a",
+       "text": "Antigen A."
+      },
+      {
+       "l": "b",
+       "text": "Antikörper gegen B."
+      },
+      {
+       "l": "c",
+       "text": "Antigen B."
+      },
+      {
+       "l": "d",
+       "text": "keine Antikörper."
+      },
+      {
+       "l": "e",
+       "text": "kein Antigen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Welche Aussagen zu Thrombozyten sind richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2473,
+     "y1": 0.3543,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Thrombozyten sind an der Blutgerinnung beteiligt."
+      },
+      {
+       "l": "b",
+       "text": "Thrombozyten entstehen durch Mitoseteilung der Megakaryozyten."
+      },
+      {
+       "l": "c",
+       "text": "Die Anzahl der Thrombozyten im Blut beträgt ca. 250 000 bis 400 000/mm3."
+      },
+      {
+       "l": "d",
+       "text": "Thrombozyten sind kernhaltig."
+      },
+      {
+       "l": "e",
+       "text": "Thrombozyten sind an der spezifischen Abwehr beteiligt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Welche Erläuterungen zum Wundverschluss sind richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.3739,
+     "y1": 0.481,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Durch Aktivierung der Thrombozyten bilden diese einen Thrombozytenpfropf."
+      },
+      {
+       "l": "b",
+       "text": "Die Bildung eines Fibrin-Gerinnsels wird durch Plasmin unterstützt."
+      },
+      {
+       "l": "c",
+       "text": "Kalziumionen sind für die Abdichtung der Wunde erforderlich."
+      },
+      {
+       "l": "d",
+       "text": "Der Wundverschluss läuft mit aktiver Beteiligung der Erythrozyten ab."
+      },
+      {
+       "l": "e",
+       "text": "Ein Mangel an Blutgerinnungsfaktoren führt zu einer Verkürzung der Gerinnungszeit."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen zu Blutplasma und Blutserum sind richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.5005,
+     "y1": 0.6389,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Serum unterscheidet sich vom Plasma durch das Fehlen des Blutgerinnungsfaktors XIV (Fibrinogen)."
+      },
+      {
+       "l": "b",
+       "text": "Der größte Anteil der Blutplasmaproteine entfällt auf die Globuline."
+      },
+      {
+       "l": "c",
+       "text": "Plasmaproteine können die Kapillarwände nicht passieren."
+      },
+      {
+       "l": "d",
+       "text": "Natrium- und Chlorid-Ionen haben einen großen Anteil an der Elektrolytkonzentration im Blutplasma."
+      },
+      {
+       "l": "e",
+       "text": "Der kolloidosmotische Druck des Blutserums und des Blutplasmas ist gleich."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Zur Aufrechterhaltung des pH-Wertes hat das Blut diverse Puffersysteme. Welche Bestandteile im Blut haben eine Pufferfunktion?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.6585,
+     "y1": 0.7975,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hydrogencarbonat-Ionen"
+      },
+      {
+       "l": "b",
+       "text": "Wasser"
+      },
+      {
+       "l": "c",
+       "text": "Phosphat"
+      },
+      {
+       "l": "d",
+       "text": "H2O2"
+      },
+      {
+       "l": "e",
+       "text": "Thrombozyten"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Welche der folgenden Begriffe sind häufige Bestandteile der Lymphe?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.1039,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gallensäuren"
+      },
+      {
+       "l": "b",
+       "text": "Lactat"
+      },
+      {
+       "l": "c",
+       "text": "Erythrozyten"
+      },
+      {
+       "l": "d",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "e",
+       "text": "Chylomikronen"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zusatz-Übungsaufgaben",
+   "title": "BLUT UND LYMPHE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie die Erläuterungen aus Liste 2 den entsprechenden Blutbestandteilen in Liste 1 zu.",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1506,
+     "y1": 0.3854,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Erythrozyten"
+      },
+      {
+       "n": 2,
+       "text": "Granulozyten"
+      },
+      {
+       "n": 3,
+       "text": "Thrombozyten"
+      },
+      {
+       "n": 4,
+       "text": "Monozyten"
+      },
+      {
+       "n": 5,
+       "text": "B-Lymphozyten"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "wandern ins Gewebe und differenzieren zu Makrophagen"
+      },
+      {
+       "l": "b",
+       "text": "spielen bei der Blutgerinnung eine wichtige Rolle"
+      },
+      {
+       "l": "c",
+       "text": "sind für den Sauerstofftransport verantwortlich"
+      },
+      {
+       "l": "d",
+       "text": "werden nach Aktivierung zu Plasmazellen"
+      },
+      {
+       "l": "e",
+       "text": "werden auf Grund des Färbeverhaltens in drei Gruppen eingeteilt"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie die Aussagen der Liste 2 den Granulozytenarten in Liste 1 zu.",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.4048,
+     "y1": 0.5606,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "neutrophile Granulozyten"
+      },
+      {
+       "n": 2,
+       "text": "eosinophile Granulozyten"
+      },
+      {
+       "n": 3,
+       "text": "basophile Granulozyten"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Die Zellen dieser Granulozytenart werden als Mastzellen des Blutes bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "geben insbesondere zur Bakterientötung Sauerstoffradikale ab."
+      },
+      {
+       "l": "c",
+       "text": "dienen u.a. zur Abwehr von Wurminfektionen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Bringen Sie die einzelnen Schritte der primären Hämostase in die richtige Reihenfolge.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.58,
+     "y1": 0.7209,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beginnende Quervernetzung mittels Fibrinogen"
+      },
+      {
+       "l": "b",
+       "text": "Thromboxan-Ausschüttung"
+      },
+      {
+       "l": "c",
+       "text": "Thrombozytenpfropf"
+      },
+      {
+       "l": "d",
+       "text": "Thrombozyten-Aktivierung durch Kontakt mit Kollagen"
+      },
+      {
+       "l": "e",
+       "text": "COX-Aktivierung 1. 2. 3."
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"1. 2. 3.\"",
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussagen sind korrekt: Aussage 1: Bei relativem Sauerstoffmangel, z. B. in großen Höhen, steigt der Hämatokrit an, Verknüpfung: weil Aussage 2: bei relativem Sauerstoffmangel aufgrund einer vermehrten Erythropoetinausschüttung die Erythrozytenanzahl zunimmt.",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.1039,
+     "y1": 0.292,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "3": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "9": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "16": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "17": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "b,c",
+     "y": 0.18168604666602262,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1c",
+      "2e",
+      "3b",
+      "4a",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1d",
+      "2e",
+      "3b",
+      "4a",
+      "5c"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "blut-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1c",
+      "2e",
+      "3b",
+      "4a",
+      "5d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1d",
+      "2e",
+      "3b",
+      "4a",
+      "5c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

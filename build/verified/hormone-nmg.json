@@ -1,0 +1,1349 @@
+{
+ "id": "hormone-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Bei welchen der aufgelisteten Drüsen handelt es sich um ausschließlich endokrine Drüsen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "b",
+       "text": "Pankreas"
+      },
+      {
+       "l": "c",
+       "text": "Prostata"
+      },
+      {
+       "l": "d",
+       "text": "Niere"
+      },
+      {
+       "l": "e",
+       "text": "Nebennieren"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussage zum Hormonsystem ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipophile Hormone werden mit Hilfe von Plasmaproteinen im Blut transportiert."
+      },
+      {
+       "l": "b",
+       "text": "Hormone sind von Osteoblasten gebildete chemische Botenstoffe."
+      },
+      {
+       "l": "c",
+       "text": "Die Wirkung von Hormonen ist im Vergleich zu nervalen Reizen schneller und lang anhaltender."
+      },
+      {
+       "l": "d",
+       "text": "Man unterscheidet Gewebshormone, Zellhormone und Pheromone."
+      },
+      {
+       "l": "e",
+       "text": "Hormone werden von exokrinen Drüsen ins Blut abgegeben."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche der Aussagen über ACTH sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist ein Steroidhormon."
+      },
+      {
+       "l": "b",
+       "text": "Es hat stimulierende Wirkung auf das Nebennierenmark."
+      },
+      {
+       "l": "c",
+       "text": "Es ist ein glandotropes Hormon."
+      },
+      {
+       "l": "d",
+       "text": "Es hat stimulierende Wirkung auf die Bildung von Oxytocin."
+      },
+      {
+       "l": "e",
+       "text": "Es wird auch als adrenocorticotropes Hormon bezeichnet."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche der Aussagen über Corticotropin (ACTH) sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es hat eine stimulierende Wirkung auf die Nebennierenrinde."
+      },
+      {
+       "l": "b",
+       "text": "Es ist ein Proteohormon."
+      },
+      {
+       "l": "c",
+       "text": "Es hat stimulierende Wirkung auf das Nebennierenmark."
+      },
+      {
+       "l": "d",
+       "text": "Es ist ein Steroidhormon."
+      },
+      {
+       "l": "e",
+       "text": "Es hat stimulierende Wirkung auf die Bildung von Oxytocin."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche direkte Wirkung besitzt TRH?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anregung der Schilddrüsenzellen zur T3-/T4-Freisetzung"
+      },
+      {
+       "l": "b",
+       "text": "Förderung des Einbaus von Jod in die Vorstufen der Schilddrüsenhormone"
+      },
+      {
+       "l": "c",
+       "text": "Anregung des Schilddrüsenwachstums"
+      },
+      {
+       "l": "d",
+       "text": "Anregung des Hypophysenvorderlappens zur Thyroxin-Freisetzung"
+      },
+      {
+       "l": "e",
+       "text": "Anregung des Hypophysenvorderlappens zur TSH-Freisetzung"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "T3/T4 sind im PDF nicht tiefgestellt gedruckt; so übernommen."
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Bei welcher Zusammenstellung von Hypophysenhormonen handelt es sich ausschließlich um Hormone des Hypophysenvorderlappens?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Adiuretin, Thyreotropin, Somatotropin, Prolaktin"
+      },
+      {
+       "l": "b",
+       "text": "Thyreotropin, Corticotropin, Somatotropin"
+      },
+      {
+       "l": "c",
+       "text": "Lutropin, Oxytocin, Thyreotropin, Somatotropin"
+      },
+      {
+       "l": "d",
+       "text": "Somatotropin, Adiuretin, Thyreotropin, Prolaktin"
+      },
+      {
+       "l": "e",
+       "text": "Adiuretin, Lutropin, Oxytocin, Prolaktin"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Effektorische Hormone lassen sich bestimmten direkten Hauptwirkungen zuordnen. Welche Zuordnung ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Uteruskontraktion wird durch Adiuretin hervorgerufen."
+      },
+      {
+       "l": "b",
+       "text": "Die Milchproduktion wird durch Oxytocin ausgelöst."
+      },
+      {
+       "l": "c",
+       "text": "Die Umwandlung der Uterusschleimhaut zur Sekretionsphase erfolgt durch Prolaktin."
+      },
+      {
+       "l": "d",
+       "text": "Die Senkung des Ca⁺⁺-Spiegels im Plasma wird durch Calcitonin hervorgerufen."
+      },
+      {
+       "l": "e",
+       "text": "Eine Steigerung des körperlichen Stoffwechsels erfolgt durch Gestagene."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussagen über Hormonrezeptoren sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hormonrezeptoren können in der Zellmembran oder intrazellulär vorliegen."
+      },
+      {
+       "l": "b",
+       "text": "Die Anzahl der Hormonrezeptoren ist immer gleich."
+      },
+      {
+       "l": "c",
+       "text": "Einige Hormonrezeptoren veranlassen nach Stimulation die Bildung zellinterner Botenstoffe (Second messenger)."
+      },
+      {
+       "l": "d",
+       "text": "Steroidhormonrezeptoren liegen immer extrazellulär vor."
+      },
+      {
+       "l": "e",
+       "text": "Hormonrezeptoren sind generell unspezifisch."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf „second messenger“ (zweite Boten) zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Second messenger“ werden schon vor der Aktivierung eines membranständigen Rezeptors gebildet."
+      },
+      {
+       "l": "b",
+       "text": "„Second messenger“ sind intrazelluläre Botenstoffe."
+      },
+      {
+       "l": "c",
+       "text": "Neurotransmitter sind „second messenger“."
+      },
+      {
+       "l": "d",
+       "text": "Hormone sind „second messenger“."
+      },
+      {
+       "l": "e",
+       "text": "Ein wichtiger „second messenger“ ist cAMP."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Rezeptoren sind nicht membranständig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schilddrüsenhormon-Rezeptoren"
+      },
+      {
+       "l": "b",
+       "text": "Angiotensin II-Rezeptoren"
+      },
+      {
+       "l": "c",
+       "text": "Insulin-Rezeptoren"
+      },
+      {
+       "l": "d",
+       "text": "Adrenerge Rezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "Steroidhormon-Rezeptoren"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "„nicht“ ist im Original unterstrichen."
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Hormone werden vom Pankreas abgegeben?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Insulin"
+      },
+      {
+       "l": "b",
+       "text": "Glykogen"
+      },
+      {
+       "l": "c",
+       "text": "Pepsin"
+      },
+      {
+       "l": "d",
+       "text": "Gastrin"
+      },
+      {
+       "l": "e",
+       "text": "Glukagon"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen zum Pankreas sind richtig?",
+     "stem": "Das Pankreas …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "gibt mit seinen exokrinen Drüsen Hormone in die Blutbahn ab."
+      },
+      {
+       "l": "b",
+       "text": "gibt mit seinen endokrinen Drüsen Hormone in die Blutbahn ab."
+      },
+      {
+       "l": "c",
+       "text": "bedient mit seinen endokrinen Drüsen die Verdauung."
+      },
+      {
+       "l": "d",
+       "text": "bedient mit seinen exokrinen Drüsen den Glucosestoffwechsel."
+      },
+      {
+       "l": "e",
+       "text": "gibt mit seinen exokrinen Drüsen Enzyme zum Verdauungssaft ab."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussage zu Insulin ist richtig?",
+     "stem": "Insulin",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "wird von den A-Zellen der Langerhans-Inseln des Pankreas gebildet."
+      },
+      {
+       "l": "b",
+       "text": "erhöht den Blutzuckerspiegel."
+      },
+      {
+       "l": "c",
+       "text": "fördert die Umwandlung von Glucose in Glykogen in bestimmten Geweben."
+      },
+      {
+       "l": "d",
+       "text": "fördert die Glukoneogenese."
+      },
+      {
+       "l": "e",
+       "text": "wird, durch den Sympathikus gefördert, freigesetzt."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche physiologischen Prozesse werden von Insulin gesteuert?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aktivierung des Fettsäuren-Abbaus"
+      },
+      {
+       "l": "b",
+       "text": "Aktivierung des Glykogen-Abbaus"
+      },
+      {
+       "l": "c",
+       "text": "Hemmt die Glucose-Aufnahme in Muskelzellen und Fettzellen"
+      },
+      {
+       "l": "d",
+       "text": "Wachstumsförderung"
+      },
+      {
+       "l": "e",
+       "text": "Aktivierung der Proteinbiosynthese"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussage zu Östrogenwirkungen ist richtig?",
+     "stem": "Östrogene",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "bewirken im Endometrium die Sekretionsphase."
+      },
+      {
+       "l": "b",
+       "text": "fördern das Längenwachstum."
+      },
+      {
+       "l": "c",
+       "text": "erniedrigen die Viskosität des Zervikalsekretes."
+      },
+      {
+       "l": "d",
+       "text": "wirken katabol."
+      },
+      {
+       "l": "e",
+       "text": "prägen die sekundären männlichen Geschlechtsmerkmale."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussage zu Cortisol ist richtig?",
+     "stem": "Cortisol ist ein",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Peptidhormon"
+      },
+      {
+       "l": "b",
+       "text": "Steroidhormon"
+      },
+      {
+       "l": "c",
+       "text": "Gewebshormon"
+      },
+      {
+       "l": "d",
+       "text": "Aminosäurederivat"
+      },
+      {
+       "l": "e",
+       "text": "Proteohormon"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Cortisol hat ein ausgesprochen breites Wirkungsspektrum. Welche der folgenden physiologischen Wirkungen wird nicht von Cortisol verursacht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Steigerung der Herztätigkeit"
+      },
+      {
+       "l": "b",
+       "text": "Verengung der Blutgefäße in der Haut und im Verdauungssystem"
+      },
+      {
+       "l": "c",
+       "text": "Hemmung der Glucoseaufnahme in die Zellen"
+      },
+      {
+       "l": "d",
+       "text": "Hemmung der Wasserausscheidung"
+      },
+      {
+       "l": "e",
+       "text": "Hemmung der Magensaftsekretion"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "„nicht“ ist im Original unterstrichen."
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Die Nieren sind Ausscheidungsorgan und endokrines Organ. Welche Aussagen zur Niere als endokrines Organ sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Nieren produzieren hydrophile Hormone."
+      },
+      {
+       "l": "b",
+       "text": "Die Nieren sezernieren Renin ins Tubulussystem."
+      },
+      {
+       "l": "c",
+       "text": "Ein Peptidhormon der Niere wirkt auf das rote Knochenmark."
+      },
+      {
+       "l": "d",
+       "text": "Ein Hormon der Niere spaltet Angiotensin."
+      },
+      {
+       "l": "e",
+       "text": "Ein Hormon der Niere ist an der kurzfristigen Blutdruckregulation beteiligt."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussage zu Histamin ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Histamin kontrahiert die Arteriolen."
+      },
+      {
+       "l": "b",
+       "text": "Histamin ist eine Entzündung erregende Substanz."
+      },
+      {
+       "l": "c",
+       "text": "Histamin steigert die Durchlässigkeit der Kapillaren."
+      },
+      {
+       "l": "d",
+       "text": "Histamin spielt eine entscheidende Rolle bei allergischen Reaktionen vom Soforttyp."
+      },
+      {
+       "l": "e",
+       "text": "Histamin findet sich unter anderen in den Mastzellen."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Aussage zu T3 (Triiodthyronin) trifft zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "T3 ist ein Aminosäurederivat aus Tryptophan."
+      },
+      {
+       "l": "b",
+       "text": "T3 erhöht den Grundumsatz."
+      },
+      {
+       "l": "c",
+       "text": "T3 erniedrigt die Herzfrequenz."
+      },
+      {
+       "l": "d",
+       "text": "Die Freisetzung von T3 erfolgt aus der Adenohypophyse."
+      },
+      {
+       "l": "e",
+       "text": "T3 hat eine schwächere Wirkung als T4."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Wirkung kann Prostaglandinen nicht zugeschrieben werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie steigern die Empfindlichkeit von Nozizeptoren."
+      },
+      {
+       "l": "b",
+       "text": "Sie bewirken eine Bronchodilatation."
+      },
+      {
+       "l": "c",
+       "text": "Sie verbessern die Nierendurchblutung."
+      },
+      {
+       "l": "d",
+       "text": "Sie erzeugen Fieber."
+      },
+      {
+       "l": "e",
+       "text": "Sie stimulieren die Magensäureproduktion."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "„nicht“ ist im Original unterstrichen."
+    }
+   ]
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt einen hormonellen Regelkreis des Hypothalamus. Ordnen Sie die Hormone den richtigen Orten im Regelkreis zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "ein effektorisches Hormon"
+      },
+      {
+       "n": 2,
+       "text": "ein glandotropes Hormon"
+      },
+      {
+       "n": 3,
+       "text": "ein Releasing-Hormon"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2b",
+      "3a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Liste 2 (a, b, c) existiert nur als Beschriftung im Regelkreis-Schema."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Manche Hypophysenhormone wirken auf Hormondrüsen, andere haben selbst einen Effekt. Ordnen Sie den Hormonen in Liste 1 die entsprechenden Aussagen in Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Wachstumshormon (STH)"
+      },
+      {
+       "n": 2,
+       "text": "Adiuretin (ADH)"
+      },
+      {
+       "n": 3,
+       "text": "Thyreotropin (TSH)"
+      },
+      {
+       "n": 4,
+       "text": "Corticotropin (ACTH)"
+      },
+      {
+       "n": 5,
+       "text": "Melanotropin (MSH)"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Effektorisches Hormon des Hypophysenvorderlappens."
+      },
+      {
+       "l": "b",
+       "text": "Glandotropes Hormon des Hypophysenvorderlappens."
+      },
+      {
+       "l": "c",
+       "text": "Effektorisches Hormon des Hypophysenhinterlappens."
+      },
+      {
+       "l": "d",
+       "text": "Glandotropes Hormon des Hypophysenhinterlappens."
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3b",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Hormonen in Liste 1 die entsprechende Hormongruppe aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Wachstumshormon (STH)"
+      },
+      {
+       "n": 2,
+       "text": "Schilddrüsenhormon (T4)"
+      },
+      {
+       "n": 3,
+       "text": "Prolaktin (PRL)"
+      },
+      {
+       "n": 4,
+       "text": "Aldosteron"
+      },
+      {
+       "n": 5,
+       "text": "Insulin"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Peptidhormon"
+      },
+      {
+       "l": "b",
+       "text": "Steroidhormon"
+      },
+      {
+       "l": "c",
+       "text": "Aminosäurederivat"
+      },
+      {
+       "l": "d",
+       "text": "Geschlechtshormon"
+      },
+      {
+       "l": "e",
+       "text": "Hormon des Nebennierenmarks"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3a",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Hormonen in Liste 1 die Hormongruppen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "TSH"
+      },
+      {
+       "n": 2,
+       "text": "Adrenalin"
+      },
+      {
+       "n": 3,
+       "text": "Prostaglandine"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Proteo- bzw. Peptidhormone"
+      },
+      {
+       "l": "b",
+       "text": "Derivate der Arachidonsäure"
+      },
+      {
+       "l": "c",
+       "text": "Derivate der Aminosäure Tyrosin"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Hormonen in Liste 1 die entsprechende Hormondrüse aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Wachstumshormon (STH)"
+      },
+      {
+       "n": 2,
+       "text": "Thyroxin (T4)"
+      },
+      {
+       "n": 3,
+       "text": "Insulin"
+      },
+      {
+       "n": 4,
+       "text": "Aldosteron"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Pankreas"
+      },
+      {
+       "l": "b",
+       "text": "Hypothalamus"
+      },
+      {
+       "l": "c",
+       "text": "Hypophyse"
+      },
+      {
+       "l": "d",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "e",
+       "text": "Nebennierenrinde"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Hormonen in Liste 1 ihre jeweilige Wirkung in Liste 2 korrekt zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Gonadotropin-Releasinghormon"
+      },
+      {
+       "n": 2,
+       "text": "Adrenocorticotropes Hormon"
+      },
+      {
+       "n": 3,
+       "text": "Luteinisierendes Hormon (LH)"
+      },
+      {
+       "n": 4,
+       "text": "Vasopressin"
+      },
+      {
+       "n": 5,
+       "text": "Cortisol"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Sicherung der Energieversorgung"
+      },
+      {
+       "l": "b",
+       "text": "Auslösen des Eisprungs, Gelbkörperbildung"
+      },
+      {
+       "l": "c",
+       "text": "Kontrolle des Wasserhaushalts"
+      },
+      {
+       "l": "d",
+       "text": "Kontrolle der Freisetzung von Cortisol"
+      },
+      {
+       "l": "e",
+       "text": "Stimulation der Freisetzung von FSH und LH"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2d",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Hormonen in der Liste 1 ihre jeweilige Wirkung aus der Liste 2 korrekt zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Insulin"
+      },
+      {
+       "n": 2,
+       "text": "Glukagon"
+      },
+      {
+       "n": 3,
+       "text": "Progesteron"
+      },
+      {
+       "n": 4,
+       "text": "Testosteron"
+      },
+      {
+       "n": 5,
+       "text": "Adrenalin"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Stressreaktion"
+      },
+      {
+       "l": "b",
+       "text": "Regulation des Menstruationszyklus"
+      },
+      {
+       "l": "c",
+       "text": "Ausbildung männlicher Geschlechtsorgane"
+      },
+      {
+       "l": "d",
+       "text": "Erhöhung des Blutzuckerspiegels"
+      },
+      {
+       "l": "e",
+       "text": "Senkung des Blutzuckerspiegels"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2d",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "zuordnung",
+     "text": "In welcher Reihenfolge wird der Menstruationszyklus durchlaufen? Beginnen Sie mit der Progesteron-Mangelblutung.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Proliferationsphase"
+      },
+      {
+       "l": "b",
+       "text": "Sekretionsphase"
+      },
+      {
+       "l": "c",
+       "text": "Menstruation"
+      },
+      {
+       "l": "d",
+       "text": "Ovulation"
+      },
+      {
+       "l": "e",
+       "text": "Ischämiephase"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2a",
+      "3d",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Reihenfolgeaufgabe: Positionen 1.–5. als Kästchen mit Pfeilen gedruckt."
+    },
+    {
+     "num": 9,
+     "type": "zuordnung",
+     "text": "Die Abbildung schematisiert den Syntheseweg von Prostaglandinen. Ordnen Sie die fehlenden Begriffe aus Liste 1 der Abbildung richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Thromboxan"
+      },
+      {
+       "l": "b",
+       "text": "Leukotriene"
+      },
+      {
+       "l": "c",
+       "text": "Cyclooxygenasen"
+      },
+      {
+       "l": "d",
+       "text": "Lipoxygenase"
+      },
+      {
+       "l": "e",
+       "text": "Phospholipase"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2d",
+      "3e",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Positionen 1–5 existieren nur als Kästchen in der Abbildung. Die gedruckte Überschrift der Buchstabenliste a–e lautet „Liste 1:“ (hier als liste2 geführt)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Die Fragen-PDF enthält handschriftliche Markierungen einer/s Lernenden (rote Kreise, Buchstaben, Zeichnung im Regelkreis von Zuordnung 1); ignoriert. Lösungen ausschließlich aus dem Lösungsbogen.",
+  "Seitennummern: Zuordnungen beginnen im PDF bei Seite 6 (gedruckte Seitenzahl 1)."
+ ]
+}

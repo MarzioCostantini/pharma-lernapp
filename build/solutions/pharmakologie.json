@@ -1,0 +1,386 @@
+{
+ "id": "pharmakologie",
+ "sections": [
+  {
+   "name": "Lösungen zu den Übungsaufgaben single",
+   "entries": {
+    "1": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [
+      "Nummer gelesen als 1, Tabellenposition 7"
+     ],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "16": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "19": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "26": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "27": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "28": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "29": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "30": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "31": {
+     "key": [
+      "a",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "32": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    }
+   }
+  },
+  {
+   "name": "Lösungen zu den Übungsaufgaben Zuordnung",
+   "entries": {
+    "0": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar",
+      "Nummerierung auf dieser Seite uneinheitlich",
+      "Nummer gelesen als 1, Tabellenposition 0"
+     ],
+     "page": 2
+    },
+    "1": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar",
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "2": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar",
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "3": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar",
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "4": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar",
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1e",
+      "2a",
+      "3c",
+      "4b",
+      "5d"
+     ],
+     "how": "glyph",
+     "flags": [
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "6": {
+     "key": [
+      "1c",
+      "2d",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "how": "glyph",
+     "flags": [
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    },
+    "7": {
+     "key": [
+      "1a",
+      "2c",
+      "3d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [
+      "Nummerierung auf dieser Seite uneinheitlich",
+      "Nummer gelesen als 1, Tabellenposition 7"
+     ],
+     "page": 2
+    },
+    "8": {
+     "key": [
+      "1b",
+      "2d",
+      "3c",
+      "4e",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [
+      "Nummerierung auf dieser Seite uneinheitlich"
+     ],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

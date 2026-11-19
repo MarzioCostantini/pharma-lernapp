@@ -1,0 +1,1314 @@
+{
+ "id": "nerven-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Medikamentengruppe gehört nicht zu den Psychopharmaka?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Antidepressiva"
+      },
+      {
+       "l": "b",
+       "text": "Tranquillantien"
+      },
+      {
+       "l": "c",
+       "text": "Analgetika"
+      },
+      {
+       "l": "d",
+       "text": "Analeptika"
+      },
+      {
+       "l": "e",
+       "text": "Neuroleptika"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen sind richtig?",
+     "stem": "Neuroleptika …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "sind Dopaminantagonisten."
+      },
+      {
+       "l": "b",
+       "text": "sind kompetitive Antagonisten am GABA-Rezeptor."
+      },
+      {
+       "l": "c",
+       "text": "sind Anticholinergika."
+      },
+      {
+       "l": "d",
+       "text": "sind MAO-Hemmer."
+      },
+      {
+       "l": "e",
+       "text": "können als Nebenwirkung ein Parkinson-Syndrom hervorrufen."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welches Wirkungsprofil ist nicht typisch für Benzodiazepine?",
+     "stem": "Benzodiazepine wirken …",
+     "hint": "(Anzahl der korrekten Antworten: 1)",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "antikonvulsiv."
+      },
+      {
+       "l": "b",
+       "text": "antiphlogistisch."
+      },
+      {
+       "l": "c",
+       "text": "muskelrelaxierend."
+      },
+      {
+       "l": "d",
+       "text": "sedierend."
+      },
+      {
+       "l": "e",
+       "text": "anxiolytisch."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Hinweiszeile im Original in runden statt eckigen Klammern gedruckt."
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche der folgenden Wirkstoffgruppen gehört zu den zentralen Muskelrelaxantien?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cholinergika"
+      },
+      {
+       "l": "b",
+       "text": "GABA-Agonisten"
+      },
+      {
+       "l": "c",
+       "text": "Acetylcholin-Agonisten"
+      },
+      {
+       "l": "d",
+       "text": "membrandepolarisierende Stoffe"
+      },
+      {
+       "l": "e",
+       "text": "Adrenozeptoragonisten"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Stoffe zählen zu den Lokalanästhetika?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Procain"
+      },
+      {
+       "l": "b",
+       "text": "Isoosmotische Acetylsalicylsäure"
+      },
+      {
+       "l": "c",
+       "text": "Halothan"
+      },
+      {
+       "l": "d",
+       "text": "Paracetmol"
+      },
+      {
+       "l": "e",
+       "text": "Lidocain"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "„Paracetmol“ so im Original (Tippfehler beibehalten)."
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welches Analgetikum wirkt nicht über eine Hemmung der Cyclooxygenase?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Indomethacin"
+      },
+      {
+       "l": "b",
+       "text": "Ibuprofen"
+      },
+      {
+       "l": "c",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "d",
+       "text": "Pethidin"
+      },
+      {
+       "l": "e",
+       "text": "Diclophenac"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "„Diclophenac“ so im Original."
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Stoffgruppe hemmt die Cyclooxygenase 2 selektiv?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Salicylate"
+      },
+      {
+       "l": "b",
+       "text": "Opioide"
+      },
+      {
+       "l": "c",
+       "text": "Coxibe"
+      },
+      {
+       "l": "d",
+       "text": "Oxicame"
+      },
+      {
+       "l": "e",
+       "text": "Glukokorticoide"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Analgetika verfügen über eine antiphlogistische Wirkung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Paracetamol"
+      },
+      {
+       "l": "b",
+       "text": "Acetylsalicylsäure"
+      },
+      {
+       "l": "c",
+       "text": "Opiate"
+      },
+      {
+       "l": "d",
+       "text": "Diclofenac"
+      },
+      {
+       "l": "e",
+       "text": "Cocain"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Wie wirken indirekte Sympathomimetika?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie hemmen den Parasympathikus."
+      },
+      {
+       "l": "b",
+       "text": "Sie aktivieren nikotinische Acetylcholinrezeptoren."
+      },
+      {
+       "l": "c",
+       "text": "Sie erhöhen die Noradrenalin-Konzentration im synaptischen Spalt."
+      },
+      {
+       "l": "d",
+       "text": "Sie senken die Acetylcholin-Konzentration im synaptischen Spalt."
+      },
+      {
+       "l": "e",
+       "text": "Sie aktivieren die Freisetzung von Adrenalin."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf das Antidepressivum Amitriptylin zu?",
+     "stem": "Amitriptylin …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "aktiviert die Wiederaufnahme von Noradrenalin und Serotonin in die präsynaptische Nervenendigung."
+      },
+      {
+       "l": "b",
+       "text": "wirkt zusätzlich relativ stark sedierend."
+      },
+      {
+       "l": "c",
+       "text": "gehört zu den tetrayzklischen Antidepressiva."
+      },
+      {
+       "l": "d",
+       "text": "hemmt die Monoaminoxidase."
+      },
+      {
+       "l": "e",
+       "text": "hemmt selektiv die Wiederaufnahme von Serotonin in die präsynaptische Nervenendigung."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "„tetrayzklischen“ so im Original."
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche der genannten medikamentösen und nicht-medikamentösen Therapien finden bei depressiven Störungen keine Anwendung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Noradrenalin-Antagonisten"
+      },
+      {
+       "l": "b",
+       "text": "Serotonin-Noradrenalin-Wiederaufnahmehemmer"
+      },
+      {
+       "l": "c",
+       "text": "Lichttherapie"
+      },
+      {
+       "l": "d",
+       "text": "Schlafentzug"
+      },
+      {
+       "l": "e",
+       "text": "Elektrokrampftherapie (EKT)"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Zuordnungen bei diesen psychiatrischen Erkrankungen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Depressive Episode - Noradrenalin-/Serotonin-Mangel"
+      },
+      {
+       "l": "b",
+       "text": "Depressive Episode - Dopamin-Überschuss"
+      },
+      {
+       "l": "c",
+       "text": "Schizophrenie - Dopamin-Mangel"
+      },
+      {
+       "l": "d",
+       "text": "Schizophrenie - Noradrenalin-/Serotonin-Mangel"
+      },
+      {
+       "l": "e",
+       "text": "Schizophrenie - Therapie mit Neuroleptika"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussage zum Morbus Parkinson trifft zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Patient hat eine sogenannte „Schüttellähmung“."
+      },
+      {
+       "l": "b",
+       "text": "Es ist eine Erkrankung des Diencephalons."
+      },
+      {
+       "l": "c",
+       "text": "Es ist eine Erkrankung der Pyramidenbahnen."
+      },
+      {
+       "l": "d",
+       "text": "Betroffen ist der Nucleus ruber."
+      },
+      {
+       "l": "e",
+       "text": "Ursache ist ein Dopamin-Mangel im Cortex."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Ein Patient, 75 Jahre, wird mit Symptomen des Parkinson- Syndroms in die Klinik eingeliefert. Bei dem Patienten stehen Rigor und Ruhetremor im Vordergrund. Welche Aussagen hierzu sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es handelt sich um eine Störung des Gleichgewichtes zwischen Acetylcholin und Dopamin."
+      },
+      {
+       "l": "b",
+       "text": "Es handelt sich um eine Störung des Gleichgewichtes zwischen Serotonin und Histamin."
+      },
+      {
+       "l": "c",
+       "text": "Anticholinergika mindern die Minussymptome."
+      },
+      {
+       "l": "d",
+       "text": "Levodopa mildert die Minussymptome (z.B. Akinese)."
+      },
+      {
+       "l": "e",
+       "text": "Levodopa fördert die Minussymptome (z.B. Akinese)."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "„Parkinson- Syndroms“ mit Leerzeichen nach dem Bindestrich so im Original (mitten in der Zeile, kein Zeilenumbruch)."
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zum Morbus Alzheimer treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im Hirnstamm findet man typische interzelluläre Amyloid-Plaques-Ablagerungen."
+      },
+      {
+       "l": "b",
+       "text": "Vom Zelluntergang sind in der Spätphase auch glutamaterge Neurone betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Es entwickelt sich oft eine Kleinhirn-Rindenatrophie."
+      },
+      {
+       "l": "d",
+       "text": "Acetylcholinesterase-Hemmer werden zur Therapie eingesetzt."
+      },
+      {
+       "l": "e",
+       "text": "Die neuronale Signalübertragung ist von der Erkrankung nicht betroffen."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Ursachen kann ein hirnorganisch bedingtes Psychosyndrom haben?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypersomnie"
+      },
+      {
+       "l": "b",
+       "text": "traumatische Schädigungen"
+      },
+      {
+       "l": "c",
+       "text": "juvenile corticale Plastizität"
+      },
+      {
+       "l": "d",
+       "text": "raumfordernde extrakranielle Prozesse"
+      },
+      {
+       "l": "e",
+       "text": "akute Zirkulationsstörungen"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussagen zur Multiplen Sklerose treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Entmarkungsherde befinden sich vorwiegend in der grauen Hirnsubstanz."
+      },
+      {
+       "l": "b",
+       "text": "Die Krankheit kann sowohl schubförmig als auch chronisch-progredient verlaufen."
+      },
+      {
+       "l": "c",
+       "text": "Die Magnetresonanztomographie (MRT) ist unter den bildgebenden Verfahren das Mittel der Wahl, um die klinische Verdachtsdiagnose zu stützen."
+      },
+      {
+       "l": "d",
+       "text": "Die Therapie erfolgt mit hohen Antibiotikadosen."
+      },
+      {
+       "l": "e",
+       "text": "Die Krankheit tritt meistens im Kindesalter auf."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussage zur Multiplen Sklerose trifft nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Autoimmunerkrankung des ZNS."
+      },
+      {
+       "l": "b",
+       "text": "Die myelinbildenden Oligodendrogliazellen werden zerstört."
+      },
+      {
+       "l": "c",
+       "text": "Es entstehen Glianarben."
+      },
+      {
+       "l": "d",
+       "text": "Es treten vorzugsweise sensible Ausfälle auf."
+      },
+      {
+       "l": "e",
+       "text": "Hoch dosierte Glukokortikoide können die Schubdauer verkürzen."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Substanzgruppe wird vorzugsweise zur Therapie der Schizophrenie eingesetzt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Johanniskrautextrakte"
+      },
+      {
+       "l": "b",
+       "text": "Lithium-Salze"
+      },
+      {
+       "l": "c",
+       "text": "Butyrophenone"
+      },
+      {
+       "l": "d",
+       "text": "MAO-Hemmer (Monoaminoxidase-Hemmer)"
+      },
+      {
+       "l": "e",
+       "text": "Dopamin-Antagonisten"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Hirnstoffwechselstörungen können nach heutigem Wissen zu dem Krankheitsbild Schizophrenie führen?",
+     "stem": "Störungen im …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Glutamat-Stoffwechsel"
+      },
+      {
+       "l": "b",
+       "text": "Acetylcholin-Stoffwechsel"
+      },
+      {
+       "l": "c",
+       "text": "Dopamin-Stoffwechsel"
+      },
+      {
+       "l": "d",
+       "text": "Histamin-Stoffwechsel"
+      },
+      {
+       "l": "e",
+       "text": "Noradrenalin-Stoffwechsel"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Frau M. ruft den Hausarzt an und berichtet ihm, ihr Mann kann plötzlich nicht mehr sprechen und ist bei Bewusstsein. Der Arzt beobachtet bei seinem Besuch zusätzlich eine leichte Hemiparese rechts. Welche Aussagen sind berechtigt bzw. welche Maßnahmen notwendig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Seine vorläufige Diagnose lautet: Verdacht auf Schlaganfall."
+      },
+      {
+       "l": "b",
+       "text": "Er vermutet den Insult in der linken Hirnhälfte."
+      },
+      {
+       "l": "c",
+       "text": "Die Symptomatik spricht für einen ausgedehnten hämorrhagischen Insult."
+      },
+      {
+       "l": "d",
+       "text": "Er sollte jetzt möglichst schnell ASS verabreichen."
+      },
+      {
+       "l": "e",
+       "text": "Der Arzt verordnet drei Tage strenge Bettruhe."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche klinische Symptomatik kennzeichnet die TIA (transitorische ischämische Attacke)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aphasie"
+      },
+      {
+       "l": "b",
+       "text": "Hemiparese der Armmuskulatur"
+      },
+      {
+       "l": "c",
+       "text": "Starke Übelkeit und Kopfschmerzen"
+      },
+      {
+       "l": "d",
+       "text": "Rückbildung der Symptome erst nach 72 Stunden"
+      },
+      {
+       "l": "e",
+       "text": "Störung des Geruchssinns"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Ursachen eines hämorrhagischen Schlaganfalls können sein:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Thrombose innerhalb cerebraler Gefäße"
+      },
+      {
+       "l": "b",
+       "text": "Ruptur einer Zerebralarterie"
+      },
+      {
+       "l": "c",
+       "text": "Thrombembolie aus der Carotisgabel"
+      },
+      {
+       "l": "d",
+       "text": "Ruptur eines Aneurysmas einer Zerebralarterie"
+      },
+      {
+       "l": "e",
+       "text": "Thrombembolie aus dem linken Vorhof bei Vorhofflimmern"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Aussage zum REM-Schlaf trifft nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "REM-Schlafphasen werden gegen Morgen länger."
+      },
+      {
+       "l": "b",
+       "text": "Im REM-Schlaf findet emotionales Träumen statt."
+      },
+      {
+       "l": "c",
+       "text": "Im REM-Schlaf sind zentrale Neurone besonders inaktiv."
+      },
+      {
+       "l": "d",
+       "text": "Im REM-Schlaf ist die Muskelspannung besonders niedrig."
+      },
+      {
+       "l": "e",
+       "text": "Schnelle Augenbewegungen hinter geschlossenen Lidern sind für den REM-Schlaf charakteristisch."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche Aussagen zur Migräne sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Noradrenali-Rezeptoren spielen bei Migräne eine besondere Rolle."
+      },
+      {
+       "l": "b",
+       "text": "Starkes Licht lindert die Symptome."
+      },
+      {
+       "l": "c",
+       "text": "Eine erbliche Disposition für Migräne kann ausgeschlossen werden."
+      },
+      {
+       "l": "d",
+       "text": "Gegen Übelkeit und Erbrechen kann im akuten Anfall Metoclopramid gegeben werden."
+      },
+      {
+       "l": "e",
+       "text": "Bei schweren Migräneattacken können Triptane verabreicht werden."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "„Noradrenali-Rezeptoren“ so im Original."
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welche Aussagen zur Trigeminusneuralgie treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie ist charakterisiert durch anfallartige Attacken."
+      },
+      {
+       "l": "b",
+       "text": "Es sind vorwiegend die Äste Nervus maxillaris und Nervus mandibularis betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Die Schmerzkrankheit tritt meistens beidseitig auf."
+      },
+      {
+       "l": "d",
+       "text": "Männer sind häufiger betroffen als Frauen."
+      },
+      {
+       "l": "e",
+       "text": "Als Mittel der ersten Wahl gelten Antiemetika."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche Wirkstoffgruppen werden typischerweise bei Epilepsie eingesetzt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Mg²⁺-Kanalblocker"
+      },
+      {
+       "l": "b",
+       "text": "K⁺-Kanalblocker"
+      },
+      {
+       "l": "c",
+       "text": "Hemmstoffe des enzymatischen Abbaus von GABA"
+      },
+      {
+       "l": "d",
+       "text": "Hemmstoffe des enzymatischen Abbaus von Acetylcholin"
+      },
+      {
+       "l": "e",
+       "text": "Na⁺-Kanalblocker"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Welches Parasympathomimetikum wird beim Glaukom eingesetzt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pilocarpin"
+      },
+      {
+       "l": "b",
+       "text": "Clonidin"
+      },
+      {
+       "l": "c",
+       "text": "Mannit"
+      },
+      {
+       "l": "d",
+       "text": "Acetazolamid"
+      },
+      {
+       "l": "e",
+       "text": "Sorbit"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Ein Patient leidet nach einer augenärztlichen Untersuchung für kurze Zeit unter Lichtempfindlichkeit und Akkommodationsstörungen. Welcher Wirkstoffgruppe gehörten die Augentropfen an, die ihm vor der Untersuchung verabreicht wurden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Mydriatikum"
+      },
+      {
+       "l": "b",
+       "text": "Parasympatholytikum"
+      },
+      {
+       "l": "c",
+       "text": "Parasympathomimetikum"
+      },
+      {
+       "l": "d",
+       "text": "Sympathomimetikum"
+      },
+      {
+       "l": "e",
+       "text": "Miotikum"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Setzen Sie die vier Narkosestadien in die richtige Reihenfolge.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Exzitationsstadium"
+      },
+      {
+       "l": "b",
+       "text": "Analgesiestadium"
+      },
+      {
+       "l": "c",
+       "text": "Asphyxiestadium"
+      },
+      {
+       "l": "d",
+       "text": "Toleranzstadium"
+      },
+      {
+       "l": "e",
+       "text": "Prodromalstadium"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1b",
+      "2a",
+      "3d",
+      "4c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe: Positionen 1.–4. nur als Kästchen mit Pfeilen in einer Grafik; 5 Antwortoptionen für 4 Positionen (e bleibt laut Lösung unbenutzt)."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in Liste 1 genannten Angriffsorten im Nervensystem die Wirkstoffgruppen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Hirnrinde"
+      },
+      {
+       "n": 2,
+       "text": "Hypothalamus"
+      },
+      {
+       "n": 3,
+       "text": "Medulla oblongata"
+      },
+      {
+       "n": 4,
+       "text": "Nervenäste"
+      },
+      {
+       "n": 5,
+       "text": "Glatte Muskulatur"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Parasympatholytika"
+      },
+      {
+       "l": "b",
+       "text": "Antiemetika"
+      },
+      {
+       "l": "c",
+       "text": "Lokalanästhetika"
+      },
+      {
+       "l": "d",
+       "text": "Psychopharmaka"
+      },
+      {
+       "l": "e",
+       "text": "Antipyretika"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2e",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Gruppen der Liste 2 den psychischen Erkrankungen aus Liste 1 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Phobie"
+      },
+      {
+       "n": 2,
+       "text": "hypochondrische Störung"
+      },
+      {
+       "n": 3,
+       "text": "Schizophrenie"
+      },
+      {
+       "n": 4,
+       "text": "Narzissmus"
+      },
+      {
+       "n": 5,
+       "text": "Anorexia nervosa"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Psychose"
+      },
+      {
+       "l": "b",
+       "text": "Persönlichkeitsstörung"
+      },
+      {
+       "l": "c",
+       "text": "neurotische Störung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2c",
+      "3a",
+      "4b",
+      "5c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Lösungsbogen für die MC-Aufgaben (Seite 1, 'Krankheitslehre und Therapie, Lösungen') fehlte im Lösungs-Draft komplett; aus dem Seitenbild übernommen.",
+  "Zuordnung 1: 5 Optionen (a–e) für 4 Positionen; e (Prodromalstadium) ist ein Distraktor."
+ ]
+}

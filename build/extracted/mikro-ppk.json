@@ -1,0 +1,1823 @@
+{
+ "id": "mikro-ppk",
+ "topic": "Mikrobiologie",
+ "subtopic": "Mikrobiologie PPK",
+ "qFile": "Übungsaufgaben Mikrobiologie PPK, MC und Zuordnung, V5.pdf",
+ "lFile": "Lösungsbogen Mikrobiologie PPK, MC und Zuordnung, V5.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "text",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "title": "MIKROBIOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche Aussage ist richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.173,
+     "y1": 0.3119,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Inkubationszeit ist der Zeitraum,",
+     "options": [
+      {
+       "l": "a",
+       "text": "in dem sich typische Symptome beim Patienten ausbreiten."
+      },
+      {
+       "l": "b",
+       "text": "zwischen den ersten Symptomen und dem Abklingen der Krankheit."
+      },
+      {
+       "l": "c",
+       "text": "zwischen Ansteckung und Auftreten der ersten Symptome."
+      },
+      {
+       "l": "d",
+       "text": "in dem sich eine bestehende Organerkrankung verschlimmert."
+      },
+      {
+       "l": "e",
+       "text": "in dem eine Infektionskrankheit ausheilt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welches Therapeutikum gehört nicht zu den Antiinfektiva?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.3315,
+     "y1": 0.4548,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Analgetika"
+      },
+      {
+       "l": "b",
+       "text": "Virustatika"
+      },
+      {
+       "l": "c",
+       "text": "Anthelmintika"
+      },
+      {
+       "l": "d",
+       "text": "Antibiotika"
+      },
+      {
+       "l": "e",
+       "text": "Antimykotika"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Antiinfektiva wirken auf Mikroorganismen (z.B. Bakterien) ein. Welche Aussage zu diesem Thema ist falsch?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4742,
+     "y1": 0.629,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bakteriostatisch wirksame Substanzen hemmen die Keimvermehrung."
+      },
+      {
+       "l": "b",
+       "text": "Bakterizid wirksame Substanzen führen zu einer Keimverminderung."
+      },
+      {
+       "l": "c",
+       "text": "Ob ein Antiinfektivum bakterizid wirkt, hängt u.a. von der Wirkstoffkonzentration ab."
+      },
+      {
+       "l": "d",
+       "text": "Beta-Lactam-Antibiotika sind auch gegen ruhende Keime wirksam."
+      },
+      {
+       "l": "e",
+       "text": "Unter MHK versteht man die geringste Konzentration eines Antiinfektivums, die in vitro das Wachstum eines bestimmten Erregers zu unterbinden vermag."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussagen zur Minimalen Hemmkonzentration (MHK) eines Antibiotikums sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6485,
+     "y1": 0.8037,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "MHK-Werte",
+     "options": [
+      {
+       "l": "a",
+       "text": "geben für die angegebene Tagesdosis die Gewebekonzentration des Antibiotikums im menschlichen Organismus an."
+      },
+      {
+       "l": "b",
+       "text": "geben die maximale Konzentration des Antibiotikums an, die alle Bakterien abtötet."
+      },
+      {
+       "l": "c",
+       "text": "werden in einer in-vitro-Testung bestimmt."
+      },
+      {
+       "l": "d",
+       "text": "sollten möglichst hoch sein."
+      },
+      {
+       "l": "e",
+       "text": "sind minimale Hemmkonzentrationen für das Wachstum von verschiedenen Bakterienstämmen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Aussagen zur Antibiotikatherapie sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1123,
+     "y1": 0.2666,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Wirkstärke eines Antibiotikums wird durch die minimale Hemm-Konzentration (MHK) angegeben."
+      },
+      {
+       "l": "b",
+       "text": "Unter Kreuzresistenz versteht man eine Resistenz gegen chemisch verwandte Antibiotika."
+      },
+      {
+       "l": "c",
+       "text": "Resistenzplasmide sind DNA-Bruchstücke in Viren."
+      },
+      {
+       "l": "d",
+       "text": "Unter Immunität versteht man die Unempfindlichkeit von Keimen gegenüber einem Antibiotikum."
+      },
+      {
+       "l": "e",
+       "text": "Koexistenz bedeutet das Überleben sensibler Keime bei einer Antibiotika Therapie."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Welche der genannten Medikamente werden therapeutisch bei bakteriellen Infektionen eingesetzt?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.286,
+     "y1": 0.4251,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aminoglykoside"
+      },
+      {
+       "l": "b",
+       "text": "Nitroimidazole"
+      },
+      {
+       "l": "c",
+       "text": "Interferone"
+      },
+      {
+       "l": "d",
+       "text": "Proteasehemmer"
+      },
+      {
+       "l": "e",
+       "text": "Cisplatin"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Antiinfektiva wirken durch Hemmung der Zellwandsynthese antibakteriell?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.4446,
+     "y1": 0.5674,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Makrolide"
+      },
+      {
+       "l": "b",
+       "text": "Tetrazykline"
+      },
+      {
+       "l": "c",
+       "text": "Chinolone"
+      },
+      {
+       "l": "d",
+       "text": "Aminoglykoside"
+      },
+      {
+       "l": "e",
+       "text": "Cephalosporine"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Antibiotika sind Hemmstoffe der Proteinbiosynthese?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.587,
+     "y1": 0.7098,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Glykopeptide"
+      },
+      {
+       "l": "b",
+       "text": "Cisplatin"
+      },
+      {
+       "l": "c",
+       "text": "Aminoglykoside"
+      },
+      {
+       "l": "d",
+       "text": "Nitroimidazol-Derivate"
+      },
+      {
+       "l": "e",
+       "text": "Oxazolidinone"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Zu welcher Wirkstoffgruppe der Antiinfektiva gehört Kanamycin?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.7292,
+     "y1": 0.8521,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Polypeptid-Antibiotika"
+      },
+      {
+       "l": "b",
+       "text": "Makrolide"
+      },
+      {
+       "l": "c",
+       "text": "Folsäureantagonisten"
+      },
+      {
+       "l": "d",
+       "text": "Aminoglykosid-Antibiotika"
+      },
+      {
+       "l": "e",
+       "text": "Chinolone"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Welche Aussage ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.1123,
+     "y1": 0.2519,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Chinolone wirken bakterizid, weil sie",
+     "options": [
+      {
+       "l": "a",
+       "text": "die Zellwandsynthese blockieren."
+      },
+      {
+       "l": "b",
+       "text": "durch Blockade der Ribosomen die Proteinsynthese hemmen."
+      },
+      {
+       "l": "c",
+       "text": "als Folsäureantagonist die DNA-Synthese erschweren."
+      },
+      {
+       "l": "d",
+       "text": "die exakte räumliche Anordnung der DNA verhindern durch Hemmung der Gyrase."
+      },
+      {
+       "l": "e",
+       "text": "die Zellmembran schädigen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussage ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2713,
+     "y1": 0.4109,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Cephalosporine wirken antibakteriell, weil sie",
+     "options": [
+      {
+       "l": "a",
+       "text": "durch Blockade der Ribosomen die Proteinsynthese hemmen."
+      },
+      {
+       "l": "b",
+       "text": "durch Hemmung der Gyrase die DNA-Verdrillung verhindern."
+      },
+      {
+       "l": "c",
+       "text": "durch Hemmung der Transpeptidase die Zellwandsynthese blockieren."
+      },
+      {
+       "l": "d",
+       "text": "als Folsäureantagonist die DNA-Synthese erschweren."
+      },
+      {
+       "l": "e",
+       "text": "die Bakterien-DNA schädigen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Zu welcher Wirkstoffgruppe der Antiinfektiva gehört Amphotericin B?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.4303,
+     "y1": 0.5531,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beta-Laktam-Antibiotika"
+      },
+      {
+       "l": "b",
+       "text": "Polyen-Antimykotika"
+      },
+      {
+       "l": "c",
+       "text": "Glykopeptide"
+      },
+      {
+       "l": "d",
+       "text": "Tetrazykline"
+      },
+      {
+       "l": "e",
+       "text": "Sulfonamide"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Bei welcher Virusinfektion wird vorzugsweise Aciclovir eingesetzt?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.5727,
+     "y1": 0.6955,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Grippe"
+      },
+      {
+       "l": "b",
+       "text": "Lippenherpes"
+      },
+      {
+       "l": "c",
+       "text": "Hepatitis B"
+      },
+      {
+       "l": "d",
+       "text": "Masern"
+      },
+      {
+       "l": "e",
+       "text": "Gelbfieber"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Ein 16-jähriger Patient leidet immer wieder unter einer eitrigen Streptokokkenangina. Welche der folgenden Komplikationen sind möglich?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.715,
+     "y1": 0.8541,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tonsillarabszess"
+      },
+      {
+       "l": "b",
+       "text": "rheumatische Meningitis"
+      },
+      {
+       "l": "c",
+       "text": "rheumatoide Arthritis"
+      },
+      {
+       "l": "d",
+       "text": "akute Glomerulonephritis"
+      },
+      {
+       "l": "e",
+       "text": "akute Pyelonephritis"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen zur akuten Glomerulonephritis treffen zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.1123,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Man nennt die Krankheit auch Immunkomplexnephritis."
+      },
+      {
+       "l": "b",
+       "text": "Sie heißt auch Post-Staphylokokken-Nephritis."
+      },
+      {
+       "l": "c",
+       "text": "Sie ist eine atypische Zweiterkrankung."
+      },
+      {
+       "l": "d",
+       "text": "Sie wird mit Antibiotika behandelt."
+      },
+      {
+       "l": "e",
+       "text": "Sie führt häufig zu einer terminalen Niereninsuffizienz."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussagen zur chronischen Pyelonephritis treffen zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.2547,
+     "y1": 0.3775,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine virale Infektion."
+      },
+      {
+       "l": "b",
+       "text": "Der Patient hat hohes Fieber."
+      },
+      {
+       "l": "c",
+       "text": "Der Patient hat eine starke Proteinurie."
+      },
+      {
+       "l": "d",
+       "text": "Es kann sich eine Schrumpfniere entwickeln."
+      },
+      {
+       "l": "e",
+       "text": "Sie wurde durch eine aufsteigende Blaseninfektion ausgelöst."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Welche Aussage zur akuten Pyelonephritis trifft zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.3969,
+     "y1": 0.5198,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aufgrund der Nephritis bildet sich ein nephrotisches Syndrom aus."
+      },
+      {
+       "l": "b",
+       "text": "Sie ist eine allergische Erkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Bakteriurie und Leukozyturie sind typische Befunde."
+      },
+      {
+       "l": "d",
+       "text": "Unmittelbar gefährdet ist der Patient durch Ausbildung einer Schrumpfniere."
+      },
+      {
+       "l": "e",
+       "text": "Mittel der Wahl sind Glucocorticoide."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 18,
+     "text": "Welche Bakterien können durch Infektion der Magen- und Duodenalwände eine Ulkuskrankheit hervorrufen?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.5393,
+     "y1": 0.6783,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Streptokokken"
+      },
+      {
+       "l": "b",
+       "text": "Helicobacter pylori"
+      },
+      {
+       "l": "c",
+       "text": "Escherichia coli"
+      },
+      {
+       "l": "d",
+       "text": "Staphylokokken"
+      },
+      {
+       "l": "e",
+       "text": "Enterokokken"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 19,
+     "text": "Welche Aussagen zu einer Sepsis treffen zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.6979,
+     "y1": 0.8207,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Stimulation von Immunzellen findet nur sehr vereinzelt statt."
+      },
+      {
+       "l": "b",
+       "text": "Ursache für die Sepsis sind häufiger Viren als Bakterien."
+      },
+      {
+       "l": "c",
+       "text": "Der Sepsisherd kann nicht der Urogenitaltrakt sein."
+      },
+      {
+       "l": "d",
+       "text": "Ein typisches Symptom ist hohes, intermittierendes Fieber."
+      },
+      {
+       "l": "e",
+       "text": "Bei einer frühzeitigen Diagnose kann die Prognose günstig sein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Zu welcher Bakteriengruppe gehört der Erreger der Tuberkulose?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1123,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kokken"
+      },
+      {
+       "l": "b",
+       "text": "Spirillen"
+      },
+      {
+       "l": "c",
+       "text": "Mykobakterien"
+      },
+      {
+       "l": "d",
+       "text": "Vibrionen"
+      },
+      {
+       "l": "e",
+       "text": "Pseudomonaden"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Welche Aussage zu Mykobakterien bzw. den durch sie ausgelösten Erkrankungen und Therapien ist nicht richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.2547,
+     "y1": 0.3938,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Mykobakterien ist es möglich, in Makrophagen zu überleben."
+      },
+      {
+       "l": "b",
+       "text": "Die Therapie der Tuberkulose ist eine Kombinationstherapie."
+      },
+      {
+       "l": "c",
+       "text": "Pyrazinamid ist das Mittel der Wahl gegen intrazellulär liegende Keime."
+      },
+      {
+       "l": "d",
+       "text": "Der Erreger der Lepra ist ein Mykobakterium."
+      },
+      {
+       "l": "e",
+       "text": "Rifampicin wirkt bakteriostatisch."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 22,
+     "text": "Welche Aussage zur Tuberkulose und deren Therapie mit Antituberkulotika ist richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.4132,
+     "y1": 0.5364,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Erreger der Tuberkulose befällt ausschließlich die Lunge und die Atemwege."
+      },
+      {
+       "l": "b",
+       "text": "Rifampicin und Isoniacid gehören zu den Antituberkulotika der ersten Wahl."
+      },
+      {
+       "l": "c",
+       "text": "Antituberkulotika kommen in der Initialphase meist als Monotherapie zur Anwendung."
+      },
+      {
+       "l": "d",
+       "text": "Die Therapie der Tuberkulose soll drei Monate nicht überschreiten."
+      },
+      {
+       "l": "e",
+       "text": "Die Tuberkulose kommt weltweit nur noch selten vor."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 23,
+     "text": "Welche Aussage zur Tuberkulose und deren Therapie ist richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.556,
+     "y1": 0.6945,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Tuberkulose befällt nur die Atemwege."
+      },
+      {
+       "l": "b",
+       "text": "Zu den Antituberkulotika gehört Cephalosporin."
+      },
+      {
+       "l": "c",
+       "text": "Zu Beginn der Therapie kommen 2 bis 4 Antituberkulotika zum Einsatz."
+      },
+      {
+       "l": "d",
+       "text": "Mycoplasmen sind die Erreger der Tuberkulose."
+      },
+      {
+       "l": "e",
+       "text": "Die Initialtherapie dauert 2 Monate und wird von einer längerfristigen Anschlusstherapie abgelöst."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 24,
+     "text": "Welche Aussage zur Borreliose ist nicht richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.714,
+     "y1": 0.8368,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie wird durch Zecken übertragen."
+      },
+      {
+       "l": "b",
+       "text": "Sie ist eine Viruserkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Sie ist eine bakterielle Erkrankung."
+      },
+      {
+       "l": "d",
+       "text": "Eine rheumatische Gelenkerkrankung kann die Folge sein."
+      },
+      {
+       "l": "e",
+       "text": "Ein Erythema migrans ist ein Frühsymptom."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 25,
+     "text": "Welche Erreger verursachen die Lyme-Arthritis?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.1123,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Mykobakterien"
+      },
+      {
+       "l": "b",
+       "text": "Salmonellen"
+      },
+      {
+       "l": "c",
+       "text": "Shigellen"
+      },
+      {
+       "l": "d",
+       "text": "Borrelien"
+      },
+      {
+       "l": "e",
+       "text": "Vibrionen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 26,
+     "text": "Welche Aussagen zu Viren, Viruserkrankungen und deren Therapie sind richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.2547,
+     "y1": 0.3938,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Viren haben einen eigenen Stoffwechsel."
+      },
+      {
+       "l": "b",
+       "text": "Der beste Schutz vor Viruserkrankungen ist die aktive Immunisierung."
+      },
+      {
+       "l": "c",
+       "text": "Aciclovir wird bei Influenza-A-Viren angewendet."
+      },
+      {
+       "l": "d",
+       "text": "HIV greift an der zellulären Immunfunktion an, insbesondere zerstört es die T-Helferzellen."
+      },
+      {
+       "l": "e",
+       "text": "HIV ist die Erkrankung, die durch AIDS hervorgerufen wird."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 27,
+     "text": "Welche Aussagen zu einer persistierenden Virusinfektion sind richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.4132,
+     "y1": 0.5364,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die infizierte Zelle stirbt nach Virusvermehrung ab."
+      },
+      {
+       "l": "b",
+       "text": "Die infizierte Zelle überlebt trotz Virusvermehrung."
+      },
+      {
+       "l": "c",
+       "text": "In der infizierten Zelle findet keine Virusvermehrung statt."
+      },
+      {
+       "l": "d",
+       "text": "In der infizierten Zelle werden ausschließlich virale Mitochondrien vermehrt."
+      },
+      {
+       "l": "e",
+       "text": "Die infizierte Zelle produziert kontinuierlich Viren."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 28,
+     "text": "Welche Aussage zur Grippe trifft nicht zu?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.556,
+     "y1": 0.6789,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Erreger ist das Influenza-Virus."
+      },
+      {
+       "l": "b",
+       "text": "Die Viren zerstören die Epithelien der respiratorischen Schleimhaut."
+      },
+      {
+       "l": "c",
+       "text": "Plötzlicher Beginn mit hohem Fieber ist ein charakteristisches Symptom."
+      },
+      {
+       "l": "d",
+       "text": "Jedes Organ kann toxisch geschädigt werden."
+      },
+      {
+       "l": "e",
+       "text": "Bei rechtzeitiger Antibiotika-Gabe ist in die Prognose günstig."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 29,
+     "text": "Welche Aussagen zur Meningitis treffen zu?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.6983,
+     "y1": 0.8211,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Erkrankung kann aufgrund einer Candidose auftreten."
+      },
+      {
+       "l": "b",
+       "text": "Die Erkrankung kann nur durch Viren hervorgerufen werden."
+      },
+      {
+       "l": "c",
+       "text": "Die Erkrankung ist gemäß Infektionsschutzgesetz (IfSG) meldepflichtig."
+      },
+      {
+       "l": "d",
+       "text": "Es können auch die Rückenmarkshäute betroffen sein."
+      },
+      {
+       "l": "e",
+       "text": "Die Erkrankung greift selten auf das Nervenzellgewebe über."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 30,
+     "text": "Welche Aussage zum Herpes zoster trifft nicht zu?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.1123,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Herpes zoster wird durch Varizellen-Erreger hervorgerufen."
+      },
+      {
+       "l": "b",
+       "text": "Herpes zoster ist eine neurotrope Viruskrankheit."
+      },
+      {
+       "l": "c",
+       "text": "Herpes zoster kann mit Antibiotika behandelt werden."
+      },
+      {
+       "l": "d",
+       "text": "Die Primärinfektion durch das Virus sind die Windpocken."
+      },
+      {
+       "l": "e",
+       "text": "Es kann zu einer Postzosterneuritis kommen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 31,
+     "text": "Welche Aussage zum Herpes zoster trifft nicht zu?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.2547,
+     "y1": 0.3938,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Herpes Zoster",
+     "options": [
+      {
+       "l": "a",
+       "text": "kann als Sekundärinfektion auftreten."
+      },
+      {
+       "l": "b",
+       "text": "wird auf dem Blutweg übertragen."
+      },
+      {
+       "l": "c",
+       "text": "wird mit Virustatika und häufig Analgetika behandelt."
+      },
+      {
+       "l": "d",
+       "text": "greift für gewöhnlich vom Nerv auf das umliegende Gewebe über."
+      },
+      {
+       "l": "e",
+       "text": "wird durch Humanes-Herpes-Virus-3 hervorgerufen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 32,
+     "text": "Die Abbildung zeigt ein Charakteristikum eines wichtigen pathogenen Erregers. Welche Erkrankung wird von einem solchen Erreger hervorgerufen?",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.4132,
+     "y1": 0.7094,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Sprossung",
+     "options": [
+      {
+       "l": "a",
+       "text": "Bronchitis"
+      },
+      {
+       "l": "b",
+       "text": "Mykose der Schleimhaut"
+      },
+      {
+       "l": "c",
+       "text": "pustulöse Hauterkrankung"
+      },
+      {
+       "l": "d",
+       "text": "Masern"
+      },
+      {
+       "l": "e",
+       "text": "Malaria"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 33,
+     "text": "Welche Aussage zu den Mykosen und deren Therapie ist falsch?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.7288,
+     "y1": 0.8516,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Candidosen werden von Hefepilzen verursacht."
+      },
+      {
+       "l": "b",
+       "text": "Mykosen sind parasitäre Infektionserkrankungen durch Mycelpilze und Hefen."
+      },
+      {
+       "l": "c",
+       "text": "Antimykotika sind Wirkstoffe zur Behandlung von Pilzinfektionen."
+      },
+      {
+       "l": "d",
+       "text": "Nystatin ist bei Infektionen mit Candida albicans unwirksam."
+      },
+      {
+       "l": "e",
+       "text": "Azol-Derivate (z.B. Clotrimazol) werden als Antimykotika bezeichnet."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 34,
+     "text": "Welche Aussagen in Zusammenhang mit Fußpilzen sind richtig?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.1123,
+     "y1": 0.2352,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tinea ist eine Sammelbezeichnung für auf die Epidermis beschränkte Dermatophyten."
+      },
+      {
+       "l": "b",
+       "text": "Die topische Anwendung von Monobactam ist das Mittel der Wahl."
+      },
+      {
+       "l": "c",
+       "text": "Tinea führt nur zu einer Infektion der Fußsohle (Planta pedis)."
+      },
+      {
+       "l": "d",
+       "text": "Die Ansteckungsgefahr ist sehr gering."
+      },
+      {
+       "l": "e",
+       "text": "Eine Behandlungsmöglichkeit ist die Verwendung von Clotrimazol."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 35,
+     "text": "Trypanosomen sind wichtige pathogene Erreger. Welche Erkrankung wird von diesem Erreger hervorgerufen?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.2547,
+     "y1": 0.3938,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Erysipel"
+      },
+      {
+       "l": "b",
+       "text": "Pneumonie"
+      },
+      {
+       "l": "c",
+       "text": "Röteln"
+      },
+      {
+       "l": "d",
+       "text": "Enteromykosen"
+      },
+      {
+       "l": "e",
+       "text": "Schlafkrankheit"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 36,
+     "text": "Bakteriologische Untersuchungsmethoden sind für die Diagnose und Therapie von großer Bedeutung. Welche der Methoden sind in diesem Zusammenhang wichtig?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.4132,
+     "y1": 0.5523,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anfärbung"
+      },
+      {
+       "l": "b",
+       "text": "Anlegen einer Kultur"
+      },
+      {
+       "l": "c",
+       "text": "Säulen-Chromatograpie"
+      },
+      {
+       "l": "d",
+       "text": "Bestimmung der reversen Transkriptase"
+      },
+      {
+       "l": "e",
+       "text": "pH-Wert-Bestimmung des Liquors"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "title": "MIKROBIOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Am skizzierten Bakterium sind 4 Angriffsorte (a - d) für Antibiotika eingezeichnet. Ordnen Sie die Angriffspunkte den in der Liste 1 genannten Antibiotika richtig zu. Iellvand Sterum asr0o",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.1628,
+     "y1": 0.5555,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Carbapeneme"
+      },
+      {
+       "n": 2,
+       "text": "Gyrasehemmer"
+      },
+      {
+       "n": 3,
+       "text": "Tetrazykline"
+      },
+      {
+       "n": 4,
+       "text": "Rifampicin"
+      },
+      {
+       "n": 5,
+       "text": "Fusidinsäure"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "OCR unsicher: \"Iellvand\"",
+      "OCR unsicher: \"Sterum\"",
+      "OCR unsicher: \"asr0o\"",
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie den Antibiotika-Gruppen in Liste 1 die Antibiotika der Liste 2 jeweils richtig zu.",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.5727,
+     "y1": 0.7936,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Lincosamide"
+      },
+      {
+       "n": 2,
+       "text": "• Glykopeptide"
+      },
+      {
+       "n": 3,
+       "text": "Makrolide"
+      },
+      {
+       "n": 4,
+       "text": "Aminoglykoside"
+      },
+      {
+       "n": 5,
+       "text": "Beta-Laktame"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Penicillin G"
+      },
+      {
+       "l": "b",
+       "text": "Streptomycin Erythromycin"
+      },
+      {
+       "l": "d",
+       "text": "Vancomycin"
+      },
+      {
+       "l": "e",
+       "text": "Clindamycin"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Ordnen Sie den in Liste 1 angegebenen Antiinfektiva den richtigen Angriffspunkt aus Liste 2 zu.",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.1206,
+     "y1": 0.343,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Chloramphenicol"
+      },
+      {
+       "n": 2,
+       "text": "Gyrasehemmer"
+      },
+      {
+       "n": 3,
+       "text": "Polymyxine"
+      },
+      {
+       "n": 4,
+       "text": "Glykopeptide"
+      },
+      {
+       "n": 5,
+       "text": "Azolderivate"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Proteinbiosynthese"
+      },
+      {
+       "l": "b",
+       "text": "Permeabilität der Zytoplasmamembran"
+      },
+      {
+       "l": "c",
+       "text": "Zellwandsynthese"
+      },
+      {
+       "l": "d",
+       "text": "Nukleinsäureverdrillung"
+      },
+      {
+       "l": "e",
+       "text": "Ergosterolsynthese"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Ordnen Sie den Infektionskrankheiten der Liste 1 die ursächlichen Erreger aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.3589,
+     "y1": 0.5481,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Keuchhusten"
+      },
+      {
+       "n": 2,
+       "text": "Toxoplasmose"
+      },
+      {
+       "n": 3,
+       "text": "Malaria"
+      },
+      {
+       "n": 4,
+       "text": "Masern Scharlach"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "b",
+       "text": "Protozoenerkrankung bakterielle Erkrankung"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "16": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "19": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "26": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "27": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "28": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "29": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "30": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "31": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "32": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "33": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "34": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "35": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "36": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "2": {
+     "key": null,
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1c",
+      "2b",
+      "3b",
+      "4a",
+      "5c"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1a, 2b, 3d, 4c, 5d",
+     "y": 0.1708298341608292,
+     "page": 2
+    },
+    {
+     "key": "1a, 2d, 3b, 4c, 5e",
+     "y": 0.20720561845623042,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+import { describe, expect, it } from 'vitest'
+import { scoreMC, scoreZuordnung } from './scoring'
+import { emptyProgress, isError, mastery, pickSmart, schedule, DAY } from './srs'
+import type { Question } from './types'
+
+const mc = { id: 'x', type: 'mc', solution: ['a', 'e'], options: 'abcde'.split('').map((l) => ({ l, text: l })) } as unknown as Question
+const z = { id: 'z', type: 'zuordnung', solution: ['1d', '2a', '3b'], liste1: [1, 2, 3].map((n) => ({ n, text: '' })) } as unknown as Question
+
+describe('scoring', () => {
+  it('MC needs exactly all correct answers', () => {
+    expect(scoreMC(mc, ['a', 'e']).ok).toBe(true)
+    expect(scoreMC(mc, ['a']).ok).toBe(false)
+    expect(scoreMC(mc, ['a', 'e', 'b']).ok).toBe(false)
+    expect(scoreMC(mc, ['a', 'b']).wrongPicks).toEqual(['b'])
+  })
+  it('Zuordnung needs every pair', () => {
+    expect(scoreZuordnung(z, new Map([[1, 'd'], [2, 'a'], [3, 'b']])).ok).toBe(true)
+    expect(scoreZuordnung(z, new Map([[1, 'd'], [2, 'b'], [3, 'b']])).wrongItems).toEqual([2])
+  })
+})
+
+describe('spaced repetition', () => {
+  it('five correct in a row → long interval, mastered', () => {
+    let p = emptyProgress('q')
+    for (let i = 0; i < 5; i++) p = schedule(p, true, 0)
+    expect(p.interval).toBeGreaterThan(10)
+    expect(mastery(p)).toBe('sicher')
+  })
+  it('1 correct + 2 wrong keeps high priority and counts as error', () => {
+    let p = emptyProgress('q')
+    p = schedule(p, true, 0); p = schedule(p, false, 0); p = schedule(p, false, 0)
+    expect(isError(p)).toBe(true)
+    expect(mastery(p)).toBe('unsicher')
+    const good = [true, true, true, true, true].reduce((acc, ok) => schedule(acc, ok, 0), emptyProgress('g'))
+    const order = pickSmart(['g', 'q'], new Map([['g', good], ['q', p]]), 2, 1 * DAY)
+    expect(order[0]).toBe('q')
+  })
+})

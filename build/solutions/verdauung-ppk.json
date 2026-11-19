@@ -1,0 +1,353 @@
+{
+ "id": "verdauung-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "a"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "how": "text",
+     "flags": [
+      "Lösung leer"
+     ],
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "b"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "16": {
+     "key": null,
+     "how": "text",
+     "flags": [
+      "Lösung leer"
+     ],
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "19": {
+     "key": null,
+     "how": "text",
+     "flags": [
+      "Lösung leer"
+     ],
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "26": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "27": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "28": {
+     "key": [
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "29": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "30": {
+     "key": null,
+     "how": "text",
+     "flags": [
+      "Lösung leer"
+     ],
+     "page": 1
+    },
+    "31": {
+     "key": [
+      "c"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    },
+    "32": {
+     "key": null,
+     "how": "text",
+     "flags": [
+      "Lösung leer"
+     ],
+     "page": 1
+    },
+    "33": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 1
+    }
+   }
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1d",
+      "2a",
+      "3c",
+      "4b",
+      "5e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1d",
+      "2c",
+      "3b",
+      "4a"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1b",
+      "2c",
+      "3a",
+      "4d",
+      "5e"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1d",
+      "2c",
+      "3e",
+      "4a",
+      "5b"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "b"
+     ],
+     "how": "text",
+     "flags": [],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

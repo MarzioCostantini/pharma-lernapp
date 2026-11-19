@@ -1,0 +1,928 @@
+{
+ "id": "haut-nmg",
+ "topic": "Haut",
+ "subtopic": "Haut NMG",
+ "qFile": "Übungsaufgaben Haut NMG, MC und Zuordnung.pdf",
+ "lFile": "Lösungsbogen Haut NMG, MC und Zuordnung.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "HAUT",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Die Haut ist flächenmäßig das größte Körperorgan des Menschen. Welche der folgenden Funktionen treffen auf die Haut zu?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1511,
+     "y1": 0.2762,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schutz gegen UV-Licht"
+      },
+      {
+       "l": "b",
+       "text": "Fähigkeit zur Biolumineszenz"
+      },
+      {
+       "l": "c",
+       "text": "Glykogenspeicherung"
+      },
+      {
+       "l": "d",
+       "text": "Stärkespeicherung"
+      },
+      {
+       "l": "e",
+       "text": "Wärmeregulation"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussagen zum Aufbau der Haut sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.295,
+     "y1": 0.4331,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Oberhaut und Lederhaut werden zur Kutis zusammengefasst."
+      },
+      {
+       "l": "b",
+       "text": "Die Hauptzellen der Oberhaut heißen Keratinozyten, die den Harnstoff Urea produzieren (Feuchtigkeitsregulation)."
+      },
+      {
+       "l": "c",
+       "text": "Die äußere Haut ist ein mehrschichtiges verhorntes Plattenepithel."
+      },
+      {
+       "l": "d",
+       "text": "Die Haut der Fußsohlen und Handinnenflächen wird als Felderhaut bezeichnet."
+      },
+      {
+       "l": "e",
+       "text": "Die Lederhaut besteht aus der Papillarschicht (Stratum papillare) und der Fettschicht (Stratum liposum)."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', '?', '?']"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Welche Aussage ist richtig, weil sie die Bezeichnung der Schichten der Kutis von außen nach innen in der richtigen Reihenfolge darstellt?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.4494,
+     "y1": 0.6571,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Stratum corneum, Stratum lucidum, Stratum spinosum, Stratum basale, Stratum reticulare, Stratum granulosum, Stratum papillare"
+      },
+      {
+       "l": "b",
+       "text": "Stratum corneum, Stratum lucidum, Stratum granulosum, Stratum spinosum, Stratum basale, Stratum papillare, Stratum reticulare"
+      },
+      {
+       "l": "c",
+       "text": "Stratum granulosum, Stratum spinosum, Stratum corneum, Stratum lucidum, Stratum basale, Stratum papillare, Stratum reticulare"
+      },
+      {
+       "l": "d",
+       "text": "Stratum lucidum, Stratum reticulare, Stratum corneum, Stratum granulosum, Stratum basale, Stratum papillare"
+      },
+      {
+       "l": "e",
+       "text": "Stratum spinosum, Stratum papillare, Stratum corneum, Stratum lucidum, Stratum reticulare, Stratum granulosum, Stratum basale"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche der folgenden Zellen gehören in die Schicht der Epidermis?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.673,
+     "y1": 0.7837,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Langerhans-Zellen"
+      },
+      {
+       "l": "b",
+       "text": "Merkelzellen"
+      },
+      {
+       "l": "c",
+       "text": "Fibroblasten"
+      },
+      {
+       "l": "d",
+       "text": "Blastozysten"
+      },
+      {
+       "l": "e",
+       "text": "Erythrozyten"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', '?', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "In welcher Epidermisschicht finden ständig Mitosen statt?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.7993,
+     "y1": 0.9085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Körnerzellschicht"
+      },
+      {
+       "l": "b",
+       "text": "Stachelzellschicht"
+      },
+      {
+       "l": "c",
+       "text": "Basalzellschicht"
+      },
+      {
+       "l": "d",
+       "text": "Glanzschicht"
+      },
+      {
+       "l": "e",
+       "text": "Muskelzellschicht"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Welche zählen nicht zu den Anhangsgebilden der Haut?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1046,
+     "y1": 0.2093,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "a Schweißdrüsen",
+     "options": [
+      {
+       "l": "a",
+       "text": "Nägel"
+      },
+      {
+       "l": "b",
+       "text": "Melanozyten"
+      },
+      {
+       "l": "c",
+       "text": "Brustdrüse"
+      },
+      {
+       "l": "d",
+       "text": "Subkutis"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstaben erkannt als ['b', 'c', 'd', 'e']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussagen zu den Hautanhangsorganen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.2311,
+     "y1": 0.3547,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Haare sind Fäden von zusammengeflochtenen, verhornten Zellen."
+      },
+      {
+       "l": "b",
+       "text": "Die Duftdrüsen sind bei Männern wesentlich stärker entwickelt als bei Frauen."
+      },
+      {
+       "l": "c",
+       "text": "Schweiß ist ein saures Sekret, dessen Produktion über den Parasympathikus stimuliert wird."
+      },
+      {
+       "l": "d",
+       "text": "Talgdrüsen sind ekkrine Drüsen."
+      },
+      {
+       "l": "e",
+       "text": "Die Nägel sind Widerlager für die Tastballen und verhindern Verletzungen an den Finger- und Zehenenden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Aussagen über Vater-Pacini-Lamellenkörperchen treffen zu?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.3719,
+     "y1": 0.4798,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie gehören zu den Chemorezeptoren."
+      },
+      {
+       "l": "b",
+       "text": "Sie sind Vibrationsrezeptoren."
+      },
+      {
+       "l": "c",
+       "text": "Sie sind rasch adaptierend."
+      },
+      {
+       "l": "d",
+       "text": "Sie sind freie Nervenendigungen."
+      },
+      {
+       "l": "e",
+       "text": "Sie dienen der Thermorezeption."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', 'e']"
+     ]
+    },
+    {
+     "num": 9,
+     "text": "Welche Aussagen zur Haut sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.5,
+     "y1": 0.6395,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Melanin wird von den Keratinozyten gebildet."
+      },
+      {
+       "l": "b",
+       "text": "Die Talgdrüsen werden hormonell gesteuert, die Schweißdrüsen über das vegetative Nervensystem."
+      },
+      {
+       "l": "c",
+       "text": "Die äußerste Schicht der Haut heißt Epidermis und ist frei von Gefäßen und Nerven."
+      },
+      {
+       "l": "d",
+       "text": "Die Versorgung der Epidermis mit Nährstoffen erfolgt durch Diffusion aus den Gefäßen der"
+      },
+      {
+       "l": "e",
+       "text": "Der Säureschutzmantel der Haut beeinflusst das Keimwachstum auf der Hautoberfläche."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Welche Aussagen zum Kopfhaar sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.657,
+     "y1": 0.7645,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Gesamtzahl liegt bei ca. 1 Million."
+      },
+      {
+       "l": "b",
+       "text": "Es besitzt eine bindegewebige Haarpapille."
+      },
+      {
+       "l": "c",
+       "text": "In den Follikel mündet eine apokrine Schweißdrüse."
+      },
+      {
+       "l": "d",
+       "text": "In den Follikel mündet eine ekkrine Schweißdrüse."
+      },
+      {
+       "l": "e",
+       "text": "In den Follikel mündet eine Talgdrüse."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Was bedeutet der Begriff „Lanugo-Haare\"?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.7834,
+     "y1": 0.9085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Lanugo-Haare ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "werden in der Fetalzeit gebildet."
+      },
+      {
+       "l": "b",
+       "text": "entstehen schon während der Pubertät."
+      },
+      {
+       "l": "c",
+       "text": "bilden sich erst in der Menopause."
+      },
+      {
+       "l": "d",
+       "text": "stark pigmentiert."
+      },
+      {
+       "l": "e",
+       "text": "werden weitgehend schon vor der Geburt durch das Vellushaar ersetzt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Welche Aussagen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1046,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Sekret ekkriner Schweißdrüsen beeinflusst die Zusammensetzung der physiologischen Hautflora."
+      },
+      {
+       "l": "b",
+       "text": "Das Stratum papillare der Dermis wirkt der Abscherung der Subkutis entgegen."
+      },
+      {
+       "l": "c",
+       "text": "Über die bindegewebige Haarpapille wird die Haarmatrix ernährt."
+      },
+      {
+       "l": "d",
+       "text": "Die Blutgefäße des Papillarkörpers der Lederhaut dienen auch der pH-Wert-Regulation des Körpers."
+      },
+      {
+       "l": "e",
+       "text": "Kontraktion des Haaraufrichtemuskels fördert die Entleerung der Schweißdrüse."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 13,
+     "text": "Welche Aussagen sind nicht richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2631,
+     "y1": 0.3866,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Die Duftdrüsen...",
+     "options": [
+      {
+       "l": "a",
+       "text": "kommen nur an umschriebenen Hautarealen vor."
+      },
+      {
+       "l": "b",
+       "text": "werden zu den apokrinen Drüsen gerechnet."
+      },
+      {
+       "l": "c",
+       "text": "sezernieren ein saures Sekret."
+      },
+      {
+       "l": "d",
+       "text": "besitzen alveoläre Drüsenendstücke."
+      },
+      {
+       "l": "e",
+       "text": "sezernieren ein meistens unangenehm riechendes Sekret."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 14,
+     "text": "Welche Aussagen über Epithelien sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.4055,
+     "y1": 0.5262,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Epithel der Haut besitzt Blutgefäße."
+      },
+      {
+       "l": "b",
+       "text": "Die Epithelart wird u. a. definiert nach der Gestalt der Zellen der oberflächlichen Schicht."
+      },
+      {
+       "l": "c",
+       "text": "Exokrine Drüsenzellen sind Abkömmlinge des Epithelgewebes."
+      },
+      {
+       "l": "d",
+       "text": "In einem mehrschichtigen Epithelgewebe berühren sämtliche Zellen die Basalmembran."
+      },
+      {
+       "l": "e",
+       "text": "Epithelzellen der Epidermis grenzen ohne Zwischenlagerung einer Basalmembran an die Lederhaut."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen zur Haut sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.5479,
+     "y1": 0.6706,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Melatonin wird in der Basalschicht der Epidermis gebildet."
+      },
+      {
+       "l": "b",
+       "text": "Die Talgdrüsen sezernieren endokrin, um das Haar und die Haut geschmeidig zu halten."
+      },
+      {
+       "l": "c",
+       "text": "Die Muster der Papillarleisten sind nicht genetisch festgelegt."
+      },
+      {
+       "l": "d",
+       "text": "Die Versorgung der Epidermis mit Nährstoffen erfolgt durch Diffusion."
+      },
+      {
+       "l": "e",
+       "text": "Bei Wärmeabgabe über die Haut kontrahieren sich die glatten Muskelfasern in den Blutgefäßen der Dermis."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "title": "HAUT",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Um welche Abschnitte der Haut bzw. Unterhaut handelt es sich? Ordnen Sie richtig zu.",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1337,
+     "y1": 0.291,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Geschichtetes, verhornendes Plattenepithel."
+      },
+      {
+       "n": 2,
+       "text": "Fibroelastisches Gewebe von hoher Reißfestigkeit und Elastizität. Hier liegen hautversorgende Gefäße und Nerven."
+      },
+      {
+       "n": 3,
+       "text": "Besteht vorwiegend aus läppchenartig aufgebautem Fettgewebe."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Dermis"
+      },
+      {
+       "l": "b",
+       "text": "Subkutis Epidermis"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie die Begriffe aus Liste 1 in richtigem Zusammenhang den Begriffen in Liste 2 zu!",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.3081,
+     "y1": 0.5131,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Subkutis"
+      },
+      {
+       "n": 2,
+       "text": "Vater-Pacini-Körperchen"
+      },
+      {
+       "n": 3,
+       "text": "Merkel-Zellen"
+      },
+      {
+       "n": 4,
+       "text": "geflechtartiges kollagenes und elastisches Bindegewebe"
+      },
+      {
+       "n": 5,
+       "text": "Pigmentzellen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Triglyceridspeicherung"
+      },
+      {
+       "l": "b",
+       "text": "Lederhaut Melanozyten"
+      },
+      {
+       "l": "d",
+       "text": "Epidermis"
+      },
+      {
+       "l": "e",
+       "text": "Beschleunigung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Ordnen Sie die Buchstaben in der Abbildung den richtigen Begriffen aus der Aufzählung",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.5291,
+     "y1": 0.8242,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Nozizeptoren"
+      },
+      {
+       "n": 2,
+       "text": "Talgdrüse"
+      },
+      {
+       "n": 3,
+       "text": "M. arrector pili"
+      },
+      {
+       "n": 4,
+       "text": "Meissner-Tastkörperchen"
+      },
+      {
+       "n": 5,
+       "text": "Vater-Pacini-Körperchen Epiderisis Dermis Suboutis"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "OCR unsicher: \"Epiderisis\"",
+      "OCR unsicher: \"Suboutis\"",
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welcher der in Liste 1 genannten Mechanorezeptoren ist auf welche der in Liste 2 genannten Tastqualitäten spezialisiert?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1134,
+     "y1": 0.272,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Merkel-Zellen"
+      },
+      {
+       "n": 2,
+       "text": "Ruffini-Körperchen"
+      },
+      {
+       "n": 3,
+       "text": "Meissner-Tastkörperchen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Dehnung"
+      },
+      {
+       "l": "b",
+       "text": "Druck"
+      },
+      {
+       "l": "c",
+       "text": "Berührung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Ordnen Sie den verschiedenen Applikationsarten der Liste 1 die Punkte A) bis E) der Abbildung eines Hautschnittes richtig zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.2892,
+     "y1": 0.4291,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "intramuskular"
+      },
+      {
+       "n": 2,
+       "text": "epikutan"
+      },
+      {
+       "n": 3,
+       "text": "subkutan intravenös"
+      },
+      {
+       "n": 5,
+       "text": "intradermal"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild",
+      "Liste 1 Nummerierung unvollständig: [1, 2, 3, 5]"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "6": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "a, e",
+     "y": 0.17151162792694463,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.20494186073659748,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "3": {
+     "key": [
+      "1d",
+      "2c",
+      "3e",
+      "4a",
+      "5b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1b",
+      "2a",
+      "3c"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1a",
+      "2e",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1c, 2a, 3b",
+     "y": 0.16847206381451807,
+     "page": 2
+    },
+    {
+     "key": "1a, 2e, 3d, 4b, 5c",
+     "y": 0.1875000002585614,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

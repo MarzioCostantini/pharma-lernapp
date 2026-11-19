@@ -1,0 +1,287 @@
+{
+ "id": "hormone-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "16": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "19": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    }
+   }
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1c",
+      "2b",
+      "3a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1a",
+      "2c",
+      "3a",
+      "4b",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1a",
+      "2c",
+      "3b"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1c",
+      "2d",
+      "3a",
+      "4e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "6": {
+     "key": [
+      "1e",
+      "2d",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "7": {
+     "key": [
+      "1e",
+      "2d",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "8": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    },
+    "9": {
+     "key": [
+      "1c",
+      "2d",
+      "3e",
+      "4b",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1268 @@
+{
+ "id": "nerven-nmg",
+ "topic": "Nervensystem",
+ "subtopic": "Nervensystem NMG",
+ "qFile": "Übungsaufgaben Nervensystem NMG, MC und Zuordnung, V2.pdf",
+ "lFile": "Lösungsbogen Nervensystem NMG, MC und Zuordnung, V2.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "NERVENSYSTEM",
+   "questions": [
+    {
+     "num": 1,
+     "text": "In welcher Hirnregion befindet sich der Thalamus?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1406,
+     "y1": 0.2674,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Zwischenhirn"
+      },
+      {
+       "l": "b",
+       "text": "Endhirn"
+      },
+      {
+       "l": "c",
+       "text": "Rautenhirn"
+      },
+      {
+       "l": "d",
+       "text": "Hinterhirn"
+      },
+      {
+       "l": "e",
+       "text": "Mittelhirn"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Welchem Hirnabschnitt wird die Zirbeldrüse (Epiphyse) zugeordnet?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.2878,
+     "y1": 0.4099,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Telencephalon"
+      },
+      {
+       "l": "b",
+       "text": "Diencephalon"
+      },
+      {
+       "l": "c",
+       "text": "Mesencephalon"
+      },
+      {
+       "l": "d",
+       "text": "Medulla oblongata"
+      },
+      {
+       "l": "e",
+       "text": "Cerebellum"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "In welcher Reihenfolge von innen nach außen sind die Meningen angeordnet?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.4287,
+     "y1": 0.5525,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pia mater - Arachnoidea - Dura mater"
+      },
+      {
+       "l": "b",
+       "text": "Dura mater - Arachnoidea - Pia mater"
+      },
+      {
+       "l": "c",
+       "text": "Arachnoidea - Dura mater - Pia mater"
+      },
+      {
+       "l": "d",
+       "text": "Pia mater - Dura mater- Arachnoidea"
+      },
+      {
+       "l": "e",
+       "text": "Arachnoidea - Pia mater - Dura mater"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Das zentrale Nervensystem wird unter anderem durch die Blut-Hirn-Schranke geschützt. Welche Aussagen sind nicht richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.5712,
+     "y1": 0.7138,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Blut-Hirn-Schranke bildet eine Barriere mit Kontrollfunktion."
+      },
+      {
+       "l": "b",
+       "text": "Die Kontrolle üben Kapillarendothel und Astrozyten aus."
+      },
+      {
+       "l": "c",
+       "text": "Glucose wird ständig über diese Schranke zu den Neuronen transportiert."
+      },
+      {
+       "l": "d",
+       "text": "Insbesondere für hydrophile Stoffe ist diese Barriere durchlässig."
+      },
+      {
+       "l": "e",
+       "text": "Zwischen den einzelnen Endothelzellen finden sich Tight Junctions."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Für welche Funktion ist die Pyramidenbahn wichtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1032,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Steuerung der unwillkürlichen Atemaktivität"
+      },
+      {
+       "l": "b",
+       "text": "Aktivierung von Kreislaufzentren"
+      },
+      {
+       "l": "c",
+       "text": "Steuerung der unwillkürlichen Augenbewegung"
+      },
+      {
+       "l": "d",
+       "text": "Steuerung der Willkürmotorik"
+      },
+      {
+       "l": "e",
+       "text": "Steuerung der Darmperistaltik"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Welche Aussage trifft für die Bewertung der Schmerzwahrnehmung im limbischen System zu?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.2456,
+     "y1": 0.3721,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Mein Bein tut weh.\""
+      },
+      {
+       "l": "b",
+       "text": "„Es schmerzt dauerhaft.\""
+      },
+      {
+       "l": "c",
+       "text": "„Es schmerzt schrecklich.\""
+      },
+      {
+       "l": "d",
+       "text": "„Mir tut es weh.\""
+      },
+      {
+       "l": "e",
+       "text": "„Der Schmerz wird stärker.\""
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', '?', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Welcher Gliazelltyp gehört zur Gruppe der Abwehrzellen im ZNS?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.388,
+     "y1": 0.5117,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schwann-Zellen"
+      },
+      {
+       "l": "b",
+       "text": "Mikrogliazellen"
+      },
+      {
+       "l": "c",
+       "text": "Astrozyten"
+      },
+      {
+       "l": "d",
+       "text": "Oligodendrozyten"
+      },
+      {
+       "l": "e",
+       "text": "Plexuszellen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Wie viele Hirnventrikel hat der Mensch?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.5305,
+     "y1": 0.6555,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "4"
+      },
+      {
+       "l": "b",
+       "text": "5"
+      },
+      {
+       "l": "c",
+       "text": "6"
+      },
+      {
+       "l": "d",
+       "text": "8"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstaben erkannt als ['b', '?', 'd', 'e']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 9,
+     "text": "Welche lonenströme charakterisieren das Aktionspotential einer Nervenzelle?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.673,
+     "y1": 0.7965,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nat-Ausstrom"
+      },
+      {
+       "l": "b",
+       "text": "Nat-Einstrom"
+      },
+      {
+       "l": "c",
+       "text": "Kt-Ausstrom"
+      },
+      {
+       "l": "d",
+       "text": "Kt-Einstrom"
+      },
+      {
+       "l": "e",
+       "text": "Cl-Einstrom"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Welche lonenströme durch Zellmembranen können eine Hyperpolarisation an Nervenzellen bewirken?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1032,
+     "y1": 0.2427,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cl-Ausstrom"
+      },
+      {
+       "l": "b",
+       "text": "Kt-Ausstrom"
+      },
+      {
+       "l": "c",
+       "text": "Nat-Einstrom"
+      },
+      {
+       "l": "d",
+       "text": "Catt-Einstrom"
+      },
+      {
+       "l": "e",
+       "text": "CI-Einstrom"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', '?', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussage zu den Synapsen des Nervensystems trifft nicht zu?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2616,
+     "y1": 0.4012,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Synapsen verfügen über einen synaptischen Spalt."
+      },
+      {
+       "l": "b",
+       "text": "Die Signalleitung wird langsamer, je mehr Synapsen zwischengeschaltet sind."
+      },
+      {
+       "l": "c",
+       "text": "Synapsen, die den Überträgerstoff Glutamat verwenden, gehören zu den hemmenden Synapsen."
+      },
+      {
+       "l": "d",
+       "text": "Synapsen, die den Überträgerstoff Gamma-Amino-Buttersäure (GABA) verwenden, gehören zu den hemmenden Synapsen."
+      },
+      {
+       "l": "e",
+       "text": "Synapsen, die den Uberträgerstoff Glutamat verwenden, gehören zu den erregenden Synapsen."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'c', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 12,
+     "text": "Welchen Vorteil bietet die chemische gegenüber der elektrischen Reizübertragung?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.4201,
+     "y1": 0.577,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Chemische Synapsen erlauben eine Modulation des Signals."
+      },
+      {
+       "l": "b",
+       "text": "Durch die Auswahl des Transmitters können Myelinscheiden je nach Bedarf hemmend oder erregend sein."
+      },
+      {
+       "l": "c",
+       "text": "Chemische Synapsen leiten das Signal schneller weiter."
+      },
+      {
+       "l": "d",
+       "text": "Elektrische Kontaktstellen sind wesentlich komplizierter aufgebaut."
+      },
+      {
+       "l": "e",
+       "text": "Die Verknüpfung von Nervensystem und Hormonsystem ist nur mit chemischen Synapsen möglich."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', '?', 'e']"
+     ]
+    },
+    {
+     "num": 13,
+     "text": "Welche der folgenden Transmitter werden an hemmenden Synapsen verwendet?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.5944,
+     "y1": 0.7166,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Acetylcholin"
+      },
+      {
+       "l": "b",
+       "text": "Glutaminsäure"
+      },
+      {
+       "l": "c",
+       "text": "Glycin"
+      },
+      {
+       "l": "d",
+       "text": "Gamma-Aminobuttersäure"
+      },
+      {
+       "l": "e",
+       "text": "Cholinesterase"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Bei welchem Nerv handelt es sich nicht um ein Hirnnerv?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.7369,
+     "y1": 0.862,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nervus vagus"
+      },
+      {
+       "l": "b",
+       "text": "Nervus ischiadicus"
+      },
+      {
+       "l": "c",
+       "text": "Nervus trigeminus"
+      },
+      {
+       "l": "d",
+       "text": "Nervus facialis"
+      },
+      {
+       "l": "e",
+       "text": "Nervus hypoglossus"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussage zu Cervicalnerven ist richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1046,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Cervicalnerven sind",
+     "options": [
+      {
+       "l": "a",
+       "text": "Lendennerven"
+      },
+      {
+       "l": "b",
+       "text": "Steißbeinnerven"
+      },
+      {
+       "l": "c",
+       "text": "Kreuzbeinnerven"
+      },
+      {
+       "l": "d",
+       "text": "Halsnerven"
+      },
+      {
+       "l": "e",
+       "text": "Brustnerven"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussage trifft auf den Nervus vagus zu?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.2471,
+     "y1": 0.3711,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er entspringt dem Brustrückenmark."
+      },
+      {
+       "l": "b",
+       "text": "Er verfügt über afferente und efferente Bahnen."
+      },
+      {
+       "l": "c",
+       "text": "Er verwendet Noradrenalin als Überträgerstoff."
+      },
+      {
+       "l": "d",
+       "text": "Er ist Teil des Sympathikus."
+      },
+      {
+       "l": "e",
+       "text": "Er entspringt dem Lendenrückenmark."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Welche der genannten neuronalen Strukturen befinden sich im peripheren Nervensystem?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.388,
+     "y1": 0.5117,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "die postganglionären Fasern des Sympathikus"
+      },
+      {
+       "l": "b",
+       "text": "die Zellkörper motorischer Neurone"
+      },
+      {
+       "l": "c",
+       "text": "die Zellkörper sensibler Neurone"
+      },
+      {
+       "l": "d",
+       "text": "die Pyramidenbahn"
+      },
+      {
+       "l": "e",
+       "text": "das motorische Soma"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 18,
+     "text": "Welche Aussagen zum peripheren Nervensystem sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.5319,
+     "y1": 0.689,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "An der motorischen Endplatte der Skelettmuskulatur erfolgt die Erregungsübertragung durch Dopamin."
+      },
+      {
+       "l": "b",
+       "text": "Die Hemmung des Sympathikus führt zu einer Erniedrigung der Herzfrequenz."
+      },
+      {
+       "l": "c",
+       "text": "Die Leitungsgeschwindigkeit der Nervenfaser ist umso niedriger, je markhaltiger die Nervenfaser ist."
+      },
+      {
+       "l": "d",
+       "text": "Die Reizung des Parasympathikus bewirkt eine Mydriasis."
+      },
+      {
+       "l": "e",
+       "text": "Die Reizung des Sympathikus führt zu Schweißsekretion."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 19,
+     "text": "Das vegetative Nervensystem besteht aus dem Sympathikus und dem Parasympathikus, die jeweils verschiedene Organfunktionen steuern. Ordnen Sie richtig zu, welche Organfunktionen vom Parasympathikus angeregt werden?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.7049,
+     "y1": 0.8606,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Durchblutung der Skelettmuskulatur"
+      },
+      {
+       "l": "b",
+       "text": "Atemfrequenz"
+      },
+      {
+       "l": "c",
+       "text": "Schlagfrequenz des Herzens"
+      },
+      {
+       "l": "d",
+       "text": "Durchblutung und Beweglichkeit des Darms"
+      },
+      {
+       "l": "e",
+       "text": "Kontraktion der Blase"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Welche Aussage zu adrenergen Rezeptoren ist richtig?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1046,
+     "y1": 0.2443,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beta 2-Rezeptoren bewirken am Herzen eine positiv inotrope Wirkung."
+      },
+      {
+       "l": "b",
+       "text": "Beta 2-Rezeptoren bewirken eine Dilatation der glatten Muskulatur der Gefäße."
+      },
+      {
+       "l": "c",
+       "text": "Alpha 1-Rezeptoren bewirken eine Dilatation der glatten Muskulatur der Gefäße."
+      },
+      {
+       "l": "d",
+       "text": "Beta 1-Rezeptoren bewirken eine Dilatation der Coronargefäße."
+      },
+      {
+       "l": "e",
+       "text": "Alpha 1-Rezeptoren bewirken eine Dilatation der Bronchien."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Für die Regulation, Koordination und Kontrolle des menschlichen Organismus stehen verschiedene Systeme zur Verfügung. Welche der nachfolgend genannten Systeme sind nicht an der Informationsaufnahme an das übergeordnete Steuerungssystem beteiligt?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.2616,
+     "y1": 0.4157,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gehörsinn"
+      },
+      {
+       "l": "b",
+       "text": "efferente Nerven"
+      },
+      {
+       "l": "c",
+       "text": "afferente Nerven"
+      },
+      {
+       "l": "d",
+       "text": "motorische Nerven"
+      },
+      {
+       "l": "e",
+       "text": "Tastsinn"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 22,
+     "text": "Welcher Reflex ist monosynaptisch?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.436,
+     "y1": 0.561,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Achillessehnenreflex"
+      },
+      {
+       "l": "b",
+       "text": "Würgereflex"
+      },
+      {
+       "l": "c",
+       "text": "Pawlow-Reflex"
+      },
+      {
+       "l": "d",
+       "text": "Pupillenreflex"
+      },
+      {
+       "l": "e",
+       "text": "Nozizeptoreflex"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "title": "NERVENSYSTEM",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Die Abbildung zeigt einen Medianschnitt durch das Gehirn. Ordnen Sie den einzelnen Arealen des Gehirns die Positionen der Abbildung (a - e) richtig zu. d",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.1439,
+     "y1": 0.5378,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Telencephalon"
+      },
+      {
+       "n": 2,
+       "text": "Medulla oblongata"
+      },
+      {
+       "n": 3,
+       "text": "Cerebellum"
+      },
+      {
+       "n": 4,
+       "text": "Pons"
+      },
+      {
+       "n": 5,
+       "text": "Mesencephalon"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Ordnen Sie den Bestandteilen des zentralen Nervensystems in der Liste 1 die richtigen Erläuterungen aus der Liste 2 zu! Telencephalon limbisches System",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.5552,
+     "y1": 0.7908,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 3,
+       "text": "Medulla oblongata"
+      },
+      {
+       "n": 4,
+       "text": "Cerebellum Diencephalon"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "wird als „Sitz der Emotionen\" bezeichnet."
+      },
+      {
+       "l": "b",
+       "text": "koordiniert Bewegungen und ist wichtig für den sicheren Stand."
+      },
+      {
+       "l": "c",
+       "text": "der Masse entsprechend größter Bestandteil des Zentralnervensystems"
+      },
+      {
+       "l": "d",
+       "text": "Hier befindet sich unter anderem der Hypothalamus."
+      },
+      {
+       "l": "e",
+       "text": "Sitz zahlreicher lebenswichtiger Reflexe"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [3, 4]"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Die Abbildung zeigt den schematischen Ablauf eines Aktionspotenzials. Ordnen Sie die Fachbegriffe (a - e) den Positionen in der Zeichnung zu. Spannung,",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.1032,
+     "y1": 0.4622,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Zeit a) Reiz Ruhepotenzial Schwellenpotenzial d) Depolarisation e) Repolarisation"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Das periphere Nervensystem verfügt über Anteile des willkürlichen und unwillkürlichen Nervensystems. Ordnen Sie die in der Liste genannten Termini der Graphik des peripheren Nervensystems zu. Peripheres Nervensystem A A D Endorgan Endorgan Endorgan Liste:",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.4782,
+     "y1": 0.8677,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "präganglionäre Faser"
+      },
+      {
+       "n": 2,
+       "text": "postganglionäre Faser"
+      },
+      {
+       "n": 3,
+       "text": "motorische Faser"
+      },
+      {
+       "n": 4,
+       "text": "Sympathisches Ganglion"
+      },
+      {
+       "n": 5,
+       "text": "parasympathisches Ganglion"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Zur Auslösung der Bronchokonstriktion durch Acetylcholin werden im Rahmen der Reizübertragung vom Nerven zum Endorgan verschiedene Stationen durchlaufen. Ordnen Sie die Stationen in der korrekten Reihenfolge an.",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.1017,
+     "y1": 0.3025,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "2. 3. a) d2-Rezeptor b) Axon M3-Rezeptor d) Präsynaptische Membran e) Synaptischer Spalt"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Zur Erhöhung der Herzfrequenz werden im Rahmen der Reizübermittlung vom Nerven zum Endorgan verschiedene Stationen durchlaufen. Ordnen Sie die einzelnen Stationen in der richtigen Reihenfolge an.",
+     "source": "ocr",
+     "pages": [
+      8,
+      9
+     ],
+     "y0": 0.3052,
+     "y1": 0.3564,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "2. 4. a) Bı-Rezeptor b) Bz-Rezeptor c) efferentes Axon d) präsynaptische Membran e) synaptischer Spalt .Zur Auslösung der Gefäßkonstriktion werden im Rahmen der Reizübermittlung vom Nerv zun irfolgsorgan verschiedene Stationen durchlaufen. Ordnen Sie die richtigen Stationen in de richtigen Reihenfolge an!"
+      },
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": "4. a) Axon b) Alpha-1-Rezeptor"
+      },
+      {
+       "n": 8,
+       "text": "Ordnen Sie den im Zusammenhang mit Schmerz gebräuchlichen Termini die Buchstaben (a - c) aus der Abbildung des zentralen und peripheren Nervensystems zu."
+      },
+      {
+       "n": 1,
+       "text": "Zentrale Schmerzbahn"
+      },
+      {
+       "n": 2,
+       "text": "Nozizeptoren"
+      },
+      {
+       "n": 3,
+       "text": "Periphere Schmerzleitung Gehirn Gewebe Rückenmark"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild",
+      "Liste 1 Nummerierung unvollständig: [1, 1, 2, 3, 8, 1, 2, 3]"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "2": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "3": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "5": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "16": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "17": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "19": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "21": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1a",
+      "2c",
+      "3b",
+      "4d",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1a",
+      "2d",
+      "3e",
+      "4c",
+      "5b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "7": {
+     "key": [
+      "1a",
+      "2d",
+      "3c",
+      "4b"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1c, 2a, 3e, 4b, 5d",
+     "y": 0.19040697697731135,
+     "page": 2
+    },
+    {
+     "key": "1a, 2b, 3c, 4e, 5d",
+     "y": 0.22519913342504094,
+     "page": 2
+    },
+    {
+     "key": "1b, 2d, 3e, 4C",
+     "y": 0.24418604642630903,
+     "page": 2
+    },
+    {
+     "key": "1c, 20, 3e, 4a",
+     "y": 0.26276723757072196,
+     "page": 2
+    },
+    {
+     "key": "1c, 2a, 3b",
+     "y": 0.29932327825472416,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

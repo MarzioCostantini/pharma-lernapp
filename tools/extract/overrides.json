@@ -1,0 +1,34 @@
+{
+ "patho-onko|0|21": {
+  "reasons": [
+   "Darstellung: Tabellenspalten wurden mit „ – “ verbunden (im Original eine zweispaltige Tabelle) – bitte mit dem Originalbild vergleichen"
+  ]
+ },
+ "chemie|0|1": {
+  "reasons": [
+   "Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen"
+  ]
+ },
+ "chemie|0|3": {
+  "reasons": [
+   "Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen"
+  ]
+ },
+ "recht|0|64": {
+  "figure": true,
+  "reasons": [
+   "Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen"
+  ]
+ },
+ "recht|0|65": {
+  "figure": true,
+  "reasons": [
+   "Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen"
+  ]
+ },
+ "recht|0|42": {
+  "reasons": [
+   "Im Original ist die fünfte Antwort fälschlich mit „a)“ statt „e)“ beschriftet – hier als e) geführt"
+  ]
+ }
+}

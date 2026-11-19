@@ -1,0 +1,1789 @@
+{
+ "id": "verdauung-ppk",
+ "topic": "Verdauung",
+ "subtopic": "Verdauung PPK",
+ "qFile": "Übungsaufgaben Verdauung PPK, MC und Zuordnung V4.pdf",
+ "lFile": "Lösungsbogen Verdauung PPK, MC und Zuordnung V4.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text"
+ ],
+ "sModes": [
+  "text",
+  "text"
+ ],
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "title": "VERDAUUNG",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche Aussagen zur chronischen Refluxösophagitis treffen zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1516,
+     "y1": 0.2744,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Ursache ist meist eine Pylorus-Insuffizienz."
+      },
+      {
+       "l": "b",
+       "text": "Endoskopisch erkennt man Läsionen."
+      },
+      {
+       "l": "c",
+       "text": "Die Beschwerden verstärken sich präprandial."
+      },
+      {
+       "l": "d",
+       "text": "Cholinergika können therapeutisch eingesetzt werden."
+      },
+      {
+       "l": "e",
+       "text": "Mittel der Wahl sind Protonenpumpenhemmer."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Ein Patient berichtet seinem Hausarzt über Schmerzen in der Magengegend. Die Schmerzen treten besonders häufig nachts und morgens vor dem Frühstück auf. Der Arzt diagnostiziert eine Ulkuskrankheit. Welche Ursache kann die Ulkuserkrankung nicht haben?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.294,
+     "y1": 0.4492,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Patient leidet stark unter beruflichen Stress."
+      },
+      {
+       "l": "b",
+       "text": "Der Patient leidet unter einer bakteriellen Infektion der Magen- bzw. Duodenalwände."
+      },
+      {
+       "l": "c",
+       "text": "Der Patient nimmt seit längerer Zeit Paracetamol ein."
+      },
+      {
+       "l": "d",
+       "text": "Der Patient nimmt seit längerer Zeit Acetylsalicylsäure ein."
+      },
+      {
+       "l": "e",
+       "text": "Der Patient behandelt seit längerer Zeit Gelenkschmerzen mit Diclofenac."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "In der Magenschleimhaut befinden sich drei verschiedene Zelltypen. Welche Folgen hat eine Belegzellenatrophie?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4686,
+     "y1": 0.6077,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Subazidität"
+      },
+      {
+       "l": "b",
+       "text": "Hyperazidität"
+      },
+      {
+       "l": "c",
+       "text": "perniziöse Anämie"
+      },
+      {
+       "l": "d",
+       "text": "hämolytische Anämie"
+      },
+      {
+       "l": "e",
+       "text": "mangelnde Denaturierung der Fette"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Welche Medikamente vermindern die Salzsäureproduktion des Magens?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.6267,
+     "y1": 0.7496,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Protonenpumpenhemmer"
+      },
+      {
+       "l": "b",
+       "text": "H2-Rezeptorenblocker"
+      },
+      {
+       "l": "c",
+       "text": "Antazida"
+      },
+      {
+       "l": "d",
+       "text": "Ausgewählte Beta-2-Rezeptoblocker"
+      },
+      {
+       "l": "e",
+       "text": "Parasympathomimetika"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Arzneistoffkombination wird im Falle einer bakteriellen Magen- bzw. Darmwandinfektion für die Eradikation des Bakteriums Helicobacter pylori angewendet?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.769,
+     "y1": 0.9086,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "1 Protonenpumpenhemmer, 3 Antibiotika"
+      },
+      {
+       "l": "b",
+       "text": "2 Protonenpumpenhemmer, 2 Antibiotika"
+      },
+      {
+       "l": "c",
+       "text": "1 Protonenpumpenhemmer, 2 Antibiotika"
+      },
+      {
+       "l": "d",
+       "text": "1 Protonenpumpenhemmer, 1 Antibiotikum"
+      },
+      {
+       "l": "e",
+       "text": "2 Protonenpumpenhemmer, 1 Antibiotikum"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Welche Komplikation gehört nicht zu den typischen Komplikationen eines Ulcus duodeni?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1039,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schmerzen"
+      },
+      {
+       "l": "b",
+       "text": "Perforation"
+      },
+      {
+       "l": "c",
+       "text": "Maligne Entartung"
+      },
+      {
+       "l": "d",
+       "text": "Blutungen"
+      },
+      {
+       "l": "e",
+       "text": "Stenosen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welcher Teil der Gallengänge wird durch Gallensteine bevorzugt verlegt?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.2463,
+     "y1": 0.3691,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ductus hepaticus communis"
+      },
+      {
+       "l": "b",
+       "text": "Ductus choledochus"
+      },
+      {
+       "l": "c",
+       "text": "Ductus cysticus"
+      },
+      {
+       "l": "d",
+       "text": "Papilla duodeni major"
+      },
+      {
+       "l": "e",
+       "text": "Ductus hepaticus dexter"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Aussagen zur Pathologie der Gallenwegserkrankungen und deren Therapie sind richtig?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.3885,
+     "y1": 0.5114,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gallensteine können zu einer Erhöhung des Bilirubinspiegels führen."
+      },
+      {
+       "l": "b",
+       "text": "Unter Cholelithiasis versteht man eine Entzündung der Gallenblase."
+      },
+      {
+       "l": "c",
+       "text": "Unter Cholangitis versteht man eine Entzündung der Gallengänge."
+      },
+      {
+       "l": "d",
+       "text": "Choleretika fördern die Kontraktion der Gallenblase."
+      },
+      {
+       "l": "e",
+       "text": "Cholekinetika erhöhen den Gallenfluss."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Bei einem Patienten mit chronischer Hepatitis tritt eine Leberinsuffizienz auf. Welche Aussagen treffen zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.531,
+     "y1": 0.6699,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Hepatitis B kann keine Ursache sein."
+      },
+      {
+       "l": "b",
+       "text": "Der Albuminspiegel im Blut ist erhöht."
+      },
+      {
+       "l": "c",
+       "text": "Der Bilirubinspiegel im Blut ist erhöht."
+      },
+      {
+       "l": "d",
+       "text": "Das Blutungsrisiko ist erhöht."
+      },
+      {
+       "l": "e",
+       "text": "Die Serum-Transaminasen sind erniedrigt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Bei einem 65-jährigen Mann wird mithilfe einer Leberbiopsie eine Leberzirrhose festgestellt. Welche Aussagen zu dieser Erkrankung treffen nicht zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.6894,
+     "y1": 0.829,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hepatitis A ist eine mögliche Ursache."
+      },
+      {
+       "l": "b",
+       "text": "Es entwickelt sich eine portale Hypertonie."
+      },
+      {
+       "l": "c",
+       "text": "Der abfallende Plasma-Eiweißspiegel begünstigt die Entstehung eines Aszites."
+      },
+      {
+       "l": "d",
+       "text": "Eine mögliche Komplikation sind Ösophagusvarizenblutungen."
+      },
+      {
+       "l": "e",
+       "text": "Es besteht ein Mangel an Gerinnungsfaktoren."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussagen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1039,
+     "y1": 0.2434,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Typische Symptome einer Leberzirrhose sind ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "Spider naevi."
+      },
+      {
+       "l": "b",
+       "text": "Exophthalmus."
+      },
+      {
+       "l": "c",
+       "text": "Caput medusae."
+      },
+      {
+       "l": "d",
+       "text": "Gestörtes Farbsehen."
+      },
+      {
+       "l": "e",
+       "text": "Ausfall der Kopfhaare."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Welche Aussagen zu den Blutfetten treffen zu?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2629,
+     "y1": 0.3858,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "LDL dienen dem Cholesterinabbau in den Gefäßen."
+      },
+      {
+       "l": "b",
+       "text": "Das Gesamtcholesterin des Blutes sollte höchstens 350 mg/dl betragen."
+      },
+      {
+       "l": "c",
+       "text": "Chylomikronen werden im Enterozyten gebildet."
+      },
+      {
+       "l": "d",
+       "text": "HDL verteilen Cholesterin im Körper."
+      },
+      {
+       "l": "e",
+       "text": "VLDL verteilen Triglyzeride im Körper."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Bei welchen Substanzen handelt es sich um Lipidsenker?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.4052,
+     "y1": 0.5281,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "HMG-CoA-Reduktase-Hemmer (Statine)"
+      },
+      {
+       "l": "b",
+       "text": "Furosemid"
+      },
+      {
+       "l": "c",
+       "text": "Triamteren"
+      },
+      {
+       "l": "d",
+       "text": "H2-Antihistaminika"
+      },
+      {
+       "l": "e",
+       "text": "Colestyramin"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Welche Symptome sind Kennzeichen des metabolischen Syndroms?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.5476,
+     "y1": 0.6704,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypernatriämie"
+      },
+      {
+       "l": "b",
+       "text": "Hypoinsulinämie"
+      },
+      {
+       "l": "c",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "d",
+       "text": "Hypertonie"
+      },
+      {
+       "l": "e",
+       "text": "Hyperlipoproteinämie"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche Aussagen zur Obstipation und deren Therapie sind falsch?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.6899,
+     "y1": 0.8284,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Obstipation versteht man eine überlange Verweildauer des Stuhls im Darm."
+      },
+      {
+       "l": "b",
+       "text": "Eine ballaststoffreiche Ernährung führt u.a. zu einer Obstipation."
+      },
+      {
+       "l": "c",
+       "text": "Zur Therapie können osmotisch wirkende Substanzen (z.B. Bittersalz/Magnesiumsulfat) eingesetzt werden."
+      },
+      {
+       "l": "d",
+       "text": "Bei Obstipation regen Quellstoffe die Darmperistaltik an."
+      },
+      {
+       "l": "e",
+       "text": "Bei zu intensivem Gebrauch von Laxantien können u.a. Elektrolytstörungen auftreten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche Aussagen zur akuten Diarrhöe sind richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.1039,
+     "y1": 0.2425,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ursache akuter Diarrhöe sind häufig Mikroorganismen."
+      },
+      {
+       "l": "b",
+       "text": "Vergiftungen mit Schwermetallen oder anderen Toxinen spielen bei der akuten Diarrhöe keine Rolle."
+      },
+      {
+       "l": "c",
+       "text": "Akute Diarrhöe kann als unerwünschte Arzneimittelwirkung ausgeschlossen werden."
+      },
+      {
+       "l": "d",
+       "text": "Nahrungsmittelallergien können akute Diarrhöe auslösen."
+      },
+      {
+       "l": "e",
+       "text": "Eine akute Diarrhöe hält grundsätzlich länger als 2-4 Wochen an."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Welche Aussagen zur Diarrhöe und deren Therapie sind richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.2619,
+     "y1": 0.3848,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Diarrhöe versteht man eine gehäufte Entleerung fester Stühle."
+      },
+      {
+       "l": "b",
+       "text": "Viele Reisediarrhöen werden durch E. coli hervorgerufen."
+      },
+      {
+       "l": "c",
+       "text": "Eine wichtige Therapiemaßnahme ist die Substitution von Wasser und Elektrolyten."
+      },
+      {
+       "l": "d",
+       "text": "Es treten Schmerzen in der Diaphyse auf."
+      },
+      {
+       "l": "e",
+       "text": "Laxantien erhöhen die Rückresorption von Wasser."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 18,
+     "text": "Welche Aussagen zum Hungerödem und seiner Therapie sind richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.4042,
+     "y1": 0.5429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Zur Entlastung des Herzens erfolgt als erste Maßnahme die Ausschwemmung des Hungerödems mit Schleifendiuretika."
+      },
+      {
+       "l": "b",
+       "text": "Längere Hungerperioden können zu einer passageren Hyperproteinämie führen."
+      },
+      {
+       "l": "c",
+       "text": "Das Hungerödem beruht auf einer Abnahme des kolloidosmotischen Druckes im Blut."
+      },
+      {
+       "l": "d",
+       "text": "Zuführen von Eiweiß ist eine Form der Behandlung des Hungerödems."
+      },
+      {
+       "l": "e",
+       "text": "Hungerödeme kommen bevorzugt in Westeuropa vor."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 19,
+     "text": "Welche Aussagen zum Morbus Crohn treffen zu?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.5623,
+     "y1": 0.6851,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ursache ist Helicobacter pylori."
+      },
+      {
+       "l": "b",
+       "text": "Es handelt sich um eine Erkrankung vorwiegend des Dickdarms."
+      },
+      {
+       "l": "c",
+       "text": "Es handelt sich um eine spezielle Form einer reaktiven Hepatitis."
+      },
+      {
+       "l": "d",
+       "text": "Es handelt sich um eine entzündliche Darmerkrankung."
+      },
+      {
+       "l": "e",
+       "text": "Die Erkrankung kann mit Glukokortikoiden therapiert werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Welche Therapeutika werden bei der Behandlung der Colitis ulcerosa eingesetzt?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.7046,
+     "y1": 0.8274,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Antiphlogistika"
+      },
+      {
+       "l": "b",
+       "text": "Protonenpumpenhemmer"
+      },
+      {
+       "l": "c",
+       "text": "Immunsuppressiva"
+      },
+      {
+       "l": "d",
+       "text": "Sympathomimetika"
+      },
+      {
+       "l": "e",
+       "text": "Parasympatholytika"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Welche Aussagen zu einer Divertikulitis treffen zu?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1039,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Entzündung in der Wand einer Darmausstülpung."
+      },
+      {
+       "l": "b",
+       "text": "Am häufigsten ist der Dünndarm betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Ein häufiges Symptom sind Schmerzen im linken Unterbauch."
+      },
+      {
+       "l": "d",
+       "text": "Sie kann zu einer Divertikulose führen."
+      },
+      {
+       "l": "e",
+       "text": "Zur Behandlung gehören Diuretika."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 22,
+     "text": "In welchem (Teil-) Organ ist eine Divertikelbildung am wahrscheinlichsten?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.2463,
+     "y1": 0.3691,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Magen"
+      },
+      {
+       "l": "b",
+       "text": "Duodenum"
+      },
+      {
+       "l": "c",
+       "text": "Jejunum"
+      },
+      {
+       "l": "d",
+       "text": "Ileum"
+      },
+      {
+       "l": "e",
+       "text": "Sigmoid"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 23,
+     "text": "Welche Aussagen zum Diabetes Typ 1 sind richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.3885,
+     "y1": 0.5119,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist die häufigste Diabetesform."
+      },
+      {
+       "l": "b",
+       "text": "Es liegt ein absoluter Insulinmangel vor."
+      },
+      {
+       "l": "c",
+       "text": "Bevorzugt sind ältere Patienten betroffen."
+      },
+      {
+       "l": "d",
+       "text": "Polyurie ist ein typisches Frühsymptom."
+      },
+      {
+       "l": "e",
+       "text": "Therapiert wird zunächst mit oralen Antidiabetika (OAD)."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 24,
+     "text": "Welche Aussage zur Therapie mit dem oralen Antidiabetikum „Acarbose\" trifft zu?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.5305,
+     "y1": 0.6704,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Acarbose ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "hemmt die Gluconeogenese in der Leber."
+      },
+      {
+       "l": "b",
+       "text": "fördert die Glukose-Resorption im Intestinum."
+      },
+      {
+       "l": "c",
+       "text": "hemmt den Abbau von Oligo- und Disacchariden im Dünndarm."
+      },
+      {
+       "l": "d",
+       "text": "fördert intestinale Alpha-Glucosidasen."
+      },
+      {
+       "l": "e",
+       "text": "ist bei zusätzlicher chronischer Darmerkrankung indiziert."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 25,
+     "text": "Mit welchen Wirkstoffgruppen wird der Diabetes mellitus Typ 2 therapiert?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.6899,
+     "y1": 0.8127,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Alpha-Glucosidasehemmer"
+      },
+      {
+       "l": "b",
+       "text": "Anionenaustauscherharze"
+      },
+      {
+       "l": "c",
+       "text": "Sulfonylharnstoffe"
+      },
+      {
+       "l": "d",
+       "text": "Uricosurica"
+      },
+      {
+       "l": "e",
+       "text": "Glukokortikoide"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 26,
+     "text": "Welche Aussagen zu Insulin und zur Insulintherapie treffen zu?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.1039,
+     "y1": 0.2269,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Insulin wird bei nicht mehr ausreichender Wirkung oraler Antidiabetika eingesetzt."
+      },
+      {
+       "l": "b",
+       "text": "Das Gehirn ist ein wichtiges Zielgebiet für Insulin."
+      },
+      {
+       "l": "c",
+       "text": "Insulin steigert die Lipolyse."
+      },
+      {
+       "l": "d",
+       "text": "Insulin verstärkt den K+-Strom aus den Zellen."
+      },
+      {
+       "l": "e",
+       "text": "Tierinsuline können eine antigene Wirkung besitzen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 27,
+     "text": "Welche Prozesse laufen bei absolutem Insulinmangel (Diabetes mellitus Typ 1) vermehrt ab?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.2451,
+     "y1": 0.368,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipogenese"
+      },
+      {
+       "l": "b",
+       "text": "Proteolyse"
+      },
+      {
+       "l": "c",
+       "text": "Fibrinolyse"
+      },
+      {
+       "l": "d",
+       "text": "Ketonkörperbildung"
+      },
+      {
+       "l": "e",
+       "text": "Hämolyse"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 28,
+     "text": "Ein 65-jähriger übergewichtiger Patient klagt über großes Durstgefühl und häufiges Wasserlassen. Der Arzt vermutet einen Diabetes mellitus. Mit welchem Test, welcher Untersuchung oder Bestimmung kann er seinen Verdacht nicht untermauern?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.387,
+     "y1": 0.5426,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Harnuntersuchung"
+      },
+      {
+       "l": "b",
+       "text": "Nüchternblutzucker-Bestimmung"
+      },
+      {
+       "l": "c",
+       "text": "Glukose-Toleranztest"
+      },
+      {
+       "l": "d",
+       "text": "HbA1c-Wert"
+      },
+      {
+       "l": "e",
+       "text": "Bestimmung der Leberwerte (z.B. Transaminasen)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 29,
+     "text": "Welche Aussagen zum Diabetes mellitus treffen zu?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.5622,
+     "y1": 0.7011,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Insulinmangel führt zu",
+     "options": [
+      {
+       "l": "a",
+       "text": "Blutdruckabfall"
+      },
+      {
+       "l": "b",
+       "text": "Anurie"
+      },
+      {
+       "l": "c",
+       "text": "Neuropathien"
+      },
+      {
+       "l": "d",
+       "text": "verringerte Lipolyse"
+      },
+      {
+       "l": "e",
+       "text": "Muskelschwäche"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 30,
+     "text": "Welche dieser Befunde passen zum Krankheitsbild „Diabetes mellitus\"?",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.7195,
+     "y1": 0.8435,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unterfunktion der B-Zellen des Pankreas"
+      },
+      {
+       "l": "b",
+       "text": "hypoosmolares Koma"
+      },
+      {
+       "l": "c",
+       "text": "Alkoholgeruch"
+      },
+      {
+       "l": "d",
+       "text": "Glukosurie"
+      },
+      {
+       "l": "e",
+       "text": "Alkalose"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 31,
+     "text": "Welche Aussage zur Therapie des Diabetes mellitus trifft nicht zu?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.1039,
+     "y1": 0.2273,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beim Typ-1-Diabetes ist eine Insulinsubstitution unumgänglich."
+      },
+      {
+       "l": "b",
+       "text": "Diätetische Maßnahmen stellen die Basis jeder Diabetes-Therapie dar."
+      },
+      {
+       "l": "c",
+       "text": "Insuline können oral oder parenteral verabreicht werden."
+      },
+      {
+       "l": "d",
+       "text": "Sulfonylharnstoffe wirken nur bei noch erhaltener Restproduktion von Insulin."
+      },
+      {
+       "l": "e",
+       "text": "Insulin-Sensitizer (Glitazone) verringern die Insulinresistenz."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 32,
+     "text": "Welche der genannten Medikamente können bei Typ-II-Diabetes eingesetzt werden?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.2467,
+     "y1": 0.3695,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Biguanide (Metformin)"
+      },
+      {
+       "l": "b",
+       "text": "Beta-2-Mimetika (Bambuterol)"
+      },
+      {
+       "l": "c",
+       "text": "Glukokortikoide (Prednisolon)"
+      },
+      {
+       "l": "d",
+       "text": "Sulfonylharnstoffe (Glibenclamid)"
+      },
+      {
+       "l": "e",
+       "text": "Statine (Simvastatin)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 33,
+     "text": "Welche der folgenden Symptome können typischerweise bei einem Diabetes mellitus auftreten?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.3891,
+     "y1": 0.5281,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cholelithiasis"
+      },
+      {
+       "l": "b",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "c",
+       "text": "Retinopathie"
+      },
+      {
+       "l": "d",
+       "text": "Nephropathie"
+      },
+      {
+       "l": "e",
+       "text": "Hypotonie"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zusatz-Übungsaufgaben",
+   "title": "VERDAUUNG",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie den Erkrankungen in Liste 1 die richtigen Fachbezeichnungen aus der Liste 2 zu.",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.1516,
+     "y1": 0.3864,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Zungenentzündung"
+      },
+      {
+       "n": 2,
+       "text": "Mundschleimhautentzündung"
+      },
+      {
+       "n": 3,
+       "text": "Magenschleimhautentzündung"
+      },
+      {
+       "n": 4,
+       "text": "Wurmfortsatzentzündung"
+      },
+      {
+       "n": 5,
+       "text": "Speiseröhrenentzündung"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Stomatitis"
+      },
+      {
+       "l": "b",
+       "text": "Appendizitis"
+      },
+      {
+       "l": "c",
+       "text": "Gastritis"
+      },
+      {
+       "l": "d",
+       "text": "Glossitis"
+      },
+      {
+       "l": "e",
+       "text": "Oesophagitis"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "In der Therapie der gastroduodenalen Ulcera werden verschiedene Medikamente eingesetzt. Ordnen Sie den Wirkstoffgruppen in Liste 1 die richtigen Wirkansätze aus der",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.4058,
+     "y1": 0.6248,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Protonenpumpenhemmer"
+      },
+      {
+       "n": 2,
+       "text": "Antacida"
+      },
+      {
+       "n": 3,
+       "text": "H2-Antagonisten"
+      },
+      {
+       "n": 4,
+       "text": "Prokinetika"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "fördern unter anderem die Peristaltik"
+      },
+      {
+       "l": "b",
+       "text": "hemmen kompetitiv die Histaminwirkung"
+      },
+      {
+       "l": "c",
+       "text": "neutralisieren die Säure"
+      },
+      {
+       "l": "d",
+       "text": "hemmen die H+/K+-ATPase"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Ordnen Sie den in Liste 1 genannten Störungen im Magen-Darm-Bereich die geeigneten Therapeutika in Liste 2 zu.",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.6443,
+     "y1": 0.879,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Diarrhöe"
+      },
+      {
+       "n": 2,
+       "text": "Obstipation"
+      },
+      {
+       "n": 3,
+       "text": "Magenschleimhautdefekt"
+      },
+      {
+       "n": 4,
+       "text": "Helicobacter pylori-Infektion"
+      },
+      {
+       "n": 5,
+       "text": "exkretorische Pankreasinsuffizienz"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Sucralfat"
+      },
+      {
+       "l": "b",
+       "text": "Loperamid"
+      },
+      {
+       "l": "c",
+       "text": "Anthrachinon-Derivate"
+      },
+      {
+       "l": "d",
+       "text": "Antibiotika Kombination + Omeprazol"
+      },
+      {
+       "l": "e",
+       "text": "Kombination von Protease, Amylase und Lipase"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Ordnen Sie den Pharmaka zur Behandlung von Erkrankungen des Magen-Darm-Trakts (Liste 1) die richtige Arzneistoffgruppe (Liste 2) zu.",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.1039,
+     "y1": 0.3386,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Cimetidin"
+      },
+      {
+       "n": 2,
+       "text": "Pirenzepin"
+      },
+      {
+       "n": 3,
+       "text": "Omeprazol"
+      },
+      {
+       "n": 4,
+       "text": "Aluminiumhydroxid"
+      },
+      {
+       "n": 5,
+       "text": "Metoclopramid"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Antacidum"
+      },
+      {
+       "l": "b",
+       "text": "Prokinetikum"
+      },
+      {
+       "l": "c",
+       "text": "Parasympatholytikum"
+      },
+      {
+       "l": "d",
+       "text": "H2-Rezeptorantagonist"
+      },
+      {
+       "l": "e",
+       "text": "Protonenpumpenhemmer"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Welche Aussagen sind korrekt: Aussage 1: Eine verstärkte Sekretion von Elektrolyten und Wasser in das Darmlumen kann zur Obstipation führen, Verknüpfung: weil Aussage 2: durch die verstärkte Sekretion von Elektrolyten und Wasser in das Darmlumen die Absorptionsleistung nachfolgender Darmabschnitte überfordert wird.",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.3576,
+     "y1": 0.5614,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "a",
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "a"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "14": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "15": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "16": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "17": {
+     "key": [
+      "b",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "18": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "19": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "20": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "21": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "22": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "23": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "24": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "25": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "26": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "27": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "28": {
+     "key": [
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "29": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "30": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "31": {
+     "key": [
+      "c"
+     ],
+     "dups": false,
+     "page": 1
+    },
+    "32": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "33": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1d",
+      "2a",
+      "3c",
+      "4b",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1d",
+      "2c",
+      "3b",
+      "4a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1b",
+      "2c",
+      "3a",
+      "4d",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1d",
+      "2c",
+      "3e",
+      "4a",
+      "5b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "b"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  }
+ ]
+}

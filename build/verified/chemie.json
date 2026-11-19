@@ -1,0 +1,1400 @@
+{
+ "id": "chemie",
+ "sections": [
+  {
+   "name": "CHEMIE, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "In der Tabelle sind Zahlenwerte zu den drei Wasserstoffisotopen Wasserstoff (¹H), Deuterium (²D) und Tritium (³T) aufgeführt. In welcher Zeile sind alle Zahlenwerte richtig eingetragen?",
+     "stem": "Formelzeichen | Massenzahl | Anzahl Protonen | Anzahl Neutronen | Anzahl Elektronen",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "H | 1 | 1 | 1 | 1"
+      },
+      {
+       "l": "b",
+       "text": "D | 2 | 1 | 1 | 1"
+      },
+      {
+       "l": "c",
+       "text": "D | 2 | 2 | 2 | 1"
+      },
+      {
+       "l": "d",
+       "text": "T | 3 | 2 | 1 | 1"
+      },
+      {
+       "l": "e",
+       "text": "T | 3 | 1 | 2 | 2"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Optionen sind Tabellenzeilen (Spalte 'Lösung' a)–e)); Spaltenköpfe als stem, Zellen mit ' | ' getrennt. Kopf 'Formel-zeichen' ist im Druck nur zellbedingt umbrochen."
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Überprüfen Sie folgende Aussagen zum radioaktiven Isotop ₄₃⁹⁹Tc (Technetium)!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Atomkern enthält 99 Protonen und 43 Neutronen."
+      },
+      {
+       "l": "b",
+       "text": "Der Atomkern enthält 43 Protonen und 56 Neutronen."
+      },
+      {
+       "l": "c",
+       "text": "Im Atom sind 46 Elektronen vorhanden."
+      },
+      {
+       "l": "d",
+       "text": "Der Atomkern enthält 43 Protonen und 99 Neutronen."
+      },
+      {
+       "l": "e",
+       "text": "Verbindungen, die dieses Isotop enthalten, sind für den Menschen schädlich."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Vom Element Calcium (Formelzeichen Ca) mit der Ordnungszahl 20 gibt es Isotope mit den Massezahlen 40, 42, 43, 44, 46 und 48. In der folgenden Tabelle sind für verschiedene Ca-Isotope die Anzahl der Protonen, Neutronen und Elektronen aufgeführt. Welche der nachfolgenden Angaben beschreiben ein Isotop des Calciums?",
+     "stem": "Massezahl | Anzahl Protonen | Anzahl Neutronen | Anzahl Elektronen",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "40 | 20 | 20 | 20"
+      },
+      {
+       "l": "b",
+       "text": "42 | 20 | 22 | 22"
+      },
+      {
+       "l": "c",
+       "text": "43 | 20 | 21 | 20"
+      },
+      {
+       "l": "d",
+       "text": "46 | 20 | 26 | 20"
+      },
+      {
+       "l": "e",
+       "text": "48 | 20 | 24 | 24"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Optionen sind Tabellenzeilen (Spalte 'Antwort' a–e); Spaltenköpfe als stem, Zellen mit ' | ' getrennt."
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Natrium und Kalium befinden sich beide in der 1. Hauptgruppe des Periodensystems der Elemente. Welche Aussagen lassen sich daraus ableiten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Beide Atome besitzen eine ungleiche Anzahl von Elektronen auf der äußersten Elektronenschale."
+      },
+      {
+       "l": "b",
+       "text": "Beide Atome besitzen die gleiche Anzahl von Elektronenschalen."
+      },
+      {
+       "l": "c",
+       "text": "Beide Atome haben ähnliche chemische Eigenschaften."
+      },
+      {
+       "l": "d",
+       "text": "Beide Atome haben die gleiche molare Masse."
+      },
+      {
+       "l": "e",
+       "text": "Beide Atome kommen in Salzen als einfach-positiv geladene Ionen vor."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welche Aussagen über Eigenschaften der Elemente entsprechend ihrer Anordnung im Periodensystem der Elemente (PSE) sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Atomradius innerhalb einer Hauptgruppe nimmt von oben nach unten zu."
+      },
+      {
+       "l": "b",
+       "text": "Innerhalb einer Periode nimmt die Atommasse von links nach rechts ab."
+      },
+      {
+       "l": "c",
+       "text": "Der Metallcharakter innerhalb einer Periode nimmt von rechts nach links ab."
+      },
+      {
+       "l": "d",
+       "text": "Der Metallcharakter innerhalb einer Hauptgruppe nimmt von oben nach unten zu."
+      },
+      {
+       "l": "e",
+       "text": "Die Elektronegativität nimmt in einer Periode, die Edelgase ausgeschlossen, von rechts nach links zu."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen über chemische Reaktionen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ausgangsstoffe werden bei einer chemischen Reaktion zu Reaktionsprodukten."
+      },
+      {
+       "l": "b",
+       "text": "Existiert eine Hin- und Rückreaktion, stellt sich ein chemisches Ungleichgewicht ein."
+      },
+      {
+       "l": "c",
+       "text": "Das chemische Gleichgewicht kann man mit dem Massenwirkungsgesetz berechnen."
+      },
+      {
+       "l": "d",
+       "text": "Als Ergebnis einer chemischen Reaktion entstehen neue chemische Elemente."
+      },
+      {
+       "l": "e",
+       "text": "Wird bei einer chemischen Reaktion Energie verbraucht, ist dies eine exotherme Reaktion."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen betreffen insbesondere die Eigenschaften von Wasser als Lösungsmittel?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Reines Wasser dissoziiert in H⁺ (H₃O⁺) und OH⁺."
+      },
+      {
+       "l": "b",
+       "text": "Das Wassermolekül ist ein Dipol."
+      },
+      {
+       "l": "c",
+       "text": "Wassermoleküle organisieren sich zu einem molekularen Netz."
+      },
+      {
+       "l": "d",
+       "text": "Wassermoleküle orientieren sich zu einem Anion hin, indem das Sauerstoffatom des Wassers sich zu diesem Ion hin ausrichtet."
+      },
+      {
+       "l": "e",
+       "text": "Wasser ist ein unpolares Lösungsmittel."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Option a: 'OH⁺' so gedruckt (vermutlich Tippfehler für OH⁻), unverändert übernommen."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Überprüfen Sie die Aussagen zu Wasserstoffbrückenbindungen auf ihre Richtigkeit!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Wasserstoffbrückenbindungen sind für die gute Löslichkeit polarer organischer Verbindungen wie Ethanol in Wasser verantwortlich."
+      },
+      {
+       "l": "b",
+       "text": "Wegen der Ausbildung von Wasserstoffbrückenbindungen ist Fluorwasserstoff gasförmig, während der schwerere homologe Chlorwasserstoff flüssig ist."
+      },
+      {
+       "l": "c",
+       "text": "Wegen der Ausbildung von Wasserstoffbrückenbindungen zwischen zwei Wasserstoffatomen tritt elementarer Wasserstoff stets molekular auf."
+      },
+      {
+       "l": "d",
+       "text": "Wasserstoffbrückenbindungen sind für den Zusammenhalt der DNA als Doppelhelix verantwortlich."
+      },
+      {
+       "l": "e",
+       "text": "Aufgrund der Ausbildung von Wasserstoffbrückenbindungen ist Wasser ein Dipol."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Prüfen Sie die Aussagen zum Wasser auf ihre Richtigkeit!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Alle lebenswichtigen Mineralien liegen im Wasser als Ionen vor."
+      },
+      {
+       "l": "b",
+       "text": "Wasser ist ein sehr gutes Lösungsmittel für lipophile Substanzen."
+      },
+      {
+       "l": "c",
+       "text": "Starke Elektrolyte wie Kochsalz dissoziieren in Wasser weniger gut als schwache Elektrolyte wie Arachidonsäure."
+      },
+      {
+       "l": "d",
+       "text": "Wasser ist ein sehr gutes Lösungsmittel für hydrophobe Substanzen."
+      },
+      {
+       "l": "e",
+       "text": "Cytoplasma ist reines Wasser."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Organismen bestehen zum großen Teil aus Wasser. Welche der angegebenen Beschreibungen des Wassers sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Wasser hat seine größte Dichte bei 8 °C."
+      },
+      {
+       "l": "b",
+       "text": "Die Teilchenschwingung ist bei 37 °C größer als bei 4 °C."
+      },
+      {
+       "l": "c",
+       "text": "Der Schmelzpunkt des Wassers ist nur von der Temperatur abhängig."
+      },
+      {
+       "l": "d",
+       "text": "Die Summenformel von Wasser lautet HO₂."
+      },
+      {
+       "l": "e",
+       "text": "Auch bei der höchsten Dichte ist Leben im Wasser möglich."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Überprüfen Sie folgende Aussagen auf ihre Richtigkeit!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Säuren bilden in Wasser positiv geladene Wasserstoff-Ionen und negativ geladene Säurerest-Ionen."
+      },
+      {
+       "l": "b",
+       "text": "Das Säurerest-Ion von Salzsäure ist zweifach negativ geladen."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Reaktion einer Säure mit einer Base entstehen ein Salz und Wasser."
+      },
+      {
+       "l": "d",
+       "text": "Löst man eine Base in Wasser, so entstehen positiv geladene Hydronium-Ionen."
+      },
+      {
+       "l": "e",
+       "text": "Bei der Umsetzung von Schwefelsäure mit Calciumhydroxid entsteht in Wasser schwer lösliches Calciumnitrat."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Option a: Zeilenumbruch 'Säurerest-/Ionen' – Bindestrich beibehalten (wie 'Säurerest-Ion' in b)."
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Überprüfen Sie mittels der Säure-Base-Theorie folgende Aussagen auf ihre Richtigkeit!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Wasser ist ein Ampholyt."
+      },
+      {
+       "l": "b",
+       "text": "Das Hydrogencarbonat-Anion (HCO₃)⁻ kann als Base wirken."
+      },
+      {
+       "l": "c",
+       "text": "Das Natrium-Ion (Na⁺) kann als Säure wirken."
+      },
+      {
+       "l": "d",
+       "text": "Der pH-Wert einer Salzsäurelösung bleibt bei Zugabe von 1 Liter Wasser unverändert."
+      },
+      {
+       "l": "e",
+       "text": "Teilchen, die Protonen abgeben können, werden als Basen oder Laugen bezeichnet."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Bariumverbindungen werden unter anderem in der Röntgendiagnostik eingesetzt. Überprüfen Sie die folgenden Aussagen zu Bariumverbindungen auf ihre Richtigkeit!",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lösliche Bariumverbindungen sind ungiftig."
+      },
+      {
+       "l": "b",
+       "text": "Bariumsulfat (BaSO₄) ist das Bariumsalz der Salpetersäure."
+      },
+      {
+       "l": "c",
+       "text": "Die chemische Formel für Bariumchlorid lautet Ba₂Cl₂."
+      },
+      {
+       "l": "d",
+       "text": "Bariumphosphat Ba₃(PO₄)₂ ist das Bariumsalz der Phosphorsäure."
+      },
+      {
+       "l": "e",
+       "text": "In der Röntgendiagnostik wird wasserunlösliches Bariumsulfat zur Darstellung des Magen-Darm-Trakts eingesetzt."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussagen über die Reaktion von festem Kohlenstoff (Kohle) mit Luftsauerstoff sind richtig?",
+     "stem": "C + O₂ → CO₂     ΔH=-394 kJ/mol",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Reaktionsgleichung beschreibt einen Redoxvorgang."
+      },
+      {
+       "l": "b",
+       "text": "Die Reaktion verläuft endotherm."
+      },
+      {
+       "l": "c",
+       "text": "Die Masse der Ausgangsstoffe ist größer als die Masse des Reaktionsproduktes."
+      },
+      {
+       "l": "d",
+       "text": "Der Kohlenstoff wird reduziert."
+      },
+      {
+       "l": "e",
+       "text": "Der Sauerstoff ist das Oxidationsmittel."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "Reaktionsgleichung ist als Grafik gedruckt; als Text übernommen."
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen über Oxidation sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei einer Oxidation gibt ein Stoff Elektronen ab."
+      },
+      {
+       "l": "b",
+       "text": "Die Verbrennung von Kohlenstoff zu Kohlenstoffdioxid ist eine Reduktion."
+      },
+      {
+       "l": "c",
+       "text": "Bei einer Oxidation wird Wasserstoff gebildet."
+      },
+      {
+       "l": "d",
+       "text": "Bei einer Oxidation wird die Oxidationszahl reduziert."
+      },
+      {
+       "l": "e",
+       "text": "Manche Arzneimittel müssen z. B. unter Stickstoff gelagert werden, damit sie nicht oxidieren."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf Metalle zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Metalle besitzen geringe elektrische Leitfähigkeit."
+      },
+      {
+       "l": "b",
+       "text": "Das Wärmeleitvermögen von Metallen ist schlechter als das von Nichtmetallen."
+      },
+      {
+       "l": "c",
+       "text": "Die meisten Metalle zeichnen sich durch eine glänzende Oberfläche aus."
+      },
+      {
+       "l": "d",
+       "text": "Zu den Metallen zählen Wasserstoff und Helium."
+      },
+      {
+       "l": "e",
+       "text": "Zu den Metallen zählen Quecksilber und Magnesium."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Aussage zu Molekülen bzw. Elementen ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Moleküle bestehen immer aus zwei Sorten von Atomen."
+      },
+      {
+       "l": "b",
+       "text": "Wasser ist ein chemisches Element."
+      },
+      {
+       "l": "c",
+       "text": "Das Wasserstoffatom ist ein Molekül."
+      },
+      {
+       "l": "d",
+       "text": "Natrium ist ein Molekül."
+      },
+      {
+       "l": "e",
+       "text": "Atome gleicher Ordnungszahl bilden ein Element."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche der kettenförmigen Kohlenwasserstoffe bzw. Gemische sind chemisch inert (reaktionsträge)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ethanol"
+      },
+      {
+       "l": "b",
+       "text": "Butan"
+      },
+      {
+       "l": "c",
+       "text": "Benzol"
+      },
+      {
+       "l": "d",
+       "text": "Propan-2-on (Aceton)"
+      },
+      {
+       "l": "e",
+       "text": "Alkan"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen über Reduktion sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei einer Reduktion nimmt ein Stoff Elektronen auf."
+      },
+      {
+       "l": "b",
+       "text": "Die Verbrennung von Kohlenstoff zu Kohlenstoffdioxid ist eine Reduktion."
+      },
+      {
+       "l": "c",
+       "text": "Die Umwandlung von Fe³⁺ in Fe²⁺ bei der Eisenaufnahme ist eine Reduktion."
+      },
+      {
+       "l": "d",
+       "text": "Bei einer Reduktion wird die Oxidationszahl erhöht."
+      },
+      {
+       "l": "e",
+       "text": "Bei der Bildung von NAD⁺ aus NADH innerhalb des Stoffwechsels wird NAD⁺ reduziert."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Die folgende Reaktion beschreibt die Neutralisation von Salzsäure durch Natronlauge. Was ist die korrespondierende Base der Salzsäure?",
+     "stem": "HCl + NaOH → H₂O + NaCl",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Chloridion"
+      },
+      {
+       "l": "b",
+       "text": "Das Wasser"
+      },
+      {
+       "l": "c",
+       "text": "Das Natriumion"
+      },
+      {
+       "l": "d",
+       "text": "Das Kochsalz"
+      },
+      {
+       "l": "e",
+       "text": "Die Natronlauge"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf eine Ionenbindung zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Ionenbindung kommt zustande, indem sich zwei Atome ein Elektronenpaar teilen."
+      },
+      {
+       "l": "b",
+       "text": "Die Ionenbindung kommt zustande, indem ein Atom ein Elektron auf ein anderes überträgt."
+      },
+      {
+       "l": "c",
+       "text": "Die Ionenbindung kommt zustande, indem sich zwischen den Atomen eine Art „Elektronengas“ bildet."
+      },
+      {
+       "l": "d",
+       "text": "Im Kochsalz NaCl liegt eine Ionenbindung vor."
+      },
+      {
+       "l": "e",
+       "text": "Die Wasserstoffbrückenbindung gehört zu den Ionenbindungen."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Ein Arzt verschreibt einem Patienten ein Medikament, das den pH-Wert des Magens von pH = 2 auf pH = 5 für 8 Stunden anhebt. Um welchen Faktor hat sich die Anzahl der Wasserstoffionen in seinem Mageninhalt dadurch verändert?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Um den Faktor 3"
+      },
+      {
+       "l": "b",
+       "text": "Um den Faktor 9"
+      },
+      {
+       "l": "c",
+       "text": "Um den Faktor 100"
+      },
+      {
+       "l": "d",
+       "text": "Um den Faktor 1000"
+      },
+      {
+       "l": "e",
+       "text": "Um den Faktor -3"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche dieser Aussagen ist richtig?",
+     "stem": "Zur Dissoziation kommt es, wenn",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ethanol in Wasser gelöst wird."
+      },
+      {
+       "l": "b",
+       "text": "Kochsalz in Wasser gelöst wird."
+      },
+      {
+       "l": "c",
+       "text": "Sauerstoff in Wasser gelöst wird."
+      },
+      {
+       "l": "d",
+       "text": "Stärke in Wasser eingerührt wird."
+      },
+      {
+       "l": "e",
+       "text": "Triglyceride in Wasser gegeben werden."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "CHEMIE, Zusatz-Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "In der Chemie unterscheidet man reine Stoffe und Stoffgemische. Ordnen Sie die Stoffe aus Liste 1 dem richtigen Begriff aus Liste 2 zu:",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Amalgam"
+      },
+      {
+       "n": 2,
+       "text": "Mineralwasser"
+      },
+      {
+       "n": 3,
+       "text": "Luft"
+      },
+      {
+       "n": 4,
+       "text": "Lachgas"
+      },
+      {
+       "n": 5,
+       "text": "Eisenfeilspäne in Sand"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "heterogenes Gemisch"
+      },
+      {
+       "l": "b",
+       "text": "homogenes Gemisch"
+      },
+      {
+       "l": "c",
+       "text": "Legierung"
+      },
+      {
+       "l": "d",
+       "text": "Lösung"
+      },
+      {
+       "l": "e",
+       "text": "reiner Stoff"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3b",
+      "4e",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Was bedeuten die beiden Fachbegriffe Isotope bzw. Isomere? Ordnen Sie diesen Begriffen jeweils ihre charakteristische Eigenschaft richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Isotope"
+      },
+      {
+       "n": 2,
+       "text": "Isomere"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Gleiche Strukturformel"
+      },
+      {
+       "l": "b",
+       "text": "Gleiche Summenformel"
+      },
+      {
+       "l": "c",
+       "text": "Gleiche Protonenzahl"
+      },
+      {
+       "l": "d",
+       "text": "Gleiche Neutronenzahl"
+      },
+      {
+       "l": "e",
+       "text": "Gleiche Massenzahl"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Bindungsarten der Liste 1 den Beispielen der Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Atombindung"
+      },
+      {
+       "n": 2,
+       "text": "Ionenbindung"
+      },
+      {
+       "n": 3,
+       "text": "Wasserstoffbrückenbindung"
+      },
+      {
+       "n": 4,
+       "text": "Metallbindung"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Bindung zwischen Insulin und dem Insulinrezeptor"
+      },
+      {
+       "l": "b",
+       "text": "Bindung von Kupfer und Zink in Messing"
+      },
+      {
+       "l": "c",
+       "text": "Bindung zwischen Wasserstoff und Sauerstoff im Wassermolekül"
+      },
+      {
+       "l": "d",
+       "text": "Bindung zwischen Calcium und Oxalsäure in Nierensteinen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in Liste 1 genannten atomaren Teilchen die in Liste 2 genannten Eigenschaften richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Elektron"
+      },
+      {
+       "n": 2,
+       "text": "Proton"
+      },
+      {
+       "n": 3,
+       "text": "Positron"
+      },
+      {
+       "n": 4,
+       "text": "Neutron"
+      },
+      {
+       "n": 5,
+       "text": "Nukleon"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "keine Ladung, relative Masse 1, im Atomkern lokalisiert"
+      },
+      {
+       "l": "b",
+       "text": "negative Ladung, sehr geringe Masse, in der Atomhülle lokalisiert"
+      },
+      {
+       "l": "c",
+       "text": "positive Ladung, relative Masse 1, im Atomkern lokalisiert"
+      },
+      {
+       "l": "d",
+       "text": "befindet sich im Atomkern"
+      },
+      {
+       "l": "e",
+       "text": "positive Ladung, sehr geringe Masse"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3e",
+      "4a",
+      "5d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Bei der Verstoffwechselung von Substanzen ist es wichtig zu wissen, um welche organische Substanzklasse es sich handelt. Ordnen Sie den in Liste 1 dargestellten allgemeinen Formeln die richtige Stoffklasse aus der Liste 2 zu.",
+     "stem": "R₁, R₂ = Alkylrest (z.B. –CH₃, -C₂H₅)",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "R₁-S-R₂"
+      },
+      {
+       "n": 2,
+       "text": "R₁-O-R₂"
+      },
+      {
+       "n": 3,
+       "text": "R₁-CHO"
+      },
+      {
+       "n": 4,
+       "text": "R₁-C≡C-R₂"
+      },
+      {
+       "n": 5,
+       "text": "R₁-HC=CH-R₂"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Alken"
+      },
+      {
+       "l": "b",
+       "text": "Aldehyd"
+      },
+      {
+       "l": "c",
+       "text": "Thioether"
+      },
+      {
+       "l": "d",
+       "text": "Alkin"
+      },
+      {
+       "l": "e",
+       "text": "Ether"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2e",
+      "3b",
+      "4d",
+      "5a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Die Zeile 'R₁, R₂ = Alkylrest …' steht rechts neben Liste-1-Eintrag 5 und wurde als stem übernommen (Strich vor CH₃ als – gedruckt, vor C₂H₅ als -)."
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Strukturelementen 1.-5. die chemischen Verbindungen (Substanzklassen) A-E zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Alkohol"
+      },
+      {
+       "l": "b",
+       "text": "Keton"
+      },
+      {
+       "l": "c",
+       "text": "Ester"
+      },
+      {
+       "l": "d",
+       "text": "Carbonsäure"
+      },
+      {
+       "l": "e",
+       "text": "Amin"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2a",
+      "3e",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Liste 1 (Strukturelemente 1.–5.) existiert nur als Zeichnung; Text leer. Liste 2 a)–e) ist Text. Frage nennt 'A-E', gedruckt sind a)–e)."
+    },
+    {
+     "num": 7,
+     "type": "zuordnung",
+     "text": "In der Liste 1 sind unterschiedliche Isomerie-Typen aufgeführt. Ordnen Sie den Abbildungen in Liste 2 den richtigen Isomerietyp aus der Liste 1 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "CH₃-CH₂-OH (Ethanol) und CH₃-O-CH₃ (Dimethylether)"
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "cis-trans-Isomerie"
+      },
+      {
+       "l": "b",
+       "text": "Konstitutions- oder Struktur-Isomerie"
+      },
+      {
+       "l": "c",
+       "text": "optische Isomerie"
+      },
+      {
+       "l": "d",
+       "text": "Substitutions- oder Stellungs-Isomerie"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1b",
+      "2a",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Im PDF ist 'Liste 1' die lettrierte Liste a)–d) (Isomerie-Typen) und 'Liste 2' die nummerierten Abbildungen 1.–5.; hier gemäß Schema liste1 = nummerierte Abbildungen, liste2 = Buchstaben. Abbildung 1 ist eine einzeilige Formelzeile (als Text übernommen); 2–5 sind Strukturformel-Zeichnungen (Text leer). In Zeichnung 5 stehen die Beschriftungen '1,4-Dimethylbenzen (p-Xylol)' und '1,2-Dimethylbenzen (m-Xylol)' (so gedruckt). Isomerietyp b wird in der Lösung zweimal (1b, 3b) vergeben."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussagen sind korrekt:",
+     "stem": "Aussage 1: Phenol gehört nicht zu den Alkoholen\nVerknüpfung: weil\nAussage 2: Phenol eine OH-Gruppe besitzt",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Keine Zeile '[Anzahl der korrekten Antworten: …]' gedruckt; hint und k = null (Lösungsbogen: genau eine Antwort, c)."
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Bestandteile sind in normaler Luft zu erwarten:",
+     "stem": "1. Sauerstoff\n2. Stickstoff\n3. Stickstoffdioxid\n4. Ozon\n5. Edelgase\n6. Edelmetalle",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "1 & 2 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "1 & 3 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "4 & 5 ist richtig"
+      },
+      {
+       "l": "d",
+       "text": "5 ist richtig"
+      },
+      {
+       "l": "e",
+       "text": "6 ist richtig"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Nummerierte Aufzählung 1.–6. zwischen Hinweis und Optionen als stem (zeilengetrennt)."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Seitenzahlen in 'pages' = Bildindex der Fragen-PDF (p01–p09); die Zusatz-Übungsaufgaben haben eigene gedruckte Seitennummern 1–4 (= Bilder p06–p09).",
+  "Lösungsbogen: Seite 1 'Lösungen zu den Übungsaufgaben' (1–23), Seite 2 'Lösungen zu den Zusatz-Übungsaufgaben' (1–9); alle Lösungen vorhanden und lesbar."
+ ]
+}

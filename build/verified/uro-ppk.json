@@ -1,0 +1,1709 @@
+{
+ "id": "uro-ppk",
+ "sections": [
+  {
+   "name": "Krankheitslehre und Therapie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen zur Hämodialyse sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Aussagen: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es handelt sich um ein Nierenersatzverfahren, um den Verlust der Nierenfunktion auszugleichen."
+      },
+      {
+       "l": "b",
+       "text": "Bei der Hämodialyse wird das Blut intrakorporal an semipermeablen Membranen vorbeigeleitet, die das Blut von einer Dialysierflüssigkeit abgrenzen."
+      },
+      {
+       "l": "c",
+       "text": "Die Blutzellen verbleiben im Blut, während alle im Plasma gelösten Stoffe die Membranen passieren können."
+      },
+      {
+       "l": "d",
+       "text": "Eine Indikation zur Hämodialyse besteht, wenn die glomeruläre Filtrationsrate GFR unter 60 ml/min abfällt."
+      },
+      {
+       "l": "e",
+       "text": "Neben verschiedenen Ursachen des chronischen Nierenversagens kann auch eine akute schwere Hyperkaliämie (Serumkalium > 6,5 mmol/l) über eine Hämodialyse behandelt werden."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aussagen zu Harnwegsinfektionen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Harnwegsinfektionen sind meist bakteriell bedingt."
+      },
+      {
+       "l": "b",
+       "text": "Harnwegsinfektionen sind meist viral bedingt."
+      },
+      {
+       "l": "c",
+       "text": "Harnwegsinfektionen sind meist deszendierend."
+      },
+      {
+       "l": "d",
+       "text": "Unter Zystitis versteht man eine Harnblasenentzündung."
+      },
+      {
+       "l": "e",
+       "text": "Unter Ureteritis versteht man eine Harnröhrenentzündung."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussage zur akuten Pyelonephritis trifft zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aufgrund der Nephritis bildet sich ein nephrotisches Syndrom aus."
+      },
+      {
+       "l": "b",
+       "text": "Sie ist eine allergische Erkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Bakteriurie und Leukozyturie sind typische Befunde."
+      },
+      {
+       "l": "d",
+       "text": "Bei einer akuten Nephritis kommt es gleichzeitig zur Ausbildung einer Schrumpfniere."
+      },
+      {
+       "l": "e",
+       "text": "Mittel der Wahl sind Glukokortikoide."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Aussagen zur chronischen Pyelonephritis treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Virusinfektion."
+      },
+      {
+       "l": "b",
+       "text": "Der Patient hat hohes Fieber."
+      },
+      {
+       "l": "c",
+       "text": "Der Patient hat eine starke Proteinurie."
+      },
+      {
+       "l": "d",
+       "text": "Es kann sich eine Schrumpfniere entwickeln."
+      },
+      {
+       "l": "e",
+       "text": "Sie wurde durch eine aufsteigende Blaseninfektion ausgelöst."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Bei einem Patienten tritt postoperativ ein akutes Nierenversagen auf. Welche Folgen können sich daraus ergeben?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Polyurie"
+      },
+      {
+       "l": "b",
+       "text": "Lungenödem"
+      },
+      {
+       "l": "c",
+       "text": "Urämie"
+      },
+      {
+       "l": "d",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "e",
+       "text": "Massive Proteinurie"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Folgen hat eine terminale Niereninsuffizienz?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "erhöhte glomeruläre Filtrationsrate"
+      },
+      {
+       "l": "b",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "c",
+       "text": "erhöhter Serum-Kreatinin-Spiegel"
+      },
+      {
+       "l": "d",
+       "text": "erhöhte Harnstoff-Clearance"
+      },
+      {
+       "l": "e",
+       "text": "Polyurie"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Befunde sind bei einer chronischen Niereninsuffizienz (GFR < 20 ml/min) typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "b",
+       "text": "Hypernatriämie"
+      },
+      {
+       "l": "c",
+       "text": "erhöhte Kreatinin-Clearance"
+      },
+      {
+       "l": "d",
+       "text": "metabolische Azidose"
+      },
+      {
+       "l": "e",
+       "text": "Erythrozytose"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Folgen einer chronischen Niereninsuffizienz können sein:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypotonie"
+      },
+      {
+       "l": "b",
+       "text": "Polyglobulie"
+      },
+      {
+       "l": "c",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "d",
+       "text": "Gestörter Vitamin D-Stoffwechsel"
+      },
+      {
+       "l": "e",
+       "text": "Hämorrhagie"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Bei einem 50-jährigen Mann wird eine chronische Niereninsuffizienz diagnostiziert. Welche Befunde sind für diese Krankheit typisch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "b",
+       "text": "Erhöhte Kreatinin-Clearance"
+      },
+      {
+       "l": "c",
+       "text": "Erhöhter Serum-Kreatinin-Spiegel"
+      },
+      {
+       "l": "d",
+       "text": "Primäre Hypertonie"
+      },
+      {
+       "l": "e",
+       "text": "Anämie"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Folgen einer chronischen Niereninsuffizienz können sein:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Urämie"
+      },
+      {
+       "l": "b",
+       "text": "Hyponatriämie"
+      },
+      {
+       "l": "c",
+       "text": "Hyperglykämie"
+      },
+      {
+       "l": "d",
+       "text": "Hyperkalimie"
+      },
+      {
+       "l": "e",
+       "text": "Hypotonie"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Symptome können bei einer Niereninsuffizienz auftreten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sogenannter Büffelnacken"
+      },
+      {
+       "l": "b",
+       "text": "Polyurie"
+      },
+      {
+       "l": "c",
+       "text": "Erhöhte Kreatininwerte des Blutes"
+      },
+      {
+       "l": "d",
+       "text": "Kribbeln in den Beinen"
+      },
+      {
+       "l": "e",
+       "text": "Ödeme"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen zur akuten Glomerulonephritis treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Man nennt die Krankheit auch Immunkomplexnephritis."
+      },
+      {
+       "l": "b",
+       "text": "Sie heißt auch Post-Staphylokokken-Nephritis."
+      },
+      {
+       "l": "c",
+       "text": "Sie ist eine typische Ersterkrankung."
+      },
+      {
+       "l": "d",
+       "text": "Sie wird mit Antibiotika behandelt."
+      },
+      {
+       "l": "e",
+       "text": "Sie führt häufig zu einer terminalen Niereninsuffizienz."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Bei einer gründlichen Untersuchung eines männlichen Patienten (45 Jahre) ergeben sich folgende Befunde: Urin: Albuminurie, Hämaturie, keine Bakterien nachweisbar Blut: Hypoproteinämie, Kalium 4,1 mmol/l Auf welche Diagnose deuten diese Befunde hin?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Prostatahypertrophie"
+      },
+      {
+       "l": "b",
+       "text": "Glomerulonephritis"
+      },
+      {
+       "l": "c",
+       "text": "Diabetes mellitus"
+      },
+      {
+       "l": "d",
+       "text": "Blasenentzündung"
+      },
+      {
+       "l": "e",
+       "text": "Pyelonephritis"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Ein 16-jähriger Patient leidet immer wieder unter einer eitrigen Streptokokkenangina. Folgende Komplikationen sind möglich:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tonsillarabszess"
+      },
+      {
+       "l": "b",
+       "text": "rheumatische Perikarditis"
+      },
+      {
+       "l": "c",
+       "text": "rheumatoide Arthritis"
+      },
+      {
+       "l": "d",
+       "text": "akute Glomerulonephritis"
+      },
+      {
+       "l": "e",
+       "text": "akute Pyelonephritis"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Ein älterer Patient leidet seit einem Jahr gelegentlich unter leichten Schmerzen in der Lendengegend. Bei einer gründlichen Untersuchung ergeben sich folgende Befunde: Urin: starke Proteinurie Hämaturie keine Bakteriurie keine Leukozyturie Blut: C-reaktives Protein (CRP) erhöht Hypoalbuminämie Auf welche Diagnose deuten diese Befunde hin?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "chronische Pyelonephritis"
+      },
+      {
+       "l": "b",
+       "text": "chronische Glomerulonephritis"
+      },
+      {
+       "l": "c",
+       "text": "chronische Blasenentzündung"
+      },
+      {
+       "l": "d",
+       "text": "chronische Prostatitis"
+      },
+      {
+       "l": "e",
+       "text": "chronische Spondylitis"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Symptome sind bei einem nephrotischen Syndrom üblich?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lidödeme"
+      },
+      {
+       "l": "b",
+       "text": "Hämaturie"
+      },
+      {
+       "l": "c",
+       "text": "Glucosurie"
+      },
+      {
+       "l": "d",
+       "text": "Proteinurie"
+      },
+      {
+       "l": "e",
+       "text": "Hyperproteinämie"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Ein Patient (47 Jahre) sucht wegen geschwollener Beine und geschwollener Augenlider seinen Hausarzt auf. Folgende Befunde sind auffällig: Blutdruck: 180/100 mmHg Blut: Gesamt-Eiweiß 5 g/dl Urin: Kreatinin-Clearance 84 ml/min Urin: Deutliche Hämaturie und Proteinurie Welche Diagnosen könnten aufgrund dieser Befunde für die Symptomatik in Frage kommen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rechtsherzinsuffizienz"
+      },
+      {
+       "l": "b",
+       "text": "Eiweißmangel"
+      },
+      {
+       "l": "c",
+       "text": "Lymphstauung"
+      },
+      {
+       "l": "d",
+       "text": "Nephrotisches Syndrom"
+      },
+      {
+       "l": "e",
+       "text": "Entzündung im Bereich der Beine und Augenlider"
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussagen zu sogenannten „Kaliumsparern“ aus der Gruppe der Diuretika sind richtig?",
+     "stem": "„Kaliumsparer“ …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "greifen am distalen Tubulus an."
+      },
+      {
+       "l": "b",
+       "text": "verstärken die Ausscheidung von Kalium."
+      },
+      {
+       "l": "c",
+       "text": "hemmen die tubuläre Kaliumsekretion."
+      },
+      {
+       "l": "d",
+       "text": "hemmen die glomeruläre Filtration."
+      },
+      {
+       "l": "e",
+       "text": "werden parenteral appliziert."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussagen zu Diuretika treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Saluretika bewirken eine gesteigerte Wasserausscheidung."
+      },
+      {
+       "l": "b",
+       "text": "Furosemid gehört zu den moderat wirksamen Diuretika."
+      },
+      {
+       "l": "c",
+       "text": "Thiazide werden häufig mit Calcium-Sparern kombiniert."
+      },
+      {
+       "l": "d",
+       "text": "Carboanhydrase-Hemmer werden zur Glaukombehandlung eingesetzt."
+      },
+      {
+       "l": "e",
+       "text": "Mannit zählt zu den Schleifendiuretika."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Aussagen zu Diuretika treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Saludiuretika bewirken eine gesteigerte Wasserausscheidung."
+      },
+      {
+       "l": "b",
+       "text": "Alle Diuretika können zu einer Hypokaliämie führen."
+      },
+      {
+       "l": "c",
+       "text": "Aldosteron-Antagonisten führen zu einer Hypernatriämie."
+      },
+      {
+       "l": "d",
+       "text": "Alle Diuretika können zu einer Hypertonie führen."
+      },
+      {
+       "l": "e",
+       "text": "Torasemid zählt zu den Schleifendiuretika."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Bei einer langfristigen Therapie mit einem Schleifendiuretikum können folgende Symptome auftreten:",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "b",
+       "text": "Hypolipoproteinämie"
+      },
+      {
+       "l": "c",
+       "text": "Hyponatriämie"
+      },
+      {
+       "l": "d",
+       "text": "Senkung des Hämatokrit-Werts"
+      },
+      {
+       "l": "e",
+       "text": "Hypertonie"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Nebenwirkungen können bei einer Langzeittherapie mit einem Thiazid-Diuretikum auftreten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hyponatriämie"
+      },
+      {
+       "l": "b",
+       "text": "Hypokalzämie"
+      },
+      {
+       "l": "c",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "d",
+       "text": "Anstieg des Hämatokrit-Wertes"
+      },
+      {
+       "l": "e",
+       "text": "Muskelkrämpfe"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "'Thiazid-' / 'Diuretikum' an Zeilenumbruch getrennt; Bindestrich beibehalten (Schreibweise Thiazid-Diuretikum)."
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussagen zu Diuretika sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diuretika werden insbesondere zur Therapie von Ödemen, Hypertonie und tiefer Beinvenenthrombose eingesetzt."
+      },
+      {
+       "l": "b",
+       "text": "Die meisten Diuretika erhöhen als Saluretika primär die Elektrolytausscheidung und sekundär die von Wasser."
+      },
+      {
+       "l": "c",
+       "text": "Aufgrund des unterschiedlichen Wirkmechanismus lassen sich Kaliumsparer wie Triamteren gut mit Aldosteronantagonisten kombinieren."
+      },
+      {
+       "l": "d",
+       "text": "Mit Schleifendiuretika lässt sich eine lebensbedrohliche Hyperkaliämie behandeln."
+      },
+      {
+       "l": "e",
+       "text": "Schleifendiuretika sind auch bei stark eingeschränkter Nierenfunktion noch wirksam."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Nebenwirkungen können bei einer langfristigen Therapie mit einem Aldosteronantagonisten auftreten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hyperkaliämie"
+      },
+      {
+       "l": "b",
+       "text": "Hypokaliämie"
+      },
+      {
+       "l": "c",
+       "text": "Hypermagnesiämie"
+      },
+      {
+       "l": "d",
+       "text": "Hypogonadismus"
+      },
+      {
+       "l": "e",
+       "text": "Anstieg des Harnsäurespiegels"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Ein 60-jähriger Mann wird seit vier Wochen wegen einer Hypertonie mit einem ACE-Hemmer behandelt. Der Blutdruck ist aber weiterhin leicht erhöht. Damit die Blutdrucksenkung effektiver wird, soll zusätzlich noch ein Diuretikum verordnet werden. Welches Diuretikum ist am besten geeignet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Thiazid"
+      },
+      {
+       "l": "b",
+       "text": "Aldosteronantagonist"
+      },
+      {
+       "l": "c",
+       "text": "Schleifendiuretikum"
+      },
+      {
+       "l": "d",
+       "text": "Kalium sparendes Diuretikum"
+      },
+      {
+       "l": "e",
+       "text": "Natriumkanalblocker"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "'Blutdruck-' / 'senkung' an Zeilenumbruch getrennt; als Blutdrucksenkung zusammengeführt. 'ACE-' / 'Hemmer' als ACE-Hemmer belassen."
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Eine Hypokaliämie …",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "führt zu einer gesteigerten neuromuskulären Erregbarkeit durch Hyperpolarisation der Nervenzellen."
+      },
+      {
+       "l": "b",
+       "text": "ist eine Erniedrigung des Kaliums unter 18,5 mmol/l."
+      },
+      {
+       "l": "c",
+       "text": "kann durch Wanderung von Kalium nach intrazellulär unter einer Insulintherapie auftreten."
+      },
+      {
+       "l": "d",
+       "text": "kann beim Conn-Syndrom auftreten."
+      },
+      {
+       "l": "e",
+       "text": "kann mit Laxantien behandelt werden."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche Aussagen zur Laktatazidose treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es ist eine Störung im Säure-Basen-Haushalt."
+      },
+      {
+       "l": "b",
+       "text": "Ursache kann eine Gewebehypoxie mit verstärkter aerober Glykolyse sein."
+      },
+      {
+       "l": "c",
+       "text": "Der pH-Wert im arteriellen Blut liegt unter 7,36."
+      },
+      {
+       "l": "d",
+       "text": "Der pH-Wert im arteriellen Blut liegt über 7,36."
+      },
+      {
+       "l": "e",
+       "text": "Ursache kann eine Gewebehypoxie mit verstärkter aerober Glykolyse sein."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Option e) ist im Original wortgleich mit Option b) gedruckt."
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Störungen des Wasserhaushaltes können sowohl als Dehydratation als auch als Hyperhydratation auftreten. Welche Aussage zu diesem Thema ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Generalisierte Ödeme gehören zur Hyperhydratation."
+      },
+      {
+       "l": "b",
+       "text": "Diabetes insipidus ist eine Hyperhydratation."
+      },
+      {
+       "l": "c",
+       "text": "Eine Überfunktion der Nebennierenrinde führt zur Dehydratation."
+      },
+      {
+       "l": "d",
+       "text": "Verstärkte Adiuretin-Sekretion führt zur Dehydratation."
+      },
+      {
+       "l": "e",
+       "text": "Durchfall und Erbrechen haben Hyperhydratation zur Folge."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Welche Aussagen zur Pathophysiologie der männlichen Genitalien sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Orchitis ist eine Entzündung der Nebenhoden."
+      },
+      {
+       "l": "b",
+       "text": "Phimose kann eine Hodenatrophie zur Folge haben"
+      },
+      {
+       "l": "c",
+       "text": "Kryptorchismus ist ein in der Bauchhöhle gelegener Hoden."
+      },
+      {
+       "l": "d",
+       "text": "Erektionsstörungen können psychische Ursachen haben."
+      },
+      {
+       "l": "e",
+       "text": "Prostataadenom ist ein maligner Tumor im Gewebe der Prostata."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 30,
+     "type": "mc",
+     "text": "Welche Aussagen zur Pathophysiologie des weiblichen Körpers sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Wachstum von Myomen wird durch Gestagene angeregt."
+      },
+      {
+       "l": "b",
+       "text": "Unter Hypermenorrhoe versteht man eine schmerzhafte Regelblutung."
+      },
+      {
+       "l": "c",
+       "text": "Der alkalische pH-Wert der Scheidenflora verhindert die Vermehrung von Keimen, die von außen eingedrungen sind."
+      },
+      {
+       "l": "d",
+       "text": "Corpus luteum-Insuffizienz kann zu Fehlgeburten führen."
+      },
+      {
+       "l": "e",
+       "text": "Ein Überschuss von Prolaktin führt zu Galaktorrhoe (Milchabsonderung)."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 31,
+     "type": "mc",
+     "text": "Welche Aussagen zur Pathophysiologie der weiblichen Genitalorgane sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Amenorrhoe versteht man eine überstarke Regelblutung."
+      },
+      {
+       "l": "b",
+       "text": "Ein Myom ist ein bösartiger Tumor."
+      },
+      {
+       "l": "c",
+       "text": "Ovarialinsuffizienz kann zu Fertilitätsstörungen führen."
+      },
+      {
+       "l": "d",
+       "text": "Eine Osteoporose wird durch einen Prostaglandinmangel hervorgerufen."
+      },
+      {
+       "l": "e",
+       "text": "Wiederholte Adnexitiden können zu Eileiterschwangerschaft oder Sterilität führen."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 32,
+     "type": "mc",
+     "text": "Welche Aussagen zur sogenannten „Minipille“ (ein spezielles Kontrazeptivum) treffen zu?",
+     "stem": "Die „Minipille“ …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "enthält nur ein niedrig dosiertes Androgen."
+      },
+      {
+       "l": "b",
+       "text": "muss zur Kontrazeption ohne Unterbrechung jeden Tag eingenommen werden."
+      },
+      {
+       "l": "c",
+       "text": "hemmt die Proliferationsphase des Uterus."
+      },
+      {
+       "l": "d",
+       "text": "hemmt die Ovulation."
+      },
+      {
+       "l": "e",
+       "text": "erhöht die Viskosität des Zervikalsekretes."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Hinweis [Anzahl …] steht im Original in derselben Zeile wie 'zu?'."
+    },
+    {
+     "num": 33,
+     "type": "mc",
+     "text": "Welche Aussagen zu hormonalen Kontrazeptiva sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Unter Kombinationspräparaten versteht man hormonale Kontrazeptiva aus Östrogenen und Gestagenen."
+      },
+      {
+       "l": "b",
+       "text": "„Mikropille“ bezeichnet Kombinationspräparate mit einem Östrogenanteil kleiner als 350 Mikrogramm pro Einzeldosis."
+      },
+      {
+       "l": "c",
+       "text": "„Mikropille“ bezeichnet Kombinationspräparate mit einem Gestagenanteil kleiner als 50 Mikrogramm pro Einzeldosis."
+      },
+      {
+       "l": "d",
+       "text": "Unter einem Intrauterinsystem versteht man einen in den Uterus eingesetzten, Gestagen abgebenden T-förmigen Träger aus Kunststoff."
+      },
+      {
+       "l": "e",
+       "text": "Unter der „Minipille“ versteht man niedrig dosierte Östrogenpräparate."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 34,
+     "type": "mc",
+     "text": "Welche Aussagen zur Infertilität treffen nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Infertilität/Sterilität besteht bei Ausbleiben einer Schwangerschaft nach 1-jähriger Partnerschaft mit regelmäßigem ungeschütztem Geschlechtsverkehr und ohne offensichtliche organische Störungen der Partnerin."
+      },
+      {
+       "l": "b",
+       "text": "Infertilität/Sterilität besteht bei Ausbleiben einer Schwangerschaft nach 5-jähriger Partnerschaft mit regelmäßigem ungeschütztem Geschlechtsverkehr und ohne offensichtliche organische Störungen der Partnerin."
+      },
+      {
+       "l": "c",
+       "text": "Ein Hodenhochstand kann zu männlicher Infertilität führen."
+      },
+      {
+       "l": "d",
+       "text": "Nach ärztlich erfolgter Sterilisation (Vasektomie) ist manchmal bei einem erneuten Kinderwunsch eine Wiederherstellung der Durchgängigkeit der Samenwege möglich."
+      },
+      {
+       "l": "e",
+       "text": "Die Ursachen für eine Infertilität liegen etwa gleich häufig bei Mann oder Frau."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Krankheitslehre und Therapie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Entzündungen des Urogenitalsystems in Liste 1 die entsprechenden Fachbegriffe aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Blasenentzündung"
+      },
+      {
+       "n": 2,
+       "text": "Entzündung der Harnröhre"
+      },
+      {
+       "n": 3,
+       "text": "Entzündung des Harnleiters"
+      },
+      {
+       "n": 4,
+       "text": "Nierenbeckenentzündung"
+      },
+      {
+       "n": 5,
+       "text": "Entzündung der Vorsteherdrüse"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Pyelonephritis"
+      },
+      {
+       "l": "b",
+       "text": "Prostatitis"
+      },
+      {
+       "l": "c",
+       "text": "Zystitis"
+      },
+      {
+       "l": "d",
+       "text": "Ureteritis"
+      },
+      {
+       "l": "e",
+       "text": "Urethritis"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2e",
+      "3d",
+      "4a",
+      "5b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt eine schematische Darstellung der Harnproduktion und Wirkungsorte verschiedener Diuretika. An welcher Stelle (A – E) greifen folgende Diuretika an?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Furosemid"
+      },
+      {
+       "n": 2,
+       "text": "Triamteren"
+      },
+      {
+       "n": 3,
+       "text": "Spironolacton"
+      },
+      {
+       "n": 4,
+       "text": "Hydrochlorothiazid"
+      },
+      {
+       "n": 5,
+       "text": "Mannit"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2d",
+      "3d",
+      "4e",
+      "5a"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = die Positionen A–E (Großbuchstaben) in der Nephron-Abbildung; Lösungsbogen nutzt Kleinbuchstaben."
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den körperlichen Zuständen in Liste 1 die richtige Form der Azidose bzw. Alkalose aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Diarrhöe"
+      },
+      {
+       "n": 2,
+       "text": "Erbrechen"
+      },
+      {
+       "n": 3,
+       "text": "starker Anstieg der Laktatkonzentration im Blut"
+      },
+      {
+       "n": 4,
+       "text": "Hyperventilation"
+      },
+      {
+       "n": 5,
+       "text": "Hypoventilation"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "respiratorische Azidose"
+      },
+      {
+       "l": "b",
+       "text": "respiratorische Alkalose"
+      },
+      {
+       "l": "c",
+       "text": "metabolische Azidose"
+      },
+      {
+       "l": "d",
+       "text": "metabolische Alkalose"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3c",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den körperlichen Zuständen in Liste 1 jeweils die richtige Stoffwechselstörung aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Nebenwirkung einer Morphin-Therapie"
+      },
+      {
+       "n": 2,
+       "text": "Lungenfibrose"
+      },
+      {
+       "n": 3,
+       "text": "unzureichender zentraler Atemantrieb"
+      },
+      {
+       "n": 4,
+       "text": "Bulimie"
+      },
+      {
+       "n": 5,
+       "text": "ketoazidotisches Koma"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "respiratorische Alkalose"
+      },
+      {
+       "l": "b",
+       "text": "respiratorische Azidose"
+      },
+      {
+       "l": "c",
+       "text": "metabolische Alkalose"
+      },
+      {
+       "l": "d",
+       "text": "metabolische Azidose"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den genannten Erkrankungen des Urogenitaltraktes in Liste 1 die Definitionen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Salpingitis"
+      },
+      {
+       "n": 2,
+       "text": "Epididymitis"
+      },
+      {
+       "n": 3,
+       "text": "Urethritis"
+      },
+      {
+       "n": 4,
+       "text": "Orchitis"
+      },
+      {
+       "n": 5,
+       "text": "Kolpitis"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Harnröhrenentzündung"
+      },
+      {
+       "l": "b",
+       "text": "Hodenentzündung"
+      },
+      {
+       "l": "c",
+       "text": "Entzündung der Eileiter"
+      },
+      {
+       "l": "d",
+       "text": "Entzündungen der Scheide"
+      },
+      {
+       "l": "e",
+       "text": "Nebenhodenentzündung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2e",
+      "3a",
+      "4b",
+      "5d"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Wirkstoffen aus Liste 1, die auf das weibliche bzw. männliche Geschlecht wirken, die Wirkungsweisen aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Tokolytika"
+      },
+      {
+       "n": 2,
+       "text": "Mutterkornalkaloide"
+      },
+      {
+       "n": 3,
+       "text": "Testosteron"
+      },
+      {
+       "n": 4,
+       "text": "Androgenrezeptor-Antagonisten"
+      },
+      {
+       "n": 5,
+       "text": "Selektive Östrogenrezeptor Modulatoren"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Steigerung der Eiweißsynthese"
+      },
+      {
+       "l": "b",
+       "text": "Wachstumshemmung des Prostata-Karzinoms"
+      },
+      {
+       "l": "c",
+       "text": "Auslösung rhythmischer Kontraktionen des Uterus"
+      },
+      {
+       "l": "d",
+       "text": "Erschlaffung des Uterus"
+      },
+      {
+       "l": "e",
+       "text": "Wachstumshemmung von Mammakarzinomen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2c",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Lösungsbogen (Krankheitslehre und Therapie, Lösungen) enthält Nr. 35 mit 'b, e', aber im Fragen-PDF gibt es nur die Übungsaufgaben 1–34; Lösung 35 ohne zugehörige Frage.",
+  "Fragen 33: gelbe Markierungen an a) und d) sind Highlighter-Anmerkungen und wurden ignoriert."
+ ]
+}

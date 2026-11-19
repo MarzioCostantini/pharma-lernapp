@@ -1,0 +1,11 @@
+import { db } from './db'
+import { emptyProgress, schedule } from './srs'
+
+export async function recordAnswer(qid: string, ok: boolean, given: string[], mode: string) {
+  const now = Date.now()
+  await db.transaction('rw', db.progress, db.answers, async () => {
+    const cur = (await db.progress.get(qid)) ?? emptyProgress(qid)
+    await db.progress.put(schedule(cur, ok, now))
+    await db.answers.add({ qid, t: now, ok, given, mode })
+  })
+}

@@ -1,0 +1,1634 @@
+{
+ "id": "patho-onko",
+ "sections": [
+  {
+   "name": "Allgemeine Pathologie und Onkologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Bei der Wundheilung unterscheidet man verschiedene Phasen. In welcher Reihenfolge treten diese Phasen auf?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Proliferationsphase - exsudative Phase - Narbenbildung"
+      },
+      {
+       "l": "b",
+       "text": "exsudative Phase - Narbenbildung - Proliferationsphase"
+      },
+      {
+       "l": "c",
+       "text": "exsudative Phase- Proliferationsphase - Narbenbildung"
+      },
+      {
+       "l": "d",
+       "text": "Proliferationsphase - Narbenbildung - exsudative Phase"
+      },
+      {
+       "l": "e",
+       "text": "Narbenbildung - exsudative Phase - Proliferationsphase"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Nach Verletzungen kann die Wundheilung durch eine reparative Regeneration erfolgen. Welche Aussagen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie ersetzt Zellverluste."
+      },
+      {
+       "l": "b",
+       "text": "Ein provisorischer Wundverschluss wird durch gerinnendes Blut eingeleitet."
+      },
+      {
+       "l": "c",
+       "text": "Astrozyten dringen in das Wundgebiet ein."
+      },
+      {
+       "l": "d",
+       "text": "Das verletzte Gewebe wird geringer durchblutet."
+      },
+      {
+       "l": "e",
+       "text": "Kapillarrückbildung und Bildung von Bindegewebe starten die Wundheilung."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Was ist kein Charakteristikum einer Entzündung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anschwellung durch Exsudation"
+      },
+      {
+       "l": "b",
+       "text": "Überwärmung"
+      },
+      {
+       "l": "c",
+       "text": "Konstriktion der Kapillaren"
+      },
+      {
+       "l": "d",
+       "text": "Erregung von Schmerzrezeptoren"
+      },
+      {
+       "l": "e",
+       "text": "Rötung"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Zu den lokalen Entzündungszeichen zählt nicht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Rubor"
+      },
+      {
+       "l": "b",
+       "text": "Fieber"
+      },
+      {
+       "l": "c",
+       "text": "Calor"
+      },
+      {
+       "l": "d",
+       "text": "Dolor"
+      },
+      {
+       "l": "e",
+       "text": "Functio laesa"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Welches Symptom ist ein klassisches Entzündungszeichen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tumor"
+      },
+      {
+       "l": "b",
+       "text": "Akinese"
+      },
+      {
+       "l": "c",
+       "text": "Rigor"
+      },
+      {
+       "l": "d",
+       "text": "Stridor"
+      },
+      {
+       "l": "e",
+       "text": "Tremor"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Entzündungsform geht mit einer Leukozytenmigration einher?",
+     "stem": "Eine Leukozytenmigration gibt es bei einer",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "purulenten Entzündung"
+      },
+      {
+       "l": "b",
+       "text": "allergischen Entzündung"
+      },
+      {
+       "l": "c",
+       "text": "proliferativen Entzündung"
+      },
+      {
+       "l": "d",
+       "text": "granulomatösen Entzündung"
+      },
+      {
+       "l": "e",
+       "text": "hämorrhagischen Entzündung"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welche Entzündungsformen sind nicht exsudativ?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "proliferative Entzündung"
+      },
+      {
+       "l": "b",
+       "text": "seröse Entzündung"
+      },
+      {
+       "l": "c",
+       "text": "hämorrhagische Entzündung"
+      },
+      {
+       "l": "d",
+       "text": "granulomatöse Entzündung"
+      },
+      {
+       "l": "e",
+       "text": "eitrige Entzündung"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Stoffe zählen nicht zu den Entzündungs- oder Schmerzmediatoren?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dopamin"
+      },
+      {
+       "l": "b",
+       "text": "Bradykinin"
+      },
+      {
+       "l": "c",
+       "text": "Noradrenalin"
+      },
+      {
+       "l": "d",
+       "text": "Prostaglandine"
+      },
+      {
+       "l": "e",
+       "text": "Wasserstoff-Ionen"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Bei einer 30-jährigen Frau besteht der Verdacht auf eine Eierstockentzündung. Deshalb wird zur Abklärung unter anderem eine Blutuntersuchung vorgenommen. Welche Befunde untermauern den Verdacht?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Thrombozytose"
+      },
+      {
+       "l": "b",
+       "text": "Leukozytose"
+      },
+      {
+       "l": "c",
+       "text": "Erhöhter Transaminasespiegel"
+      },
+      {
+       "l": "d",
+       "text": "Erniedrigte Blutkörperchensenkungsgeschwindigkeit (BSG)"
+      },
+      {
+       "l": "e",
+       "text": "Erhöhtes C-Reaktives Protein (CRP)"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welches Symptom ist kein allgemeines Entzündungszeichen eines systemischen inflammatorischen Response-Syndroms (SIRS)?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Fieber"
+      },
+      {
+       "l": "b",
+       "text": "Leukozytose"
+      },
+      {
+       "l": "c",
+       "text": "BSG-Beschleunigung"
+      },
+      {
+       "l": "d",
+       "text": "Tachykardie"
+      },
+      {
+       "l": "e",
+       "text": "Tachypnoe"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Wie wird ein Abszess richtig beschrieben?",
+     "stem": "Ein Abszess ist ein/-e",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "sich flächenhaft ausbreitende eitrige Entzündung ohne Abkapselung."
+      },
+      {
+       "l": "b",
+       "text": "Eiteransammlung in einem durch Nekrose entstandenen Hohlraum."
+      },
+      {
+       "l": "c",
+       "text": "Ansammlung seröser Flüssigkeit im Gewebe."
+      },
+      {
+       "l": "d",
+       "text": "eitrige Geschwulst."
+      },
+      {
+       "l": "e",
+       "text": "eitriges Geschwür."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Definition für Phlegmone ist richtig?",
+     "stem": "Eine Phlegmone ist eine",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "mit Ödemflüssigkeit ausgefüllte natürliche Körperhöhle."
+      },
+      {
+       "l": "b",
+       "text": "mit Eiter ausgefüllte natürliche Körperhöhle."
+      },
+      {
+       "l": "c",
+       "text": "mit Eiter ausgefüllte künstlich entstandene Körperhöhle."
+      },
+      {
+       "l": "d",
+       "text": "Eiterbildung, die stets zu einem Kanalsystem eine Verbindung hat."
+      },
+      {
+       "l": "e",
+       "text": "infiltrierende, sich flächenhaft ausbreitende eitrige Entzündung im interstitiellen Bindegewebe."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Stoffe können Fieber erzeugen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Prostaglandine"
+      },
+      {
+       "l": "b",
+       "text": "Corticoide"
+      },
+      {
+       "l": "c",
+       "text": "Zytokine"
+      },
+      {
+       "l": "d",
+       "text": "Tyrosin"
+      },
+      {
+       "l": "e",
+       "text": "Acetylsalicylsäure"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussagen zur Beeinflussung der Körpertemperatur sind falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Endotoxine bestimmter Bakterien können zur Erhöhung der Körpertemperatur führen."
+      },
+      {
+       "l": "b",
+       "text": "Die thermische Informationsverarbeitung ist in der Hypophyse lokalisiert."
+      },
+      {
+       "l": "c",
+       "text": "Nicht-steroidale Antirheumatika wirken antipyretisch."
+      },
+      {
+       "l": "d",
+       "text": "Alkohol hemmt das Wärmezentrum im zentralen Nervensystem (ZNS)."
+      },
+      {
+       "l": "e",
+       "text": "Opioid-Analgetika sind Pyrogene."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zur Körpertemperatur und zur Hyperthermie treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei Hyperthermie liegt der Ist-Wert der Körperkerntemperatur unverändert bei ca. 37°C."
+      },
+      {
+       "l": "b",
+       "text": "Schwere körperliche Arbeit führt bei mangelnder Flüssigkeitszufuhr zur Hyperthermie."
+      },
+      {
+       "l": "c",
+       "text": "Bei Hyperthermie steigt der Ist-Wert der Körpertemperatur auf Werte über 38°C."
+      },
+      {
+       "l": "d",
+       "text": "Die thermoregulatorischen Zentren des Körpers befinden sich in der Medulla oblongata."
+      },
+      {
+       "l": "e",
+       "text": "Bei Hyperthermie kommt es zu einem Blutdruckanstieg."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zu einer Hyperplasie treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es handelt sich um die Vergrößerung eines Gewebes bzw. eines Organs durch Zunahme der Zellzahl."
+      },
+      {
+       "l": "b",
+       "text": "Es handelt sich um die Vergrößerung eines Gewebes bzw. eines Organs durch Zunahme des Zellvolumens."
+      },
+      {
+       "l": "c",
+       "text": "Die Ursache kann eine geringe funktionelle Belastung sein."
+      },
+      {
+       "l": "d",
+       "text": "Die Prostata-Vergrößerung ist ein typisches Beispiel."
+      },
+      {
+       "l": "e",
+       "text": "Die Linksherz-Vergrößerung bei Bluthochdruck ist dafür ein typisches Beispiel."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Bei welchen Organen/ Geweben kann keine Hyperplasie auftreten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Skelettmuskulatur"
+      },
+      {
+       "l": "b",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "c",
+       "text": "Nebennierenrinde"
+      },
+      {
+       "l": "d",
+       "text": "Prostata"
+      },
+      {
+       "l": "e",
+       "text": "glatte Muskulatur"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Organe/Gewebe reagieren auf eine Mehrbelastung mit einer Hypertrophie?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Herzmuskulatur"
+      },
+      {
+       "l": "b",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "c",
+       "text": "Nebennierenrinde"
+      },
+      {
+       "l": "d",
+       "text": "Skelettmuskulatur"
+      },
+      {
+       "l": "e",
+       "text": "Uterusmuskulatur"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche der folgenden Begriffe beschreiben pathologische Zellveränderungen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dystrophie"
+      },
+      {
+       "l": "b",
+       "text": "Nekrose"
+      },
+      {
+       "l": "c",
+       "text": "Meiose"
+      },
+      {
+       "l": "d",
+       "text": "Apoptose"
+      },
+      {
+       "l": "e",
+       "text": "Hydrolyse"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welcher Begriff kennzeichnet eine Umwandlung einer differenzierten Gewebe- oder Zellart in eine andere?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dystrophie"
+      },
+      {
+       "l": "b",
+       "text": "Hypoplasie"
+      },
+      {
+       "l": "c",
+       "text": "Heterotopie"
+      },
+      {
+       "l": "d",
+       "text": "Metaplasie"
+      },
+      {
+       "l": "e",
+       "text": "Atrophie"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welche Eigenschaft gesundheitsschädlicher Stoffe entspricht nicht der angegebenen Erläuterung?",
+     "stem": "Eigenschaft – Erläuterungen",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ätzend – Gewebezerstörung"
+      },
+      {
+       "l": "b",
+       "text": "Allergen – überschießende Abwehrreaktion gegen bestimmte Stoffe"
+      },
+      {
+       "l": "c",
+       "text": "Teratogen – Fruchtentwicklungsstörung während der Schwangerschaft"
+      },
+      {
+       "l": "d",
+       "text": "Mutagen – vorübergehende Gesundheitsschäden"
+      },
+      {
+       "l": "e",
+       "text": "Kanzerogen – krebserzeugend"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Printed as a two-column table (headings \"Eigenschaft\" / \"Erläuterungen\"); columns joined here with \" – \", which is not printed."
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zu Autoimmunkrankheiten sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei Verlust der Immuntoleranz können Antikörper gegen körpereigene Substanzen oder Gewebe gebildet werden."
+      },
+      {
+       "l": "b",
+       "text": "Die rheumatoide Arthritis gehört zu den lokalen Autoimmunerkrankungen."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Behandlung werden Glucocorticoide mit Immunstimulanzien kombiniert."
+      },
+      {
+       "l": "d",
+       "text": "Morbus Bechterew ist eine Autoimmunerkrankung der Wirbelsäulengelenke."
+      },
+      {
+       "l": "e",
+       "text": "Oft besteht die Behandlung aus einer Apikal- und einer Schubtherapie."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussagen zu Autoimmunkrankheiten treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Diabetes Typ I ist eine organspezifische Autoimmunerkrankung."
+      },
+      {
+       "l": "b",
+       "text": "Der Morbus Basedow ist eine organspezifische Autoimmunerkrankung."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Hashimoto-Thyreoiditis entwickelt sich ein Schilddrüsenhormonüberschuss."
+      },
+      {
+       "l": "d",
+       "text": "Selten ist eine lebenslange Behandlung notwendig."
+      },
+      {
+       "l": "e",
+       "text": "Bei der Behandlung werden Antihistaminika mit Glucocorticoiden kombiniert."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welcher Antikörper tritt bei nicht-allergischen Immunreaktionen am häufigsten in Erscheinung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "IgM"
+      },
+      {
+       "l": "b",
+       "text": "IgG"
+      },
+      {
+       "l": "c",
+       "text": "IgA"
+      },
+      {
+       "l": "d",
+       "text": "IgD"
+      },
+      {
+       "l": "e",
+       "text": "IgE"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Was versteht man in der Onkologie unter dem Begriff Promotor?",
+     "stem": "Der Promotor ist ein Stoff, der",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die Entstehung von malignen Tumoren auslöst."
+      },
+      {
+       "l": "b",
+       "text": "die Entstehung von benignen Tumoren auslöst."
+      },
+      {
+       "l": "c",
+       "text": "die Proliferation von Tumorzellen auslöst."
+      },
+      {
+       "l": "d",
+       "text": "eine DNA-Veränderung in Zellen auslöst."
+      },
+      {
+       "l": "e",
+       "text": "als Kokarzinogen wirkt."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welche Eigenschaft ist charakteristisch für benigne Neoplasien?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "schnelles Wachstum"
+      },
+      {
+       "l": "b",
+       "text": "scharf abgegrenztes Wachstum"
+      },
+      {
+       "l": "c",
+       "text": "infiltrierendes Wachstum"
+      },
+      {
+       "l": "d",
+       "text": "metastasierendes Wachstum"
+      },
+      {
+       "l": "e",
+       "text": "stets langsames Wachstum"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Welche der folgenden Aussagen treffen in der Regel auf einen bösartigen Tumor zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er wächst sehr langsam."
+      },
+      {
+       "l": "b",
+       "text": "Die Zellen unterscheiden sich nicht vom Muttergewebe."
+      },
+      {
+       "l": "c",
+       "text": "Es können sich Zellen absiedeln und in entfernten Organen festsetzen."
+      },
+      {
+       "l": "d",
+       "text": "Die Ausbreitung kann hämatogen oder lymphogen erfolgen."
+      },
+      {
+       "l": "e",
+       "text": "Tumor-Grading und -Staging sind zunächst unwichtig für die Prognose und Behandlung."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Bei welchem Tumor handelt es sich um ein Karzinom?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "bösartiger Tumor, der vom Fettgewebe ausgeht"
+      },
+      {
+       "l": "b",
+       "text": "bösartiger Tumor, der vom Muskelgewebe ausgeht"
+      },
+      {
+       "l": "c",
+       "text": "bösartiger Tumor, der vom Epithelgewebe ausgeht"
+      },
+      {
+       "l": "d",
+       "text": "bösartiger Tumor, der vom Knochengewebe ausgeht"
+      },
+      {
+       "l": "e",
+       "text": "bösartiger Tumor, der vom Nervengewebe ausgeht"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Bei Tumoren unterscheidet man zwischen benignen und malignen Formen. Welcher der genannten Tumore ist maligne?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Myom"
+      },
+      {
+       "l": "b",
+       "text": "Lipom"
+      },
+      {
+       "l": "c",
+       "text": "Chondrosarkom"
+      },
+      {
+       "l": "d",
+       "text": "Osteom"
+      },
+      {
+       "l": "e",
+       "text": "Fibrom"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 30,
+     "type": "mc",
+     "text": "Welche Erkrankungen des Blut- und Lymphsystems werden zu den malignen Erkrankungen gerechnet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Hodgkin-Lymphome"
+      },
+      {
+       "l": "b",
+       "text": "Hämolytische Anämie"
+      },
+      {
+       "l": "c",
+       "text": "Leukopenie"
+      },
+      {
+       "l": "d",
+       "text": "Non-Hodgkin-Lymphome"
+      },
+      {
+       "l": "e",
+       "text": "hämorrhagische Diathese"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 31,
+     "type": "mc",
+     "text": "Welche Tumore gehören nicht zu den soliden mesenchymalen Tumoren?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipom"
+      },
+      {
+       "l": "b",
+       "text": "Osteom"
+      },
+      {
+       "l": "c",
+       "text": "Liposarkom"
+      },
+      {
+       "l": "d",
+       "text": "Adenom"
+      },
+      {
+       "l": "e",
+       "text": "Myom"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 32,
+     "type": "mc",
+     "text": "Welche Kriterien gehören zur Klassifikation maligner Tumoren nach dem TNM-System?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Größe des Tumors"
+      },
+      {
+       "l": "b",
+       "text": "histologischer Typ"
+      },
+      {
+       "l": "c",
+       "text": "Differenzierungsgrad"
+      },
+      {
+       "l": "d",
+       "text": "Befall von regionalen Lymphknoten"
+      },
+      {
+       "l": "e",
+       "text": "Nahmetastasen"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 33,
+     "type": "mc",
+     "text": "Welche Aussagen zum sogenannten „Tumor-Staging“ sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Tumor-Staging dient der Bestimmung der Ausdehnung eines malignen Tumors."
+      },
+      {
+       "l": "b",
+       "text": "Die TNM-Klassifikation wird bei allen Tumorarten angewendet."
+      },
+      {
+       "l": "c",
+       "text": "„T“ beurteilt den Primärtumor."
+      },
+      {
+       "l": "d",
+       "text": "Das Tumor-Staging gibt Auskunft über die Heilungschancen."
+      },
+      {
+       "l": "e",
+       "text": "„M“ gibt Auskunft darüber, ob es Nahmetastasen gibt oder nicht."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 34,
+     "type": "mc",
+     "text": "Welche Aussagen zu Zytostatika treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie verhindern oder verzögern die Zellteilung."
+      },
+      {
+       "l": "b",
+       "text": "Sie wirken weniger auf proliferierende Zellen."
+      },
+      {
+       "l": "c",
+       "text": "Durch die kombinierte Anwendung verschiedener Zytostatika lassen sich die Erfolge verbessern."
+      },
+      {
+       "l": "d",
+       "text": "Sie wirken nur auf Tumorzellen."
+      },
+      {
+       "l": "e",
+       "text": "Sie sind im Allgemeinen gut verträglich."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 35,
+     "type": "mc",
+     "text": "Eine Patientin wird wegen fortgeschrittenen Mammakarzinoms mit Zytostatika behandelt. Welches der folgenden Symptome und Befunde gehört nicht zu den unerwünschten Arzneimittelwirkungen",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Haarausfall"
+      },
+      {
+       "l": "b",
+       "text": "Nausea"
+      },
+      {
+       "l": "c",
+       "text": "Leukozytose"
+      },
+      {
+       "l": "d",
+       "text": "Hyperurikämie"
+      },
+      {
+       "l": "e",
+       "text": "Thrombopenie"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Allgemeine Pathologie und Onkologie, Übungsaufgaben Zuordnung",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt die Pathogenese der Entzündung. Ordnen Sie den Begriffen der Liste die Buchstaben in der Darstellung richtig zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Gewebshormone"
+      },
+      {
+       "n": 2,
+       "text": "Mediatorenfreisetzung"
+      },
+      {
+       "n": 3,
+       "text": "Noxe"
+      },
+      {
+       "n": 4,
+       "text": "Kardinalsymptome"
+      },
+      {
+       "n": 5,
+       "text": "Funktio laesa"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1b",
+      "2b",
+      "3a",
+      "4c",
+      "5c"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Liste 2 exists only as the labels A, B, C in the figure (A: arrow from noxe to \"Zellschädigung\"; B: branching arrow from Zellschädigung to the boxes \"- Steigerung der örtlichen Durchblutung - Exsudation - Erregung der Schmerzsensoren\" and \"- Leukozytenmigration - Zellproliferation\"; C: box fed by the first box). Labels printed uppercase, stored lowercase to match the Lösungsbogen."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Bei einer Entzündung sind vielerlei Zellen beteiligt. Ordnen Sie den Zellen in Liste 1 die richtige Aufgabe aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Mastzellen"
+      },
+      {
+       "n": 2,
+       "text": "T-Helferzellen"
+      },
+      {
+       "n": 3,
+       "text": "Neutrophile Granulozyten"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "wandern schnell ins Gewebe und sind an der Entzündungsreaktion beteiligt"
+      },
+      {
+       "l": "b",
+       "text": "IgE-vermittelte Histaminausschüttung"
+      },
+      {
+       "l": "c",
+       "text": "schütten Lymphokine aus"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Auf bestimmte Noxen ergeben sich regressive oder progressive Zellanpassungsvorgänge. Ordnen Sie den Zellanpassungsvorgängen der Liste 1 die genannten Zellveränderungen der Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Hypertrophie"
+      },
+      {
+       "n": 2,
+       "text": "Atrophie"
+      },
+      {
+       "n": 3,
+       "text": "Degeneration"
+      },
+      {
+       "n": 4,
+       "text": "Hyperplasie"
+      },
+      {
+       "n": 5,
+       "text": "Nekrose"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "regressive Zellveränderungen"
+      },
+      {
+       "l": "b",
+       "text": "progressive Zellveränderungen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3a",
+      "4b",
+      "5a"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Pathologiebegriffen in Liste 1 die richtige Erklärung aus Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ätiologie"
+      },
+      {
+       "n": 2,
+       "text": "Pathogenese"
+      },
+      {
+       "n": 3,
+       "text": "Disposition"
+      },
+      {
+       "n": 4,
+       "text": "Rezidiv"
+      },
+      {
+       "n": 5,
+       "text": "Mumifikation"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "erneutes Auftreten einer Erkrankung nach vorausgegangener Heilung"
+      },
+      {
+       "l": "b",
+       "text": "Lehre von den Krankheitsursachen"
+      },
+      {
+       "l": "c",
+       "text": "angeborene oder erworbene Anfälligkeit in Bezug auf eine bestimmte Erkrankung"
+      },
+      {
+       "l": "d",
+       "text": "Entstehung und Verlauf einer Erkrankung"
+      },
+      {
+       "l": "e",
+       "text": "bakterienfreier, trockener Brand"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2d",
+      "3c",
+      "4a",
+      "5e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den in Liste 1 genannten Zytostatika die richtige Stoffgruppe aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Vinca-Alkaloide"
+      },
+      {
+       "n": 2,
+       "text": "Cyclophosphamid"
+      },
+      {
+       "n": 3,
+       "text": "Methotrexat"
+      },
+      {
+       "n": 4,
+       "text": "Idarubicin"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "alkylierende Zytostatika"
+      },
+      {
+       "l": "b",
+       "text": "Antimetabolite"
+      },
+      {
+       "l": "c",
+       "text": "zytostatisch wirksame Antibiotika"
+      },
+      {
+       "l": "d",
+       "text": "Mitosehemmstoffe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1d",
+      "2a",
+      "3b",
+      "4c"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Headings printed as \"ALLGEMEINE PATHOLOGIE UND ONKOLOGIE\" + \"Übungsaufgaben\" / \"Übungsaufgaben Zuordnung\"; matched to \"Lösungen zu den Übungsaufgaben\" / \"Lösungen zu den Übungsaufgaben Zuordnung\".",
+  "Zuordnung 1 uses \"Liste:\" (single list) plus a figure with labels A–C."
+ ]
+}

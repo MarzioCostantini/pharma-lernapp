@@ -1,0 +1,4733 @@
+{
+ "id": "recht",
+ "topic": "Arzneimittelrecht",
+ "subtopic": "Recht",
+ "qFile": "Übungsaufgaben Recht, MC und Zuordnung, V3.pdf",
+ "lFile": "Lösungsbogen Recht, MC und Zuordnung, V3.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Übungsaufgaben",
+   "title": "RECHT",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welches der folgenden Institutionen zählen nicht zu den auf dem Gebiet der Arzneimittelsicherheit tätigen Bundesoberbehörden?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1424,
+     "y1": 0.2849,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+      },
+      {
+       "l": "b",
+       "text": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL)"
+      },
+      {
+       "l": "c",
+       "text": "European Medicines Agency (EMA)"
+      },
+      {
+       "l": "d",
+       "text": "Food and Drug Administration (FDA)"
+      },
+      {
+       "l": "e",
+       "text": "Paul-Ehrlich-Institut (PEI)"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Was sind u. a. die Aufgaben des Bundesinstitutes für Arzneimittel und Medizinprodukte (BfArM)?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.3023,
+     "y1": 0.4419,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Abwehr von Gesundheitsgefahren"
+      },
+      {
+       "l": "b",
+       "text": "Registrierung von Impfstoffen"
+      },
+      {
+       "l": "c",
+       "text": "Zulassung von Tierarzneimitteln"
+      },
+      {
+       "l": "d",
+       "text": "Überwachung des Betäubungsmittel-und Grundstoffverkehrs"
+      },
+      {
+       "l": "e",
+       "text": "Entwicklung von Medizinprodukten"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL) ist eine Bundesoberbehörde, die im Rahmen der Arzneimittelversorgung eine wichtige Rolle spielt. Welche Aussagen zum BVL sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.4607,
+     "y1": 0.6657,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Das BVL ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "ist für die Zulassung von Tierarzneimitteln zuständig."
+      },
+      {
+       "l": "b",
+       "text": "ist für die Mitarbeit bei EU-Zulassungsverfahren in Deutschland zuständig."
+      },
+      {
+       "l": "c",
+       "text": "ist für die Meldung von unerwünschten Wirkungen bei Tierarzneimitteln an das BfArM zuständig."
+      },
+      {
+       "l": "d",
+       "text": "ist für die ordnungsgemäße Kontamination von Lebensmitteln mit Tierarzneimitteln zuständig."
+      },
+      {
+       "l": "e",
+       "text": "gehört zum Bundesinstitutes für Arzneimittel und Medizinprodukte (BfArM)."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welche der nachfolgenden Produkte sind keine Arzneimittel und müssen daher nicht den Anforderungen des Arzneimittelgesetzes entsprechen?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.6802,
+     "y1": 0.8228,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nikotinpflaster"
+      },
+      {
+       "l": "b",
+       "text": "Antibiotika-beschichtete Katheter"
+      },
+      {
+       "l": "c",
+       "text": "Diätetika zur enteralen Ernährung"
+      },
+      {
+       "l": "d",
+       "text": "Infusionslösungen zur parenteralen Ernährung"
+      },
+      {
+       "l": "e",
+       "text": "Impfstoffe"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', '?']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Im Arzneimittelgesetz (AMG) § 3 ist der Begriff „Stoffe\" definiert. Welcher der folgenden Stoffe ist gemäß AMG § 3 ungeeignet für die Herstellung von Arzneimittel?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1032,
+     "y1": 0.2427,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pilze"
+      },
+      {
+       "l": "b",
+       "text": "Radioaktive Substanzen"
+      },
+      {
+       "l": "c",
+       "text": "Schweine"
+      },
+      {
+       "l": "d",
+       "text": "Ampullenglas"
+      },
+      {
+       "l": "e",
+       "text": "Viren"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', '?', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Bei einem Hämoglobin-Präparat aus menschlichen Erythrozyten handelt es sich nach dem AMG (Arzneimittelgesetz) um ...",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.2616,
+     "y1": 0.3998,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine Blutzubereitung"
+      },
+      {
+       "l": "b",
+       "text": "ein Therapieallergen"
+      },
+      {
+       "l": "c",
+       "text": "ein Testantigen"
+      },
+      {
+       "l": "d",
+       "text": "einen Impfstoff"
+      },
+      {
+       "l": "e",
+       "text": "ein Serum"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Unter Qualität gemäß § 4 AMG (Arzneimittelgesetz) versteht man die Beschaffenheit eines Arzneimittels hinsichtlich verschiedener Aspekte. Welcher der folgenden Punkte zählt allerdings nicht dazu?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.4201,
+     "y1": 0.577,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Geschmack"
+      },
+      {
+       "l": "b",
+       "text": "Identität"
+      },
+      {
+       "l": "c",
+       "text": "chemischen, physikalischen, biologischen Eigenschaften"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?']",
+      "3 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 8,
+     "text": "Die Zulassung von Fertigarzneimitteln auf der Grundlage des Arzneimittelgesetzes (AMG) ist Schwerpunkt der Arbeit des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM). Welche Nachweise müssen neben der Wirksamkeit vom pharmazeutischen Unternehmer erbracht werden, damit das BfArM ein neues Arzneimittel nach sorgfältiger Prüfung zulassen kann?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.5944,
+     "y1": 0.7852,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Nachweis der/des",
+     "options": [
+      {
+       "l": "a",
+       "text": "Reinheit"
+      },
+      {
+       "l": "b",
+       "text": "Wirtschaftlichkeit"
+      },
+      {
+       "l": "c",
+       "text": "Unbedenklichkeit"
+      },
+      {
+       "l": "d",
+       "text": "Wirkmechanismus"
+      },
+      {
+       "l": "e",
+       "text": "angemessenen pharmazeutische Qualität"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', '?', '?']"
+     ]
+    },
+    {
+     "num": 9,
+     "text": "Ein pharmazeutisches Unternehmen will ein aus Placentagewebe hergestelltes Faktor-VIII-Konzentrat zur Behandlung von Gerinnungsstörungen auf den europäischen Markt bringen. Wer erteilt die Zulassung?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1032,
+     "y1": 0.2573,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit"
+      },
+      {
+       "l": "b",
+       "text": "Bundesinstitut für Arzneimittel und Medizinprodukte"
+      },
+      {
+       "l": "c",
+       "text": "Food and Drug Administration"
+      },
+      {
+       "l": "d",
+       "text": "European Medicines Agency"
+      },
+      {
+       "l": "e",
+       "text": "Paul-Ehrlich-Institut"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Das zentrale Zulassungsverfahren bei der EMA ermöglicht dem Antragsteller, mit einem einzigen Antrag die Zulassung für ein Arzneimittel für Staaten des Europäischen Wirtschaftsraums zu erhalten. Ein Arzneimittelhersteller will ein dermatologisches Präparat speziell für die mitteleuropäische Klimasituation auf den Markt bringen. Für den Vertrieb in welchem Staat kann die zentrale Zulassung leider nicht erteilt werden?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2776,
+     "y1": 0.4666,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Deutschland"
+      },
+      {
+       "l": "b",
+       "text": "Luxemburg"
+      },
+      {
+       "l": "c",
+       "text": "Österreich"
+      },
+      {
+       "l": "d",
+       "text": "Niederlande"
+      },
+      {
+       "l": "e",
+       "text": "Schweiz"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Ein deutsches pharmazeutisches Unternehmen strebt die Zulassung eines monoklonalen Antikörpers (mab) zur Therapie einer Autoimmunerkrankung für Deutschland und Österreich an. Welche/-s Verfahren ist/sind möglich?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.484,
+     "y1": 0.705,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anerkennungsverfahren bei den jeweiligen nationalen Zulassungsbehörden in Deutschland und Österreich"
+      },
+      {
+       "l": "b",
+       "text": "Zulassungsverfahren bei der nationalen Zulassungsbehörde für Deutschland und Anerkennungsverfahren für Osterreich Zulassungsverfahren bei der nationalen Zulassungsbehörde für Österreich und Anerkennungsverfahren für Deutschland"
+      },
+      {
+       "l": "c",
+       "text": "Nationales Zulassungsverfahren bei dem BfArM"
+      },
+      {
+       "l": "d",
+       "text": "Zentrales Zulassungsverfahren bei der EMA für alle EU-Staaten inklusive Island und Norwegen (EWR)"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'd', '?']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 12,
+     "text": "Bei der Entwicklung und Zulassung von Arzneimitteln speziell für Kinder gelten für alle EU-Mitgliedsstaaten besondere Bestimmungen. Welche Aussagen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1046,
+     "y1": 0.3711,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei jedem neuen zugelassenen Arzneimittel muss ein padiatrisches Prufkonzept (Paediatric investigation plan, PIP) bei der Einreichung der Zulassungsunterlagen vorgelegt werden, in dem das geplante Entwicklungsprogramm für eine Anwendung an Kindern beschrieben wird."
+      },
+      {
+       "l": "b",
+       "text": "Um Entwicklungskosten zu reduzieren, werden die Daten aus vorhandenen Prüfunterlagen für die „Erwachsenen-Prüfung\" an das durchschnittliche Körpergewicht von Kindern angepasst."
+      },
+      {
+       "l": "c",
+       "text": "Zur besseren Risikoabschätzung wird das PIP einem geriatrischen Prüfkonzept (GIP)"
+      },
+      {
+       "l": "d",
+       "text": "Das PIP kann bei Bedarf bei dem von der EMA eingerichteten wissenschaftlichen Ausschuss, dem Pädiatrieausschuss (PDCO), eingereicht werden."
+      },
+      {
+       "l": "e",
+       "text": "Das PIP ist integraler Bestandteil der Zulassungsunterlagen für jedes neue Arzneimittel beim zentralen Zulassungsverfahren, wohingegen es beim nationalen Zulassungsverfahren nur freiwillig ist."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Die Genehmigung für die pädiatrische Verwendung (Paedriatic use marketing authorisation (PUMA)) ist eine neue Form der Arzneimittelzulassung. Welche der folgenden Aussagen zur PUMA sind so nicht richtig?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.3894,
+     "y1": 0.6686,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die besondere, zusätzliche Genehmigung kann für jedes Arzneimittel erteilt werden, dass bereits für Erwachsene zugelassen ist und für das eine weitere Zulassung ausschließlich für die Verwendung in der pädiatrischen Bevölkerung beantragt wird"
+      },
+      {
+       "l": "b",
+       "text": "Diese Genehmigung muss für mindestens eine nicht pädiatrische Altersgruppe genehmigt werden, um die Wirksamkeit und Verträglichkeit auch bei körperlich weiter entwickelten Jugendlichen zu überprüfen und sicherzustellen."
+      },
+      {
+       "l": "c",
+       "text": "Diese Genehmigung muss nicht alle pädiatrischen Altersgruppen umfassen."
+      },
+      {
+       "l": "d",
+       "text": "Bei dieser Genehmigung ist neu, dass der zu erwartende Nutzen nicht ausschließlich hinsichtlich des erkrankten Kindes begründet werden muss, sondern auch mit einem Nutzen für die Eltern und damit für die Volkswirtschaft (Berufstätigkeit wird weniger oder gar nicht beeinträchtigt) begründet werden darf."
+      },
+      {
+       "l": "e",
+       "text": "Diese Genehmigung kann gezielt auf die Entwicklung einer spezifischen Darreichungsform konzentriert sein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Wie nennt man das Verfahren, in dem ein Antragsteller in mehreren (aber nicht allen) Staaten der Europäischen Union ein Arzneimittel zugelassen bekommen möchte?",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.6875,
+     "y1": 0.827,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nationales Verfahren"
+      },
+      {
+       "l": "b",
+       "text": "Dezentralisiertes Verfahren"
+      },
+      {
+       "l": "c",
+       "text": "Mitgliedsverfahren"
+      },
+      {
+       "l": "d",
+       "text": "Zentralisiertes Verfahren"
+      },
+      {
+       "l": "e",
+       "text": "EU-Verfahren"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 15,
+     "text": "Ein pharmazeutisches Unternehmen will einen Tuberkulin-Stempeltest (mit Mykobakterien-Filtrat) zur Diagnose der Tuberkulose auf den deutschen Markt bringen. Wer erteilt die Zulassung?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1032,
+     "y1": 0.2443,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Paul-Ehrlich-Institut"
+      },
+      {
+       "l": "b",
+       "text": "European Medicines Agency"
+      },
+      {
+       "l": "c",
+       "text": "Bundesamt für Arzneimittel und Medizinprodukte"
+      },
+      {
+       "l": "d",
+       "text": "Registeramt für homöopathische Testsubstanzen"
+      },
+      {
+       "l": "e",
+       "text": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 16,
+     "text": "Ein Apotheker möchte im Rahmen der Zytostatikaherstellung in der Krankenhausapotheke Kochsalzlösung 0,9 % in halb befüllten 100-ml-Kunststoffbehältern mit mehr Zuspritzvolumen einkaufen. Bei einem Besuch des Pharmaberaters bittet er diesen, die halbbefüllten Infusionslösungen zu liefern. Was ist dabei nach dem Arzneimittelgesetz zu beachten?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.2616,
+     "y1": 0.5916,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Lieferung der Sonderanfertigung kann erfolgen, wenn eine entsprechende Abnahmemenge in einem Liefervertrag vereinbart wird."
+      },
+      {
+       "l": "b",
+       "text": "Da es sich bei der Sonderanfertigung um eine geringere Wirkstoffmenge als bei der komplett befüllten Infusionslösung handelt, bedarf es keiner separaten Zulassung."
+      },
+      {
+       "l": "c",
+       "text": "Die Sonderanfertigung darf nur dann ausgeliefert werden, wenn das pharmazeutische Unternehmen über eine separate Zulassung der Infusionslösung in einem halb befüllten 100-ml-Kunststoffbehälter zur Infusion verfügt."
+      },
+      {
+       "l": "d",
+       "text": "Wenn es sich um eine auftragsbezogene Sonderanfertigung außerhalb des Produktprogramms handelt, darf das pharmazeutische Unternehmen diese auch ohne Zulassung des Bundesinstitutes für Arzneimittel und Medizinprodukte (BfArM) in Verkehr bringen."
+      },
+      {
+       "l": "e",
+       "text": "Wenn das Unternehmen die Infusionslösung auch in 50-ml-Behältergröße zugelassen hat, darf auch ein halb befüllter 100-ml-Kunststoffbehälter ohne eine separate Zulassungsnummer in Verkehr gebracht werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Die zuständige Bundesoberbehörde darf die Zulassung eines Arzneimittels nur versagen, wenn...",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.6105,
+     "y1": 0.75,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Arzneimittel nicht in mindestens zwei Darreichungsformen hergestellt wird."
+      },
+      {
+       "l": "b",
+       "text": "das Nutzen-Risiko-Verhältnis ungünstig ist."
+      },
+      {
+       "l": "c",
+       "text": "das Arzneimittel ausreichend geprüft worden ist."
+      },
+      {
+       "l": "d",
+       "text": "das Arzneimittel zu hohe Verordnungskosten nach sich zieht."
+      },
+      {
+       "l": "e",
+       "text": "die vorgelegten Unterlagen unvollständig oder unrichtig sind."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?', '?']"
+     ]
+    },
+    {
+     "num": 18,
+     "text": "Bei der Zulassung von immunologischen Tierarzneimitteln gemäß §1 Nr. 1 der Tierimpfstoff-Verordnung werden verschiedene Arzneistoffgruppen unterschieden. Welche der folgenden Gruppen gehört nicht dazu?",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.7688,
+     "y1": 0.907,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sera"
+      },
+      {
+       "l": "b",
+       "text": "Impfstoffe"
+      },
+      {
+       "l": "c",
+       "text": "Allergene"
+      },
+      {
+       "l": "d",
+       "text": "Immunmodulatoren"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', '?']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 19,
+     "text": "Ein pharmazeutisches Unternehmen will ein gentechnisch hergestelltes Faktor-VIlI-Konzentrat zur Behandlung der Hämophilie A auf den deutschen Markt bringen. Wer erteilt die Zulassung?",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.1177,
+     "y1": 0.2603,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bundesinstitut für Arzneimittel und Medizinprodukte"
+      },
+      {
+       "l": "b",
+       "text": "European Medicines Agency"
+      },
+      {
+       "l": "c",
+       "text": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit"
+      },
+      {
+       "l": "d",
+       "text": "Paul-Ehrlich-Institut"
+      },
+      {
+       "l": "e",
+       "text": "Registeramt für den homöopathischen Teil des Arzneibuches"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Bei einem bereits im Markt befindlichen Arzneimittel wird eine Indikationsausweitung angestrebt. Wie ist das formal richtige Vorgehen?",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.2762,
+     "y1": 0.5741,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Produktmanager stellt die bisher erfassten Erfahrungsberichte verschiedener Ärzte zusammen und reicht diese der zuständigen Zulassungsbehörde mit der Bitte um anerkennende Zulassung ein."
+      },
+      {
+       "l": "b",
+       "text": "Der verantwortliche Mitarbeiter der klinischen Prüfung erstellt einen Prüfplan, anhand dessen an verschiedenen Zentren die neue Indikation mit Prüfpräparaten erprobt wird. Nach Abschluss mit entsprechenden Ergebnissen kann die Zulassung der neuen Indikation beantragt werden."
+      },
+      {
+       "l": "c",
+       "text": "Die vorhandenen Zulassungsunterlagen werden um die neue Indikationsbeschreibung ergänzt und zur Bezug nehmenden Zulassung bei der zuständigen Bundesoberbehörde eingereicht."
+      },
+      {
+       "l": "d",
+       "text": "Die Indikationserweiterung eines bereits zugelassenen Arzneimittels ist nicht möglich. In diesem Fall muss die gesamte Palette der Indikationen inkl. der erweiterten Indikation neu geprüft und zugelassen werden."
+      },
+      {
+       "l": "e",
+       "text": "Die Ärzte, die das Präparat bereits in der erweiterten Indikation eingesetzt haben, werden um entsprechende Gutachten gebeten, die dann der Zulassungsbehörde vorgelegt werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Ein Arzt fragt Sie in Ihrer Funktion als Pharmareferent, ob er das von Ihnen angebotene Medikament auch in einem nicht zugelassenen Indikationsgebiet anwenden darf. Ihnen ist bekannt, dass Ihre Firma die klinischen Studien dazu abgeschlossen hat, die Ergebnisse aber noch nicht veroffentlicht wurden. Welche der folgenden Aussage/n ist/sind nach dem Arzneimittelgesetz (AMG) zulässig?",
+     "source": "ocr",
+     "pages": [
+      6
+     ],
+     "y0": 0.5929,
+     "y1": 0.798,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Die klinischen Prüfungen sind abgeschlossen, wir warten auf die Zulassung.\" „Die Ergebnisse aus den klinischen Studien zeigten keine Probleme und eine gute Wirksamkeit.\" „Zwei Ihrer Kollegen verwenden es bereits seit 6 Monaten, mit besten Ergebnissen.\" „Die Krankenkasse erstattet die Kosten.\" „Sie bekommen von mir zwei Prüfmuster für eine Anwendungsbeobachtung.\""
+      }
+     ],
+     "flags": [
+      "1 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 22,
+     "text": "Ein Arzneimittel-Reimport muss unterschiedliche Anforderungen erfüllen, damit er in Deutschland vertrieben werden darf. Welche der folgenden Anforderungen gehört nicht dazu?",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.1046,
+     "y1": 0.3213,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Wenn das Originalprodukt bereits europaweit zugelassen ist, ist ein Zulassungsverfahren für den deutschen Markt nicht notwendig."
+      },
+      {
+       "l": "b",
+       "text": "Auf der Durchdrückpackung müssen die fremdsprachigen Beschriftungen durch deutschsprachige ersetzt werden."
+      },
+      {
+       "l": "c",
+       "text": "Der Importeur muss die ausländische Gebrauchsinformation durch eine deutschsprachige ersetzen."
+      },
+      {
+       "l": "d",
+       "text": "Wenn das Originalprodukt in Deutschland bereits eine Zulassung hat, ist für den Reimport ein vereinfachtes Zulassungsverfahren notwendig."
+      },
+      {
+       "l": "e",
+       "text": "Der Importeur muss die ausländischen Beschriftungen auf der Packung durch deutschsprachige ersetzen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 23,
+     "text": "Prüfen Sie, welche der folgenden Aussagen zu Generika so nicht zutrifft.",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.3401,
+     "y1": 0.5741,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein Generikum kann frühestens zehn Jahre nach Erstzulassung des Referenzpräparates auf dem deutschen Markt angeboten werden."
+      },
+      {
+       "l": "b",
+       "text": "Bei einem Generikum kann frühestens acht Jahre nach Erstzulassung des Referenzpräparates der Zulassungsantrag gestellt werden."
+      },
+      {
+       "l": "c",
+       "text": "Für die Zulassung eines Generikums kann der Antragsteller auf die Ergebnisse der toxikologischen bzw. klinischen Prüfungen des Referenzpräparates Bezug nehmen."
+      },
+      {
+       "l": "d",
+       "text": "Für eine Bezug nehmende Generikazulassung muss neben dem Nachweis der pharmazeutisch-chemischen Qualität auch der Nachweis der Bioäquivalenz zum Referenzpräparat erbracht werden."
+      },
+      {
+       "l": "e",
+       "text": "Der Nachweis der Bioäquivalenz eines Generikums zum Referenzpräparat erfolgt durch eine vergleichende, standardisierte Bioverfügbarkeitsstudie, die ergeben hat, dass andersartige Plasmaspiegelverläufe und Wirkortkonzentrationen vorliegen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 24,
+     "text": "Um die Amortisation der Forschungs- und Entwicklungskosten eines neuen Arzneimittels zu gewährleisten, hat ein pharmazeutisches Unternehmen ein Schutzzertifikat (Supplementary Protection Certificate - SPC) beantragt. Welche der unten aufgeführten Aussagen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      7
+     ],
+     "y0": 0.5929,
+     "y1": 0.7951,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein Schutzzertifikat verlängert die effektive Patentrestlaufzeit nach der Zulassung unter bestimmten Voraussetzungen um bis zu fünf zusätzliche Jahre."
+      },
+      {
+       "l": "b",
+       "text": "Das Schutzzertifikat verhindert die freie Einsicht in die Unterlagen des Zulassungsinhabers beim BfArM für Mitbewerber."
+      },
+      {
+       "l": "c",
+       "text": "Ein Schutzzertifikat kann nur für ein noch nicht zugelassenes Medikament beantragt werden."
+      },
+      {
+       "l": "d",
+       "text": "Patentrestlaufzeit nach Zulassung und anschließendes Schutzzertifikat schützen ein Medikament maximal 15 Jahre vor Mitbewerbern."
+      },
+      {
+       "l": "e",
+       "text": "Die Patentrestlaufzeit nach der Zulassung wird durch das Schutzzertifikat verdoppelt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 25,
+     "text": "Welche Aussagen zum Patentschutz sind nach dem Patentgesetz (PatG) für ein Arzneimittelpatent zutreffend?",
+     "source": "ocr",
+     "pages": [
+      7,
+      8
+     ],
+     "y0": 0.8139,
+     "y1": 0.2273,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein Patent ist ein hoheitlich erteiltes gewerbliches Schutzrecht für eine Erfindung, wie z.B. eine Arzneimittelinnovation."
+      },
+      {
+       "l": "b",
+       "text": "Der Patentinhaber eines Arzneimittels muss anderen die Benutzung der Erfindung gestatten, soweit es sich um ein unentbehrliches Arzneimittel laut WHO handelt."
+      },
+      {
+       "l": "c",
+       "text": "Patente für Arzneimittel werden für Erfindungen erteilt, die auf einer erfinderischen Tätigkeit beruhen und nicht gewerblich verwertbar sind."
+      },
+      {
+       "l": "d",
+       "text": "Die Patentlaufzeit für Arzneimittel nach Erteilung des Patentes beträgt in Deutschland 15 Jahre."
+      },
+      {
+       "l": "e",
+       "text": "Eine Anmeldung eines innovativen Arzneistoffes zur Erteilung eines Patentes wird vom pharmazeutischen Unternehmer beim deutschen Patent-und Markenamt (DPMA) in München eingereicht."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 26,
+     "text": "Was sichert das CE-Kennzeichen eines Medizinproduktes einem Anwender zu?",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.2456,
+     "y1": 0.3692,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Produktsicherheit bei bestimmungsgemäßem Gebrauch"
+      },
+      {
+       "l": "b",
+       "text": "Herstellung aus nachwachsenden Rohstoffen"
+      },
+      {
+       "l": "c",
+       "text": "Geprüfte Leistungsfähigkeit"
+      },
+      {
+       "l": "d",
+       "text": "Optimales Preis-Leistungsverhältnis"
+      },
+      {
+       "l": "e",
+       "text": "Fehlerfreie Einsatzmöglichkeit"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 27,
+     "text": "Welche Medizinprodukte müssen keine CE-Kennzeichen tragen? Medizinprodukte müssen kein CE-Kennzeichen tragen, wenn sie",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.3865,
+     "y1": 0.5262,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "speziell für eine Klinik oder einen Arzt gefertigt werden."
+      },
+      {
+       "l": "b",
+       "text": "auf eine Verordnung für einen Patienten individuell angefertigt werden."
+      },
+      {
+       "l": "c",
+       "text": "der Hersteller nicht in seinem Produktkatalog aufgeführt hat."
+      },
+      {
+       "l": "d",
+       "text": "als klinische Testmuster zur Prüfung am Menschen eingesetzt werden."
+      },
+      {
+       "l": "e",
+       "text": "außerhalb einer Klinik zum Einsatz kommen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 28,
+     "text": "Zu welchem Zweck kann ein Medizinprodukt laut Medizinproduktegesetz (MPG) eingesetzt werden? Es dient der ...",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.545,
+     "y1": 0.6861,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Uberwachung von Krankheiten."
+      },
+      {
+       "l": "b",
+       "text": "pharmakologischen Kontrazeption."
+      },
+      {
+       "l": "c",
+       "text": "_pharmakologischen Behandlung von Verletzungen."
+      },
+      {
+       "l": "d",
+       "text": "immunologischen Abwehr von Krankheitserregern."
+      },
+      {
+       "l": "e",
+       "text": "Veränderung des anatomischen Aufbaus."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 29,
+     "text": "Seit dem 1. Oktober 2015 sind alle Ärzte in Deutschland verpflichtet, ihren Patienten anlässlich des Einsetzens eines Implantats einen Implantatpass auszustellen. Welche dieser Angaben muss der Ausweis enthalten?",
+     "source": "ocr",
+     "pages": [
+      8
+     ],
+     "y0": 0.702,
+     "y1": 0.8606,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vollständiger Name des Patienten"
+      },
+      {
+       "l": "b",
+       "text": "Name des implantierenden Arztes"
+      },
+      {
+       "l": "c",
+       "text": "Material des Implantats"
+      },
+      {
+       "l": "d",
+       "text": "Name der die Kosten übernehmenden Krankenkasse"
+      },
+      {
+       "l": "e",
+       "text": "Verwendbarkeitsdatum des Implantats"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 30,
+     "text": "Nach einer Implantation muss dem Patienten zusätzlich zum Implantatpass ein Dokument ausgehändigt werden, dass weitere Informationen enthält. Welche Informationen muss dieses Dokument enthalten?",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.1032,
+     "y1": 0.2617,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Informationen über anstehende Kontrolluntersuchungen"
+      },
+      {
+       "l": "b",
+       "text": "Informationen über gebotene Verhaltensweisen nach der Implantation"
+      },
+      {
+       "l": "c",
+       "text": "Verwendbarkeitsdatum des Implantats"
+      },
+      {
+       "l": "d",
+       "text": "Termine der verbindlich festgelegten Nachsorgeuntersuchungen"
+      },
+      {
+       "l": "e",
+       "text": "Maßnahmen zur Reinigung des Implantats"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 31,
+     "text": "Wer besitzt die Qualifikation als Medizinprodukteberater? Die Qualifikation als Medizinprodukteberater besitzt jede/-r ...",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.2776,
+     "y1": 0.4202,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Krankenpfleger, der eine entsprechende Schulung durch den Hersteller erhalten hat"
+      },
+      {
+       "l": "b",
+       "text": "geprüfte Pharmareferent im Klinikaußendienst"
+      },
+      {
+       "l": "c",
+       "text": "Medizintechniker mit mehrjähriger Berufspraxis"
+      },
+      {
+       "l": "d",
+       "text": "Pharmazeutisch-technische Angestellte (PTA) in einer öffentlichen Apotheke"
+      },
+      {
+       "l": "e",
+       "text": "Altenpfleger, der Patienten bei der Anwendung von Medizinprodukten betreut"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', '?', '?']"
+     ]
+    },
+    {
+     "num": 32,
+     "text": "Beim DAB (Deutsches Arzneibuch) handelt es sich um eine Sammlung anerkannter pharmazeutischer Regeln zu Arzneimitteln. Zu welchem der folgenden Bereiche sind keine Regeln enthalten?",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.436,
+     "y1": 0.5918,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bezeichnung"
+      },
+      {
+       "l": "b",
+       "text": "Abgabe"
+      },
+      {
+       "l": "c",
+       "text": "Qualität"
+      },
+      {
+       "l": "d",
+       "text": "Preisgestaltung"
+      },
+      {
+       "l": "e",
+       "text": "Lagerung"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 33,
+     "text": "Wer benötigt eine Herstellungserlaubnis für Arzneimittel? Eine Erlaubnis benötigt:",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.6105,
+     "y1": 0.7355,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "wer Fertigarzneimittel gewerbsmäßig zum Zweck der Abgabe an andere herstellt"
+      },
+      {
+       "l": "b",
+       "text": "der Apotheker im Rahmen des üblichen Apothekenbetriebes"
+      },
+      {
+       "l": "c",
+       "text": "das Krankenhaus mit Krankenhausvollapotheke"
+      },
+      {
+       "l": "d",
+       "text": "der Großhändler für das Umfüllen, Abpacken und Kennzeichnen"
+      },
+      {
+       "l": "e",
+       "text": "die Gesundheitsämter zur Herstellung von Impfstoffen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 34,
+     "text": "Ein Apotheker gründet ein pharmazeutisches Unternehmen, um ein kleines Sortiment älterer Generika-Produkte auf den Markt zu bringen. Der Vertrieb liegt im Verantwortungsbereich des Vertriebsleiters, der eine kaufmännische Ausbildung besitzt. Der Apotheker selbst übernimmt die Funktion des Leiters der Kontrolle und des Informationsbeauftragten in Personalunion. Für den gesamten Bereich der Herstellung beschäftigt er seine Schwester, die ebenfalls approbierte Pharmazeutin ist, sowie einige Laboranten. Darf die zuständige Behörde die Herstellungserlaubnis erteilen?",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.1046,
+     "y1": 0.3721,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nein, da die verantwortlichen Personen (Leiter der Herstellung und Leiter der Kontrolle) nicht miteinander verwandt sein dürfen."
+      },
+      {
+       "l": "b",
+       "text": "Ja, die Herstellungserlaubnis kann erteilt werden."
+      },
+      {
+       "l": "c",
+       "text": "Nein, denn der Apotheker darf nicht gleichzeitig als Inhaber und Informationsbeauftragter auftreten."
+      },
+      {
+       "l": "d",
+       "text": "Nein, weil die Personalunion von Leiter der Herstellung und Informationsbeauftragtem nicht statthaft ist."
+      },
+      {
+       "l": "e",
+       "text": "Nein, weil der Vertriebsleiter nicht die notwendige Sachkenntnis besitzt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 35,
+     "text": "Welche der folgenden Aussagen ist keine Forderungen der AMWHV (Arzneimittel-Wirkstoff-Herstellungsverordnung) die erfüllt sein muss, damit die zuständige Behörde dem pharmazeutischen Unternehmen eine Betriebserlaubnis erteilen kann?",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.3894,
+     "y1": 0.6092,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Unternehmensleitung muss dem BfArM alle zwei Jahre unaufgefordert einen Audit-Bericht zur Verfügung stellen."
+      },
+      {
+       "l": "b",
+       "text": "Das Personal darf nur entsprechend seiner Ausbildung und seinen Kenntnissen eingesetzt werden."
+      },
+      {
+       "l": "c",
+       "text": "Der Betrieb muss ein funktionierendes Qualitätsmanagementsystem betreiben, das in Art und Umfang der durchgeführten Tätigkeiten entspricht."
+      },
+      {
+       "l": "d",
+       "text": "Die Betriebsräume und ihre Ausrüstungen müssen gründlich zu reinigen sein."
+      },
+      {
+       "l": "e",
+       "text": "Die Betriebsräume müssen nach Art, Größe, Zahl und Ausrüstung für die beabsichtigten Zwecke geeignet sein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 36,
+     "text": "Welche der folgenden Abkürzungen bezeichnet die zurzeit gültige Betriebsverordnung für pharmazeutische Betriebe!",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.6265,
+     "y1": 0.7675,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "AMWHV"
+      },
+      {
+       "l": "b",
+       "text": "PharmBetrV"
+      },
+      {
+       "l": "c",
+       "text": "SGB V"
+      },
+      {
+       "l": "d",
+       "text": "VbF"
+      },
+      {
+       "l": "e",
+       "text": "VFA"
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"c) SGB V\""
+     ]
+    },
+    {
+     "num": 37,
+     "text": "Die Vorschriften zur Guten Herstellungspraxis (GMP) beziehen sich unter anderem auf",
+     "source": "ocr",
+     "pages": [
+      10
+     ],
+     "y0": 0.7848,
+     "y1": 0.9085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Personal"
+      },
+      {
+       "l": "b",
+       "text": "die Kosten"
+      },
+      {
+       "l": "c",
+       "text": "die Arbeitsbedingungen"
+      },
+      {
+       "l": "d",
+       "text": "die Verfahrensbeschreibungen"
+      },
+      {
+       "l": "e",
+       "text": "die ethische Unbedenklichkeit"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 38,
+     "text": "Welche Voraussetzungen muss die sachkundige Person als Leiter der Qualitätskontrolle nach dem Arzneimittelgesetz in einem pharmazeutischen Unternehmen erfüllen? Sie muss ...",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.1046,
+     "y1": 0.2908,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "mindestens ein Jahr praktische Erfahrungen in der Arzneimittelprüfung erworben haben."
+      },
+      {
+       "l": "b",
+       "text": "ihre Aufgaben ständig erfüllen können."
+      },
+      {
+       "l": "c",
+       "text": "zuvor eine zweijährige Betriebszugehörigkeit in dem jeweiligen Unternehmen als Praxisnachweis vorlegen."
+      },
+      {
+       "l": "d",
+       "text": "als leitender Angestellter eine anerkannte Qualifizierung im Bereich von Führung und Management nachweisen."
+      },
+      {
+       "l": "e",
+       "text": "eine Approbation als Apotheker oder ein abgeschlossenes Hochschulstudium der Pharmazie, Chemie, Biologie, Human-oder Veterinärmedizin nachweisen können."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 39,
+     "text": "Im Rahmen der amtlichen Überwachung eines pharmazeutischen Betriebes hat die zuständige Landesbehörde folgende Gegebenheiten vorgefunden: • kein ausreichend geschultes/qualifiziertes Personal, • Dokumente teilweise unvollständig bzw. fehlerhaft, • Lagerbedingungen der Arzneimittel nicht sachgemäß. Gegen welche Vorschriften hat der pharmazeutische Betrieb sehr wahrscheinlich nicht verstoßen?",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.3081,
+     "y1": 0.516,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "DAB (Deutsches Arzneibuch)"
+      },
+      {
+       "l": "b",
+       "text": "AMG (Arzneimittelgesetz)"
+      },
+      {
+       "l": "c",
+       "text": "AMWH (Arzneimittel-und Wirkstoffherstellungsverordnung)"
+      },
+      {
+       "l": "d",
+       "text": "DIN (Vorschriften des Deutschen Institutes für Normung)"
+      },
+      {
+       "l": "e",
+       "text": "GMP (Gute Herstellungspraxis)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 40,
+     "text": "Warum schreibt das AMG (Arzneimittelgesetz) vor, dass Fertigarzneimittel in Chargen hergestellt werden müssen?",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.5319,
+     "y1": 0.6745,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Zum gezielten Rückruf eines bestimmten Blisters"
+      },
+      {
+       "l": "b",
+       "text": "Zum Zwecke der eindeutigen Identifikation der Rückstellmuster"
+      },
+      {
+       "l": "c",
+       "text": "Zum Nummerieren der Arzneimittel"
+      },
+      {
+       "l": "d",
+       "text": "Zum Nachverfolgen des Herstellungszeitraums"
+      },
+      {
+       "l": "e",
+       "text": "Zum Festlegen der Lagerungsbedingungen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 41,
+     "text": "Welche Anforderungen werden laut AMG (Arzneimittelgesetz) an die Charge eines Arzneimittels gestellt? Die Charge muss ...",
+     "source": "ocr",
+     "pages": [
+      11
+     ],
+     "y0": 0.6904,
+     "y1": 0.8315,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "eine separate Zulassung haben."
+      },
+      {
+       "l": "b",
+       "text": "eine definierte Mindestgröße haben."
+      },
+      {
+       "l": "c",
+       "text": "einen einheitlichen Herstellungsvorgang haben."
+      },
+      {
+       "l": "d",
+       "text": "eine gleichbleibende Wirksamkeit haben."
+      },
+      {
+       "l": "e",
+       "text": "einen bestimmten Herstellungszeitraum haben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 42,
+     "text": "Welche Aussage zu Rückstellmustern ist richtig? Rückstellmuster ...",
+     "source": "ocr",
+     "pages": [
+      12
+     ],
+     "y0": 0.1046,
+     "y1": 0.2588,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "dürfen pro Arzt und Jahr nur einmal abgegeben werden."
+      },
+      {
+       "l": "b",
+       "text": "werden vom Hersteller zurückgenommen, wenn sie beim Arzt über die Verwendbarkeitsdauer hinaus gelagert waren."
+      },
+      {
+       "l": "c",
+       "text": "dienen dem Hersteller zur möglichen Chargenkontrolle während der Laufzeit."
+      },
+      {
+       "l": "d",
+       "text": "dienen dem Pharmaberater zum Ausgleich bei Inventurabweichungen."
+      },
+      {
+       "l": "e",
+       "text": "werden von der Apotheke als Demonstrationspackungen beim Kundengespräch verwendet."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstaben erkannt als ['a', 'b', 'c', 'd', 'a']"
+     ]
+    },
+    {
+     "num": 43,
+     "text": "In einer Fachzeitschrift steht die folgende Mitteilung: „Die Firma Havelpharma AG, 13572 Berlin, bittet um folgende Veröffentlichung: Aus einer Apotheke haben wir eine Verpackung Omeprazol Havelpharma® 10 mg Ch.-B.: 47735 erhalten, deren Verwendbarkeitsdatum außerhalb unseres Verantwortungsbereiches durch eine unzulässige Manipulation des Aufdrucks verlängert wurde. Wir weisen darauf hin, dass Packungen von Omeprazol Havelpharma® 10 mg mit Chargenbezeichnungen von 57896 und kleiner abgelaufen und nicht mehr verkehrsfähig sind.\" Welche Maßnahme muss der pharmazeutische Unternehmer ergreifen, um Schäden vom Anwender abzuwenden? Er muss ...",
+     "source": "ocr",
+     "pages": [
+      12
+     ],
+     "y0": 0.2776,
+     "y1": 0.5305,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "die breite Offentlichkeit informieren."
+      },
+      {
+       "l": "b",
+       "text": "die betroffenen Chargen zurückrufen. die Verpackung in Zukunft fälschungssicher gestalten. die Zulassungsbehörde informieren."
+      },
+      {
+       "l": "c",
+       "text": "den Verursacher ausfindig machen."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstaben erkannt als ['a', 'b', 'e']",
+      "3 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 44,
+     "text": "Nach der Herstellung eines Impfstoffes wird am Ende eine Chargenprüfung durchgeführt. Danach muss das Paul-Ehrlich-Institut (PEI) diese Charge unter bestimmten Bedingungen freigeben, bevor der Impfstoff in den Handel kommt. Welche Aussagen treffen für diesen Vorgang zu?",
+     "source": "ocr",
+     "pages": [
+      12
+     ],
+     "y0": 0.5493,
+     "y1": 0.7369,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Staatliche Chargenprüfung zum Nachweis von Qualität, Wirksamkeit und Unbedenklichkeit Staatliche Chargenzulassung zum Nachweis von Qualität, Wirksamkeit und Unbedenklichkeit Die Freigabe muss sofort nach Eingang bei der Behörde erfolgen."
+      },
+      {
+       "l": "b",
+       "text": "Die Freigabe muss innerhalb von zwei Monaten nach Eingang bei der Behörde erfolgen. Die Kosten für die Überprüfung und Freigabe trägt der Hersteller, werden aber nach erfolgter Freigabe von der Behörde erstattet."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstaben erkannt als ['a', 'd']",
+      "2 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 45,
+     "text": "Welche Bedingungen muss eine Impfstoffcharge erfüllen, um vom Hersteller über den Großhandel in die Apotheken geliefert werden zu dürfen?",
+     "source": "ocr",
+     "pages": [
+      12
+     ],
+     "y0": 0.7557,
+     "y1": 0.8954,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Charge muss eine behördliche Zulassung aufweisen."
+      },
+      {
+       "l": "b",
+       "text": "Die Chargenprüfung muss von der belieferten Apotheke kontrolliert werden."
+      },
+      {
+       "l": "c",
+       "text": "Die Freigabe der Charge obliegt dem Qualitätssicherungssystem des Herstellers."
+      },
+      {
+       "l": "d",
+       "text": "Die Charge muss die noch mindestens einen Monat haltbar sein."
+      },
+      {
+       "l": "e",
+       "text": "Die Charge muss die erforderliche Qualität, Wirksamkeit und Unbedenklichkeit aufweisen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 46,
+     "text": "Bei der Bewertung von Nebenwirkungen werden die Erkenntnisse aus der klinischen Prüfung und (nach der Zulassung) aus der täglichen Anwendung zusammengefasst. Wie heißt die Häufigkeitsangabe, wenn eine Nebenwirkung in 0,4% der Fälle auftritt?",
+     "source": "ocr",
+     "pages": [
+      13
+     ],
+     "y0": 0.1003,
+     "y1": 0.2573,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "sehr häufig"
+      },
+      {
+       "l": "b",
+       "text": "häufig"
+      },
+      {
+       "l": "c",
+       "text": "gelegentlich"
+      },
+      {
+       "l": "d",
+       "text": "selten"
+      },
+      {
+       "l": "e",
+       "text": "sehr selten"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 2)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', '?', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 47,
+     "text": "Bei der Bewertung von Nebenwirkungen werden die Erkenntnisse aus der klinischen Prüfung und (nach der Zulassung) aus der täglichen Anwendung zusammengefasst. Wie heift die Häufigkeitsangabe, wenn eine Nebenwirkung in 8 % aller Fälle auftritt?",
+     "source": "ocr",
+     "pages": [
+      13
+     ],
+     "y0": 0.2762,
+     "y1": 0.4317,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "sehr häufig"
+      },
+      {
+       "l": "b",
+       "text": "häufig"
+      },
+      {
+       "l": "c",
+       "text": "gelegentlich"
+      },
+      {
+       "l": "d",
+       "text": "selten"
+      },
+      {
+       "l": "e",
+       "text": "sehr selten"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['?', 'b', 'c', '?', '?']"
+     ]
+    },
+    {
+     "num": 48,
+     "text": "Im Stufenplan wird gemäß Arzneimittelgesetz (AMG) viel geregelt. Welche der aufgelisteten Punkte regelt der Stufenplan aber nicht?",
+     "source": "ocr",
+     "pages": [
+      13
+     ],
+     "y0": 0.452,
+     "y1": 0.593,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Zusammenarbeit der beteiligten Ärzte in den verschiedenen Fachgebieten."
+      },
+      {
+       "l": "b",
+       "text": "Vergütungsvorschriften."
+      },
+      {
+       "l": "c",
+       "text": "jeweils nach den Vorschriften dieses Gesetzes zu ergreifenden Maßnahmen."
+      },
+      {
+       "l": "d",
+       "text": "Informationsmittel und -wege."
+      },
+      {
+       "l": "e",
+       "text": "Beteiligung des Beauftragten der Bundesregierung für die Belange der Patienten."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 49,
+     "text": "Arzneimittel können Risiken bergen, die zum Zeitpunkt der Zulassung nicht bekannt sind. Das BfArM hat den gesetzlichen Auftrag, derartige Risiken zentral zu erfassen und auszuwerten. Der Stufenplan regelt dabei die Zusammenarbeit mit anderen beteiligten Behörden. Was muss vorliegen, um ein Verfahren in Gefahrenstufe Il einzuleiten?",
+     "source": "ocr",
+     "pages": [
+      13
+     ],
+     "y0": 0.6105,
+     "y1": 0.7834,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Verdacht auf Mängel in der Kennzeichnung."
+      },
+      {
+       "l": "b",
+       "text": "vermutete Mängel an der Qualität des Arzneistoffes."
+      },
+      {
+       "l": "c",
+       "text": "Hinweise auf die Möglichkeit von Nebenwirkungen."
+      },
+      {
+       "l": "d",
+       "text": "begründeter Verdacht auf gesundheitliche Risiken."
+      },
+      {
+       "l": "e",
+       "text": "vermutete Wechselwirkungen mit Lebensmitteln."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 50,
+     "text": "Ein Arzneimittel steht unter dem begründeten Verdacht, eine schädliche Wirkung ausgelöst zu haben. Welche der unten genannten Ereignisse sind im Rahmen der Pharmakovigilanz-Überwachung bei der zuständigen Bundesoberbehörde meldepflichtig?",
+     "source": "ocr",
+     "pages": [
+      14
+     ],
+     "y0": 0.1032,
+     "y1": 0.2573,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nichtauftreten der gewünschten Wirkung"
+      },
+      {
+       "l": "b",
+       "text": "Auftreten eines lebensbedrohlichen Zustandes"
+      },
+      {
+       "l": "c",
+       "text": "Auttreten einer unerwunschten Wirkung"
+      },
+      {
+       "l": "d",
+       "text": "Entlassung des Patienten aus der Klinik"
+      },
+      {
+       "l": "e",
+       "text": "Tod des Patienten"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 51,
+     "text": "Verschiedene deutschen Behörden erhalten Meldungen über unerwünschte Wirkungen bei den durch sie zugelassenen Arzneimitteln. Welche der folgenden Einrichtungen sind davon nicht betroffen?",
+     "source": "ocr",
+     "pages": [
+      14
+     ],
+     "y0": 0.2776,
+     "y1": 0.4331,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Statistisches Bundesamt (Destatis)"
+      },
+      {
+       "l": "b",
+       "text": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)"
+      },
+      {
+       "l": "c",
+       "text": "Paul-Ehrlich-Institut (PEI)"
+      },
+      {
+       "l": "d",
+       "text": "Bundesministerium für Gesundheit (BMG)"
+      },
+      {
+       "l": "e",
+       "text": "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 52,
+     "text": "In welchen Fällen darf ein Rote-Hand-Brief verschickt werden?",
+     "source": "ocr",
+     "pages": [
+      14
+     ],
+     "y0": 0.452,
+     "y1": 0.6235,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "bei Lieferunfähigkeit eines dringend benötigten Arzneimittels zur Lieferinformationen bezüglich eines Alternativproduktes"
+      },
+      {
+       "l": "b",
+       "text": "bei wichtigen Informationen über eine neu erteilte Zulassung eines Arzneimittels durch das BfArM (Bundesinstitut für Arzneimittel und Medizinprodukte)"
+      },
+      {
+       "l": "c",
+       "text": "bei Chargenrückrufen"
+      },
+      {
+       "l": "d",
+       "text": "bei Auftreten einer bekannten, schwerwiegenden Nebenwirkung"
+      },
+      {
+       "l": "e",
+       "text": "bei wichtigen, unmittelbaren Informationen für den Arzt zum Ausschließen einer Patientengefährdung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 53,
+     "text": "Bei einem Produkt eines pharmazeutischen Unternehmens sind bisher unbekannte schwerwiegenden Nebenwirkungen aufgetreten. Es muss deshalb aufgrund behördlicher Anordnung die Indikation einschränken. Über welchen Weg muss eine Information der Ärzte erfolgen?",
+     "source": "ocr",
+     "pages": [
+      14
+     ],
+     "y0": 0.641,
+     "y1": 0.814,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Anzeige in Fachmedien"
+      },
+      {
+       "l": "b",
+       "text": "Rote-Hand-Brief"
+      },
+      {
+       "l": "c",
+       "text": "Pharmareferent"
+      },
+      {
+       "l": "d",
+       "text": "Informationsbroschüre"
+      },
+      {
+       "l": "e",
+       "text": "Gebrauchsinformation"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 54,
+     "text": "Bei einem routinemäßigen Arztbesuch berichtet Ihnen der Arzt über eine unerwünschte Arzneimittelwirkung nach Gabe eines Arzneimittels Ihres Unternehmens. Wie verhalten Sie sich als Pharmareferent/in entsprechend dem Arzneimittelgesetz korrekt?",
+     "source": "ocr",
+     "pages": [
+      15
+     ],
+     "y0": 0.1046,
+     "y1": 0.3561,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie sagen dem Arzt einen umgehenden Rückruf der zuständigen Reklamationsabteilung zu, um alle wichtigen Informationen aus erster Hand aufnehmen zu können."
+      },
+      {
+       "l": "b",
+       "text": "Sie füllen einen Berichtsbogen über unerwünschte Arzneimittelwirkungen aus und senden diesen umgehend an das Bundesinstitut für Arzneimittel und Medizinprodukte."
+      },
+      {
+       "l": "c",
+       "text": "Sie informieren den Arzt, dass es sich um einen bedauerlichen Einzelfall handeln muss, da Ihnen keine vergleichbaren Informationen vorliegen, und veranlassen umgehend eine kostenlose Ersatzlieferung."
+      },
+      {
+       "l": "d",
+       "text": "Sie nehmen alle notwendigen Informationen auf und übermitteln diese innerhalb von 24 Stunden an die zuständige Abteilung Ihres Unternehmens."
+      },
+      {
+       "l": "e",
+       "text": "Sie nehmen alle Informationen in Ihrem Besuchsbericht auf und informieren beim nächsten Routinebesuch Ihren Vorgesetzten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 55,
+     "text": "Ein Patient hört im Radio folgende Nachricht: „Mit dem Arzneimittel Y.® traten Probleme auf, und es soll nicht mehr angewendet werden. Wenn Ihnen Ihr Arzt das Medikament Y.° verordnet hat, bringen Sie es bitte umgehend zu Ihrem verschreibenden Arzt zurück. Alles Weitere wird von ihm veranlasst.\" Was können die Gründe für diese Meldung sein?",
+     "source": "ocr",
+     "pages": [
+      15
+     ],
+     "y0": 0.372,
+     "y1": 0.564,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Verpackungsgröße ist falsch deklariert."
+      },
+      {
+       "l": "b",
+       "text": "Das Arzneimittel ist verunreinigt."
+      },
+      {
+       "l": "c",
+       "text": "Die Zulassung wurde noch nicht erteilt."
+      },
+      {
+       "l": "d",
+       "text": "Das Arzneimittel ist unbedenklich."
+      },
+      {
+       "l": "e",
+       "text": "Das Arzneimittel weist Qualitätsmängel auf."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 56,
+     "text": "Welche Informationen müssen vorliegen, damit ein beobachteter erheblicher Missbrauch eines Arzneimittels im Rahmen der Pharmakovigilanz-Überwachung der zuständigen Bundesoberbehörde vorgelegt/gemeldet werden kann?",
+     "source": "ocr",
+     "pages": [
+      15
+     ],
+     "y0": 0.577,
+     "y1": 0.7661,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bezeichnungen, Chargennummer und Herstelldatum des Arzneimittels, Name des Herstellers"
+      },
+      {
+       "l": "b",
+       "text": "Name, Geburtsdatum, Geschlecht und Anschrift des Patienten, Bezeichnung des Arzneimittels"
+      },
+      {
+       "l": "c",
+       "text": "Verschlüsselte Angaben zum Patienten, Name des Meldenden, aufgetretene Symptome, Bezeichnung des Arzneimittels"
+      },
+      {
+       "l": "d",
+       "text": "Herstelldatum des Arzneimittels, Name des Herstellers, Geschlecht und Anschrift des Patienten"
+      },
+      {
+       "l": "e",
+       "text": "Bezeichnung des Arzneimittels, aufgetretene Symptome, Name und Geburtsdatum des Patienten"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 57,
+     "text": "Ein Arzt berichtet einem Pharmaberater von einem älteren Patienten, der ein verschreibungs-pflichtiges Antihypertonikum bestimmungsgemäß eingenommen hat. Als unerwünschte Arzneimittelwirkung traten unmittelbar nach der Einnahme besorgniserregende Hörstörungen auf, die über mehrere Tage anhielten und letztlich zum dauerhaften, totalen Hörverlust auf einem Ohr führten. Welcher Verdacht besteht hinsichtlich der Sicherheit des Arzneimittels? Es besteht der Verdacht, dass das Arzneimittel ...",
+     "source": "ocr",
+     "pages": [
+      16
+     ],
+     "y0": 0.1032,
+     "y1": 0.3082,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "gegebenenfalls bedenklich ist."
+      },
+      {
+       "l": "b",
+       "text": "falsch aufbewahrt wurde und sein Verwendbarkeitsdatum überschritten war."
+      },
+      {
+       "l": "c",
+       "text": "versehentlich ohne ausreichende Menge an Flüssigkeit eingenommen wurde."
+      },
+      {
+       "l": "d",
+       "text": "mikrobiell kontaminiert war."
+      },
+      {
+       "l": "e",
+       "text": "in zu hoher Dosis angewendet wurde."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 58,
+     "text": "Prüfen Sie, welche Aussagen zur Anwendungsbeobachtung bzw. zu nicht-interventionellen Studien (AWB/NIS) korrekt sind. AWB/NIS...",
+     "source": "ocr",
+     "pages": [
+      16
+     ],
+     "y0": 0.327,
+     "y1": 0.5146,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "sind Untersuchungen, die dazu bestimmt sind, Erkenntnisse bei der Anwendung nicht zugelassener oder nicht registrierter Arzneimittel zu sammeln."
+      },
+      {
+       "l": "b",
+       "text": "sind keine klinische Prufung (gemals § 4 Absatz 23 Satz 1 AMG)."
+      },
+      {
+       "l": "c",
+       "text": "sind genehmigungspflichtig."
+      },
+      {
+       "l": "d",
+       "text": "sind (gemäß § 67 Absatz 6 AMG) u.a. den Kassenärztlichen Bundesvereinigungen sowie der zuständigen Bundesoberbehörde unverzüglich anzuzeigen."
+      },
+      {
+       "l": "e",
+       "text": "folgen hinsichtlich Behandlung, Diagnose und Überwachung einem vorab festgelegten Prüfplan."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 59,
+     "text": "Welche Kriterien müssen klinische Prüfungen am Menschen nach dem Arzneimittelgesetz erfüllen? Klinische Prüfung ist jede am Menschen durchgeführte Untersuchung, die dazu bestimmt ist...",
+     "source": "ocr",
+     "pages": [
+      16
+     ],
+     "y0": 0.5305,
+     "y1": 0.6876,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "klinische oder pharmakologische Wirkungen von Arzneimitteln zu erforschen."
+      },
+      {
+       "l": "b",
+       "text": "toxikologische Wirkungen von Arzneimitteln zu erforschen."
+      },
+      {
+       "l": "c",
+       "text": "unerwünschte Arzneimittelwirkung/-en (UAW) zu entwickeln."
+      },
+      {
+       "l": "d",
+       "text": "Resorption, Verteilung, Stoffwechsel oder Ausscheidung zu untersuchen."
+      },
+      {
+       "l": "e",
+       "text": "Erkenntnisse anhand epidemiologischer Methoden zu bestimmen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 60,
+     "text": "Zum Schutz des Menschen bei einer klinischen Prüfung wird eine Ethikkommission gebildet. Prüfen Sie, welche der Aussagen falsch ist.",
+     "source": "ocr",
+     "pages": [
+      16
+     ],
+     "y0": 0.7064,
+     "y1": 0.8925,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Bildung und Zusammensetzung der Ethikkommission wird durch Landesrecht bestimmt."
+      },
+      {
+       "l": "b",
+       "text": "Die klinische Prüfung eines Arzneimittels darf z.B. nur begonnen werden, wenn die zuständige Ethikkommission diese zustimmend bewertet hat."
+      },
+      {
+       "l": "c",
+       "text": "Zur Bewertung eingereichter Unterlagen kann die Ethikkommission eigene wissenschaftliche Erkenntnisse verwerten."
+      },
+      {
+       "l": "d",
+       "text": "Die Finanzierung der Ethikkommission wird durch Bundesrecht bestimmt."
+      },
+      {
+       "l": "e",
+       "text": "Die Ethikkommission ist ein unabhängiges Gremium aus im Gesundheitswesen und in nicht medizinischen Bereichen tatigen Personen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 61,
+     "text": "Welche Inhalte gehören in den Prüfplan einer klinischen Prüfung der Phase III?",
+     "source": "ocr",
+     "pages": [
+      17
+     ],
+     "y0": 0.1032,
+     "y1": 0.2253,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Prüfer"
+      },
+      {
+       "l": "b",
+       "text": "Ergebnisse der Prüfung"
+      },
+      {
+       "l": "c",
+       "text": "Studiendesign"
+      },
+      {
+       "l": "d",
+       "text": "Mündliche Einwilligung des Patienten"
+      },
+      {
+       "l": "e",
+       "text": "Honorar des Prüfers"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 62,
+     "text": "Ein Freund bittet Sie um Rat, ob er an einer klinischen Prüfung Phase Il eines Arzneimittels teilnehmen sollte. Welche Aussagen sind nach dem Arzneimittelgesetz korrekt? Ich rate ihm Folgendes:",
+     "source": "ocr",
+     "pages": [
+      17
+     ],
+     "y0": 0.2442,
+     "y1": 0.4798,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Patient muss der Freund schriftlich einwilligen und kann jederzeit die Einwilligung widerrufen."
+      },
+      {
+       "l": "b",
+       "text": "Die Studie muss nach einem vorliegenden Studiendesign mit Prüfplan und Prüfarzt durchgeführt werden."
+      },
+      {
+       "l": "c",
+       "text": "Der Freund sollte zuvor mit seiner Krankenkasse klären, ob die gesetzliche Krankenkasse die Kosten für das in der klinischen Studie eingesetzte Arzneimittel erstattet."
+      },
+      {
+       "l": "d",
+       "text": "Der Abschluss einer Versicherung gegen Gesundheitsschäden durch das Pharmaunternehmen ist freiwillig."
+      },
+      {
+       "l": "e",
+       "text": "Eine Versicherung ist in Phase Il nicht verpflichtend, da das Arzneimittel bereits in Phase l am Menschen klinisch getestet wurde."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 63,
+     "text": "Bei einem Patienten wird im Rahmen einer klinischen Prüfung der Phase II die Wirkung eines neuartigen Arzneimittels zur Therapie einer HIV-Infektion erprobt? Welche internationale Vereinbarung muss hierbei beachtet werden?",
+     "source": "ocr",
+     "pages": [
+      17
+     ],
+     "y0": 0.4985,
+     "y1": 0.6526,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Genfer Konvention"
+      },
+      {
+       "l": "b",
+       "text": "Maastricht-Kriterien"
+      },
+      {
+       "l": "c",
+       "text": "Römische Verträge"
+      },
+      {
+       "l": "d",
+       "text": "Vertrag von Lissabon"
+      },
+      {
+       "l": "e",
+       "text": "Deklaration von Helsinki"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 64,
+     "text": "Auf der Rückseite einer (in Deutschland gekauften) Arzneimittelpackung finden Sie folgende Informationen: Doutschland Österreich 9783161 484100 Rezept-und apothekenptlichtig EU: 1:02/201:005 Verschreibungspflichtig Welche Aussage zu diesem Arzneimittel kann aufgrund dieser Informationen nicht getroffen werden? Das Präparat ist ...",
+     "source": "ocr",
+     "pages": [
+      18
+     ],
+     "y0": 0.1017,
+     "y1": 0.4245,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "durch die EMA zugelassen."
+      },
+      {
+       "l": "b",
+       "text": "in Deutschland rezeptpflichtig."
+      },
+      {
+       "l": "c",
+       "text": "für die Langzeittherapie gedacht."
+      },
+      {
+       "l": "d",
+       "text": "für die Akuttherapie konzipiert."
+      },
+      {
+       "l": "e",
+       "text": "in Deutschland und Österreich zugelassen."
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"Doutschland Österreich\""
+     ]
+    },
+    {
+     "num": 65,
+     "text": "Auf einer in der Apotheke gekauften Packung finden Sie unten stehende Informationen. 80 Tabletten N1 80 Tabletten N1 Zum Einnehmen Zum Einnehmen Apothekenpflichtig Zusammensetzung: 1 Tablette enthält: Reg.-Nr.: 5555.55.53 Silicea Trit. D12 250 mg Arzneimittel für Kinder unzugänglich aufbewahren Welche Aussagen zu dem Produkt sind aufgrund der Informationen korrekt? Das Präparat ist ... [Anzahl der richtigen Antworten: 2]",
+     "source": "ocr",
+     "pages": [
+      18
+     ],
+     "y0": 0.4404,
+     "y1": 0.7703,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "ein Fertigarzneimittel."
+      },
+      {
+       "l": "b",
+       "text": "verschreibungspflichtig."
+      },
+      {
+       "l": "c",
+       "text": "ein Nahrungsergänzungsmittel."
+      },
+      {
+       "l": "d",
+       "text": "für die Dauertherapie konzipiert."
+      },
+      {
+       "l": "e",
+       "text": "ein homöopathisches Arzneimittel."
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 66,
+     "text": "Welche Inhalte enthält eine Gebrauchsinformation eines Arzneimittels? Angaben zu bzw. zuM...",
+     "source": "ocr",
+     "pages": [
+      18
+     ],
+     "y0": 0.7878,
+     "y1": 0.9142,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "klinischen Prüfungen"
+      },
+      {
+       "l": "b",
+       "text": "Gegenanzeigen"
+      },
+      {
+       "l": "c",
+       "text": "Hinweisen zur Bioverfügbarkeit"
+      },
+      {
+       "l": "d",
+       "text": "möglichen Wechselwirkungen"
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"zuM...\"",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 67,
+     "text": "Welche zusätzlichen Angaben enthält die Fachinformation zu einem Arzneimittel (gemäß § 11 AMG) gegenüber den Angaben in einer Gebrauchsinformation? Sie enthält ...",
+     "source": "ocr",
+     "pages": [
+      19
+     ],
+     "y0": 0.1017,
+     "y1": 0.2457,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "weitere Darreichungsformen und Packungsgrößen."
+      },
+      {
+       "l": "b",
+       "text": "Angaben zum pharmako-ökonomischen Nutzen."
+      },
+      {
+       "l": "c",
+       "text": "Daten zur Bioverfügbarkeit."
+      },
+      {
+       "l": "d",
+       "text": "Dosierungshinweise."
+      },
+      {
+       "l": "e",
+       "text": "Wechselwirkungen und Kontraindikationen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 68,
+     "text": "Welche Voraussetzungen muss ein Arzt erfüllen, damit er ein sogenanntes „T-Rezept\" („Thalidomid-Rezept\") ausstellen darf?",
+     "source": "ocr",
+     "pages": [
+      19
+     ],
+     "y0": 0.2602,
+     "y1": 0.4186,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er muss sachkundig im Umgang mit diesen Arzneimitteln sein."
+      },
+      {
+       "l": "b",
+       "text": "Er muss mit dem Umgang von Schlaf- und Beruhigungsmitteln vertraut sein."
+      },
+      {
+       "l": "c",
+       "text": "T-Rezepte dürfen nur bei spezieller onkologischer oder dermatologischer Indikation ausgestellt werden."
+      },
+      {
+       "l": "d",
+       "text": "Er muss die Einhaltung der Sicherheitsbestimmungen gemäß der Fachinformation bestätigen."
+      },
+      {
+       "l": "e",
+       "text": "Er muss eine spezielle Erlaubnis der GKV besitzen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 69,
+     "text": "Das Privatrezept selbst erfordert kein spezielles Format. Auf welche der folgenden Daten kann der Arzt aber verzichten, damit das Rezept trotzdem gültig ist?",
+     "source": "ocr",
+     "pages": [
+      19
+     ],
+     "y0": 0.4346,
+     "y1": 0.5756,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Geburtsdatum des Patienten"
+      },
+      {
+       "l": "b",
+       "text": "die Bezeichnung des Arzneimittels bzw. Wirkstoffes"
+      },
+      {
+       "l": "c",
+       "text": "die Wirkstärke"
+      },
+      {
+       "l": "d",
+       "text": "die Darreichungsformen und die Anzahl"
+      },
+      {
+       "l": "e",
+       "text": "die Anzahl der Packungen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 70,
+     "text": "Nach welchen Kriterien erfolgt die Auswahl preisgünstiger Arzneimittel, wenn „Aut Idem\" auf dem GKV-Rezeptformular nicht ausgeschlossen wurde und kein Rabattvertrag vorliegt? Gleiche/r...",
+     "source": "ocr",
+     "pages": [
+      19
+     ],
+     "y0": 0.5929,
+     "y1": 0.7504,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "GKV-Zugehörigkeit"
+      },
+      {
+       "l": "b",
+       "text": "Hersteller"
+      },
+      {
+       "l": "c",
+       "text": "Wirkstärke"
+      },
+      {
+       "l": "d",
+       "text": "Chargennummer"
+      },
+      {
+       "l": "e",
+       "text": "Indikation"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 71,
+     "text": "Fertigarzneimittel, die von einem Vertragsarzt für Versicherte zulasten der Gesetzlichen Krankenversicherung verordnet werden, haben eine Packungsgrößenkennzeichnung, die sich nach der Dauer der vorgesehenen Therapie richtet. Bei den Packungsgrößen unterscheidet man N1, N2 und N3. Welche Aussagen zu N1-Packungen sind nach dem Arzneimittelmarkt-Neuordnungsgesetz (AMNOG) richtig?",
+     "source": "ocr",
+     "pages": [
+      20
+     ],
+     "y0": 0.1032,
+     "y1": 0.3227,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "N1 ist für den Notfall vorgesehen."
+      },
+      {
+       "l": "b",
+       "text": "N1 ist für die Dauertherapie vorgesehen."
+      },
+      {
+       "l": "c",
+       "text": "N1 enthält 10 Anwendungseinheiten (z.B. Tabletten, Dragees)."
+      },
+      {
+       "l": "d",
+       "text": "N1 enthält ausreichend Medikamente für eine Akuttherapie von bis zu 10 Tagen bzw. zur Therapieeinstellung."
+      },
+      {
+       "l": "e",
+       "text": "Die Anzahl der Anwendungseinheiten kann um 20% von der für die Behandlung notwendigen Menge abweichen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 72,
+     "text": "Ein Lebensmittelhändler möchte ein arzneilich wirksames Teepräparat in sein Sortiment aufnehmen. Welche Voraussetzungen müssen erfüllt sein, damit dieses Medikament in seinem Supermarkt verkauft werden darf?",
+     "source": "ocr",
+     "pages": [
+      20
+     ],
+     "y0": 0.3415,
+     "y1": 0.4986,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Tee muss in einem verschlossenen Schrank lagert werden."
+      },
+      {
+       "l": "b",
+       "text": "Im Supermarkt müssen zusätzliche Informationen dazu ausliegen."
+      },
+      {
+       "l": "c",
+       "text": "Die sachkundige Person muss in der Firmenzentrale beschäftigt sein."
+      },
+      {
+       "l": "d",
+       "text": "Der Tee muss „nicht apothekenpflichtig (nAP)\" sein."
+      },
+      {
+       "l": "e",
+       "text": "Für den Tee muss eine Standardzulassung vorliegen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 73,
+     "text": "Welche Aussagen zur Pharmazentralnummer (PZN) sind richtig? Eine Pharmazentralnummer ...",
+     "source": "ocr",
+     "pages": [
+      20
+     ],
+     "y0": 0.5174,
+     "y1": 0.673,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "wird in Deutschland vom BfArM bzw. vom PEI vergeben."
+      },
+      {
+       "l": "b",
+       "text": "wird in laufender Reihenfolge gegen Gebühr für maximal zwei Jahre vergeben, Verlängerungen sind möglich."
+      },
+      {
+       "l": "c",
+       "text": "istein in Deutschland bundeseinheitlicher Identifikationsschlüssel für Arzneimittel."
+      },
+      {
+       "l": "d",
+       "text": "dient u.a. dem ordnungsgemäßen Rückruf des damit gekennzeichneten Arzneimittels."
+      },
+      {
+       "l": "e",
+       "text": "wird nur als Strichcode auf die Arzneimittelpackung aufgedruckt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 74,
+     "text": "Betäubungsmittel werden gemäß Betäubungsmittelgesetz (BtMG) u.a. unterschieden in...",
+     "source": "ocr",
+     "pages": [
+      20
+     ],
+     "y0": 0.689,
+     "y1": 0.8299,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "verkehrsfähige und verschreibungsfähige sowie verkehrsfähige und nicht verschreibungsfähige Betäubungsmittel"
+      },
+      {
+       "l": "b",
+       "text": "schmerzlindernde und nicht schmerzlindernde Arzneimittel"
+      },
+      {
+       "l": "c",
+       "text": "nicht verkehrsfähige, aber verschreibungsfähige Betäubungsmittel"
+      },
+      {
+       "l": "d",
+       "text": "ausgenommene Zubereitungen"
+      },
+      {
+       "l": "e",
+       "text": "Sucht erzeugende und nicht Sucht erzeugende Arzneimittel"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 75,
+     "text": "Betäubungsmittel sind Arzneimittel, die mit besonderen Vorschriften versehen sind. Welche der folgenden Aussagen zu Betäubungsmitteln ist nicht richtig?",
+     "source": "ocr",
+     "pages": [
+      21
+     ],
+     "y0": 0.1046,
+     "y1": 0.2908,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Betäubungsmittel dürfen nur verabreicht werden, wenn ihre Anwendung begründet ist."
+      },
+      {
+       "l": "b",
+       "text": "Betäubungsmittel dürfen nicht verabreicht werden, wenn der beabsichtigte Zweck auf andere Weise erreicht werden kann."
+      },
+      {
+       "l": "c",
+       "text": "Betäubungsmittel dürfen zur Behandlung einer Betäubungsmittelabhängigkeit verabreicht"
+      },
+      {
+       "l": "d",
+       "text": "Betäubungsmittel dürfen nur von entsprechend geschulten Ärzten verordnet und von Apothekern gegen Vorlage einer Betäubungsmittel -Verschreibung abgegeben werden."
+      },
+      {
+       "l": "e",
+       "text": "Betäubungsmittel dürfen am oder im menschlichen oder tierischen Körper angewendet"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 76,
+     "text": "Als Pharmaberater bieten Sie Ihren Kunden eine therapiebezogene Systemlösung zur Versorgung chronisch kranker Schmerzpatienten an. Die Systemlösung besteht aus: Fentanyl-Lösung, Applikations-Set, PCA-Pumpe (Patient controlled Analgesia) und der dazugehörigen Software. Welches der folgenden Gesetze müssen Sie bei Ihrer täglichen Arbeit eher nicht beachten?",
+     "source": "ocr",
+     "pages": [
+      21
+     ],
+     "y0": 0.3241,
+     "y1": 0.5145,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "AMG (Arzneimittelgesetz)"
+      },
+      {
+       "l": "b",
+       "text": "BtMG (Betäubungsmittelgesetz)"
+      },
+      {
+       "l": "c",
+       "text": "HWG (Heilmittelwerbegesetz)"
+      },
+      {
+       "l": "d",
+       "text": "InfSchG (Infektionsschutzgesetz)"
+      },
+      {
+       "l": "e",
+       "text": "MPG (Medizinproduktegesetz)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 77,
+     "text": "Welche der unten genannten Tätigkeiten sind für Sie als Pharmareferent*in nach dem Arzneimittelgesetz (AMG) verpflichtend?",
+     "source": "ocr",
+     "pages": [
+      21
+     ],
+     "y0": 0.5319,
+     "y1": 0.673,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dokumentation der Musterabgabe"
+      },
+      {
+       "l": "b",
+       "text": "Dokumentation von Besuchen bei Fachkreisen"
+      },
+      {
+       "l": "c",
+       "text": "Mitarbeit im Stufenplanverfahren"
+      },
+      {
+       "l": "d",
+       "text": "Verbesserung der Fachinformation"
+      },
+      {
+       "l": "e",
+       "text": "Abgabe von neuen wissenschaftlichen Studien"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 78,
+     "text": "Ein Arzt fragt den Pharmaberater nach den genauen pharmakodynamischen Daten eines Produktes. Wie verhält sich der Pharmaberater dem Arzneimittelgesetz entsprechend korrekt? Der Pharmaberater...",
+     "source": "ocr",
+     "pages": [
+      21
+     ],
+     "y0": 0.689,
+     "y1": 0.878,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "legt die gültige Fachinformation vor."
+      },
+      {
+       "l": "b",
+       "text": "hat nur eine alte Fassung der Fachinformation dabei, weist aber auf die unveränderten Daten der Pharmakodynamik in."
+      },
+      {
+       "l": "c",
+       "text": "lässt die Fachinformation von der medizinisch-wissenschaftlichen Abteilung seiner Firma per Fax zuschicken."
+      },
+      {
+       "l": "d",
+       "text": "verweist auf die aktuelle Rote Liste, die beim Arzt vorhanden ist."
+      },
+      {
+       "l": "e",
+       "text": "erzählt dem Arzt alle Daten, die ihm bekannt sind, und notiert diese für den Arzt als Merkzettel."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 79,
+     "text": "Eine Internistin erhält auf schriftliche Anforderung per Post im August dieses Jahres ein Muster des Betablockers „Metoprolol 50 mg, 10 Tbl.\" der Firma Alpen-Pharma. Sie beginnen am 1. Juli dieses Jahres bei dieser Firma ihre Tätigkeit als frisch geprüfter Pharmareferent. Im Rahmen dieser Arbeit besuchen Sie die Internistin im Oktober dieses Jahres erstmals. Bei ihrem zweiten Besuch im Dezember dieses Jahres geben Sie der Internistin ein Muster Ihres Betablockers „Metoprolol 50 „Metoprolol 50 mg, 10 Tbl.\" erhalten?",
+     "source": "ocr",
+     "pages": [
+      22
+     ],
+     "y0": 0.1046,
+     "y1": 0.3241,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "im Januar des Folgejahres"
+      },
+      {
+       "l": "b",
+       "text": "im Juli des Folgejahres"
+      },
+      {
+       "l": "c",
+       "text": "im August des Folgejahres"
+      },
+      {
+       "l": "d",
+       "text": "im Oktober des Folgejahres"
+      },
+      {
+       "l": "e",
+       "text": "im Dezember des Folgejahres"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 80,
+     "text": "Sie sind Pharmaberater und in Ihrem Musterlager befinden sich unter anderem 20 Musterpackungen eines verschreibungspflichtigen Antibiotikums. Zehn Packungen verfallen in drei Monaten, vier Präparate sind seit 6 Wochen verfallen. Da Sie auch innerhalb der nächsten Wochen keine Möglichkeit sehen, die noch verwendbaren Präparate im Rahmen eines Apothekenbesuches abzugeben, verschenken Sie alle 20 Präparate einem befreundeten Heilpraktiker. Gegen welche Regelungen des AMG verstoßen Sie dabei?",
+     "source": "ocr",
+     "pages": [
+      22
+     ],
+     "y0": 0.3429,
+     "y1": 0.548,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "§ 8 Verbote zum Schutz vor Täuschung"
+      },
+      {
+       "l": "b",
+       "text": "§ 47 Vertriebsweg"
+      },
+      {
+       "l": "c",
+       "text": "§ 5 Verbot bedenklicher Arzneimittel"
+      },
+      {
+       "l": "d",
+       "text": "§ 10 Kennzeichnung des Fertigarzneimittels"
+      },
+      {
+       "l": "e",
+       "text": "§ 18 Rücknahme, Widerruf, Ruhen (der Zulassung)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 81,
+     "text": "Als Vertreter eines pharmazeutischen Unternehmens bieten Sie Ihren Kunden eine therapiebezogene Systemlösung zur Diabetikerversorgung an. Die Systemlösung besteht aus Insulin, Pen, Blutzuckermessgerät und den dazugehörigen Teststreifen. Welche Gesetze müssen Sie hierbei nicht beachten?",
+     "source": "ocr",
+     "pages": [
+      22
+     ],
+     "y0": 0.5653,
+     "y1": 0.7384,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "BtMG (Betäubungsmittelgesetz)"
+      },
+      {
+       "l": "b",
+       "text": "AMG (Arzneimittelgesetz)"
+      },
+      {
+       "l": "c",
+       "text": "InfSchG (Infektionsschutzgesetz)"
+      },
+      {
+       "l": "d",
+       "text": "HWG (Heilmittelwerbegesetz)"
+      },
+      {
+       "l": "e",
+       "text": "MPG (Medizinproduktegesetz)"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 82,
+     "text": "Ein Pharmaberater bespricht die Vorteile eines bewährten Anästhetikums in einer modernen Darreichungsform mit einem Anästhesisten. Im Verlaufe des Gespräches zeigt sich der Arzt aber auch interessiert an produktspezifischen Informationen bezüglich der modernen apparativen Infusionstechnik des Unternehmens zur Applikation des Anästhetikums. Wie verhält sich der Pharmaberater rechtlich korrekt?",
+     "source": "ocr",
+     "pages": [
+      23
+     ],
+     "y0": 0.1006,
+     "y1": 0.4026,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein fachliches Beratungsgespräch über Medizinprodukte darf der Pharmaberater nur auf ausdrückliche Anfrage des Arztes führen."
+      },
+      {
+       "l": "b",
+       "text": "Ein Pharmaberater darf über Arzneimittel und die komplementären Medizinprodukte des gleichen Therapiefeldes fachlich beraten."
+      },
+      {
+       "l": "c",
+       "text": "Da die Therapie und die apparative Infusionstechnik zur Applikation in unmittelbarem Zusammenhang zueinander stehen, darf der Pharmaberater auch über das Medizinprodukt fachlich informieren, soweit keine dokumentationspflichtige Einweisung vorgenommen wird."
+      },
+      {
+       "l": "d",
+       "text": "Um Ärzte bezüglich der Medizinprodukte fachlich beraten zu dürfen, benötigt er die Qualifikation zum Medizinprodukteberater."
+      },
+      {
+       "l": "e",
+       "text": "Der Pharmaberater darf den Arzt nur dann fachlich über ein Arzneimittel und ein Medizinprodukt beraten, wenn beide Produkte von dem gleichen pharmazeutischen Unternehmer in Verkehr gebracht wurden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 83,
+     "text": "Für welche der unten genannten Tätigkeiten ist die Qualifikation „Pharmaberater\" notwendig?",
+     "source": "ocr",
+     "pages": [
+      23
+     ],
+     "y0": 0.4201,
+     "y1": 0.5436,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Einweisung des Pflegepersonals in eine PCA-Pumpe (PCA = Patient Controlled Analgesia)"
+      },
+      {
+       "l": "b",
+       "text": "Information zu Lieferfähigkeit von Volumenersatzlösungen"
+      },
+      {
+       "l": "c",
+       "text": "Telefonische Informationen über die Funktionsweise einer neuen Hüftprotese"
+      },
+      {
+       "l": "d",
+       "text": "Beratung des Pflegepersonals über den Einsatz einer Heparin-Fertigspritze"
+      },
+      {
+       "l": "e",
+       "text": "Round-Table-Gespräch mit Arzten zum Thema „Indikation von Beta-Blockern\""
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 84,
+     "text": "Ein Arzt berichtet Ihnen in Ihrer Funktion als Pharmaberater, dass er ein Medikament in einem nicht zugelassenen Indikationsgebiet angewendet und dabei gute therapeutische Ergebnisse erzielt hat. Ein anderer Arzt fragt Sie nach diesen Erfahrungen. Wie antworten Sie rechtlich korrekt?",
+     "source": "ocr",
+     "pages": [
+      23
+     ],
+     "y0": 0.5624,
+     "y1": 0.734,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie dürfen es zu diesem Zweck ebenfalls verordnen."
+      },
+      {
+       "l": "b",
+       "text": "Der Kollege testet es auch schon bei anderen Indikationen."
+      },
+      {
+       "l": "c",
+       "text": "Setzen Sie es ein, aber nur in einer von mir empfohlenen Maximaldosis."
+      },
+      {
+       "l": "d",
+       "text": "Da es demnächst ohnehin zugelassen wird, dürfen Sie es einsetzen."
+      },
+      {
+       "l": "e",
+       "text": "Wenn Sie es einsetzen möchten, dann nur auf eigene Verantwortung."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 85,
+     "text": "Muster von Arzneimitteln dürfen nur unter strengen Bedingungen an den Arzt abgegeben werden. Zu welchen Zwecken darf laut Arzneimittelgesetz (AMG) diese Musterabgabe erfolgen? Das Muster dient zur ...",
+     "source": "ocr",
+     "pages": [
+      23
+     ],
+     "y0": 0.7529,
+     "y1": 0.9085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Information über Nebenwirkungen."
+      },
+      {
+       "l": "b",
+       "text": "Information über den Gegenstand des Arzneimittels."
+      },
+      {
+       "l": "c",
+       "text": "Erprobung am Patienten."
+      },
+      {
+       "l": "d",
+       "text": "Uberprüfung der Verträglichkeit."
+      },
+      {
+       "l": "e",
+       "text": "Senkung der Arzneimittelkosten."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 86,
+     "text": "Ein Arzt bittet Sie als Pharmaberater um drei Muster eines Antibiotikums. Was müssen Sie nach dem Arzneimittelgesetz (AMG) dabei beachten?",
+     "source": "ocr",
+     "pages": [
+      24
+     ],
+     "y0": 0.1046,
+     "y1": 0.2457,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Arzt muss die Muster schriftlich anfordern."
+      },
+      {
+       "l": "b",
+       "text": "Sie dürfen ihm nur zwei Muster abgeben."
+      },
+      {
+       "l": "c",
+       "text": "Sie müssen die Uhrzeit und das Datum der Abgabe schriftlich festhalten."
+      },
+      {
+       "l": "d",
+       "text": "Sie müssen ihn fragen, welche Packungsgrößen er benötigt."
+      },
+      {
+       "l": "e",
+       "text": "Sie müssen ihm die Gebrauchsinformation dazu abgeben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 87,
+     "text": "Für die Vertriebsregion NORD in Deutschland sucht ein pharmazeutisches Unternehmen einen neuen Vertriebsleiter. Als langjähriger Mitarbeiter im Außendienst hat ein Pharmareferent Interesse an dieser Tätigkeit. Welche der nachfolgenden Qualifikationen muss er nach dem Arzneimittelgesetz nachweisen, um diese Tätigkeit ausüben zu können?",
+     "source": "ocr",
+     "pages": [
+      24
+     ],
+     "y0": 0.2616,
+     "y1": 0.4812,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Der Vertriebsleiter eines pharmazeutischen Unternehmens muss nach dem Arzneimittelgesetz",
+     "options": [
+      {
+       "l": "a",
+       "text": "den Nachweis eines abgeschlossenen Studiums der Chemie, Biologie, Human-oder Veterinärmedizin erbringen."
+      },
+      {
+       "l": "b",
+       "text": "die erforderliche Sachkenntnis eines Pharmareferenten nachweisen."
+      },
+      {
+       "l": "c",
+       "text": "den Nachweis einer zweijährigen Berufspraxis, die in begründeten Fällen auch kürzer sein kann, erbringen."
+      },
+      {
+       "l": "d",
+       "text": "keine definierte Sachkenntnis nachweisen."
+      },
+      {
+       "l": "e",
+       "text": "eine zertifizierte Qualifizierung im Bereich von Führung und Management nachweisen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 88,
+     "text": "Im Arzneimittelgesetz (AMG) wird der Pharmaberater mehrfach erwähnt. Dabei geht es u.a. auch um seine Pflichten im Rahmen seiner Tätigkeit. Welches sind die gesetzlich festgelegten Pflichten des Pharmaberaters?",
+     "source": "ocr",
+     "pages": [
+      24
+     ],
+     "y0": 0.5014,
+     "y1": 0.6876,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Er muss die Bundesoberbehörde schriftlich informieren, wenn ein Arzt ihm gegenüber von Nebenwirkungen berichtet."
+      },
+      {
+       "l": "b",
+       "text": "Er muss Apothekern, die er über seine Produkte informiert, auf Verlangen die Fachinformation vorlegen."
+      },
+      {
+       "l": "c",
+       "text": "Er muss Arzte und Apotheker über die Wirkungsweise seiner Produkte informieren."
+      },
+      {
+       "l": "d",
+       "text": "Er muss bis zu zwei Muster der kleinsten Packung pro Arzt und Jahr abgeben."
+      },
+      {
+       "l": "e",
+       "text": "Er muss schriftlich dokumentieren, wem er wann wie viele Muster abgegeben hat."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 89,
+     "text": "In einem Zeitungsartikel lesen Sie: „Haftungsklage erhoben: Anwaltskanzlei vertritt den Witwer einer Geschädigten. Erstmals ist auch in Deutschland eine Haftungsklage gegen den Hersteller eines Arzneimittels erhoben worden. Dabei geht es um den Fall einer Frau, die im Alter von 59 Jahren an einem Herzinfarkt verstarb, nachdem sie ein Medikament des oben erwähnten Herstellers auf ärztliche Verordnung 4 ½ Jahre regelmäßig eingenommen hatte...\" Wer trägt die Beweislast?",
+     "source": "ocr",
+     "pages": [
+      24
+     ],
+     "y0": 0.7064,
+     "y1": 0.9085,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "der verordnende Arzt"
+      },
+      {
+       "l": "b",
+       "text": "der geschädigte Patient bzw. seine Hinterbliebenen"
+      },
+      {
+       "l": "c",
+       "text": "der pharmazeutische Unternehmer"
+      },
+      {
+       "l": "d",
+       "text": "die Zulassungsbehörde"
+      },
+      {
+       "l": "e",
+       "text": "die Arztekammer"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 90,
+     "text": "In der Gebrauchsinformation eines Arzneimittels steht zur Dosierung lediglich: „Soweit nicht anders vom Arzt verordnet, nehmen Erwachsene eine Tablette täglich morgens ein.\" Ein Patient hat jedoch entgegen der ärztlichen Verordnung die doppelte Dosis dieses Arzneimittels eingenommen. In der Folge hat einen bleibenden Schaden erlitten. Seine Sehfähigkeit ist um 20% reduziert. Hat er einen Anspruch auf Schadensersatz?",
+     "source": "ocr",
+     "pages": [
+      25
+     ],
+     "y0": 0.1032,
+     "y1": 0.3096,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ja, der Arzt haftet, weil er nicht darauf hingewiesen hat, dass die doppelte Dosis Schäden verursachen kann."
+      },
+      {
+       "l": "b",
+       "text": "Nein, es ist seine eigene Schuld. Es haftet niemand"
+      },
+      {
+       "l": "c",
+       "text": "Ja, der pharmazeutische Unternehmer haftet gemäß der Gefährdungshaftung."
+      },
+      {
+       "l": "d",
+       "text": "Nein, die Haftungspflicht greift erst bei deutlich höheren Dosen."
+      },
+      {
+       "l": "e",
+       "text": "Ja, der pharmazeutische Unternehmer haftet gemäß der Produzentenhaftung."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 91,
+     "text": "Welche Bedingungen müssen gegeben sein, damit ein Arzneimittel auch außerhalb seiner Zulassung durch einen Arzt zu Lasten der GKV verordnet bzw. eingesetzt werden darf (sogenannter „Off-Label-Use\")?",
+     "source": "ocr",
+     "pages": [
+      25
+     ],
+     "y0": 0.3241,
+     "y1": 0.5131,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es liegt eine schwerwiegende oder lebensbedrohliche Erkrankung vor."
+      },
+      {
+       "l": "b",
+       "text": "Es existieren therapeutische Alternativen."
+      },
+      {
+       "l": "c",
+       "text": "Es existiert die begründete Aussicht auf einen Behandlungserfolg."
+      },
+      {
+       "l": "d",
+       "text": "Das Arzneimittel ist erheblich kostengünstiger als das für die Indikation zugelassene Arzneimittel."
+      },
+      {
+       "l": "e",
+       "text": "Der Gemeinsame Bundesausschuss (G-BA) muss nach Anfrage des behandelnden Arztes zugestimmt haben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 92,
+     "text": "Ein Patient hat nach Einnahme eines Urikostatikums eine toxische epidermale Nekrolyse erlitten. Um eine Schadensersatzklage vorzubereiten, verlangt er vom Hersteller Informationen über weitere Fälle, die seinem vergleichbar sind. Aufgrund welches Paragraphen des AMGs stehen dem geschädigten Patienten die Informationen",
+     "source": "ocr",
+     "pages": [
+      25
+     ],
+     "y0": 0.5319,
+     "y1": 0.7209,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "§ 84 Gefährdungshaftung"
+      },
+      {
+       "l": "b",
+       "text": "§ 84a Auskunftsanspruch"
+      },
+      {
+       "l": "c",
+       "text": "§ 85 Mitverschulden"
+      },
+      {
+       "l": "d",
+       "text": "§ 87 Umfang der Ersatzpflicht bei Körperverletzung"
+      },
+      {
+       "l": "e",
+       "text": "§ 88 Höchstbeträge"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 93,
+     "text": "In der Packungsbeilage eines Arzneimittels eines pharmazeutischen Unternehmens möchte dieses gerne auf weitere Arzneimittel des Unternehmens aufmerksam machen. Was muss das Unternehmen dabei beachten?",
+     "source": "ocr",
+     "pages": [
+      25
+     ],
+     "y0": 0.7383,
+     "y1": 0.9099,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Werbung muss klar und deutlich vom übrigen Pflichttext abgegrenzt werden."
+      },
+      {
+       "l": "b",
+       "text": "Die zusätzlich beworbenen Arzneimittel müssen für das gleiche Indikationsgebiet zugelassen sein."
+      },
+      {
+       "l": "c",
+       "text": "Eine Bewerbung von Arzneimitteln in der Packungsbeilage ist rechtlich nicht zulässig."
+      },
+      {
+       "l": "d",
+       "text": "Die zusätzlich beworbenen Arzneimittel dürfen nicht verschreibungspflichtig sein."
+      },
+      {
+       "l": "e",
+       "text": "Die zusätzlich beworbenen Arzneimittel dürfen den Patienten nicht zu unsachgemäßer"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 94,
+     "text": "Zur Information von Patienten und Angehörigen möchte ein Unternehmen eine Informations-broschüre mit dem Inhalt „Parenterale Ernährung bei Patienten mit Tumorerkrankungen\" erstel-len. Welche Regelungen/-en muss/müssen nach dem Heilmittelwerbegesetz eingehalten werden?",
+     "source": "ocr",
+     "pages": [
+      26
+     ],
+     "y0": 0.1032,
+     "y1": 0.3213,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es darf nicht mit den Erwartungen eines sicheren Therapieerfolges geworben werden."
+      },
+      {
+       "l": "b",
+       "text": "Sofern es sich um verschreibungspflichtige Arzneimittel handelt, muss auf die konkrete Nennung der Produktnamen in der Broschüre verzichtet werden."
+      },
+      {
+       "l": "c",
+       "text": "Für eine Therapie oder begleitende therapeutische Maßnahme darf bei Tumorerkrankungen generell nur in Fachkreisen geworben werden."
+      },
+      {
+       "l": "d",
+       "text": "Die Verteilung dieser Informationsbroschüre an Patienten und Angehörige ist nur über den Hausarzt oder Facharzt möglich."
+      },
+      {
+       "l": "e",
+       "text": "Bei einer Information über Arzneimittel außerhalb der Fachkreise kann auf die Angabe der Pflichttexte verzichtet werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 95,
+     "text": "Im Fernsehen sehen Sie die Werbung für ein Mittel zur Stärkung der Immunabwehr. Am Schluss des Werbespots sehen Sie folgenden Text, der auch vorgelesen wird: „Zu Risiken und Nebenwirkungen lesen Sie die Packungsbeilage und fragen Sie Ihren Arzt oder Apotheker.\" Welche Aussagen zu dem beworbenen Mittel sind richtig?",
+     "source": "ocr",
+     "pages": [
+      26
+     ],
+     "y0": 0.3415,
+     "y1": 0.5117,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei dem Mittel handelt es sich um ein Arzneimittel"
+      },
+      {
+       "l": "b",
+       "text": "Das Mittel unterliegt der Verschreibungspflicht"
+      },
+      {
+       "l": "c",
+       "text": "Das Mittel ist apothekenpflichtig"
+      },
+      {
+       "l": "d",
+       "text": "Das Mittel hat keine nachgewiesene Wirkung"
+      },
+      {
+       "l": "e",
+       "text": "Das Mittel enthält mindestens einen Arzneistoff"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 96,
+     "text": "Ein pharmazeutisches Unternehmen hat für ein neues Arzneimittel alle Unterlagen zur Zulassung beim BfArM (Bundesinstitut für Arzneimittel und Medizinprodukte) eingereicht und wartet auf den Zulassungsbescheid. Auf einem wichtigen Symposium möchte das Unternehmen den Fachkreisen bereits heute das neue Produkt vorstellen. Welche Möglichkeiten hat die Firma nach dem Heilmittelwerbegesetz?",
+     "source": "ocr",
+     "pages": [
+      26
+     ],
+     "y0": 0.5305,
+     "y1": 0.782,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie darf Muster des neuen Arzneimittels am Stand ausstellen, diese jedoch noch nicht an Arzte und Apotheker abgeben."
+      },
+      {
+       "l": "b",
+       "text": "Sie darf in einem Flyer darauf hinweisen, dass dieses Arzneimittel in Kürze auf den Markt kommen wird."
+      },
+      {
+       "l": "c",
+       "text": "Das Standdesign darf bereits auf das neue Arzneimittel hinweisen, Muster dürfen jedoch noch nicht verfügbar sein."
+      },
+      {
+       "l": "d",
+       "text": "Sie darf das Arzneimittel auf dem Symposium auf keine Art und Weise bewerben."
+      },
+      {
+       "l": "e",
+       "text": "Sie darf über die Abgabe von Prospekten und Fragebogen das Interesse der Fachkreise an dem neuen Arzneimittel erfragen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 97,
+     "text": "Ein pharmazeutisches Unternehmen hat eine Werbeagentur mit der Erstellung eines neuen Produktfolders beauftragt. Wer ist für die korrekte Darstellung der Inhalte nach dem Heilmittelwerbegesetz (HWG) verantwortlich?",
+     "source": "ocr",
+     "pages": [
+      27
+     ],
+     "y0": 0.1046,
+     "y1": 0.2893,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Leiter der Werbeagentur, der ein eigenständiges, im Handelsregister eingetragenes Unternehmen tührt."
+      },
+      {
+       "l": "b",
+       "text": "Der Autor, der die jeweiligen Texte verfasst hat."
+      },
+      {
+       "l": "c",
+       "text": "Der Außendienstmitarbeiter, der den Folder im Kundengespräch einsetzt."
+      },
+      {
+       "l": "d",
+       "text": "Der Produktmanager, der für den Marketingmix zuständig ist."
+      },
+      {
+       "l": "e",
+       "text": "Der Informationsbeauftragte des pharmazeutischen Unternehmens, der der Behörde namentlich bekannt ist."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 98,
+     "text": "In der Werbebroschüre eines Discounters finden Sie eine Seite mit Angeboten einer Online-Apotheke, u.a. für ein nicht verschreibungspflichtiges Diclofenac-Schmerzgel unter dem Handelsnamen des Arzneimittels. Neben der unverbindlichen Preisempfehlung des Herstellers ist der um 5,00 € reduzierte Preis der Online-Apotheke angegeben. Welche Angaben müssen auf dieser Seite der Broschüre zusätzlich noch vorhanden sein, damit die gesetzlichen Vorgaben erfüllt sind?",
+     "source": "ocr",
+     "pages": [
+      27
+     ],
+     "y0": 0.3096,
+     "y1": 0.5451,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "„Die bestellte Ware kann nur in der von Ihnen bestimmten Filiale abgeholt werden.\""
+      },
+      {
+       "l": "b",
+       "text": "Name und Adresse der Online-Apotheke, die als Vertragspartner des Discounters eine Bestellung ausführt"
+      },
+      {
+       "l": "c",
+       "text": "„Bei den angebotenen Produkten handelt es sich um freiverkäufliche Arzneimittel.\""
+      },
+      {
+       "l": "d",
+       "text": "„Zu Risiken und Nebenwirkungen lesen Sie die Packungsbeilage und fragen Sie Ihren Hausarzt oder lokalen Apotheker.\""
+      },
+      {
+       "l": "e",
+       "text": "„Im Discounter-Markt findet keine Beratung statt.\""
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 99,
+     "text": "In einer Ausgabe einer Fachzeitschrift lag eine Beilage über ein Medikament und dessen Arzneistoff Acetylsalicylsäure. Unter der Überschrift „Testen Sie Ihr Fachwissen - Gewinnen Sie mit uns\" war auf der Rückseite ein Gewinnspiel mit acht Fragen abgedruckt. Wann ist es zulässig, dass Arzneimittelhersteller bei Fachkreisen mit derartigen Gewinnspielen werben? Es ist dann zulässig, wenn ...",
+     "source": "ocr",
+     "pages": [
+      27
+     ],
+     "y0": 0.5639,
+     "y1": 0.7849,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "daraus kein wirtschaftliches Interesse an der Verschreibung dieses Arzneimittels geweckt wird."
+      },
+      {
+       "l": "b",
+       "text": "daraus kein wirtschaftliches Interesse an der Abgabe dieses Arzneimittels geweckt wird."
+      },
+      {
+       "l": "c",
+       "text": "die Teilnahme an eine Musteranforderung des Medikamentes verknüpft wird."
+      },
+      {
+       "l": "d",
+       "text": "die Gewinner an einer Weiterbildung teilnehmen müssen, bei der über Risiken und Nebenwirkungen des Arzneistoffes aufgeklärt wird."
+      },
+      {
+       "l": "e",
+       "text": "die Teilnahme an ein Treffen mit einem Außendienstmitarbeiter des pharmazeutischen Unternehmens gebunden ist."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 100,
+     "text": "Sie sehen im Fernsehen die Werbung für ein Magnesium-Präparat. Dabei wird die „Drageequalität\" des Arzneimittels besonders betont. Welche Aussagen zu diesem Arzneimittel sind richtig?",
+     "source": "ocr",
+     "pages": [
+      28
+     ],
+     "y0": 0.1032,
+     "y1": 0.2617,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Produkt ist nur mit arztlicher Verordnung zu erhalten."
+      },
+      {
+       "l": "b",
+       "text": "Das Produkt ist apothekenpflichtig."
+      },
+      {
+       "l": "c",
+       "text": "Die Qualität ist ein besonderes Merkmal des Produktes."
+      },
+      {
+       "l": "d",
+       "text": "Die „Drageequalität\" ist ein reiner Werbeslogan."
+      },
+      {
+       "l": "e",
+       "text": "Das Produkt wird nach GMP-Richtlinien hergestellt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 101,
+     "text": "Eine Universitätsklinik hat mit dem Einsatz der Produkte eines pharmazeutischen Unternehmens sehr gute therapeutische Ergebnisse erzielt und publiziert diese Therapieerfolge in einer namhaften Fachzeitschrift. Das Unternehmen möchte die Ergebnisse dieser Publikationen für die Vermarktung seiner Produkte nutzen und in einer Broschüre zitieren. Was muss das Unternehmen nach dem Heilmittelwerbegesetz (HWG) beachten? Das HWG untersagt die ...",
+     "source": "ocr",
+     "pages": [
+      28
+     ],
+     "y0": 0.2776,
+     "y1": 0.4681,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "exakte Übernahme der Tabellen oder Darstellungen."
+      },
+      {
+       "l": "b",
+       "text": "Schätzung des voraussichtlichen Nutzens."
+      },
+      {
+       "l": "c",
+       "text": "namentliche Nennung der Autoren."
+      },
+      {
+       "l": "d",
+       "text": "Darstellung der pharmakodynamischen Ergebnisse."
+      },
+      {
+       "l": "e",
+       "text": "Angabe des Zeitpunktes der Veröffentlichung."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 102,
+     "text": "Irreführende Werbung ist gemäß HWG verboten. In welchem der aufgelisteten Fälle liegt keine Irreführung vor? Wenn behauptet wird, dass ...",
+     "source": "ocr",
+     "pages": [
+      28
+     ],
+     "y0": 0.484,
+     "y1": 0.6425,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "das Medikament nebenwirkungsfrei ist."
+      },
+      {
+       "l": "b",
+       "text": "zur Täuschung geeignete Angaben über die Zusammensetzung eines Arzneimittels gemacht werden."
+      },
+      {
+       "l": "c",
+       "text": "Arzneimitteln eine therapeutische Wirksamkeit zugeordnet wird, die sie gar nicht haben."
+      },
+      {
+       "l": "d",
+       "text": "damit geworben wird, dass ein therapeutischer Erfolg mit Sicherheit erwartet werden kann."
+      },
+      {
+       "l": "e",
+       "text": "Angaben über die Erfolge des Herstellers gemacht werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 103,
+     "text": "In Deutschland ist die vergleichende Werbung aufgrund einer EG-Richtlinie unter bestimmten Vorgaben erlaubt. Dies gilt auch für Arzneimittel. Welche Gesetze sind hierbei zu beachten?",
+     "source": "ocr",
+     "pages": [
+      28
+     ],
+     "y0": 0.657,
+     "y1": 0.7994,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Heilmittelwerbegesetz"
+      },
+      {
+       "l": "b",
+       "text": "Arzneimittelgesetz ) Gesetz gegen unlauteren Wettbewerb"
+      },
+      {
+       "l": "c",
+       "text": "Gesetz gegen Irreführung in der Werbung"
+      },
+      {
+       "l": "d",
+       "text": "Patentschutzgesetz"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstaben erkannt als ['a', 'b', 'd', 'e']",
+      "4 Antwortmöglichkeiten statt 5"
+     ]
+    },
+    {
+     "num": 104,
+     "text": "Das „Verbot zum Schutz vor Täuschung\" (§ 8 AMG) bestimmt diverse Sachverhalte. Es ist demzufolge verboten, Arzneimittel in den Verkehr zu bringen, die ...",
+     "source": "ocr",
+     "pages": [
+      29
+     ],
+     "y0": 0.1032,
+     "y1": 0.2457,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "in ihrer Qualität nicht unerheblich gemindert sind."
+      },
+      {
+       "l": "b",
+       "text": "nicht mit dem vollständigen chemischen Namen nach IUPAC gekennzeichnet sind."
+      },
+      {
+       "l": "c",
+       "text": "mit irreführender Aufmachung versehen sind."
+      },
+      {
+       "l": "d",
+       "text": "ein abgelaufenes Herstellungsdatum haben."
+      },
+      {
+       "l": "e",
+       "text": "keine unverbindliche Preisempfehlung (UVP) aufgedruckt haben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 105,
+     "text": "Im Gesetz gegen den unlauteren Wettbewerb (UWG) werden die Voraussetzungen zur vergleichenden Werbung geregelt. Was muss hierbei beachtet werden?",
+     "source": "ocr",
+     "pages": [
+      29
+     ],
+     "y0": 0.2616,
+     "y1": 0.4012,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die getroffenen Aussagen müssen nicht objektiv nachprüfbar sein."
+      },
+      {
+       "l": "b",
+       "text": "Der Wettbewerber darf nicht verunglimpft oder herabgesetzt werden."
+      },
+      {
+       "l": "c",
+       "text": "Die getroffenen Aussagen dürfen der Wahrheit entsprechen."
+      },
+      {
+       "l": "d",
+       "text": "Vergleichende Werbung darf nicht irreführend sein."
+      },
+      {
+       "l": "e",
+       "text": "Konkurrenzprodukte müssen namentlich genannt werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 106,
+     "text": "Ein Assistenzarzt interessiert sich für die Erstellung moderner Ernährungskonzepte in der parenteralen Ernährungstherapie. Ein pharmazeutisches Unternehmen lädt den Arzt zu einer dreitägigen Fortbildungsveranstaltung ein. Was muss das pharmazeutische Unternehmen bzw. der Arzt dabei unter rechtlichen Gesichtspunkten beachten?",
+     "source": "ocr",
+     "pages": [
+      29
+     ],
+     "y0": 0.4201,
+     "y1": 0.6876,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Wenn der Arzt während dieser Zeit dienstfrei hat, braucht die Klinikleitung über die Teilnahme an der Fortbildung nicht informiert zu werden."
+      },
+      {
+       "l": "b",
+       "text": "Auch wenn die Fortbildung in der Freizeit des Arztes erfolgt, ist die Klinikleitung in jedem Fall über die Teilnahme zu informieren."
+      },
+      {
+       "l": "c",
+       "text": "Die Bewirtung während der Fortbildungsveranstaltung darf nur im Rahmen des üblichen liegen."
+      },
+      {
+       "l": "d",
+       "text": "Entstandene Kosten für Hotel und Minibar können von dem Unternehmen als Pauschale übernommen werden."
+      },
+      {
+       "l": "e",
+       "text": "Das an die Fortbildung angrenzende Wochenende möchte der Arzt auf eigene Rechnung am Fortbildungsort verbringen - eine Kostenübernahme für die später datierten Bahntickets können Sie dem Arzt zusagen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 107,
+     "text": "Ein pharmazeutisches Unternehmen will möglichst viele Muster seines Präparates an die Ärzte verteilen, um eine breite Anwendung bei den Patienten zu erzielen. Welche Möglichkeit hat das Unternehmen, unter Berücksichtigung der gesetzlichen Vorschriften dieses Ziel zu erreichen?",
+     "source": "ocr",
+     "pages": [
+      30
+     ],
+     "y0": 0.1046,
+     "y1": 0.4331,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Es werden mehrere Außendienstgruppen (Pharmareferenten) gebildet, so dass ein Arzt von mehreren Mitarbeitern besucht wird. Diese können jeweils zwei Muster des Präparates pro Jahr abgeben."
+      },
+      {
+       "l": "b",
+       "text": "Es werden mehrere Vertriebsfirmen gegründet, für die jeder Außendienstmitarbeiter (Pharmareferent) abwechselnd tätig ist. So kann er pro Vertriebsfirma jeweils zwei Muster des Präparates pro Jahr abgeben."
+      },
+      {
+       "l": "c",
+       "text": "Es wird jeweils am Quartalsende eine sogenannte Jahresinventur vorgenommen. Im darauffolgenden neuen „Geschäftsjahr\" beginnt die Musterabgabe neu, sodass pro Quartal jeweils zwei Muster des Präparates abgegeben werden können."
+      },
+      {
+       "l": "d",
+       "text": "Die Pharmareferenten bekommen jeweils monatlich ein neues Gebiet zugeteilt (so genannte Bezirksrotation), sodass jeder Arzt bis zu zwölf Mal im Jahr besucht wird. Im Rahmen dieser Besuche kann er dann jedes Mal zwei Muster des Präparates bekommen."
+      },
+      {
+       "l": "e",
+       "text": "Zwei Schachteln der kleinsten Packung des Präparates werden gebündelt und mit dem Aufdruck „N1a\" versehen. So können jedes Jahr pro Arzt zwei dieser Bündelpackungen als Muster abgegeben werden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 108,
+     "text": "Ein pharmazeutisches Unternehmen will eine möglichst lückenlose Versorgung der Patienten mit seinem Medikament sicherstellen. Welche Vertriebswege stehen ihm nach Arzneimittelgesetz (AMG) hierbei zur Verfügung, wenn es sich bei dem Medikament z.B. um einen ACE-Hemmer handelt? Lieferung an...",
+     "source": "ocr",
+     "pages": [
+      30
+     ],
+     "y0": 0.452,
+     "y1": 0.6221,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "pharmazeutischen Großhandel und andere pharmazeutische Unternehmen"
+      },
+      {
+       "l": "b",
+       "text": "Direktlieferung an Heilpraktiker"
+      },
+      {
+       "l": "c",
+       "text": "Zahnärzte"
+      },
+      {
+       "l": "d",
+       "text": "öffentliche Apotheken"
+      },
+      {
+       "l": "e",
+       "text": "Gesundheitsämter"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 109,
+     "text": "Ein Arzt war jahrelang als Entwicklungshelfer im Sudan tätig. Er bittet Sie in Ihrer Funktion als Pharmaberater um eine Spende für ein Klinik-Partnerschafts-Projekt zur Bekämpfung der Cholera. Ihre Firma würde dieses lobenswerte Projekt gern mit einer Spende unterstützen. Wie verhalten Sie sich als Pharmaberater bzw. wie verhält sich Ihre Firma rechtskonform?",
+     "source": "ocr",
+     "pages": [
+      31
+     ],
+     "y0": 0.1032,
+     "y1": 0.3561,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Da der Arzt bereits in wenigen Tagen einen Flug dorthin gebucht hat, geben Sie ihm 1000 € in bar zur Mitnahme."
+      },
+      {
+       "l": "b",
+       "text": "Ihre Firma überweist die Spende direkt auf das Privatkonto des Arztes."
+      },
+      {
+       "l": "c",
+       "text": "Ihre Firma veranlasst die Überweisung des Spendenbetrags zweckgebunden auf ein Drittmittelkonto der Klinik."
+      },
+      {
+       "l": "d",
+       "text": "Geldspenden sind nach dem „Gesetz zur Bekämpfung der Korruption im Gesundheitswesen\" generell nicht zulässig, daher kann Ihre Firma den Arzt nur mit einer Sachspende unterstützen."
+      },
+      {
+       "l": "e",
+       "text": "Ihre Firma veranlasst die Lieferung einer Palette Elektrolytlösungen als Spende „ohne Berechnung\"."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 110,
+     "text": "Für wen gelten die Regelwerke der Freiwilligen Selbstkontrolle für die Arzneimittelindustrie e. V. (FSA-Verhaltenskodex)? Sie gelten für die ...",
+     "source": "ocr",
+     "pages": [
+      31
+     ],
+     "y0": 0.3734,
+     "y1": 0.5596,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "über 50 deutschen Unternehmen, die sich dem FSA angeschlossen bzw. dessen Kodizes unterworfen haben."
+      },
+      {
+       "l": "b",
+       "text": "gesamte deutsche Arzneimittelindustrie, gegen die der FSA bei Verstößen zivilgerichtlich vorgehen kann."
+      },
+      {
+       "l": "c",
+       "text": "Angehörigen der medizinischen Fachkreise, die zuvor durch den FSA geschult wurden."
+      },
+      {
+       "l": "d",
+       "text": "Organisationen der Patientenselbsthilfe, die sich dem FSA angeschlossen bzw. dessen Kodizes unterworfen haben."
+      },
+      {
+       "l": "e",
+       "text": "gesamte Arzneimittelindustrie, die den WHO-Regularien zur Selbstkontrolle zugestimmt hat."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 111,
+     "text": "Im Rahmen der Umsetzung des europäischen Transparenzkodex in Deutschland ist grundsätzlich eine arztindividuelle Veröffentlichung der Zuwendung des pharmazeutischen Unternehmens unter namentlicher Nennung des Empfängers vorgesehen. Welche der folgenden Aussagen sind in diesem Zusammenhang nicht korrekt?",
+     "source": "ocr",
+     "pages": [
+      31
+     ],
+     "y0": 0.5784,
+     "y1": 0.8285,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aus datenschutzrechtlichen Gründen müssen die Ärzte dieser Veröffentlichung zustimmen."
+      },
+      {
+       "l": "b",
+       "text": "Wird durch die betroffenen Arzte eine Zustimmung zur Veröffentlichung nicht erteilt oder später widerrufen, werden die Zuwendungen in aggregierter Form veröffentlicht."
+      },
+      {
+       "l": "c",
+       "text": "Honorare, die die Hersteller den Ärzten wegen ihrer Leistungen bei klinischen Studien oder Anwendungsbeobachtungen zahlen, werden stets in aggregierter Form publiziert."
+      },
+      {
+       "l": "d",
+       "text": "Wird durch die betroffenen Ärzte eine Zustimmung zur Veröffentlichung nicht erteilt oder später widerrufen, so erfolgt eine Rücküberweisung von 50% dieser Zuwendung."
+      },
+      {
+       "l": "e",
+       "text": "Wird durch die betroffenen Ärzte eine Zustimmung zur Veröffentlichung nicht erteilt oder später widerrufen, so erfolgt eine Veröffentlichung in anonymisierter Form, jedoch mit Nennung der Fachrichtung und des Wohnortes."
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Übungsaufgaben Zuordnung",
+   "title": "RECHT",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Im Rahmen der Zulassung eines Arzneimittels eines deutschen Antragstellers werden verschiedene Verfahren unterschieden. Ordnen Sie den Begriffen aus Liste 1 den jeweiligen Begriff aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      32
+     ],
+     "y0": 0.1439,
+     "y1": 0.3489,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Dezentralisiertes Verfahren"
+      },
+      {
+       "n": 2,
+       "text": "Zulassungsverfahren beim BfArM"
+      },
+      {
+       "n": 3,
+       "text": "Zentralisiertes Verfahren"
+      },
+      {
+       "n": 4,
+       "text": "Zulassungsverfahren bei der EMA"
+      },
+      {
+       "n": 5,
+       "text": "Gegenseitiges Anerkennungsverfahren"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Nationales Verfahren"
+      },
+      {
+       "l": "b",
+       "text": "Internationales Verfahren"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Im Rahmen der Zulassung eines Arzneimittels in der Bundesrepublik Deutschland finden sich verschiedene Zuständigkeiten der jeweiligen Bundesoberbehörde. Ordnen Sie den Arznei-mittelgruppen der Liste 1 die jeweilige Behörde aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      32
+     ],
+     "y0": 0.3663,
+     "y1": 0.5538,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Humanarzneimittel"
+      },
+      {
+       "n": 2,
+       "text": "Sera, Impfstoffe"
+      },
+      {
+       "n": 3,
+       "text": "Tierarzneimittel"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "BVL BfArM PEl"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Bringen Sie die einzelnen Komponenten des organisatorischen Ablaufs im Rahmen einer Zentralen Arzneimittelzulassung in die richtige Reihenfolge. L1.2. •3.4.5.",
+     "source": "ocr",
+     "pages": [
+      32
+     ],
+     "y0": 0.5741,
+     "y1": 0.7573,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Prüfung durch nationale Experten (z.B. BfArM)"
+      },
+      {
+       "l": "b",
+       "text": "Bewertung durch den CHMP (wissenschaftlicher Ausschuss für die Bewertung von Humanarzneimitteln)"
+      },
+      {
+       "l": "c",
+       "text": "Einreichung der Unterlagen und Antragstellung bei der EMA"
+      },
+      {
+       "l": "d",
+       "text": "Auswertung der eingereichten Unterlagen durch die Mitgliedsstaaten"
+      },
+      {
+       "l": "e",
+       "text": "Formelle Erteilung der Zulassung durch die EU-Kommission"
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"L1.2. •3.4.5.\"",
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Die Vorschriften zur Guten Herstellungspraxis (GMP) unterscheiden u.a. den Leiter der Herstellung und den Leiter der Qualitätskontrolle. Ordnen Sie der jeweiligen Verantwortung aus Liste 1 den jeweiligen Leiter aus Liste 2 richtig",
+     "source": "ocr",
+     "pages": [
+      33
+     ],
+     "y0": 0.1032,
+     "y1": 0.3227,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Genehmigung von Spezifikationen"
+      },
+      {
+       "n": 2,
+       "text": "Ordnungsgemäße Lagerung der Produkte"
+      },
+      {
+       "n": 3,
+       "text": "Sicherstellung, dass die Herstellungsprotokolle von einer befugten Person geprüft und unterschrieben werden."
+      },
+      {
+       "n": 4,
+       "text": "Auswertung der Chargenprotokolle"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Leiter der Herstellung"
+      },
+      {
+       "l": "b",
+       "text": "Leiter der Qualitätskontrolle"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "In einem pharmazeutischen Unternehmen erwartet man in den nächsten Wochen die Zulassung für ein innovatives Arzneimittel. Ordnen Sie chronologisch den Weg, den das neue Produkt bisher durchlaufen hat.",
+     "source": "ocr",
+     "pages": [
+      33
+     ],
+     "y0": 0.3255,
+     "y1": 0.5073,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "2. 3.→4. - a) Pharmakologisch-toxikologische Prüfung b) Positive Nutzen-Risiko-Bewertung Screening d) Analytische Prüfung e) Klinische Phasen | bis III"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "OCR unsicher: \"1. 2. 3.→4. -\"",
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Welche Nachweise müssen die pharmakologisch-toxikologische und klinische Prüfung jeweils erbringen? Ordnen Sie den Begriffen der Liste 1 die Begriffe aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      33
+     ],
+     "y0": 0.5247,
+     "y1": 0.7617,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Prüfung auf Fertilitätsstörungen"
+      },
+      {
+       "n": 2,
+       "text": "Prüfung auf Wirksamkeit Prüfung auf LD50"
+      },
+      {
+       "n": 4,
+       "text": "Prüfung auf wirksame Dosis"
+      },
+      {
+       "n": 5,
+       "text": "Prüfung auf pharmako-ökonomischen Nutzen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "b",
+       "text": "Klinische Prüfung (Phase | - III)"
+      },
+      {
+       "l": "c",
+       "text": "Analytische Prüfung"
+      },
+      {
+       "l": "d",
+       "text": "Anwendungsbeobachtung (Phase IV)"
+      },
+      {
+       "l": "e",
+       "text": "Nicht-Interventionelle Studie (NIS)"
+      }
+     ],
+     "flags": [
+      "Liste 1 Nummerierung unvollständig: [1, 2, 4, 5]"
+     ]
+    },
+    {
+     "num": 7,
+     "text": "Ordnen Sie den Nachweisen in Liste 1 die Prüfungsphasen der Liste 2 zu.",
+     "source": "ocr",
+     "pages": [
+      34
+     ],
+     "y0": 0.1032,
+     "y1": 0.2762,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Nachweis der Kanzerogenität"
+      },
+      {
+       "n": 2,
+       "text": "Nachweis der therapeutischen Wirksamkeit"
+      },
+      {
+       "n": 3,
+       "text": "Nachweis der LD50"
+      },
+      {
+       "n": 4,
+       "text": "Nachweis der Fertilitätsstörung"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "präklinische Prüfung"
+      },
+      {
+       "l": "b",
+       "text": "klinische Prüfungen der Phasen I bis III"
+      },
+      {
+       "l": "c",
+       "text": "klinische Prüfung der Phase IV"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "In Apotheken werden Arzneimittel an unterschiedlichen Stellen gelagert. Ordnen Sie den Arzneimittelgruppen in Liste 1 den Aufbewahrungsort aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      34
+     ],
+     "y0": 0.2922,
+     "y1": 0.4681,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "OTC-Arzneimittel"
+      },
+      {
+       "n": 2,
+       "text": "verschreibungspflichtige Arzneimittel"
+      },
+      {
+       "n": 3,
+       "text": "nicht apothekenpflichtige Arzneimittel"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "im Verkaufsraum, für den Kunden frei zugänglich"
+      },
+      {
+       "l": "b",
+       "text": "in Regalen, für den Kunden sichtbar, aber nicht zugänglich"
+      },
+      {
+       "l": "c",
+       "text": "in Schubladen, für den Kunden nicht sichtbar und nicht zugänglich"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Ordnen Sie den Grundfarben ärztlicher Rezepte in Liste 1 den jeweiligen Empfänger aus",
+     "source": "ocr",
+     "pages": [
+      34
+     ],
+     "y0": 0.4855,
+     "y1": 0.7369,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Rot"
+      },
+      {
+       "n": 2,
+       "text": "Blau"
+      },
+      {
+       "n": 3,
+       "text": "Grün"
+      },
+      {
+       "n": 4,
+       "text": "Gelb"
+      },
+      {
+       "n": 5,
+       "text": "Weiß"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "b",
+       "text": "PKV-versicherte Person Person, die ein T-Rezept einlösen soll"
+      },
+      {
+       "l": "d",
+       "text": "Person, die ein Betäubungsmittel erhalten soll Person, die sich auf ärztliche Empfehlung ein nicht verschreibungspflichtiges Arzneimittel kaufen soll"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    },
+    "2": {
+     "key": null,
+     "dups": false,
+     "page": 1
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "a, b",
+     "y": 0.1961231466820088,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.5813953488328405,
+     "page": 1
+    },
+    {
+     "key": "a, e",
+     "y": 0.6555232560748253,
+     "page": 1
+    },
+    {
+     "key": "a, b",
+     "y": 0.671511628068751,
+     "page": 1
+    },
+    {
+     "key": "a, b",
+     "y": 0.6889534882140997,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.712209302490695,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.7267441860094394,
+     "page": 1
+    },
+    {
+     "key": "a, e",
+     "y": 0.7485465116998462,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.76308139539303,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.7848837211873797,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.8023255815555966,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "38": {
+     "key": null,
+     "dups": false,
+     "page": 2
+    },
+    "39": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "b, d",
+     "y": 0.19754846081177735,
+     "page": 2
+    },
+    {
+     "key": "d",
+     "y": 0.25290697700144515,
+     "page": 2
+    },
+    {
+     "key": "d",
+     "y": 0.3633720932319533,
+     "page": 2
+    },
+    {
+     "key": "b",
+     "y": 0.43604651182821685,
+     "page": 2
+    },
+    {
+     "key": "d",
+     "y": 0.45494186101296097,
+     "page": 2
+    },
+    {
+     "key": "a",
+     "y": 0.5101744187648991,
+     "page": 2
+    },
+    {
+     "key": "d",
+     "y": 0.5639534882805148,
+     "page": 2
+    },
+    {
+     "key": "e",
+     "y": 0.6220930236389299,
+     "page": 2
+    },
+    {
+     "key": "e",
+     "y": 0.73110465109898,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Lösungen zu den Übungsaufgaben",
+   "entries": {
+    "73": {
+     "key": null,
+     "dups": false,
+     "page": 3
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "e",
+     "y": 0.6947674422049336,
+     "page": 3
+    },
+    {
+     "key": "b",
+     "y": 0.783430232972951,
+     "page": 3
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Lösungen, Zuordnungen",
+   "entries": {
+    "4": {
+     "key": [
+      "1b",
+      "2a",
+      "3a",
+      "4b"
+     ],
+     "dups": false,
+     "page": 4
+    },
+    "5": {
+     "key": [
+      "1c",
+      "2d",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "dups": false,
+     "page": 4
+    },
+    "6": {
+     "key": [
+      "1a",
+      "2b",
+      "3a",
+      "4b",
+      "5b"
+     ],
+     "dups": false,
+     "page": 4
+    },
+    "7": {
+     "key": [
+      "1a",
+      "2b",
+      "3a",
+      "4a"
+     ],
+     "dups": false,
+     "page": 4
+    },
+    "8": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "dups": false,
+     "page": 4
+    },
+    "9": {
+     "key": [
+      "1a",
+      "2b",
+      "3e",
+      "4d",
+      "5c"
+     ],
+     "dups": false,
+     "page": 4
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1b, 2a, 3b, 4b, 5b",
+     "y": 0.16121874560485416,
+     "page": 4
+    },
+    {
+     "key": "1b, 2c, 3a",
+     "y": 0.17873432147806678,
+     "page": 4
+    },
+    {
+     "key": "1c, 2a, 30, 4b, 5e",
+     "y": 0.1991279071190264,
+     "page": 4
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

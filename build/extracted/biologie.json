@@ -1,0 +1,1763 @@
+{
+ "id": "biologie",
+ "topic": "Biologie",
+ "subtopic": "Biologie",
+ "qFile": "Übungsaufgaben Biologie, MC und Zusatz V2.pdf",
+ "lFile": "Lösungsbogen Biologie, MC und Zusatz V2.pdf",
+ "qModes": [
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text",
+  "text"
+ ],
+ "sModes": [
+  "ocr",
+  "text"
+ ],
+ "sections": [
+  {
+   "name": "Übungsaufgaben",
+   "title": "BIOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Welche der folgenden Merkmale treffen auf Zellmembranen zu?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.1445,
+     "y1": 0.2673,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Membran ist arm an Phospholipiden."
+      },
+      {
+       "l": "b",
+       "text": "Die Membran ist relativ starr und unbeweglich."
+      },
+      {
+       "l": "c",
+       "text": "Es sind zahlreiche Proteine in die Zellmembran eingelagert."
+      },
+      {
+       "l": "d",
+       "text": "Jede Zelle ist mit einer Membran umschlossen."
+      },
+      {
+       "l": "e",
+       "text": "Grundbausteine von Membranen sind Monosaccharide."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussage zur Vererbungslehre ist richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.2869,
+     "y1": 0.4097,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Erbinformation ist in der DNA gespeichert."
+      },
+      {
+       "l": "b",
+       "text": "Der Mensch besitzt stets nur eine Variante eines Gens (Allel)."
+      },
+      {
+       "l": "c",
+       "text": "Bei natürlicher Fortpflanzung kommt es zu keiner Vermischung des Erbgutes."
+      },
+      {
+       "l": "d",
+       "text": "Autosomal rezessive Erbkrankheiten befinden sich auf dem X- oder Y-Chromosom."
+      },
+      {
+       "l": "e",
+       "text": "Alle Erbkrankheiten werden dominant vererbt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Welche der Aussagen über die Zellmembran sind richtig?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.4292,
+     "y1": 0.552,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Fluid-Mosaik-Modell beschreibt die Eigenschaften einer Zellmembran."
+      },
+      {
+       "l": "b",
+       "text": "Die Zellmembran ist reich an Lipiden."
+      },
+      {
+       "l": "c",
+       "text": "In der Membran sind keine Proteine zu finden."
+      },
+      {
+       "l": "d",
+       "text": "Die Glykokalix ist der polare Teil der Phospholipide."
+      },
+      {
+       "l": "e",
+       "text": "Lipophile Stoffe haben es schwer, die Zellmembran zu überwinden."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Voraussetzung für Metabolismus ist das Vorhandensein verschiedener Kompartimente in der Zelle. Welche der nachfolgend angegebenen Zellkompartimente sind durch Membranen begrenzt?",
+     "source": "text",
+     "pages": [
+      1
+     ],
+     "y0": 0.5714,
+     "y1": 0.7267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nucleolus"
+      },
+      {
+       "l": "b",
+       "text": "Mitochondrium"
+      },
+      {
+       "l": "c",
+       "text": "Lysosom"
+      },
+      {
+       "l": "d",
+       "text": "Zentriole"
+      },
+      {
+       "l": "e",
+       "text": "Ribosom"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Die Abbildung zeigt eine schematische Darstellung eines Phospholipids als Bestandteil einer Membran. Welche Aussagen treffen auf den Bereich B zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Dieser Bereich ist lipophil."
+      },
+      {
+       "l": "b",
+       "text": "Hier befinden sich keine veresterten Fettsäuren."
+      },
+      {
+       "l": "c",
+       "text": "Dieser Bereich bildet die äußere Oberfläche der Membran."
+      },
+      {
+       "l": "d",
+       "text": "Dieser Abschnitt prägt die Eigenschaften der Membran."
+      },
+      {
+       "l": "e",
+       "text": "Dieser Bereich bildet die hydrophile Schicht der Membran."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Ein Junge wurde nach seiner Geburt zur Adoption freigegeben. Im mittleren Alter möchte er seine leibliche Mutter kennen lernen. Welche der folgenden Untersuchungen kann zum Nachweis der Mutterschaft herangezogen werden?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.4397,
+     "y1": 0.5949,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Vergleich der mitochondrialen DNA"
+      },
+      {
+       "l": "b",
+       "text": "Phänotyp-Vergleich"
+      },
+      {
+       "l": "c",
+       "text": "HLA-Bestimmung"
+      },
+      {
+       "l": "d",
+       "text": "Fingerabdruck"
+      },
+      {
+       "l": "e",
+       "text": "Blutgruppenbestimmung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussage trifft auf die Vererbung der Mitochondrien zu?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.6145,
+     "y1": 0.7373,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Mitochondrien lösen sich vor der Zellteilung in der Prophase der Mitose auf."
+      },
+      {
+       "l": "b",
+       "text": "Die Mitochondrien werden anhand der Kern-DNA neu gebildet."
+      },
+      {
+       "l": "c",
+       "text": "Die Mitochondrien der Kinder entsprechen denen beider Elternteile."
+      },
+      {
+       "l": "d",
+       "text": "Hauptsächlich werden die Mitochondrien der Mutter an die Kinder weitergegeben."
+      },
+      {
+       "l": "e",
+       "text": "Es bildet sich speziell für die Verteilung der Mitochondrien ein Spindelapparat aus."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Die Schaltzentrale einer Zelle ist der Kern. Welche der genannten Kernstrukturen ist die Produktionsstätte der ribosomalen RNA?",
+     "source": "text",
+     "pages": [
+      2
+     ],
+     "y0": 0.7568,
+     "y1": 0.8958,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kernhülle"
+      },
+      {
+       "l": "b",
+       "text": "Chromatin"
+      },
+      {
+       "l": "c",
+       "text": "Nucleolus"
+      },
+      {
+       "l": "d",
+       "text": "Nucleoplasma"
+      },
+      {
+       "l": "e",
+       "text": "Histone"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 9,
+     "text": "Welche der folgenden Aussagen zur Vererbungslehre ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.1039,
+     "y1": 0.2267,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Auf einem Chromosom befinden sich mehrere Gene."
+      },
+      {
+       "l": "b",
+       "text": "Das menschliche Genom umfasst 50 Chromosomen."
+      },
+      {
+       "l": "c",
+       "text": "Die meisten Körperzellen besitzen einen einfachen Chromosomensatz."
+      },
+      {
+       "l": "d",
+       "text": "Als Genom bezeichnet man die Gesamtheit der in der RNA vorliegenden Erbinformation."
+      },
+      {
+       "l": "e",
+       "text": "Die menschlichen Gene werden unverändert vererbt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 10,
+     "text": "Die Zellteilung wird in verschiedene Phasen unterteilt. Welche der folgenden Aussagen dazu ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.2463,
+     "y1": 0.3852,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "In der Interphase liegen die Chromosomen kondensiert vor."
+      },
+      {
+       "l": "b",
+       "text": "Nach der Trennung der Chromatiden bildet sich der Spindelapparat aus."
+      },
+      {
+       "l": "c",
+       "text": "Das Zentriolenpaar wandert am Ende der Telophase zu den Zellpolen."
+      },
+      {
+       "l": "d",
+       "text": "Vor dem Auflösen der Kernhülle sammeln sich die Chromosomen an den Zellpolen."
+      },
+      {
+       "l": "e",
+       "text": "Nach einer Teilung kann sich die Zelle in eine Ruhephase (G0-Phase) begeben."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 11,
+     "text": "Warum befindet sich ein Großteil der menschlichen Körperzellen in der G0-Phase?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.4048,
+     "y1": 0.5276,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die meisten Zellen sind differenziert."
+      },
+      {
+       "l": "b",
+       "text": "Der Großteil der Zellen weist eine hohe Teilungsrate auf."
+      },
+      {
+       "l": "c",
+       "text": "Die Neuvariation des elterlichen Erbgutes ist Zielsetzung der G0-Phase."
+      },
+      {
+       "l": "d",
+       "text": "Die G0-Phase ist Teil der Meiose."
+      },
+      {
+       "l": "e",
+       "text": "Der Großteil der Zellen weist eine niedrige Teilungsaktivität auf."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 12,
+     "text": "Welche der folgenden Aussagen über die Zellen eines menschlichen Organismus ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.5471,
+     "y1": 0.6861,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Jede Zelle ist von einer Zellwand umgeben."
+      },
+      {
+       "l": "b",
+       "text": "Eine Zelle kann sich durch Sprossung vermehren."
+      },
+      {
+       "l": "c",
+       "text": "Die Erbinformation der gesamten Zelle ist in den Mitochondrien gespeichert."
+      },
+      {
+       "l": "d",
+       "text": "Jede Zelle ist aus einer Zelle entstanden."
+      },
+      {
+       "l": "e",
+       "text": "Viele Zellen mit gleichem Aufbau und gleicher Funktion bilden ein Organ."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 13,
+     "text": "Zwei Menschen weisen den gleichen Phänotyp auf. Welche der folgenden Aussagen ist richtig?",
+     "source": "text",
+     "pages": [
+      3
+     ],
+     "y0": 0.7056,
+     "y1": 0.8447,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diese Menschen sind genetisch identisch."
+      },
+      {
+       "l": "b",
+       "text": "Sie sind zweieiige Zwillinge."
+      },
+      {
+       "l": "c",
+       "text": "Sie sind miteinander verwandt."
+      },
+      {
+       "l": "d",
+       "text": "Sie stammen von den gleichen Eltern ab."
+      },
+      {
+       "l": "e",
+       "text": "Diese Menschen haben das gleiche Aussehen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 14,
+     "text": "Darwin hat die Grundlagen der Evolution beschrieben. Welche der folgenden Aussagen stammen sinngemäß von ihm?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Erbgut wird unverändert an die Nachkommen weitergegeben."
+      },
+      {
+       "l": "b",
+       "text": "Die DNA ist der Träger der Erbinformation."
+      },
+      {
+       "l": "c",
+       "text": "Das am besten angepasste Erbgut setzt sich langfristig durch."
+      },
+      {
+       "l": "d",
+       "text": "Durch Mutationen kann sich langfristig eine neue Art entwickeln."
+      },
+      {
+       "l": "e",
+       "text": "Eigenschaften werden unabhängig voneinander vererbt."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 15,
+     "text": "Welche der folgenden Aussagen zu Mutationen sind richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.2624,
+     "y1": 0.3852,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kanzerogene können nicht Mutationen bewirken."
+      },
+      {
+       "l": "b",
+       "text": "Eine Mutation ist eine Änderung der Aminosäure-Sequenz."
+      },
+      {
+       "l": "c",
+       "text": "Durch eine Mutation in den Epithelzellen kann eine Erbkrankheit entstehen."
+      },
+      {
+       "l": "d",
+       "text": "Mutationen sind wichtig für die Evolution."
+      },
+      {
+       "l": "e",
+       "text": "Mutationen können zu Antibiotika-Resistenzen führen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 16,
+     "text": "Welche der folgenden Aussagen über Mutationen ist falsch?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.4048,
+     "y1": 0.5276,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Mutation bezeichnet man die Veränderung der Erbinformation."
+      },
+      {
+       "l": "b",
+       "text": "Bakterien sind von Mutationen nicht betroffen."
+      },
+      {
+       "l": "c",
+       "text": "Mutationen können eine gesunde Zelle in eine Tumorzelle umwandeln."
+      },
+      {
+       "l": "d",
+       "text": "Eine Mutation lässt sich mit Hilfe einer DNA-Sequenzierung feststellen."
+      },
+      {
+       "l": "e",
+       "text": "Röntgenstrahlen können Mutationen verursachen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 17,
+     "text": "Ein Paar erwartet einen Sohn und hat Sorge, dass der Sohn, wie der Vater, taubstumm ist. Taubstummheit wird autosomal rezessiv vererbt. Die Mutter weiß, dass sie das Gen ebenfalls trägt. Wie hoch ist die Wahrscheinlichkeit, dass ihr Sohn auch taubstumm ist?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.5471,
+     "y1": 0.7022,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "25 %"
+      },
+      {
+       "l": "b",
+       "text": "50 %"
+      },
+      {
+       "l": "c",
+       "text": "100 %"
+      },
+      {
+       "l": "d",
+       "text": "0 %"
+      },
+      {
+       "l": "e",
+       "text": "Diese Wahrscheinlichkeit kann man nicht berechnen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 18,
+     "text": "Welche der folgenden Aussagen zur autosomalen Vererbung ist richtig?",
+     "source": "text",
+     "pages": [
+      4
+     ],
+     "y0": 0.7218,
+     "y1": 0.8447,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Autosomen bezeichnet man die Geschlechtschromosomen."
+      },
+      {
+       "l": "b",
+       "text": "Die Hämophilie ist eine autosomal vererbte Geschlechtskrankheit."
+      },
+      {
+       "l": "c",
+       "text": "Die Autosomen werden nur von der Mutter weitergegeben."
+      },
+      {
+       "l": "d",
+       "text": "Ein Spermium enthält zwei Autosomen."
+      },
+      {
+       "l": "e",
+       "text": "Eine Eizelle enthält mehr Autosomen als Gonosomen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 19,
+     "text": "Ein gesunder Vater und eine schwangere Trägerin der Hämophilie erwarten einen Jungen. Wie groß ist die Wahrscheinlichkeit, dass der Junge ein Bluter wird?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "0 %"
+      },
+      {
+       "l": "b",
+       "text": "25 %"
+      },
+      {
+       "l": "c",
+       "text": "50 %"
+      },
+      {
+       "l": "d",
+       "text": "75 %"
+      },
+      {
+       "l": "e",
+       "text": "100 %"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 20,
+     "text": "Eine reinerbige Trägerin einer gonosomal rezessiv vererbbaren Krankheit und ihr gesunder Mann erwarten einen gemeinsamen Sohn. Wie hoch ist die Wahrscheinlichkeit für ein gesundes Kind in Bezug auf dieses Merkmal?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.2624,
+     "y1": 0.4177,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "0 %"
+      },
+      {
+       "l": "b",
+       "text": "25 %"
+      },
+      {
+       "l": "c",
+       "text": "50 %"
+      },
+      {
+       "l": "d",
+       "text": "75 %"
+      },
+      {
+       "l": "e",
+       "text": "100 %"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 21,
+     "text": "Welche der folgenden Aussagen zu genetischen Fachbegriffen ist richtig?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.4371,
+     "y1": 0.56,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ein Genom beinhaltet zahlreiche Gene."
+      },
+      {
+       "l": "b",
+       "text": "Die menschlichen Gene werden unverändert weitergegeben."
+      },
+      {
+       "l": "c",
+       "text": "Auf einem Chromosom befindet sich genau ein Gen."
+      },
+      {
+       "l": "d",
+       "text": "Das menschliche Genom umfasst schätzungsweise 80 000 Chromosomen."
+      },
+      {
+       "l": "e",
+       "text": "Die Mehrzahl der menschlichen Zellen besitzt einen haploiden Chromosomensatz."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 22,
+     "text": "Welche Aussagen zum Down-Syndrom treffen zu?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.5794,
+     "y1": 0.718,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ursache ist eine numerische autosomale Chromosomenaberration."
+      },
+      {
+       "l": "b",
+       "text": "Meist ist das Chromosom 23 dreifach vorhanden."
+      },
+      {
+       "l": "c",
+       "text": "Die Chromosomenanomalie führt nicht zu einer Fehlentwicklung fast sämtlicher Gewebe und Organe."
+      },
+      {
+       "l": "d",
+       "text": "Die Inzidenz korreliert mit dem Alter des Vaters."
+      },
+      {
+       "l": "e",
+       "text": "Ein meist offener Mund mit vermehrter Speichelsekretion ist ein typisches Symptom."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 23,
+     "text": "Welche Aussagen zum Stofftransport durch biologische Membranen treffen zu?",
+     "source": "text",
+     "pages": [
+      5
+     ],
+     "y0": 0.7375,
+     "y1": 0.8608,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ionenpumpen arbeiten passiv."
+      },
+      {
+       "l": "b",
+       "text": "Carrierproteine arbeiten passiv."
+      },
+      {
+       "l": "c",
+       "text": "Ionenkanäle arbeiten aktiv."
+      },
+      {
+       "l": "d",
+       "text": "Endozytose ist ein aktiver Transportprozess."
+      },
+      {
+       "l": "e",
+       "text": "Diffusion ist ein aktiver Transportprozess."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 24,
+     "text": "Welche Aussagen zum Stofftransport sind richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.1039,
+     "y1": 0.2582,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Passive Ionentransporte durch Zellmembranen sind beteiligt an der Entstehung eines Membranpotentials."
+      },
+      {
+       "l": "b",
+       "text": "Große Moleküle, wie z.B. Proteine, gelangen in die Zelle mittels Endozytose."
+      },
+      {
+       "l": "c",
+       "text": "Ionenpumpen transportieren Anionen mit dem Konzentrationsgefälle."
+      },
+      {
+       "l": "d",
+       "text": "Mittels erleichterter Diffusion wird Wasser aus der Zelle wandern."
+      },
+      {
+       "l": "e",
+       "text": "Die Atemgase Kohlenstoffdioxid und Sauerstoff diffundieren frei gegen das Konzentrationsgefälle."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 25,
+     "text": "Welche Merkmale treffen nicht auf eine menschliche Zellmembran zu?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.2776,
+     "y1": 0.4161,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Membran enthält Phospholipide und Cholesterin."
+      },
+      {
+       "l": "b",
+       "text": "Die Glykokalix ist bei Geschwistern identisch."
+      },
+      {
+       "l": "c",
+       "text": "Es sind zahlreiche Proteine in die Zellmembran eingelagert."
+      },
+      {
+       "l": "d",
+       "text": "Die Phospholipide der Membran werden im glatten endoplasmatischen Retikulum synthetisiert."
+      },
+      {
+       "l": "e",
+       "text": "Jede Zelle außer den Keimzellen ist mit einer Membran umschlossen."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 26,
+     "text": "Welche Aussage zum Zellzyklus ist richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.4357,
+     "y1": 0.5586,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die meisten Körperzellen befinden sich in der Mitose-Phase."
+      },
+      {
+       "l": "b",
+       "text": "Die Mitose findet nur pränatal statt."
+      },
+      {
+       "l": "c",
+       "text": "Durch die Mitose entstehen vier haploide Zellen."
+      },
+      {
+       "l": "d",
+       "text": "Bei Krebszellen sind häufige Mitosen zu beobachten."
+      },
+      {
+       "l": "e",
+       "text": "Spermien und Eizellen werden per Mitose gebildet."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 27,
+     "text": "Welche Aussagen zu zellulären Proteinen und deren Synthese sind richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.578,
+     "y1": 0.7014,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die zelluläre Proteinbiosynthese findet an Ribosomen statt."
+      },
+      {
+       "l": "b",
+       "text": "Proteine werden teilweise im Zellkern synthetisiert."
+      },
+      {
+       "l": "c",
+       "text": "Die Proteinbiosynthese findet am glatten endoplasmatischen Retikulum statt."
+      },
+      {
+       "l": "d",
+       "text": "Synthetisierte Proteine werden teilweise zum Golgi-Apparat transportiert."
+      },
+      {
+       "l": "e",
+       "text": "Die Proteinbiosynthese ist ein ATP-liefernder Vorgang."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 28,
+     "text": "Welche der folgenden Aussagen über die Bedeutung von Zellorganellen ist nicht richtig?",
+     "source": "text",
+     "pages": [
+      6
+     ],
+     "y0": 0.7208,
+     "y1": 0.875,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Eine Drüsenzelle ist in der Regel reich an Endoplasmatischem Retikulum."
+      },
+      {
+       "l": "b",
+       "text": "Eine Zelle ohne Zellkern ist nicht in der Lage, neue Proteine zu synthetisieren."
+      },
+      {
+       "l": "c",
+       "text": "Wegen des Fehlens des Zentriolenpaares können Neurone keine Zellteilung vollziehen."
+      },
+      {
+       "l": "d",
+       "text": "Besitzt eine Zelle zahlreiche Mitochondrien, deutet dies auf eine besonders stoffwechselaktive Zelle hin."
+      },
+      {
+       "l": "e",
+       "text": "Die Ribosomen am Endoplasmatischen Retikulum dienen der Kohlenhydrat-Synthese."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 29,
+     "text": "Ein Pharmakon ist wegen seiner Lipophilie in der Lage, selbstständig die Zellmembran zu passieren. Welche der folgenden Aussagen dazu ist richtig?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.1039,
+     "y1": 0.2429,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Pharmakon wird die Zelle nicht mehr verlassen können."
+      },
+      {
+       "l": "b",
+       "text": "Das Pharmakon ist per Osmose in die Zelle gelangt."
+      },
+      {
+       "l": "c",
+       "text": "Man bezeichnet diesen Vorgang als Diffusion."
+      },
+      {
+       "l": "d",
+       "text": "Das Pharmakon gelangt gegen den Konzentrationsgradienten in die Zelle."
+      },
+      {
+       "l": "e",
+       "text": "Der beschriebene Vorgang verbraucht Energie in Form von ATP."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 30,
+     "text": "Welche der aufgeführten Zellorganellen sind von einer Membran umhüllt?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.2624,
+     "y1": 0.3858,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Keine"
+      },
+      {
+       "l": "b",
+       "text": "Ribosomen"
+      },
+      {
+       "l": "c",
+       "text": "Lysosomen"
+      },
+      {
+       "l": "d",
+       "text": "Golgi-Apparat"
+      },
+      {
+       "l": "e",
+       "text": "Zytoskelett"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 31,
+     "text": "Welche Aussagen zur Mitosespindel sind richtig?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.4052,
+     "y1": 0.5757,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Durch die Ausbildung der Mitosespindel wird die Zellkernmembran vor der Zellteilung aufgelöst."
+      },
+      {
+       "l": "b",
+       "text": "Die Mitosespindel wird in der S-Phase der Interphase ausgebildet."
+      },
+      {
+       "l": "c",
+       "text": "Durch die Mitosespindel werden die Chromatiden der Chromosomen während der Mitose voneinander getrennt und zu den entgegengesetzten Zellpolen gezogen."
+      },
+      {
+       "l": "d",
+       "text": "Durch die Mitosespindel werden die Kernkörperchen eines Zellkerns auf die Tochterzellen verteilt."
+      },
+      {
+       "l": "e",
+       "text": "Die Mitosespindel besteht aus Mikrotubuli."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 32,
+     "text": "Welcher Transportweg durch die Zellmembran ist mit direktem Energieverbrauch verbunden?",
+     "source": "text",
+     "pages": [
+      7
+     ],
+     "y0": 0.5952,
+     "y1": 0.7347,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Diffusion"
+      },
+      {
+       "l": "b",
+       "text": "Osmose"
+      },
+      {
+       "l": "c",
+       "text": "Persorption"
+      },
+      {
+       "l": "d",
+       "text": "Endozytose"
+      },
+      {
+       "l": "e",
+       "text": "erleichterte Diffusion"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 33,
+     "text": "Welche Aussagen zu Zellkontakten sind richtig?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.1039,
+     "y1": 0.3058,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Tight junctions stellen sog. Kommunikationskontakte zwischen Zellen dar, weil sie Zellen sowohl metabolisch als auch elektrisch miteinander verbinden."
+      },
+      {
+       "l": "b",
+       "text": "Tight junctions als verdichtete Membranstellen mit dazwischenliegender Kittsubstanz dienen der mechanischen Verbindung von Zellen und werden als Haftkontakte bezeichnet."
+      },
+      {
+       "l": "c",
+       "text": "Desmosomen als Verschlusskontakte dichten die Zwischenzellräume ab und verhindern dadurch, dass Stoffe über diese Zwischenzellräume in die Tiefe gelangen."
+      },
+      {
+       "l": "d",
+       "text": "Gap junctions sind im Herzmuskel als elektrische Synapsen bzw. sog. Glanzstreifen ausgebildet."
+      },
+      {
+       "l": "e",
+       "text": "Tight junctions als feste Verschmelzungen von Membranbereichen zweier Zellen verhindern einen Stoffaustausch bzw. schränken diesen stark ein."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 34,
+     "text": "Welche Aussagen zur Meiose sind richtig?",
+     "source": "text",
+     "pages": [
+      8
+     ],
+     "y0": 0.3253,
+     "y1": 0.4643,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Ergebnis einer meiotischen Teilung sind zwei haploide Zellen."
+      },
+      {
+       "l": "b",
+       "text": "Meiose führt zur Bildung von Keimzellen (Spermien und Eizellen)."
+      },
+      {
+       "l": "c",
+       "text": "Die meisten Körperzellen entstehen durch meiotische Teilungen."
+      },
+      {
+       "l": "d",
+       "text": "Der biologische Zweck der Meiose wird darin gesehen, dass die genetische Vielfalt einer Population steigt."
+      },
+      {
+       "l": "e",
+       "text": "Meiose ist die Voraussetzung für mitotische Teilungen von Zellen."
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Zusatz-Übungsaufgaben",
+   "title": "BIOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Die kleinste funktionelle Einheit des Lebens ist die Zelle. Ordnen Sie den in Liste 1 genannten Zellorganellen die richtige Funktion aus Liste 2 zu.",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.1644,
+     "y1": 0.4154,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ribosom"
+      },
+      {
+       "n": 2,
+       "text": "Zellkern"
+      },
+      {
+       "n": 3,
+       "text": "glattes Endoplasmatisches Retikulum"
+      },
+      {
+       "n": 4,
+       "text": "Mitochondrium"
+      },
+      {
+       "n": 5,
+       "text": "Lysosom"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Nukleinsäuresynthese"
+      },
+      {
+       "l": "b",
+       "text": "Synthese des Adenosintriphosphats"
+      },
+      {
+       "l": "c",
+       "text": "Lipidsynthese"
+      },
+      {
+       "l": "d",
+       "text": "Proteinabbau"
+      },
+      {
+       "l": "e",
+       "text": "Proteinsynthese"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Die kleinste funktionelle Einheit des Lebens ist die Zelle. Ordnen Sie den in Liste 1 genannten Zellorganellen die richtige Funktion aus Liste 2 zu.",
+     "source": "text",
+     "pages": [
+      9
+     ],
+     "y0": 0.4349,
+     "y1": 0.6858,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Zentriol"
+      },
+      {
+       "n": 2,
+       "text": "Golgi-Apparat"
+      },
+      {
+       "n": 3,
+       "text": "Raues Endoplasmatisches Retikulum"
+      },
+      {
+       "n": 4,
+       "text": "Nucleolus"
+      },
+      {
+       "n": 5,
+       "text": "Lysosom"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Abbau von Makromolekülen"
+      },
+      {
+       "l": "b",
+       "text": "Synthese ribosomaler RNA"
+      },
+      {
+       "l": "c",
+       "text": "Proteinsynthese und -faltung"
+      },
+      {
+       "l": "d",
+       "text": "Proteinmodifikation"
+      },
+      {
+       "l": "e",
+       "text": "Aufbau des Spindelapparates"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Chemotherapeutika für die Behandlung von Krebserkrankungen wirken in bestimmten Phasen der Mitose. Ordnen Sie die korrekten Phasen der Mitose in der richtig ablaufenden Reihenfolge an!",
+     "source": "ocr",
+     "pages": [
+      9
+     ],
+     "y0": 0.7053,
+     "y1": 0.9128,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Telophase"
+      },
+      {
+       "l": "b",
+       "text": "Anaphase"
+      },
+      {
+       "l": "c",
+       "text": "Reduktionsphase"
+      },
+      {
+       "l": "d",
+       "text": "Metaphase 2."
+      },
+      {
+       "l": "e",
+       "text": "Prophase 3. 4."
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Ordnen Sie die menschlichen Zellen in Liste 1 dem richtigen Zellzyklus in Liste 2 zu!",
+     "source": "text",
+     "pages": [
+      10
+     ],
+     "y0": 0.1039,
+     "y1": 0.3062,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Basalzellen der Epithelien"
+      },
+      {
+       "n": 2,
+       "text": "Keimzellen in den Hoden"
+      },
+      {
+       "n": 3,
+       "text": "Knochenmarkstammzellen"
+      },
+      {
+       "n": 4,
+       "text": "Nervenzellen im ZNS"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "apoptotischer Zellzyklus"
+      },
+      {
+       "l": "b",
+       "text": "Zelldifferenzierungszyklus"
+      },
+      {
+       "l": "c",
+       "text": "mitotischer Zellzyklus"
+      },
+      {
+       "l": "d",
+       "text": "meiotischer Zellzyklus"
+      },
+      {
+       "l": "e",
+       "text": "Sprossung"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Ordnen Sie den Beschreibungen in Liste 1 die in der Genetik gebräuchlichen Fachbegriffe der Liste 2 zu!",
+     "source": "text",
+     "pages": [
+      10
+     ],
+     "y0": 0.3257,
+     "y1": 0.56,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Dieser Begriff beschreibt eine Variante eines Gens."
+      },
+      {
+       "n": 2,
+       "text": "Das ist ein an Histone gebundenes DNA-Stück, das in der Regel als Ganzes vererbt wird."
+      },
+      {
+       "n": 3,
+       "text": "Dies umfasst die gesamte Erbinformation eines Lebewesens."
+      },
+      {
+       "n": 4,
+       "text": "Das ist ein Abschnitt auf der DNA, der für ein Merkmal kodiert."
+      },
+      {
+       "n": 5,
+       "text": "In dieser Form wird im Menschen die Erbinformation gespeichert."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Genom"
+      },
+      {
+       "l": "b",
+       "text": "Chromosom"
+      },
+      {
+       "l": "c",
+       "text": "Gen"
+      },
+      {
+       "l": "d",
+       "text": "Allel"
+      },
+      {
+       "l": "e",
+       "text": "DNA"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Ordnen Sie den Vorgängen in Liste 1 die richtige Transportart aus Liste 2 zu!",
+     "source": "text",
+     "pages": [
+      10
+     ],
+     "y0": 0.5794,
+     "y1": 0.798,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Sauerstoffaufnahme ins Blut"
+      },
+      {
+       "n": 2,
+       "text": "Sauerstoff-Kohlendioxid-Austausch zwischen Alveolen und Blut"
+      },
+      {
+       "n": 3,
+       "text": "Glukoseaufnahme in die Muskelzellen"
+      },
+      {
+       "n": 4,
+       "text": "Natriumtransport aus den Körperzellen"
+      },
+      {
+       "n": 5,
+       "text": "Kalziumaufnahme in die Zelle"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Persorption"
+      },
+      {
+       "l": "b",
+       "text": "Transport über Carrier"
+      },
+      {
+       "l": "c",
+       "text": "Transport über Pumpen"
+      },
+      {
+       "l": "d",
+       "text": "Transport über Kanäle"
+      },
+      {
+       "l": "e",
+       "text": "Diffusion"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Welche Aussagen sind korrekt: Aussage 1: Nicht alle Mutationen haben Auswirkungen auf den Organismus Verknüpfung: obwohl Aussage 2: Mutationen das Erbgut verändern",
+     "source": "text",
+     "pages": [
+      11
+     ],
+     "y0": 0.1039,
+     "y1": 0.2763,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "flags": [
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 8,
+     "text": "Was sind Bestandteile der menschlichen Zelle:",
+     "source": "text",
+     "pages": [
+      11
+     ],
+     "y0": 0.2953,
+     "y1": 0.5596,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "1. Nucleus 2. Nucleolus 3. Chloroplasten 4. Mitochondrien 5. Ribosomen 6. Endoplasmatisches Retikulum 7. Vakuole 8. Zellwand",
+     "options": [
+      {
+       "l": "a",
+       "text": "1, 2 & 8"
+      },
+      {
+       "l": "b",
+       "text": "3, 4 & 5"
+      },
+      {
+       "l": "c",
+       "text": "4, 5 & 6"
+      },
+      {
+       "l": "d",
+       "text": "1 & 2"
+      },
+      {
+       "l": "e",
+       "text": "1 & 7"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Lösungen zu den Übungsaufgaben",
+   "entries": {},
+   "unnumbered": [
+    {
+     "key": "c, d",
+     "y": 0.16133720942643925,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.1831395348199103,
+     "page": 1
+    },
+    {
+     "key": "a, b",
+     "y": 0.19912790724620666,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Lösungen zu den Zusatz-Übungsaufgaben",
+   "entries": {
+    "1": {
+     "key": [
+      "1e",
+      "2a",
+      "3c",
+      "4b",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1e",
+      "2d",
+      "3c",
+      "4b",
+      "5a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1e",
+      "2d",
+      "3b",
+      "4a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1c",
+      "2d",
+      "3c",
+      "4b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1d",
+      "2b",
+      "3a",
+      "4c",
+      "5e"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "6": {
+     "key": [
+      "1e",
+      "2e",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "7": {
+     "key": [
+      "d"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "8": {
+     "key": [
+      "c",
+      "d"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [],
+   "source": "text"
+  }
+ ]
+}

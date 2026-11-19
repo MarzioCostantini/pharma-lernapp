@@ -1,0 +1,1422 @@
+{
+ "id": "uro-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aufgaben erfüllt die Niere?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bildung von Harnstoff"
+      },
+      {
+       "l": "b",
+       "text": "Bildung von Erythrozyten"
+      },
+      {
+       "l": "c",
+       "text": "Bildung von Harnsäure"
+      },
+      {
+       "l": "d",
+       "text": "Regulation des Blutvolumens"
+      },
+      {
+       "l": "e",
+       "text": "bei Bedarf Ausscheidung von Bicarbonat-Ionen"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Aufgaben gehören zu den Funktionen der Nieren?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bildung von Harnsäure"
+      },
+      {
+       "l": "b",
+       "text": "Bildung von Chylomikronen"
+      },
+      {
+       "l": "c",
+       "text": "Bildung von Aldosteron"
+      },
+      {
+       "l": "d",
+       "text": "Regulation des Blutdrucks"
+      },
+      {
+       "l": "e",
+       "text": "Regulation des pH-Wertes im Blut"
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche Aussagen sind nicht richtig? Die Niere kann…",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "den Flüssigkeitshaushalt des Organismus regulieren."
+      },
+      {
+       "l": "b",
+       "text": "den Blutdruck regulieren."
+      },
+      {
+       "l": "c",
+       "text": "für die Autoregulation des Blutdruckes in den Vasa afferentia das Gewebshormon ANF produzieren."
+      },
+      {
+       "l": "d",
+       "text": "den pH-Wert des Blutes regulieren."
+      },
+      {
+       "l": "e",
+       "text": "den Blutzuckerspiegel regulieren."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "„nicht“ ist im Original unterstrichen."
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Strukturen gehören zu den harnableitenden Anteilen der Niere?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nierenbecken"
+      },
+      {
+       "l": "b",
+       "text": "Nierenrinde"
+      },
+      {
+       "l": "c",
+       "text": "Nierenkelche"
+      },
+      {
+       "l": "d",
+       "text": "Nierenpyramiden"
+      },
+      {
+       "l": "e",
+       "text": "Henle-Schleife"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Die Nieren sind Ausscheidungsorgan und endokrines Organ. Welche Aussagen zur Niere als endokrines Organ sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Nieren haben Eigenschaften als exokrine Drüsen."
+      },
+      {
+       "l": "b",
+       "text": "Die Nieren sezernieren Renin ins Tubulussystem."
+      },
+      {
+       "l": "c",
+       "text": "Erythropoetin steigert die Neubildung von Erythrozyten."
+      },
+      {
+       "l": "d",
+       "text": "Renin ist Teil des Renin-Angiotensin-Aldosteron-Mechanismus."
+      },
+      {
+       "l": "e",
+       "text": "Aldosteron wird in den Tubuli der Niere gebildet."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zum Tubulusapparat sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im distalen Tubulus wird unter anderem Glukose rückresorbiert."
+      },
+      {
+       "l": "b",
+       "text": "Magnesium wird bevorzugt in der aufsteigenden Henle-Schleife resorbiert."
+      },
+      {
+       "l": "c",
+       "text": "Die gewundenen tubulären Abschnitte liegen vorwiegend im Nierenmark."
+      },
+      {
+       "l": "d",
+       "text": "Wenn im glomerulären Ultrafiltrat der Schwellenwert von Glukose unterschritten ist, kommt es zur Glukosurie."
+      },
+      {
+       "l": "e",
+       "text": "Das Ausmaß der Wasserresorption im distalen Tubulus und im Sammelrohr hängt von der Flüssigkeitsbilanz ab."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welcher der im Endharn gelösten Bestandteile entsteht beim Abbau der Pyrimidinbasen der DNA?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Harnstoff"
+      },
+      {
+       "l": "b",
+       "text": "Harnsäure"
+      },
+      {
+       "l": "c",
+       "text": "Glukose"
+      },
+      {
+       "l": "d",
+       "text": "Kreatinin"
+      },
+      {
+       "l": "e",
+       "text": "Bilirubin"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Bestandteile des Endharns sind Metabolite des Nukleinsäurestoffwechsels?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Harnstoff"
+      },
+      {
+       "l": "b",
+       "text": "Inulin"
+      },
+      {
+       "l": "c",
+       "text": "Monosaccharid"
+      },
+      {
+       "l": "d",
+       "text": "Harnsäure"
+      },
+      {
+       "l": "e",
+       "text": "Natriumchlorid"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welcher der im Endharn gelösten Bestandteile ist ein Metabolit des Eiweißstoffwechsels?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Monosaccharid"
+      },
+      {
+       "l": "b",
+       "text": "Harnsäure"
+      },
+      {
+       "l": "c",
+       "text": "Harnstoff"
+      },
+      {
+       "l": "d",
+       "text": "Aldosteron"
+      },
+      {
+       "l": "e",
+       "text": "Natriumchlorid"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welcher der im Urin gelösten Bestandteile ist ein Metabolit des Muskelstoffwechsels?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Harnstoff"
+      },
+      {
+       "l": "b",
+       "text": "Harnsäure"
+      },
+      {
+       "l": "c",
+       "text": "Glukose"
+      },
+      {
+       "l": "d",
+       "text": "Kreatinin"
+      },
+      {
+       "l": "e",
+       "text": "Natriumchlorid"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Eine Frau hat sich in der Apotheke einen Schwangerschaftstest gekauft. Welches Hormon wird im Harn nachgewiesen, wenn der Test positiv ausfällt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Östradiol"
+      },
+      {
+       "l": "b",
+       "text": "HCG"
+      },
+      {
+       "l": "c",
+       "text": "FSH"
+      },
+      {
+       "l": "d",
+       "text": "Testosteron"
+      },
+      {
+       "l": "e",
+       "text": "Prolaktin"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Die Clearance ist ein Maß für die Elimination eines Stoffes aus dem Blutplasma durch die Nieren. Geben Sie an, welche der genannten Aussagen auf die Inulin-Clearance zutreffen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Stoff wird nie vollständig filtriert."
+      },
+      {
+       "l": "b",
+       "text": "Der Stoff wird nicht rückresorbiert."
+      },
+      {
+       "l": "c",
+       "text": "Der Stoff wird nicht sezerniert."
+      },
+      {
+       "l": "d",
+       "text": "Der Stoff kommt aus dem Muskelstoffwechsel."
+      },
+      {
+       "l": "e",
+       "text": "Der Stoff ist körpereigen."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Bestandteile sind im Endharn des gesunden Menschen nachweisbar?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Natriumchlorid"
+      },
+      {
+       "l": "b",
+       "text": "Harnstoff"
+      },
+      {
+       "l": "c",
+       "text": "Nitrit"
+      },
+      {
+       "l": "d",
+       "text": "Hämoglobin"
+      },
+      {
+       "l": "e",
+       "text": "Ketone"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussagen zur Clearance der Niere sind richtig?",
+     "stem": "Die Clearance ist",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "für alle Plasmabestandteile gleich groß."
+      },
+      {
+       "l": "b",
+       "text": "ein Maß für die renale Elimination eines Stoffes aus dem Blutplasma."
+      },
+      {
+       "l": "c",
+       "text": "die Menge eines Stoffes, die pro Stunde filtriert wird."
+      },
+      {
+       "l": "d",
+       "text": "für Kreatinin gleich Null."
+      },
+      {
+       "l": "e",
+       "text": "eine wichtige Kenngröße der Nierenfunktion."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zu den weiblichen Geschlechtsorganen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Gebärmutter befindet sich zwischen Schambeinfuge und Blase."
+      },
+      {
+       "l": "b",
+       "text": "Die Befruchtung der Zygote findet meistens im Anfangsteil der Eileiter statt."
+      },
+      {
+       "l": "c",
+       "text": "Die weibliche Brust gehört zu den tertiären weiblichen Geschlechtsorganen."
+      },
+      {
+       "l": "d",
+       "text": "Die Eierstöcke enthalten bereits bei der Geburt alle Eizellen."
+      },
+      {
+       "l": "e",
+       "text": "Das Perimetrium der Gebärmutter entspricht dem Bauchfell."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussage zu den Ovarien ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bei reifen Follikeln finden sich Östrogene in der Follikelflüssigkeit."
+      },
+      {
+       "l": "b",
+       "text": "Die Markschicht der Ovarien enthält die Follikel."
+      },
+      {
+       "l": "c",
+       "text": "Das Corpus luteum entwickelt sich nach der Ovulation aus dem zurückbleibenden Follikelepithel."
+      },
+      {
+       "l": "d",
+       "text": "Der Schwangerschaftsgelbkörper wird in seiner hormonellen Tätigkeit später durch die Plazenta abgelöst."
+      },
+      {
+       "l": "e",
+       "text": "Die Eierstöcke sind sowohl endokrine als auch exokrine Drüsen."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Welche Antwort entspricht den Schichten des Uterus von innen nach außen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Perimetrium - Endometrium: Funktionalis - Endometrium: Basalis - Myometrium"
+      },
+      {
+       "l": "b",
+       "text": "Endometrium: Funktionalis - Endometrium: Basalis - Myometrium - Perimetrium"
+      },
+      {
+       "l": "c",
+       "text": "Endometrium: Basalis - Endometrium: Funktionalis - Myometrium - Perimetrium"
+      },
+      {
+       "l": "d",
+       "text": "Myometrium - Endometrium: Basalis - Endometrium: Funktionalis - Perimetrium"
+      },
+      {
+       "l": "e",
+       "text": "Perimetrium - Myometrium - Endometrium: Basalis - Endometrium: Funktionalis"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "In d) steht vor „Perimetrium“ im Druck ein etwas breiterer Abstand (evtl. doppeltes Leerzeichen); hier als einfaches Leerzeichen übernommen."
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Welche Aussagen zum männlichen Genitaltrakt sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Leydigschen Zwischenzellen im Hoden sind Ort der Spermatogenese."
+      },
+      {
+       "l": "b",
+       "text": "Die Hoden wandern meistens bis zur Geburt von ihrem Entwicklungsort in der Bauchhöhle in den Hodensack."
+      },
+      {
+       "l": "c",
+       "text": "Im Hodensack teilen sich beide Hoden einen Nebenhoden, wo die Ausreifung der Spermien stattfindet."
+      },
+      {
+       "l": "d",
+       "text": "Jedes Spermium enthält 23 Autosomen und 1 Gonosom."
+      },
+      {
+       "l": "e",
+       "text": "Der Samenstrang mit Samenleiter und Blutgefäßen verläuft durch den Leistenkanal."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welches der genannten Merkmale sind primäre Geschlechtsmerkmale?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schambehaarung"
+      },
+      {
+       "l": "b",
+       "text": "Stimmlage vor Stimmbruch"
+      },
+      {
+       "l": "c",
+       "text": "Penis"
+      },
+      {
+       "l": "d",
+       "text": "Bildung einer Brust bei Adipositas"
+      },
+      {
+       "l": "e",
+       "text": "Samenbläschen"
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die Strukturen 1 - 5 der Niere der Abbildung richtig zu:",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Arteria renalis"
+      },
+      {
+       "n": 2,
+       "text": "Ureter"
+      },
+      {
+       "n": 3,
+       "text": "Nierenbecken"
+      },
+      {
+       "n": 4,
+       "text": "Markpyramide"
+      },
+      {
+       "n": 5,
+       "text": "Nierenrinde"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1a",
+      "2e",
+      "3d",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = Beschriftungen a)–e) in der Nierenabbildung."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Die kleinste funktionelle Einheit der Niere ist das Nephron. Ordnen Sie die Strukturen 1 - 5 den Positionen der Abbildung richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Henle-Schleife"
+      },
+      {
+       "n": 2,
+       "text": "Proximaler Tubulus"
+      },
+      {
+       "n": 3,
+       "text": "Distaler Tubulus"
+      },
+      {
+       "n": 4,
+       "text": "Sammelrohr"
+      },
+      {
+       "n": 5,
+       "text": "Bowman-Kapsel"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1a",
+      "2e",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": "Liste 2 = Positionen in der Nephron-Abbildung, dort als Großbuchstaben A–E in Kästchen gedruckt."
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "In welcher Reihenfolge durchläuft das Inulin bei der Ausscheidung das Nephron?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Glomerulum"
+      },
+      {
+       "l": "b",
+       "text": "Sammelrohr"
+      },
+      {
+       "l": "c",
+       "text": "distaler Tubulus"
+      },
+      {
+       "l": "d",
+       "text": "Henle-Schleife"
+      },
+      {
+       "l": "e",
+       "text": "proximaler Tubulus"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2e",
+      "3d",
+      "4c",
+      "5b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ein Pharmakon wird über den Harn ausgeschieden. In welcher Reihenfolge werden die folgenden Stationen bei der Ausscheidung durchlaufen?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Harnblase"
+      },
+      {
+       "l": "b",
+       "text": "Tubuli"
+      },
+      {
+       "l": "c",
+       "text": "Nierenkelche"
+      },
+      {
+       "l": "d",
+       "text": "Ureter"
+      },
+      {
+       "l": "e",
+       "text": "Urethra"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3d",
+      "4a",
+      "5e"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "In welcher Reihenfolge erfolgt die renale Ausscheidung eines Pharmakons?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "frühdistaler Tubulus"
+      },
+      {
+       "l": "b",
+       "text": "Glomerulum"
+      },
+      {
+       "l": "c",
+       "text": "Nierenpapillen"
+      },
+      {
+       "l": "d",
+       "text": "proximaler Tubulus"
+      },
+      {
+       "l": "e",
+       "text": "Sammelrohr"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2d",
+      "3a",
+      "4e",
+      "5c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Bei Volumenverlust werden von den Dehnungsrezeptoren im Niederdrucksystem hormonale Mechanismen der Blutdruckregulation ausgelöst. Bringen Sie die Mechanismen in die richtige Reihenfolge.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "erhöhte Freisetzung von Renin"
+      },
+      {
+       "l": "b",
+       "text": "gesteigerte Retention von Na⁺ und H₂O"
+      },
+      {
+       "l": "c",
+       "text": "Steigerung des Sympathikotonus"
+      },
+      {
+       "l": "d",
+       "text": "Vasokonstriktion in der Niere"
+      },
+      {
+       "l": "e",
+       "text": "vermehrte Freisetzung von Aldosteron"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4e",
+      "5b"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 7,
+     "type": "zuordnung",
+     "text": "Ergänzen Sie die Formel zur Berechnung des Filtrationsdruckes in der Niere:",
+     "stem": "Effektiver Filtrationsdruck = 1 - 2",
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Druck in der Bowman-Kapsel + kolloidosmotischer Druck"
+      },
+      {
+       "l": "b",
+       "text": "Druck im Vas afferens"
+      },
+      {
+       "l": "c",
+       "text": "Druck im Vas afferens + kolloidosmotischer Druck"
+      },
+      {
+       "l": "d",
+       "text": "Druck in den Kapillaren des Glomerulums"
+      },
+      {
+       "l": "e",
+       "text": "kolloidosmotischer Druck + Druck im Vas afferens"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2a"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Positionen 1 und 2 stehen in der eingerahmten Formel. Die Überschrift „Liste 1:“ steht im Original über den Buchstaben-Items a)–e)."
+    },
+    {
+     "num": 8,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Stoffen in Liste 1 die entsprechenden Transportvorgänge in den Nierentubuli aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Para-Aminohippursäure (PAH)"
+      },
+      {
+       "n": 2,
+       "text": "Glukose"
+      },
+      {
+       "n": 3,
+       "text": "Aminosäure"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Sekretion in proximalen Tubulus"
+      },
+      {
+       "l": "b",
+       "text": "Sekretion in distalen Tubulus"
+      },
+      {
+       "l": "c",
+       "text": "Resorption im proximalen Tubulus"
+      },
+      {
+       "l": "d",
+       "text": "Resorption im Glomerulum"
+      },
+      {
+       "l": "e",
+       "text": "Resorption in der Henle-Schleife"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "zuordnung",
+     "text": "In welcher Reihenfolge wird der Menstruationszyklus durchlaufen? Beginnen Sie mit der Progesteron-Mangelblutung.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Proliferationsphase"
+      },
+      {
+       "l": "b",
+       "text": "Sekretionsphase"
+      },
+      {
+       "l": "c",
+       "text": "Menstruation"
+      },
+      {
+       "l": "d",
+       "text": "Ovulation"
+      },
+      {
+       "l": "e",
+       "text": "Ischämiephase"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2a",
+      "3d",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 10,
+     "type": "zuordnung",
+     "text": "Bringen Sie die Stationen, die ein unbefruchtetes Ei nach dem Eisprung passiert, in die richtige Reihenfolge.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Ovar"
+      },
+      {
+       "l": "b",
+       "text": "Vagina"
+      },
+      {
+       "l": "c",
+       "text": "Eileiter"
+      },
+      {
+       "l": "d",
+       "text": "Uterus"
+      },
+      {
+       "l": "e",
+       "text": "Zervix"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2c",
+      "3d",
+      "4e",
+      "5b"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    },
+    {
+     "num": 11,
+     "type": "zuordnung",
+     "text": "Bringen Sie die Stationen, die ein Spermium passieren muss, in die richtige Reihenfolge.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Prostata"
+      },
+      {
+       "l": "b",
+       "text": "Nebenhodengang"
+      },
+      {
+       "l": "c",
+       "text": "Harnsamenröhre"
+      },
+      {
+       "l": "d",
+       "text": "Samenleiter"
+      },
+      {
+       "l": "e",
+       "text": "Hodenkanälchen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2b",
+      "3d",
+      "4a",
+      "5c"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Reihenfolge-Aufgabe; Positionen 1.–5. als Kästchenkette gedruckt."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Die Zuordnungsseiten des Fragen-PDFs sind separat ab 1 paginiert (PDF-Seiten 5–8 tragen Seitenzahlen 1–4).",
+  "Zuordnung 7 hat die Buchstaben-Items unter der Überschrift „Liste 1:“, die Positionen 1/2 stehen in der Formel."
+ ]
+}

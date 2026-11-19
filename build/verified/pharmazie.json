@@ -1,0 +1,1776 @@
+{
+ "id": "pharmazie",
+ "sections": [
+  {
+   "name": "PHARMAZIE, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welcher Aufgabenbereich beschreibt keine pharmazeutische Tätigkeit?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Entwicklung eines Arzneimittels"
+      },
+      {
+       "l": "b",
+       "text": "Herstellung eines Arzneimittels"
+      },
+      {
+       "l": "c",
+       "text": "Entwicklung einer galenischen Zubereitung eines Arzneimittels"
+      },
+      {
+       "l": "d",
+       "text": "klinische Untersuchung nach Einnahme eines Arzneimittels"
+      },
+      {
+       "l": "e",
+       "text": "Anfertigung einer Rezeptur"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche dieser Aufgaben gehört nicht zur Galenik?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Löslichkeit einer Tablette prüfen"
+      },
+      {
+       "l": "b",
+       "text": "Stabilität einer Lösung prüfen"
+      },
+      {
+       "l": "c",
+       "text": "Suppositoriengrundlage für ein Arzneimittel entwickeln"
+      },
+      {
+       "l": "d",
+       "text": "Ausscheidung eines Wirkstoffes untersuchen"
+      },
+      {
+       "l": "e",
+       "text": "Die verzögerte Freisetzung eines Wirkstoffes aus einer Zubereitung sicherstellen"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Welche der genannten Prozesse gehören zu der pharmazeutischen Phase eines Arzneimittels?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Resorption"
+      },
+      {
+       "l": "b",
+       "text": "Zerfall"
+      },
+      {
+       "l": "c",
+       "text": "Metabolisierung"
+      },
+      {
+       "l": "d",
+       "text": "Plasmaeiweißbindung"
+      },
+      {
+       "l": "e",
+       "text": "Applikation"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Was ist den Darreichungsformen Pulver, Granulat, Tablette, Dragee und Kapsel gemeinsam?",
+     "stem": "Es handelt sich um …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "speziell konzipierte sublinguale Arzneiformen."
+      },
+      {
+       "l": "b",
+       "text": "feste Arzneiformen."
+      },
+      {
+       "l": "c",
+       "text": "ausschließlich magensaftresistente Arzneiformen."
+      },
+      {
+       "l": "d",
+       "text": "Arzneiformen zur rektalen Verabreichung."
+      },
+      {
+       "l": "e",
+       "text": "Arzneiformen mit gleichen Hilfsstoffen."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Um die Qualität von oralen Tabletten zu gewährleisten, müssen vom Hersteller nach dem Europäischen Arzneibuch (Ph. Eur.) verschiedene Prüfungen durchgeführt werden. Welche Aussage ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gleichförmigkeit der Masse (des Gewichts)"
+      },
+      {
+       "l": "b",
+       "text": "Gleichförmigkeit des Wirkstoffgehalts"
+      },
+      {
+       "l": "c",
+       "text": "Sterilität"
+      },
+      {
+       "l": "d",
+       "text": "Bruchfestigkeit"
+      },
+      {
+       "l": "e",
+       "text": "Zerfallszeit"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Hilfsstoffe zur Herstellung von Tabletten beeinflussen die Wirkung besonders?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kieselgur"
+      },
+      {
+       "l": "b",
+       "text": "Gegensprengmittel (z.B. Lutschtablette)"
+      },
+      {
+       "l": "c",
+       "text": "Bindemittel"
+      },
+      {
+       "l": "d",
+       "text": "Aromastoffe"
+      },
+      {
+       "l": "e",
+       "text": "Konservierungsmittel"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welcher Hilfsstoff wird nicht in Tabletten verwendet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bindemittel"
+      },
+      {
+       "l": "b",
+       "text": "Sprengmittel"
+      },
+      {
+       "l": "c",
+       "text": "Füllmittel"
+      },
+      {
+       "l": "d",
+       "text": "Gleitmittel"
+      },
+      {
+       "l": "e",
+       "text": "Konservierungsmittel"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welche Aussage trifft auf Dragees nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie besitzen einen Überzug."
+      },
+      {
+       "l": "b",
+       "text": "Sie lassen sich relativ leicht schlucken."
+      },
+      {
+       "l": "c",
+       "text": "Sie besitzen einen speziell geformten Kern."
+      },
+      {
+       "l": "d",
+       "text": "Sie lassen sich farblich kennzeichnen."
+      },
+      {
+       "l": "e",
+       "text": "Sie eignen sich besonders zur Streckung der Wirkstofffreigabe (Retardierung)."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Was kennzeichnet eine Matrixtablette?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie besitzt einen Überzug."
+      },
+      {
+       "l": "b",
+       "text": "Sie enthält Öl."
+      },
+      {
+       "l": "c",
+       "text": "Sie besitzt ein Strukturgerüst."
+      },
+      {
+       "l": "d",
+       "text": "Sie besitzt eine Teilungsrille."
+      },
+      {
+       "l": "e",
+       "text": "Sie enthält Granula."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche halbfeste Arzneiform ist im Europäischen Arzneibuch (Ph. Eur.) nicht aufgeführt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gel"
+      },
+      {
+       "l": "b",
+       "text": "Salbe"
+      },
+      {
+       "l": "c",
+       "text": "Paste"
+      },
+      {
+       "l": "d",
+       "text": "Creme"
+      },
+      {
+       "l": "e",
+       "text": "Liniment (Einreibungen)"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Aussage zu flüssigen Darreichungsformen trifft nicht zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Suspensionen sind Aufschwemmungen kleiner, unlöslicher Partikel in einer Flüssigkeit."
+      },
+      {
+       "l": "b",
+       "text": "In Emulsionen liegen verschiedenartige Flüssigkeiten in entmischter Form vor."
+      },
+      {
+       "l": "c",
+       "text": "Tinkturen entstehen z.B. beim Einlegen von Pflanzen in Alkohol."
+      },
+      {
+       "l": "d",
+       "text": "Die Viskosität der Wirkstofflösung kann im Bedarfsfall durch Hilfsstoffe erhöht werden."
+      },
+      {
+       "l": "e",
+       "text": "Augentropfen müssen steril sein."
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussage zu Darreichungsformen und Anwendungen trifft zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Suppositorien eignen sich besonders für kutane Anwendungen."
+      },
+      {
+       "l": "b",
+       "text": "Kakaobutter-Suppositorien bleiben auch bei Temperaturen über 35°C formstabil."
+      },
+      {
+       "l": "c",
+       "text": "Transdermale therapeutische Systeme eignen sich besonders für Stoffe, die wasserlöslich sind."
+      },
+      {
+       "l": "d",
+       "text": "Sterile Lösungen enthalten im Allgemeinen Pyrogene."
+      },
+      {
+       "l": "e",
+       "text": "Mit einem Polymerfilm überzogene Dragées ermöglichen eine auf den Darm beschränkte Wirkstofffreisetzung."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Arzneiformen müssen nach dem Europäischen Arzneibuch steril sein?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kapseln"
+      },
+      {
+       "l": "b",
+       "text": "Implantate"
+      },
+      {
+       "l": "c",
+       "text": "Injektionslösungen"
+      },
+      {
+       "l": "d",
+       "text": "Vaginaltabletten"
+      },
+      {
+       "l": "e",
+       "text": "Magensaft resistente Filmtabletten"
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Darreichungen sind für eine retardierte Formulierung geeignet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kapseln mit unterschiedlichen Wirkstoffgranulaten"
+      },
+      {
+       "l": "b",
+       "text": "Matrixtabletten"
+      },
+      {
+       "l": "c",
+       "text": "Suppositorien"
+      },
+      {
+       "l": "d",
+       "text": "Infusionslösungen"
+      },
+      {
+       "l": "e",
+       "text": "Säfte"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussagen zu Retardpräparaten treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Ihr Wirkstoff wird überwiegend im Magen resorbiert."
+      },
+      {
+       "l": "b",
+       "text": "Sie fördern ein zu rasches Anfluten des Wirkstoffes im Blut."
+      },
+      {
+       "l": "c",
+       "text": "Sie eignen sich für Wirkstoffe mit kurzer Verweildauer im Körper."
+      },
+      {
+       "l": "d",
+       "text": "Pellets eignen sich zur Retardierung."
+      },
+      {
+       "l": "e",
+       "text": "Weichgelatinekapseln eignen sich zur Retardierung."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Zwei Wirkstoffe sind miteinander inkompatibel. Welche Tablettenarten eignen sich besonders für die gemeinsame Verabreichung der Wirkstoffe?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sublingualtablette"
+      },
+      {
+       "l": "b",
+       "text": "Schichttablette"
+      },
+      {
+       "l": "c",
+       "text": "Matrixtablette"
+      },
+      {
+       "l": "d",
+       "text": "Retardtablette"
+      },
+      {
+       "l": "e",
+       "text": "Manteltablette"
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Ein pharmazeutisches Unternehmen bietet den gleichen Wirkstoff in Form von Tabletten und Suppositorien an. Welche Gründe sprechen für eine orale Therapie?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Wirkstofffreisetzung aus Suppositorien erfolgt häufig zu rasch."
+      },
+      {
+       "l": "b",
+       "text": "Die Applikation ist auch bei Koma-Patienten möglich."
+      },
+      {
+       "l": "c",
+       "text": "Der Wirkstoff soll unkompliziert appliziert werden."
+      },
+      {
+       "l": "d",
+       "text": "Mit Tabletten kann der Wirkstoffspiegel im Plasma genauer gesteuert werden."
+      },
+      {
+       "l": "e",
+       "text": "Der First-Pass-Effekt wird umgangen."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Ein Arzt möchte einem Patienten magensaftresistente Tabletten verordnen. Welche Gründe können für die Verwendung solcher besonderen Tabletten sprechen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Tabletten zeichnen sich durch eine besonders lange Lagerfähigkeit aus."
+      },
+      {
+       "l": "b",
+       "text": "Der Wirkstoff ist im sauren pH-Bereich beständig."
+      },
+      {
+       "l": "c",
+       "text": "Der Wirkstoff greift die Magenschleimhaut an."
+      },
+      {
+       "l": "d",
+       "text": "Die Wirkung soll erst mit einer gewissen Verzögerung eintreten."
+      },
+      {
+       "l": "e",
+       "text": "Die Resorption des Wirkstoffes soll ausschließlich im Darm erfolgen."
+      }
+     ],
+     "solution": [
+      "c",
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Eine Herstellerfirma möchte einen Wirkstoff in einer Weichkapsel aus Gelatine auf den Markt bringen. Welche Möglichkeiten zur Herstellung gibt es?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der Wirkstoff kann in Öl gelöst in diese Kapseln gefüllt werden."
+      },
+      {
+       "l": "b",
+       "text": "Der Wirkstoff kann in einem Ethanol-Wasser-Gemisch in diese Kapseln gefüllt werden."
+      },
+      {
+       "l": "c",
+       "text": "Der Wirkstoff kann ohne Hilfsstoff in diese Kapseln gefüllt werden."
+      },
+      {
+       "l": "d",
+       "text": "Der Wirkstoff kann in Öl suspendiert in diese Kapseln gefüllt werden."
+      },
+      {
+       "l": "e",
+       "text": "Der Wirkstoff kann in Wasser gelöst in diese Kapseln gefüllt werden."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Maßnahme stellt keinen geeigneten Schutz vor oxidativer Zersetzung einer Arzneistofflösung dar?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Aufbewahrung bei niedriger Temperatur"
+      },
+      {
+       "l": "b",
+       "text": "Begasen der Lösung mit Stickstoff"
+      },
+      {
+       "l": "c",
+       "text": "Einstellen der Lösung auf einen niedrigeren pH-Wert"
+      },
+      {
+       "l": "d",
+       "text": "Zusatz von Reduktionsmittel"
+      },
+      {
+       "l": "e",
+       "text": "Abfüllen in Braunglasflaschen"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "In Injektions- und Infusionslösungen dürfen keine exogenen Pyrogene enthalten sein. Welche Angabe zu exogenen Pyrogenen ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sie sind bis 200° C hitzebeständig."
+      },
+      {
+       "l": "b",
+       "text": "Sie sind Zellwandtrümmer gram negativer Mikroorganismen."
+      },
+      {
+       "l": "c",
+       "text": "Sie lassen sich durch Dampfsterilisation entfernen."
+      },
+      {
+       "l": "d",
+       "text": "Sie lassen sich durch Ultrafiltration abscheiden."
+      },
+      {
+       "l": "e",
+       "text": "Sie rufen bei der Applikation in die Blutbahn eine Erhöhung der Körpertemperatur hervor."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Ein Patient erhält gegen starke Schmerzen ein transdermales Pflaster. Welche Angaben zu dieser Arzneiform treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die neue Generation von transdermalen Pflaster dürfen auf verletzte Haut geklebt werden."
+      },
+      {
+       "l": "b",
+       "text": "Die Freisetzung des Wirkstoffes erfolgt durch aktiven Transport."
+      },
+      {
+       "l": "c",
+       "text": "Die Freisetzung des Wirkstoffes erfolgt in der Regel über eine Matrix."
+      },
+      {
+       "l": "d",
+       "text": "Die Dosierung des Wirkstoffes kann über die Größe bzw. Fläche des Pflasters erfolgen."
+      },
+      {
+       "l": "e",
+       "text": "Die Schleimhäute sind für das Anbringen von transdermalen Pflastern besonders gut geeignet."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Welche Aussagen treffen auf die Applikation einer Matrixtablette zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Der gesamte Wirkstoff flutet schnell an."
+      },
+      {
+       "l": "b",
+       "text": "Nachdem das Maximum erreicht wurde, nimmt die Wirkstoffkonzentration im Plasma schnell wieder ab."
+      },
+      {
+       "l": "c",
+       "text": "Der Plasmaspiegel des Wirkstoffs ist großen Schwankungen unterworfen."
+      },
+      {
+       "l": "d",
+       "text": "Der Wirkstoff muss weniger häufig eingenommen werden."
+      },
+      {
+       "l": "e",
+       "text": "Die Compliance nimmt in der Regel zu."
+      }
+     ],
+     "solution": [
+      "d",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Welche Vorteile bietet ein Depotpräparat?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Depotpräparate sind besser dosierbar als einfache Medikamente."
+      },
+      {
+       "l": "b",
+       "text": "Durch Depotpräparate wird ein angemessener Blutspiegel des Wirkstoffes über einen langen Zeitraum erzeugt."
+      },
+      {
+       "l": "c",
+       "text": "Depotpräparate sind im Allgemeinen besser verträglich."
+      },
+      {
+       "l": "d",
+       "text": "Durch Depotpräparate erreicht man eine bessere Compliance der Patienten."
+      },
+      {
+       "l": "e",
+       "text": "Depotpräparate müssen mindestens eine Halbwertzeit von 24 Stunden haben."
+      }
+     ],
+     "solution": [
+      "b",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Welche Anforderungen muss ein Plasmaexpander erfüllen?",
+     "stem": "Er muss …",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "hypotonisch sein."
+      },
+      {
+       "l": "b",
+       "text": "Isoosmotischen Wert von pH 7,4 haben."
+      },
+      {
+       "l": "c",
+       "text": "auch bei niedrigen Temperaturen flüssig sein."
+      },
+      {
+       "l": "d",
+       "text": "zum Auffüllen des Blutvolumens geeignet sein."
+      },
+      {
+       "l": "e",
+       "text": "darf nicht über die Nieren ausscheidbar sein."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 26,
+     "type": "mc",
+     "text": "Welche Arzneimittelzubereitung muss konserviert werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Salzlösungen mit einer Salzkonzentration > 15%"
+      },
+      {
+       "l": "b",
+       "text": "sterile Arzneimittel, die direkt in das Körperinnere gebracht werden"
+      },
+      {
+       "l": "c",
+       "text": "Ethanol-haltige Arzneimittelzubereitungen"
+      },
+      {
+       "l": "d",
+       "text": "Augentropfen in Mehrdosisbehältern"
+      },
+      {
+       "l": "e",
+       "text": "Wasser in Öl (W/O)-Emulsionen"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 27,
+     "type": "mc",
+     "text": "Ein pharmazeutisches Unternehmen möchte einen Wirkstoff in Form von wässrigen Augentropfen in einem Mehrdosenbehältnis (Pipettenflasche) auf den Markt bringen. Worauf muss bei der Herstellung nicht geachtet werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Sterilität"
+      },
+      {
+       "l": "b",
+       "text": "Isotonie (osmotischer Druck)"
+      },
+      {
+       "l": "c",
+       "text": "Isohydrie/Euhydrie (pH-Wert)"
+      },
+      {
+       "l": "d",
+       "text": "Zusatz von Antioxidantien"
+      },
+      {
+       "l": "e",
+       "text": "Zusatz von Konservierungsmitteln"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 28,
+     "type": "mc",
+     "text": "Welche Vorteile sprechen bei bestimmten Erkrankungen für die Verabreichung von Suppositorien?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bestimmte Suppositorien schmelzen nicht bei Körpertemperatur, setzen dafür aber den Wirkstoff besonders schnelle frei."
+      },
+      {
+       "l": "b",
+       "text": "Suppositorien können lokale und systemische Wirkung erzeugen."
+      },
+      {
+       "l": "c",
+       "text": "Suppositorien können auch flüssige Wirkstoffe enthalten."
+      },
+      {
+       "l": "d",
+       "text": "Suppositorien sind besonders gut haltbar."
+      },
+      {
+       "l": "e",
+       "text": "Suppositorien sind nicht oxidationsempfindlich."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 29,
+     "type": "mc",
+     "text": "Welches Arzneimittel muss in lückenloser Kühlkette transportiert werden?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Paracetamolsuppositorien"
+      },
+      {
+       "l": "b",
+       "text": "Antibiotikaampulle"
+      },
+      {
+       "l": "c",
+       "text": "Masern-Lebend-Impfstoff"
+      },
+      {
+       "l": "d",
+       "text": "Orales Antidiabetikum"
+      },
+      {
+       "l": "e",
+       "text": "Jodtinktur"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 30,
+     "type": "mc",
+     "text": "Arzneistoffe/Arzneimittel unterliegen verschiedenen Instabilitäten. Bei welchem Vorgang handelt es sich nicht um eine physikalische Veränderung?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Änderung der Kristallstruktur"
+      },
+      {
+       "l": "b",
+       "text": "Änderung der Homogenität"
+      },
+      {
+       "l": "c",
+       "text": "Änderung der Molekularstruktur"
+      },
+      {
+       "l": "d",
+       "text": "Änderung der Konsistenz"
+      },
+      {
+       "l": "e",
+       "text": "Änderung der Löslichkeitsverhältnisse"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 31,
+     "type": "mc",
+     "text": "Welches Primärpackmittel ist für Brausetabletten zum Schutz gegen Feuchtigkeit besonders gut geeignet?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kunststoffblister-Durchdrückpackung aus Polyvinylchlorid (PVC)"
+      },
+      {
+       "l": "b",
+       "text": "Mehrschichten-Verbundfolie mit Aluminiumbedampfung"
+      },
+      {
+       "l": "c",
+       "text": "Kunststoffbehälter aus High-Density-Polyethylen (HDPE)"
+      },
+      {
+       "l": "d",
+       "text": "Glasflasche mit kindergesichertem Drehverschluss"
+      },
+      {
+       "l": "e",
+       "text": "Aluminiumröhrchen mit Silikagel-haltigem Verschlussstopfen"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 32,
+     "type": "mc",
+     "text": "Welche Aussagen zu Toxizitätsprüfungen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Toxizitätsprüfungen können nur am Menschen durchgeführt werden."
+      },
+      {
+       "l": "b",
+       "text": "Bei der Prüfung der akuten Toxizität wird dem Versuchstier der Arzneistoff mehrmalig verabreicht."
+      },
+      {
+       "l": "c",
+       "text": "Bei der Prüfung der akuten Toxizität wird die LD₅₀ bestimmet."
+      },
+      {
+       "l": "d",
+       "text": "Bei chronischen Toxizitätsprüfungen werden die „no-effect-levels“ bestimmt."
+      },
+      {
+       "l": "e",
+       "text": "Subakute und chronische Toxizitätsprüfungen von Arzneistoffen werden während der Phase II der klinischen Prüfung durchgeführt."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 33,
+     "type": "mc",
+     "text": "Welche Untersuchung ist nicht Bestandteil der chronischen Toxizitätsprüfungen der präklinischen Pharmakologie?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "teratogene Studien"
+      },
+      {
+       "l": "b",
+       "text": "Kanzerogenitätsstudien"
+      },
+      {
+       "l": "c",
+       "text": "peri- und postnatale Untersuchungen"
+      },
+      {
+       "l": "d",
+       "text": "Fertilitätstests"
+      },
+      {
+       "l": "e",
+       "text": "Wirksamkeitstest zur Bestimmung der ED₅₀"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "PHARMAZIE, Zusatz-Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt verschiedene Darreichungsformen. Ordnen Sie den Darreichungsformen die Abbildungen a - e richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Kapsel"
+      },
+      {
+       "n": 2,
+       "text": "Tablette"
+      },
+      {
+       "n": 3,
+       "text": "Matrixtablette"
+      },
+      {
+       "n": 4,
+       "text": "Guttae"
+      },
+      {
+       "n": 5,
+       "text": "Dragee"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1b",
+      "2e",
+      "3d",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": "Liste 2 existiert nur als beschriftete Abbildungen: a = mehrere hellblaue ovale Tabletten, b = zweifarbige Kapsel (blau/gelb), c = Tropfen, d = runde Tablette mit Gittermuster/Struktur, e = weiße runde Tablette mit Bruchrille."
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Cremes sind halbfeste Emulsionssysteme. Ordnen Sie den Aussagen der Liste 1 die in Liste 2 genannten Emulsionssysteme korrekt zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Die hydrophile Phase ist außen."
+      },
+      {
+       "n": 2,
+       "text": "Das Dispersionsmittel (äußere Phase) ist Wasser."
+      },
+      {
+       "n": 3,
+       "text": "Die dispergierte Phase (innere Phase) ist Öl."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Öl-in-Wasser-Emulsion"
+      },
+      {
+       "l": "b",
+       "text": "Wasser-in-Öl-Emulsion"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2a",
+      "3a"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Beschreibungen der pharmazeutischen Zubereitungen in Liste 1 die Bezeichnungen der Darreichungsformen in Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Aufschwemmung mikroskopisch kleiner Bestandteile"
+      },
+      {
+       "n": 2,
+       "text": "Wirkstoffe in Hartfett oder ähnlichen Grundlagen eingebettet"
+      },
+      {
+       "n": 3,
+       "text": "Öl-in-Wasser-Emulsionen"
+      },
+      {
+       "n": 4,
+       "text": "Alkoholische Auszüge, meist von pflanzlichen Drogen"
+      },
+      {
+       "n": 5,
+       "text": "Streichfähige halbfeste Zubereitung mit geringem Wassergehalt"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Creme"
+      },
+      {
+       "l": "b",
+       "text": "Tinktur"
+      },
+      {
+       "l": "c",
+       "text": "Suspension"
+      },
+      {
+       "l": "d",
+       "text": "Suppositorium"
+      },
+      {
+       "l": "e",
+       "text": "Salbe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      8
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Arzneistoffprüfungen werden zu unterschiedlichen Zeitpunkten während der Entwicklung eines Pharmakons durchgeführt. Ordnen Sie die genannten Arzneistoffprüfungen aus Liste 2 den entsprechenden Entwicklungsstadien aus Liste 1 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Toxizitätsprüfung"
+      },
+      {
+       "n": 2,
+       "text": "Klinische Prüfung Phase IV"
+      },
+      {
+       "n": 3,
+       "text": "Anwendungsbeobachtung/ Nicht-interventionelle Studie (NIS)"
+      },
+      {
+       "n": 4,
+       "text": "Präklinische Untersuchung"
+      },
+      {
+       "n": 5,
+       "text": "Untersuchungen an einem begrenzten Patientenkollektiv"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Arzneistoffprüfung nach Zulassung"
+      },
+      {
+       "l": "b",
+       "text": "Arzneistoffprüfung an Tiermodellen"
+      },
+      {
+       "l": "c",
+       "text": "Arzneistoffprüfung in Kliniken vor Zulassung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3a",
+      "4b",
+      "5c"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Aussagen der Liste 1 die entsprechenden Prüfungsphasen der Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "humanpharmakokinetische Untersuchungen"
+      },
+      {
+       "n": 2,
+       "text": "erste kontrollierte Prüfungen zur Wirksamkeit und relativen Unbedenklichkeit des neuen Arzneistoffes am Patienten"
+      },
+      {
+       "n": 3,
+       "text": "Vergleichsprüfung mit anderen Arzneimitteln"
+      },
+      {
+       "n": 4,
+       "text": "Teratogenität und Mutagenität"
+      },
+      {
+       "n": 5,
+       "text": "Anwendungsbeobachtungen (nicht interventionelle Studien)"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Präklinische Phase"
+      },
+      {
+       "l": "b",
+       "text": "Phase-I-Prüfung"
+      },
+      {
+       "l": "c",
+       "text": "Phase-II-Prüfung"
+      },
+      {
+       "l": "d",
+       "text": "Phase-III-Prüfung"
+      },
+      {
+       "l": "e",
+       "text": "Phase-IV-Prüfung"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2c",
+      "3d",
+      "4a",
+      "5e"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "zuordnung",
+     "text": "Ordnen sie den Darreichungsformen der Liste 1 die Applikationsart aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Zerbeißkapseln"
+      },
+      {
+       "n": 2,
+       "text": "Ovula"
+      },
+      {
+       "n": 3,
+       "text": "Implantate"
+      },
+      {
+       "n": 4,
+       "text": "Aerosole"
+      },
+      {
+       "n": 5,
+       "text": "Augentropfen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "pulmonal"
+      },
+      {
+       "l": "b",
+       "text": "konjunktival"
+      },
+      {
+       "l": "c",
+       "text": "bukkal/sublingual"
+      },
+      {
+       "l": "d",
+       "text": "intravaginal"
+      },
+      {
+       "l": "e",
+       "text": "subkutan"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3e",
+      "4a",
+      "5b"
+     ],
+     "pages": [
+      9
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den verschiedenen Applikationsarten der Liste 1 die Punkte der Abbildung eines Hautschnittes richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "intramuskulär"
+      },
+      {
+       "n": 2,
+       "text": "epikutan"
+      },
+      {
+       "n": 3,
+       "text": "subkutan"
+      },
+      {
+       "n": 4,
+       "text": "intravenös"
+      },
+      {
+       "n": 5,
+       "text": "intradermal"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      },
+      {
+       "l": "e",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1a",
+      "2e",
+      "3b",
+      "4c",
+      "5d"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": "Liste 2 existiert nur als Punkte A–E in der Abbildung eines Hautschnittes (in der Abbildung als Großbuchstaben A–E gedruckt; Lösungsbogen nutzt Kleinbuchstaben). A = Nadel bis in die Muskelschicht, B = Nadel in Dermis, C = Nadel in Blutgefäß, D = flache Nadel in Epidermis/Dermis-Grenze, E = Auftragen auf die Hautoberfläche."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Hilfsstoffe (meistens unwirksame Bestandteile) eines Arzneimittels sind u. a. :",
+     "stem": "1. Lösungsmittel und Farbstoffe\n2. Binde-, Spreng- und Gleitmittel\n3. Geschmacks- und Geruchskorrigentien\n4. Füllstoffe, Trägersubstanzen und Treibstoffe\n5. Wirkstoffstabilisatoren",
+     "hint": null,
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "nur 1, 2 und 3 sind richtig"
+      },
+      {
+       "l": "b",
+       "text": "nur 1, 2 und 4 sind richtig"
+      },
+      {
+       "l": "c",
+       "text": "nur 2, 3, 4 und 5 sind richtig"
+      },
+      {
+       "l": "d",
+       "text": "nur 1, 2, 3 und 4 sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "alle sind richtig"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      10
+     ],
+     "unclear": [],
+     "notes": "Kombinationsaufgabe (Aussagen 1–5 im stem, Antwortkombinationen a–e). Kein „[Anzahl der korrekten Antworten]“-Hinweis gedruckt; k=1 abgeleitet."
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussagen sind korrekt:",
+     "stem": "Aussage 1: Orale Retardzubereitungen werden verzögert resorbiert,\nVerknüpfung: weil\nAussage 2: orale Retardzubereitungen im Magen-Darm-Trakt langsamer zerfallen oder aufgelöst werden als die nicht-retardierten Zubereitungen.",
+     "hint": null,
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Nur Aussage 1 ist richtig"
+      },
+      {
+       "l": "b",
+       "text": "Nur Aussage 2 ist richtig"
+      },
+      {
+       "l": "c",
+       "text": "Aussage 1 & 2 sind richtig, aber die Verknüpfung ist falsch"
+      },
+      {
+       "l": "d",
+       "text": "Aussage 1 & 2 und die Verknüpfung sind richtig"
+      },
+      {
+       "l": "e",
+       "text": "Keine Aussage ist richtig"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      11
+     ],
+     "unclear": [],
+     "notes": "Kausalverknüpfungsaufgabe. Kein „[Anzahl der korrekten Antworten]“-Hinweis gedruckt; k=1 abgeleitet."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Abschnitt 'Zusatz-Übungsaufgaben' hat eigene Seitennummerierung (1–4) im PDF; pages hier = PDF-Seiten 8–11.",
+  "Zusatz 8 und 9 sind Einfachauswahl-Aufgaben (mc) ohne gedruckten Anzahl-Hinweis.",
+  "Lösungsbogen Seite 3 ist leer."
+ ]
+}

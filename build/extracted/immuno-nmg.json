@@ -1,0 +1,901 @@
+{
+ "id": "immuno-nmg",
+ "topic": "Blut, Lymphe, Immunologie",
+ "subtopic": "Immunologie NMG",
+ "qFile": "Übungsaufgaben Immunologie NMG, MC und Zuordnung.pdf",
+ "lFile": "Lösungsbogen Immunologie NMG, MC und Zuordnung.pdf",
+ "qModes": [
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr",
+  "ocr"
+ ],
+ "sModes": [
+  "ocr",
+  "ocr"
+ ],
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "title": "IMMUNOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Das Immunsystem ist ein komplexes System von Zellen und Faktoren. Es versetzt den menschlichen Organismus in die Lage, mit Infektionserregern fertig zu werden. Welche der angegebenen Beschreibungen des Immunsystems sind der unspezifischen Immunantwort zuzuordnen?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.1439,
+     "y1": 0.3184,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Komplementsystem spielt hierbei eine wichtige Rolle."
+      },
+      {
+       "l": "b",
+       "text": "T-und B-Lymphozyten sind beteiligt."
+      },
+      {
+       "l": "c",
+       "text": "• Physikalische und chemische Barrieren gehören dazu."
+      },
+      {
+       "l": "d",
+       "text": "Es werden Immunglobuline freigesetzt."
+      },
+      {
+       "l": "e",
+       "text": "Sie kann nicht zwischen körpereigen und körperfremd unterscheiden."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 2,
+     "text": "Welche Aussagen zum Immunsystem sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.3343,
+     "y1": 0.4608,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Immunglobuline gehören zum spezifischen humoralen Abwehrsystem."
+      },
+      {
+       "l": "b",
+       "text": "T-Lymphozyten gehören zum spezifischen humoralen Abwehrsystem."
+      },
+      {
+       "l": "c",
+       "text": "T-Lymphozyten gehören zum spezifischen zellulären Abwehrsystem."
+      },
+      {
+       "l": "d",
+       "text": "Phagozyten gehören zum spezifischen zellulären Abwehrsystem."
+      },
+      {
+       "l": "e",
+       "text": "Phagozyten gehören zum spezifischen zellulären Abwehrsystem."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 3,
+     "text": "Was ist typisch für die erlernte Immunantwort?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.4782,
+     "y1": 0.6018,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Autoaggressivität ist physiologisch."
+      },
+      {
+       "l": "b",
+       "text": "Es sind nur T-Lymphozyten beteiligt."
+      },
+      {
+       "l": "c",
+       "text": "Es ist ein unspezifischer Vorgang."
+      },
+      {
+       "l": "d",
+       "text": "Es wird zwischen körpereigen und körperfremd unterschieden."
+      },
+      {
+       "l": "e",
+       "text": "Es gibt ein Immungedächtnis."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 4,
+     "text": "Welche Aussagen zu Natürlichen Killerzellen (NK-Zellen) sind richtig?",
+     "source": "ocr",
+     "pages": [
+      1
+     ],
+     "y0": 0.6206,
+     "y1": 0.7617,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Natürliche Killerzellen ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "gehören zu den Granulozyten und erkennen bakterielle Erreger."
+      },
+      {
+       "l": "b",
+       "text": "vermitteln ihre Wirkung durch bestimmte Alpha- und Beta-Rezeptoren."
+      },
+      {
+       "l": "c",
+       "text": "wirken effektiv gegen mehrzellige Parasiten z.B. Würmer."
+      },
+      {
+       "l": "d",
+       "text": "lösen in virusinfizierten und tumorösen Zellen die Apoptose aus."
+      },
+      {
+       "l": "e",
+       "text": "geben cytotoxische Substanzen z.B. Perforine und Granzym B ab."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['?', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 5,
+     "text": "Die adaptive Immunantwort ist hochspezifisch, unterscheidet zwischen körpereigenen und körperfremden Stoffen und verfügt über ein Gedächtnis. Welche Aussage betrifft das immunologische Gedächtnis?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.1032,
+     "y1": 0.3069,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Antigene sind meist Proteine, gelegentlich auch Saccharide, Nukleinsäuren oder Lipide."
+      },
+      {
+       "l": "b",
+       "text": "Zu den zellulären Komponenten des Immunsystems gehören die Leukozyten."
+      },
+      {
+       "l": "c",
+       "text": "Individualisiert wird die Abwehr in der Auseinandersetzung mit körpereigenen bzw. körperfremden Stoffen."
+      },
+      {
+       "l": "d",
+       "text": "Es gibt verschiedene Immunglobulinklassen: IgM, IgG, IgA, IgE, IgD"
+      },
+      {
+       "l": "e",
+       "text": "Kompetente Zellen produzieren bei einem Reinfekt sehr schnell viele spezifische Antikörper."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 6,
+     "text": "Die Grundlage des spezifischen Immunsystems bilden die Selbsterkennungsmoleküle (MHC-Moleküle). Welche Aussagen zu MHC-Molekülen sind richtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.3241,
+     "y1": 0.4652,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "MHC-Moleküle werden als Oberflächenmoleküle auf den Zellen ausgeprägt."
+      },
+      {
+       "l": "b",
+       "text": "MHC-Moleküle werden nur auf kernhaltigen Zellen ausgeprägt."
+      },
+      {
+       "l": "c",
+       "text": "MHC-Moleküle können in die sog. MHC-Klasse VI- und - Klasse VII-Moleküle eingeteilt werden."
+      },
+      {
+       "l": "d",
+       "text": "Alle MHC-Moleküle werden auf allen Körperzellen ausgeprägt."
+      },
+      {
+       "l": "e",
+       "text": "Die MHC-Moleküle werden auch als menschliches Leukozyten-Antigen (HLA, human leukocyte antigen) bezeichnet."
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 7,
+     "text": "Zur Koordination der Abwehr sind Lymphokine von Bedeutung. Welche Abwehrzellen sind für die Freisetzung von Lymphokinen besonders wichtig?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.484,
+     "y1": 0.6061,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "neutrophile Granulozyten"
+      },
+      {
+       "l": "b",
+       "text": "B-Lymphozyten"
+      },
+      {
+       "l": "c",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "d",
+       "text": "T-Lymphozyten"
+      },
+      {
+       "l": "e",
+       "text": "Mastzellen"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 8,
+     "text": "Welche Abwehrzellen produzieren nach klonaler Vermehrung spezifische Immunglobuline, die im extravaskulären Raum vor Mikroorganismen und/oder deren Toxinen schützen?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.6265,
+     "y1": 0.7515,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "B-Lymphozyten"
+      },
+      {
+       "l": "b",
+       "text": "T-Lymphozyten"
+      },
+      {
+       "l": "c",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "d",
+       "text": "Mikrophagen"
+      },
+      {
+       "l": "e",
+       "text": "Natürliche Killerzellen"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 9,
+     "text": "Welche Antikörper stehen bei der Aktivierung des Komplementsystems im Vordergrund?",
+     "source": "ocr",
+     "pages": [
+      2
+     ],
+     "y0": 0.7688,
+     "y1": 0.8794,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "IgA"
+      },
+      {
+       "l": "b",
+       "text": "IgE"
+      },
+      {
+       "l": "c",
+       "text": "IgM"
+      },
+      {
+       "l": "d",
+       "text": "IgD"
+      },
+      {
+       "l": "e",
+       "text": "IgG"
+      }
+     ],
+     "flags": [
+      "OCR unsicher: \"c) IgM\""
+     ]
+    },
+    {
+     "num": 10,
+     "text": "Die einzelnen Immunglobulinklassen besitzen unterschiedliche Funktionen. Welche Aussage trifft hauptsächlich auf IgA zu?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.1017,
+     "y1": 0.2443,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "IgA ist die erste Abwehrlinie gegen Mikroorganismen im Blut."
+      },
+      {
+       "l": "b",
+       "text": "IgA schützt den Organismus vor Ektoparasiten."
+      },
+      {
+       "l": "c",
+       "text": "lgA schützt Schleimhaut-Oberflächen."
+      },
+      {
+       "l": "d",
+       "text": "IgA hemmt den interstitiellen Raum."
+      },
+      {
+       "l": "e",
+       "text": "IgA ist die erste Abwehrlinie im intravaskulären Raum."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 11,
+     "text": "Welche Aussagen zur Immuntoleranz sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.2616,
+     "y1": 0.4186,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Die Immuntoleranz des Organismus gegenüber körpereigenen Strukturen beruht ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "auf der Bildung verschiedener Antikörper, die die Immunzellen inaktivieren."
+      },
+      {
+       "l": "b",
+       "text": "auf der Ausprägung spezifischer Proteine, der sog. MHC-Moleküle, auf der Oberfläche der Körperzellen."
+      },
+      {
+       "l": "c",
+       "text": "auf der Inaktivierung phagozytierender Zellen."
+      },
+      {
+       "l": "d",
+       "text": "auf dem Immungedächtnis der T- und B-Zellen."
+      },
+      {
+       "l": "e",
+       "text": "darauf, dass keine antigenen Strukturen im Organismus vorkommen."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', '?']"
+     ]
+    },
+    {
+     "num": 12,
+     "text": "Welche Aussagen zur Immunisierung (Impfung) und zu Vakzinen (Impfstoffen) sind richtig?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.436,
+     "y1": 0.561,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Toxoid-Impfstoffe enthalten Toxine."
+      },
+      {
+       "l": "b",
+       "text": "Lebend-Impfstoffe enthalten vermehrungsfähige jedoch avirulente bzw. attenuierte Erreger."
+      },
+      {
+       "l": "c",
+       "text": "Tot-und mRNA-Impfstoffe werden bei der Simultanimpfung eingesetzt."
+      },
+      {
+       "l": "d",
+       "text": "Antikörper können als Vakzine eingesetzt werden."
+      },
+      {
+       "l": "e",
+       "text": "Humansera können für aktive und passive Immunisierungen eingesetzt werden."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['a', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 13,
+     "text": "Welche Aussagen zu allergischen Reaktionen sind falsch?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.5798,
+     "y1": 0.7195,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "stem": "Allergische Reaktionen ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "können in vier verschiedene Typen (Typ | - IV) eingeteilt werden."
+      },
+      {
+       "l": "b",
+       "text": "gehören zu den übersteigerten Immunreaktionen."
+      },
+      {
+       "l": "c",
+       "text": "können als Entgleisung des Immunsystems bezeichnet werden."
+      },
+      {
+       "l": "d",
+       "text": "beruhen auf der Bildung spezifischer Autoimmunglobuline."
+      },
+      {
+       "l": "e",
+       "text": "beruhen auf einer Sensibilisierung des Immunsystems."
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 1)",
+      "Optionsbuchstabe nicht gelesen (Position 3)",
+      "Optionsbuchstaben erkannt als ['?', 'b', '?', 'd', 'e']"
+     ]
+    },
+    {
+     "num": 14,
+     "text": "Welche Aussagen zu Autoimmunreaktionen sind falsch?",
+     "source": "ocr",
+     "pages": [
+      3
+     ],
+     "y0": 0.7383,
+     "y1": 0.8794,
+     "type": "mc",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "stem": "Autoimmunreaktionen ...",
+     "options": [
+      {
+       "l": "a",
+       "text": "entstehen durch Verlust der Selbsttoleranz."
+      },
+      {
+       "l": "b",
+       "text": "können als eine verminderte Immunantwort beschrieben werden."
+      },
+      {
+       "l": "c",
+       "text": "können als Entgleisung des Immunsystems bezeichnet werden."
+      },
+      {
+       "l": "d",
+       "text": "beruhen auf der Bildung autoreaktiver T-Lymphozyten und/oder Autoimmunglobulinen."
+      },
+      {
+       "l": "e",
+       "text": "folgen auf eine Sensibilisierung des Immunsystems."
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  },
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben Zuordnung",
+   "title": "IMMUNOLOGIE",
+   "questions": [
+    {
+     "num": 1,
+     "text": "Ordnen Sie den Zellen des Immunsystems in Liste 1 die Abwehrform aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.1439,
+     "y1": 0.3285,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Neutrophile Granulozyten"
+      },
+      {
+       "n": 2,
+       "text": "Monozyten"
+      },
+      {
+       "n": 3,
+       "text": "Eosinophile Granulozyten"
+      },
+      {
+       "n": 4,
+       "text": "T-Helferzellen"
+      },
+      {
+       "n": 5,
+       "text": "Plasmazellen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "spezifische Abwehr"
+      },
+      {
+       "l": "b",
+       "text": "unspezifische Abwehr"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 2,
+     "text": "Bei einer Entzündung sind vielerlei Zellen beteiligt. Ordnen Sie den Zellen in Liste 1 die richtige Aufgabe aus Liste 2 zu.",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.3429,
+     "y1": 0.5277,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Mastzellen"
+      },
+      {
+       "n": 2,
+       "text": "T-Helferzellen"
+      },
+      {
+       "n": 3,
+       "text": "Neutrophile Granulozyten wandern schnell ins Gewebe ein und sind an der Entzündungsreaktion beteiligt b) IgE-vermittelte Histaminausschüttung setzen Lymphokine frei"
+      }
+     ],
+     "liste2": [],
+     "figure": true,
+     "flags": [
+      "Zuordnung mit Abbildung: Liste 2 nur als Bild"
+     ]
+    },
+    {
+     "num": 3,
+     "text": "Es gibt verschiedene Botenstoffe im Immunsystem. Ordnen Sie den Botenstoffen der Liste 1 die richtigen Zellen aus Liste 2 zu.",
+     "source": "ocr",
+     "pages": [
+      4
+     ],
+     "y0": 0.5407,
+     "y1": 0.7588,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Interleukin-1"
+      },
+      {
+       "n": 2,
+       "text": "Interleukin-2"
+      },
+      {
+       "n": 3,
+       "text": "Gamma-IFN (Interferon)"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "b",
+       "text": "T-Helferzellen , Plasmazellen"
+      },
+      {
+       "l": "d",
+       "text": "Neutrophile Granulozyten"
+      },
+      {
+       "l": "e",
+       "text": "Eosinophile Granulozyten"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 4,
+     "text": "Es gibt verschiedene Botenstoffe im Immunsystem. Ordnen Sie den Botenstoffen in Liste 1 die Wirkungen in Liste 2 korrekt zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.1017,
+     "y1": 0.3213,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Interleukin-1"
+      },
+      {
+       "n": 2,
+       "text": "Interleukin-2"
+      },
+      {
+       "n": 3,
+       "text": "Gamma-Interferon"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "wirkt stark pyrogen"
+      },
+      {
+       "l": "b",
+       "text": "hemmt die Antikörperbildung stimuliert Phagozytose und Produktion von MHC-II-Proteinen"
+      },
+      {
+       "l": "d",
+       "text": "stimuliert Vermehrung und Differenzierung von Lymphozyten Stimuliert die Ausschüttung von Glucocorticoiden"
+      }
+     ],
+     "flags": []
+    },
+    {
+     "num": 5,
+     "text": "Die Aktivierung der B-Lymphozyten erfolgt in verschiedenen Schritten. Bringen Sie die Schritte",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.3343,
+     "y1": 0.5379,
+     "type": "mc",
+     "hint": null,
+     "k": null,
+     "options": [
+      {
+       "l": "a",
+       "text": "bis e) in die richtige Reihenfolge."
+      },
+      {
+       "l": "b",
+       "text": "Die B-Lymphozyten setzen IL-1 frei, das die IL-1-Rezeptoren der T-Helferzellen erreicht und sie dadurch aktiviert."
+      },
+      {
+       "l": "c",
+       "text": "B-Lymphozyten phagozytieren die Krankheitserreger und zerlegen sie in kleinere Fragmente, die sie zusammen mit MHC-II-Proteinen an der Zelloberfläche präsentieren."
+      },
+      {
+       "l": "d",
+       "text": "IL-2 stimuliert die Differenzierung der B-Lymphozyten zu Plasmazellen."
+      },
+      {
+       "l": "e",
+       "text": "T-Helferzellen mit Antigen-spezifischen Rezeptoren binden an die Komplexe aus MHC-II-Protein und Antigen; sie werden dadurch zu Zellteilungen angeregt."
+      },
+      {
+       "l": "e",
+       "text": "Die aktivierten T-Helferzellen beginnen mit der Herstellung und Freisetzung von IL-2. 3. 4.-"
+      }
+     ],
+     "flags": [
+      "Optionsbuchstabe nicht gelesen (Position 4)",
+      "Optionsbuchstabe nicht gelesen (Position 5)",
+      "OCR unsicher: \"3. 4.-\"",
+      "Optionsbuchstaben erkannt als ['a', 'a', 'b', '?', '?', 'e']",
+      "6 Antwortmöglichkeiten statt 5",
+      "„Anzahl der korrekten Antworten\" nicht gefunden"
+     ]
+    },
+    {
+     "num": 6,
+     "text": "Ordnen Sie den Aussagen in Liste 1 die Immunisierungsarten aus Liste 2 richtig zu.",
+     "source": "ocr",
+     "pages": [
+      5
+     ],
+     "y0": 0.5814,
+     "y1": 0.7545,
+     "type": "zuordnung",
+     "liste1": [
+      {
+       "n": 1,
+       "text": "veranlasst Antikörper- und Gedächtnisbildung"
+      },
+      {
+       "n": 2,
+       "text": "bietet sofortigen Schutz gegen Infektionserreger"
+      },
+      {
+       "n": 3,
+       "text": "verleiht dem Organismus eine lange oder gar lebenslange Immunität"
+      },
+      {
+       "n": 4,
+       "text": "der Schutz gegen Infektionserreger ist nur von kurzer Dauer"
+      },
+      {
+       "n": 5,
+       "text": "wird mit Sera oder Immunglobulinen durchgeführt"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Aktive Immunisierung Passive Immunisierung"
+      }
+     ],
+     "flags": []
+    }
+   ],
+   "flags": []
+  }
+ ],
+ "solutions": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {},
+   "unnumbered": [
+    {
+     "key": "e",
+     "y": 0.23837209293400918,
+     "page": 1
+    },
+    {
+     "key": "a",
+     "y": 0.29360465107354405,
+     "page": 1
+    },
+    {
+     "key": "b",
+     "y": 0.34593023310598436,
+     "page": 1
+    },
+    {
+     "key": "d",
+     "y": 0.3822674421176122,
+     "page": 1
+    },
+    {
+     "key": "b, e",
+     "y": 0.40108323857170425,
+     "page": 1
+    }
+   ],
+   "source": "ocr"
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "2": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1a",
+      "2b",
+      "3b"
+     ],
+     "dups": false,
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1a",
+      "2d",
+      "3c"
+     ],
+     "dups": false,
+     "page": 2
+    }
+   },
+   "unnumbered": [
+    {
+     "key": "1b, 2b, 3b, 4a, 5a",
+     "y": 0.16202379825428692,
+     "page": 2
+    },
+    {
+     "key": "1b, 2d, 3a, 4e, 5c",
+     "y": 0.23517937109866094,
+     "page": 2
+    },
+    {
+     "key": "1a, 2b, 3a, 4b, 5b",
+     "y": 0.25416840266611607,
+     "page": 2
+    }
+   ],
+   "source": "ocr"
+  }
+ ]
+}

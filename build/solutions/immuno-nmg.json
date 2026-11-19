@@ -1,0 +1,197 @@
+{
+ "id": "immuno-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Lösungen",
+   "entries": {
+    "1": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "2": {
+     "key": [
+      "a",
+      "c"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "3": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "4": {
+     "key": [
+      "d",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "5": {
+     "key": [
+      "e"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "6": {
+     "key": [
+      "a",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "7": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "8": {
+     "key": [
+      "a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "9": {
+     "key": [
+      "c",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "10": {
+     "key": [
+      "c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "11": {
+     "key": [
+      "b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "12": {
+     "key": [
+      "b",
+      "d"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    },
+    "13": {
+     "key": [
+      "d"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 1
+    },
+    "14": {
+     "key": [
+      "b",
+      "e"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 1
+    }
+   }
+  },
+  {
+   "name": "Anatomie und Physiologie, Lösungen zu den Zuordnungen",
+   "entries": {
+    "1": {
+     "key": [
+      "1b",
+      "2b",
+      "3b",
+      "4a",
+      "5a"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "2": {
+     "key": [
+      "1b",
+      "2c",
+      "3a"
+     ],
+     "how": "ocr+glyph",
+     "flags": [],
+     "page": 2
+    },
+    "3": {
+     "key": [
+      "1a",
+      "2b",
+      "3b"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "4": {
+     "key": [
+      "1a",
+      "2d",
+      "3c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "5": {
+     "key": [
+      "1b",
+      "2d",
+      "3a",
+      "4e",
+      "5c"
+     ],
+     "how": "glyph",
+     "flags": [],
+     "page": 2
+    },
+    "6": {
+     "key": null,
+     "how": "none",
+     "flags": [
+      "Lösung nicht lesbar"
+     ],
+     "page": 2
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "id": "histologie",
+ "sections": [
+  {
+   "name": "HISTOLOGIE, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Auf welches Muskelgewebe treffen die folgenden Charakteristika zu?",
+     "stem": "• wenige Mitochondrien\n• zentralständiger Zellkern\n• langsame, aber starke Kontraktion",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "glatte Muskulatur"
+      },
+      {
+       "l": "b",
+       "text": "Herzmuskulatur"
+      },
+      {
+       "l": "c",
+       "text": "Skelettmuskulatur"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Nur 3 Antwortmöglichkeiten (a–c) gedruckt. Stem ist eine Aufzählung mit Spiegelstrichen (•)."
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Glatte Muskulatur der Hohlorgane ist allgemein gekennzeichnet durch einen geringen Gehalt an sarkoplasmatischem Retikulum und einem geringen Gehalt an ATPase. Welche Folgerung ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die glatte Muskulatur muss Ca²⁺ für die Kontraktion aus dem Blut aufnehmen."
+      },
+      {
+       "l": "b",
+       "text": "Bei Ca²⁺-Überschuss im Blut kommt es zur schnellen Aufhebung der Kontraktion."
+      },
+      {
+       "l": "c",
+       "text": "Glatte Muskulatur besitzt keine blockierbaren Ca²⁺-Kanäle."
+      },
+      {
+       "l": "d",
+       "text": "Glatte Muskulatur gewinnt ihre Energie vorwiegend aus der sauerstoffabhängigen Verwertung der Glucose."
+      },
+      {
+       "l": "e",
+       "text": "Glatte Muskulatur kann schnellere Kontraktionszyklen durchführen als Skelettmuskulatur."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": "Option e: Zeilenumbruch-Trennung 'Skelett-/muskulatur' ohne Bindestrich zusammengefügt."
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Im histologischen Schnitt finden sich Zellen mit folgenden Merkmalen: Viele Mitochondrien, ein bis drei Zellkerne, Gap Junctions, Querstreifung, verzweigte Zellen. Auf welche Gewebeart trifft die oben genannte Beschreibung zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Herzmuskulatur"
+      },
+      {
+       "l": "b",
+       "text": "Nervengewebe"
+      },
+      {
+       "l": "c",
+       "text": "Bindegewebe"
+      },
+      {
+       "l": "d",
+       "text": "Skelettmuskulatur"
+      },
+      {
+       "l": "e",
+       "text": "Epithelgewebe"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche Charakteristika treffen auf die Skelettmuskulatur zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "zahlreiche Mitochondrien"
+      },
+      {
+       "l": "b",
+       "text": "mehrere randständige Zellkerne pro Zelle"
+      },
+      {
+       "l": "c",
+       "text": "wenig ATPasen"
+      },
+      {
+       "l": "d",
+       "text": "Glanzstreifen"
+      },
+      {
+       "l": "e",
+       "text": "Hyalinreich"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Das weiße Fettgewebe besteht aus Adipozyten. Welche der folgenden Merkmale treffen auf die Adipozyten des weißen Fettgewebes zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Adipozyten sind sehr kleine Zellen."
+      },
+      {
+       "l": "b",
+       "text": "Adipozyten sind fast vollständig von einem großen Lipidtropfen ausgefüllt."
+      },
+      {
+       "l": "c",
+       "text": "Adipozyten sind fast vollständig von vielen kleinen Lipidtropfen ausgefüllt."
+      },
+      {
+       "l": "d",
+       "text": "Adipozyten haben einen mittelständigen Zellkern."
+      },
+      {
+       "l": "e",
+       "text": "Adipozyten sind von retikulären Fasern umgeben."
+      }
+     ],
+     "solution": [
+      "b",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Beschreibung trifft auf welche Muskelart zu?",
+     "stem": "I: wenige Mitochondrien | 1 Zellkern | tetanisierbar | Reizantwort abgestuft\nII: viele Mitochondrien | meistens 1 Zellkern | nicht tetanisierbar | „Alles-oder-Nichts“-Antwort\nIII: viele Mitochondrien | viele Zellkerne | tetanisierbar | „Alles-oder-Nichts“-Antwort\n1. glatte Muskulatur\n2. Skelettmuskulatur\n3. Herzmuskulatur",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "I 1., II 3., III 2."
+      },
+      {
+       "l": "b",
+       "text": "I 2., II 3., III 1."
+      },
+      {
+       "l": "c",
+       "text": "I 1., II 2., III 3."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Stem gibt eine gedruckte Tabelle (Spalten I, II, III mit je 4 Zeilen) spaltenweise wieder, gefolgt von der nummerierten Liste 1.–3. Nur 3 Antwortmöglichkeiten (a–c) gedruckt."
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Bindegewebe enthält fixe und mobile Zellen. Welche der folgenden Zellen sind mobile Zellen des Bindegewebes?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Fibroblasten"
+      },
+      {
+       "l": "b",
+       "text": "Fibrozyten"
+      },
+      {
+       "l": "c",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "d",
+       "text": "Erythrozyten"
+      },
+      {
+       "l": "e",
+       "text": "Spermatozyten"
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "'mobile' ist im Original unterstrichen."
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "Welcher der aufgelisteten Zellen bzw. Stoffe ist im Allgemeinen kein Bestandteil des Knochens?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Kollagen"
+      },
+      {
+       "l": "b",
+       "text": "Calciumsalze"
+      },
+      {
+       "l": "c",
+       "text": "Osteoblasten"
+      },
+      {
+       "l": "d",
+       "text": "Keratin"
+      },
+      {
+       "l": "e",
+       "text": "Osteoklasten"
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Bei welchen der aufgelisteten Drüsen handelt es sich ausschließlich um endokrine Drüsen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Schilddrüse"
+      },
+      {
+       "l": "b",
+       "text": "Speicheldrüse"
+      },
+      {
+       "l": "c",
+       "text": "Pankreas"
+      },
+      {
+       "l": "d",
+       "text": "Talgdrüse"
+      },
+      {
+       "l": "e",
+       "text": "Nebennieren"
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Welche Aussagen zum Knorpelgewebe im Gelenk sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im Gelenk befindet sich hyalines Knorpelgewebe."
+      },
+      {
+       "l": "b",
+       "text": "Im Gelenk befindet sich elastisches Knorpelgewebe."
+      },
+      {
+       "l": "c",
+       "text": "Das Knorpelgewebe im gesunden Gelenk hat eine hohe Druckelastizität."
+      },
+      {
+       "l": "d",
+       "text": "Die Chondrozyten im Gelenkknorpel liegen sehr dicht beieinander."
+      },
+      {
+       "l": "e",
+       "text": "Das Knorpelgewebe im Gelenk ist gut regenerationsfähig."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Welche Aussagen zum hyalinen Knorpel sind richtig?",
+     "stem": "Der hyaline Knorpel",
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "überzieht die Gelenkflächen echter Gelenke."
+      },
+      {
+       "l": "b",
+       "text": "hat ein milchiges bis bläuliches Aussehen."
+      },
+      {
+       "l": "c",
+       "text": "bildet die Zwischenwirbelscheiben."
+      },
+      {
+       "l": "d",
+       "text": "kommt in der Ohrmuschel vor."
+      },
+      {
+       "l": "e",
+       "text": "bildet die Menisken der Kniegelenke"
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Option e ohne Schlusspunkt gedruckt."
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen zur glatten Muskulatur treffen zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Innervation der glatten Muskulatur erfolgt durch Motoneurone."
+      },
+      {
+       "l": "b",
+       "text": "Der Transport von Ca²⁺-Ionen aus der Zelle heraus fördert die Muskelrelaxation."
+      },
+      {
+       "l": "c",
+       "text": "Die Stärke der Muskelkontraktion hängt u.a. von der Konzentration der im Zytosol vorhandenen Ca²⁺-Ionen ab."
+      },
+      {
+       "l": "d",
+       "text": "Das vegetative und das enterische Nervensystem innerviert die quergestreifte Muskulatur."
+      },
+      {
+       "l": "e",
+       "text": "Das Zwerchfell ist ein Vertreter der glatten Muskulatur."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Bindegewebe enthält fixe und mobile Zellen. Welche dieser Zellen sind fixe Zellen des Bindegewebes?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Fibroblasten"
+      },
+      {
+       "l": "b",
+       "text": "Mastzellen"
+      },
+      {
+       "l": "c",
+       "text": "Makrophagen"
+      },
+      {
+       "l": "d",
+       "text": "Fibrozyten"
+      },
+      {
+       "l": "e",
+       "text": "Osteozyten"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "'fixe' ist im Original unterstrichen."
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussage über das Nervengewebe ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Jedes Neuron besitzt mehrere Axone zur Abgabe von elektrischen Signalen."
+      },
+      {
+       "l": "b",
+       "text": "Der Dendrit eines Neurons dient der Signalabgabe."
+      },
+      {
+       "l": "c",
+       "text": "Das Nervengewebe ist nicht in der Lage, elektrische Signale zu verarbeiten."
+      },
+      {
+       "l": "d",
+       "text": "Die im Nervengewebe enthaltenen Gliazellen sind an der Versorgung der Neuronen beteiligt."
+      },
+      {
+       "l": "e",
+       "text": "Synaptische Verknüpfungen von Neuronen führen zu anderen Neuronen, Muskel-, Drüsen- oder Bindegewebszellen."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Welche Aussage zum Binde- und Stützgewebe trifft zu?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Fibrozyten sind Zellen des Stützgewebes."
+      },
+      {
+       "l": "b",
+       "text": "Gewebsmakrophagen gehören zu den fixen Zellen des Bindegewebes."
+      },
+      {
+       "l": "c",
+       "text": "Osteozyten sind Bindegewebszellen."
+      },
+      {
+       "l": "d",
+       "text": "Adipozytenverbände sind eine Sonderform des Bindegewebes."
+      },
+      {
+       "l": "e",
+       "text": "Chondrozyten sind fixe Zellen des Knochengewebes."
+      }
+     ],
+     "solution": [
+      "d"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "HISTOLOGIE, Zuordnungen",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Welche der aufgelisteten Zellorganellen in Liste 1 sind besonders zahlreich in den Zellen der in Liste 2 genannten Gewebe zu finden?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "endoplasmatisches Retikulum"
+      },
+      {
+       "n": 2,
+       "text": "Mikrofilamente"
+      },
+      {
+       "n": 3,
+       "text": "Mitochondrien"
+      },
+      {
+       "n": 4,
+       "text": "Zellkerne"
+      },
+      {
+       "n": 5,
+       "text": "Melanosomen"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Knorpelgewebe"
+      },
+      {
+       "l": "b",
+       "text": "quergestreifte Muskulatur"
+      },
+      {
+       "l": "c",
+       "text": "sekretorisches Gewebe"
+      },
+      {
+       "l": "d",
+       "text": "neuronales Gewebe"
+      },
+      {
+       "l": "e",
+       "text": "Oberflächenepithelgewebe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2d",
+      "3b",
+      "4b",
+      "5e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Beschreibungen in Liste 1 die richtigen Gewebe in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Dieses Gewebe bildet die Zwischenwirbelscheiben."
+      },
+      {
+       "n": 2,
+       "text": "Zellen dieses Gewebes bauen die Alveolen auf."
+      },
+      {
+       "n": 3,
+       "text": "Dieses Gewebe bildet die äußere Hülle um die Nieren."
+      },
+      {
+       "n": 4,
+       "text": "Bestimmte Subtypen dieses Gewebes besitzen Sarkomere."
+      },
+      {
+       "n": 5,
+       "text": "Bei einem Zelltyp dieses Gewebes fehlt das Zentriolenpaar."
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Nervengewebe"
+      },
+      {
+       "l": "b",
+       "text": "Bindegewebe"
+      },
+      {
+       "l": "c",
+       "text": "Muskelgewebe"
+      },
+      {
+       "l": "d",
+       "text": "Epithelgewebe"
+      },
+      {
+       "l": "e",
+       "text": "Stützgewebe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2d",
+      "3b",
+      "4c",
+      "5a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "Ordnen Sie die folgenden Epithelarten aus Liste 1 den richtigen Organen in Liste 2 zu!",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Einschichtiges Plattenepithel"
+      },
+      {
+       "n": 2,
+       "text": "Unverhorntes mehrschichtiges Plattenepithel"
+      },
+      {
+       "n": 3,
+       "text": "Verhorntes mehrschichtiges Plattenepithel"
+      },
+      {
+       "n": 4,
+       "text": "Kubisches (isoprismatisches) einschichtiges Epithel"
+      },
+      {
+       "n": 5,
+       "text": "Mehrreihiges Zylinderepithel mit Flimmerbesatz"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Speiseröhre"
+      },
+      {
+       "l": "b",
+       "text": "Endothel"
+      },
+      {
+       "l": "c",
+       "text": "gesamte Oberhaut"
+      },
+      {
+       "l": "d",
+       "text": "Luftröhre"
+      },
+      {
+       "l": "e",
+       "text": "Nierenkanälchen"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1b",
+      "2a",
+      "3c",
+      "4e",
+      "5d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den angegebenen Beispielen in Liste 1 die für die Funktionen verantwortliche Gewebeart aus Liste 2 zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Retina"
+      },
+      {
+       "n": 2,
+       "text": "Iris"
+      },
+      {
+       "n": 3,
+       "text": "Cornea"
+      },
+      {
+       "n": 4,
+       "text": "Zwerchfell"
+      },
+      {
+       "n": 5,
+       "text": "Riechepithel"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Nervengewebe"
+      },
+      {
+       "l": "b",
+       "text": "Epithelgewebe"
+      },
+      {
+       "l": "c",
+       "text": "Bindegewebe"
+      },
+      {
+       "l": "d",
+       "text": "Glattes Muskelgewebe"
+      },
+      {
+       "l": "e",
+       "text": "Quergestreifte Muskulatur"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1a",
+      "2d",
+      "3b",
+      "4e",
+      "5a"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Ordnen Sie den Zelltypen in Liste 1 die Gewebe aus Liste 2 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Fibroblasten"
+      },
+      {
+       "n": 2,
+       "text": "Adipozyten"
+      },
+      {
+       "n": 3,
+       "text": "Chondroblasten"
+      },
+      {
+       "n": 4,
+       "text": "Osteoklasten"
+      },
+      {
+       "n": 5,
+       "text": "Neurone"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Knorpelgewebe"
+      },
+      {
+       "l": "b",
+       "text": "Knochengewebe"
+      },
+      {
+       "l": "c",
+       "text": "Fettgewebe"
+      },
+      {
+       "l": "d",
+       "text": "Nervengewebe"
+      },
+      {
+       "l": "e",
+       "text": "straffes Bindegewebe"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1e",
+      "2c",
+      "3a",
+      "4b",
+      "5d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Übungsaufgaben 1 und 6 haben nur 3 Antwortmöglichkeiten (a–c).",
+  "Zuordnungen-Seiten sind im Fragen-PDF als Seite 1–2 nummeriert (PDF-Seiten 5–6); pages verwendet die PDF-Seitennummern."
+ ]
+}

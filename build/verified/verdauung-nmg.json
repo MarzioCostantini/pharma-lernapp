@@ -1,0 +1,1269 @@
+{
+ "id": "verdauung-nmg",
+ "sections": [
+  {
+   "name": "Anatomie und Physiologie, Übungsaufgaben",
+   "questions": [
+    {
+     "num": 1,
+     "type": "mc",
+     "text": "Welche Aussage zur Nahrungsaufnahme ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Verflüssigung der Nahrung erfolgt enzymatisch im Mund."
+      },
+      {
+       "l": "b",
+       "text": "Proteine werden im Mund denaturiert."
+      },
+      {
+       "l": "c",
+       "text": "Die Emulgation der Fette beginnt im Mund."
+      },
+      {
+       "l": "d",
+       "text": "Die Triglyzeridspaltung findet im Mund statt."
+      },
+      {
+       "l": "e",
+       "text": "Die Kohlenhydratspaltung beginnt im Mund."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "mc",
+     "text": "Welche Funktion erfüllt der Speichel?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipidverdauung"
+      },
+      {
+       "l": "b",
+       "text": "Proteinverdauung"
+      },
+      {
+       "l": "c",
+       "text": "Feuchthalten der Schleimhaut"
+      },
+      {
+       "l": "d",
+       "text": "Immunabwehr"
+      },
+      {
+       "l": "e",
+       "text": "Vitaminverdauung"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 3,
+     "type": "mc",
+     "text": "Die mechanische Zerkleinerung der Nahrung gehört neben den biochemischen Prozessen zur Verdauung. Welche Aussagen zu Zähnen sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Erwachsenengebiss besteht aus insgesamt 36 Zähnen."
+      },
+      {
+       "l": "b",
+       "text": "Die Zahnkrone bildet den Übergang zwischen Zahnhals und Zahnwurzel."
+      },
+      {
+       "l": "c",
+       "text": "Das Zahnmark wird auch als Zahnpulpa bezeichnet."
+      },
+      {
+       "l": "d",
+       "text": "Der Zahnschmelz ist die härteste Substanz des menschlichen Organismus."
+      },
+      {
+       "l": "e",
+       "text": "Das Erwachsenengebiss enthält im Ober- und Unterkiefer insgesamt je 12 Schneide- und Backenzähne."
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 4,
+     "type": "mc",
+     "text": "Welche physiologischen Vorgänge schützen die Magenschleimhaut?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Bicarbonatsekretion durch die Magenschleimhaut"
+      },
+      {
+       "l": "b",
+       "text": "Pepsinogensekretion durch die Hauptzellen"
+      },
+      {
+       "l": "c",
+       "text": "Gute Durchblutung der Magenschleimhaut"
+      },
+      {
+       "l": "d",
+       "text": "Gastrinsekretion durch die G-Zellen"
+      },
+      {
+       "l": "e",
+       "text": "Aktivierung der G-Zellen"
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 5,
+     "type": "mc",
+     "text": "Wodurch wird die Magensaft-Sekretion stimuliert?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Acetylcholin"
+      },
+      {
+       "l": "b",
+       "text": "Noradrenalin"
+      },
+      {
+       "l": "c",
+       "text": "Sekretin"
+      },
+      {
+       "l": "d",
+       "text": "Gastrin"
+      },
+      {
+       "l": "e",
+       "text": "Cholezystokinin"
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      1
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 6,
+     "type": "mc",
+     "text": "Welche Aussagen zu den Verdauungssäften sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Speichel enthält Lysozym."
+      },
+      {
+       "l": "b",
+       "text": "Pankreassaft enthält H⁺-Ionen."
+      },
+      {
+       "l": "c",
+       "text": "Niedrige pH-Werte der Dünndarmflüssigkeit aktivieren Pankreaslipasen."
+      },
+      {
+       "l": "d",
+       "text": "Pankreassaft enthält u.a. Chymotrypsinogen."
+      },
+      {
+       "l": "e",
+       "text": "Der pH-Wert der reinen Magensäure beträgt ca. 4."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 7,
+     "type": "mc",
+     "text": "Welcher Abschnitt des Verdauungstraktes gehört zum Dickdarm?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Duodenum"
+      },
+      {
+       "l": "b",
+       "text": "Caecum"
+      },
+      {
+       "l": "c",
+       "text": "Jejunum"
+      },
+      {
+       "l": "d",
+       "text": "Pylorus"
+      },
+      {
+       "l": "e",
+       "text": "Ileum"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 8,
+     "type": "mc",
+     "text": "In welcher Reihenfolge durchwandert der Nahrungsbrei die vier Dickdarmabschnitte?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Colon sigmoideum - Colon descendens - Colon transversum - Colon ascendens"
+      },
+      {
+       "l": "b",
+       "text": "Colon ascendens - Colon sigmoideum - Colon descendens - Colon transversum"
+      },
+      {
+       "l": "c",
+       "text": "Colon ascendens - Colon descendens - Colon sigmoideum - Colon transversum"
+      },
+      {
+       "l": "d",
+       "text": "Colon transversum - Colon sigmoideum - Colon descendens - Colon ascendens"
+      },
+      {
+       "l": "e",
+       "text": "Colon ascendens - Colon transversum - Colon descendens - Colon sigmoideum"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 9,
+     "type": "mc",
+     "text": "Welche Aussagen zum Enddarm sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Als Endabschnitt des Enddarms misst der Appendix vermiformis ca. 15 -20 cm."
+      },
+      {
+       "l": "b",
+       "text": "Das Rectum als Endabschnitt des Enddarms misst ca. 15 -20 cm."
+      },
+      {
+       "l": "c",
+       "text": "Das Rectum enthält die Ampulla recti als Sammelbehälter für die unverdauulichen Nahrungsmittelreste."
+      },
+      {
+       "l": "d",
+       "text": "Beim Anus recti lässt sich ein innerer und äußerer Sphincter aus glatter Muskulatur unterscheiden."
+      },
+      {
+       "l": "e",
+       "text": "Das Colon schließt sich an das Rectum sigmoideum an und mündet nach außen mit dem Proktos."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": "Typo 'unverdauulichen' und Abstand '15 -20 cm' wie gedruckt."
+    },
+    {
+     "num": 10,
+     "type": "mc",
+     "text": "Im Verdauungstrakt des Menschen wird mittels biochemischer Prozesse die Nahrung für die Resorption aufbereitet. Welche Aussagen dazu sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die enzymatische Kohlenhydratverdauung beginnt im Mund."
+      },
+      {
+       "l": "b",
+       "text": "Die Denaturierung der Proteine findet im Zwölffingerdarm statt."
+      },
+      {
+       "l": "c",
+       "text": "Die Emulgierung der Fette findet in der Gallenblase statt."
+      },
+      {
+       "l": "d",
+       "text": "Die enzymatische Spaltung der Proteine beginnt im Mund."
+      },
+      {
+       "l": "e",
+       "text": "Die Färbung der Faeces ist unter anderem auf Sterkobilin zurückzuführen."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      2
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 11,
+     "type": "mc",
+     "text": "Im Verdauungstrakt des Menschen erfolgt die enzymatische Spaltung der Nährstoffe insbesondere mit Hilfe der Enzyme aus der Bauchspeicheldrüse. Welche Aussagen dazu sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lipasen spalten Esterbindungen."
+      },
+      {
+       "l": "b",
+       "text": "Proteasen spalten Peptidbindungen."
+      },
+      {
+       "l": "c",
+       "text": "ß-Amylasen spalten die glykosidische Bindung der Ballaststoffe (z.B. Zellulose)."
+      },
+      {
+       "l": "d",
+       "text": "α-Amylasen spalten die gesättigten Bindungen der Stärke."
+      },
+      {
+       "l": "e",
+       "text": "α-Amylasen spalten die Doppelbindungen der ungesättigten Fettsäuren."
+      }
+     ],
+     "solution": [
+      "a",
+      "b"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": "Option c: gedruckt ist 'ß' (Eszett-Glyphe) statt β; so übernommen."
+    },
+    {
+     "num": 12,
+     "type": "mc",
+     "text": "Welche Aussagen über das Vorkommen und die Funktion von Hydrogencarbonat (Bikarbonat) im Magen-Darm-Trakt ist falsch?",
+     "stem": "Bikarbonat …",
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "erniedrigt im Duodenum den pH-Wert des Verdauungssaftes."
+      },
+      {
+       "l": "b",
+       "text": "wird mit Hilfe von Sekretin im Verdauungssaft angereichert."
+      },
+      {
+       "l": "c",
+       "text": "puffert Magensäure in der Mukosabarriere."
+      },
+      {
+       "l": "d",
+       "text": "ist im Gallensaft enthalten."
+      },
+      {
+       "l": "e",
+       "text": "ist im Pankreassaft enthalten."
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 13,
+     "type": "mc",
+     "text": "Welche Aussagen zur Leber sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Leber ist eine endokrine und eine exokrine Drüse."
+      },
+      {
+       "l": "b",
+       "text": "Die Leber befindet sich im linken Oberbauch, und zwar unterhalb des Zwerchfells."
+      },
+      {
+       "l": "c",
+       "text": "Die Leber besteht aus ca. fünf Millionen Leberläppchen."
+      },
+      {
+       "l": "d",
+       "text": "Blut führende und Galle führende Gefäße sind voneinander getrennt."
+      },
+      {
+       "l": "e",
+       "text": "Pfortaderblut und venöses Blut vermischen sich in den Lebersinusoiden."
+      }
+     ],
+     "solution": [
+      "a",
+      "d"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 14,
+     "type": "mc",
+     "text": "Welche Aussage über das Leberläppchen ist falsch?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Das Leberläppchen hat im histologischen Bild eine annähernd hexagonale Form."
+      },
+      {
+       "l": "b",
+       "text": "Das Leberläppchen hat ein im Zentrum verlaufendes Gefäß."
+      },
+      {
+       "l": "c",
+       "text": "Der Blutfluss im Leberläppchen erfolgt vom Zentrum zur Peripherie."
+      },
+      {
+       "l": "d",
+       "text": "Äste der Vena portae befinden sich an der Peripherie des Leberläppchens."
+      },
+      {
+       "l": "e",
+       "text": "Der Gallenfluss erfolgt im Leberläppchen vom Zentrum zur Peripherie."
+      }
+     ],
+     "solution": [
+      "c"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 15,
+     "type": "mc",
+     "text": "Die Leber ist das zentrale Stoffwechselorgan und hat verschiedene Funktionen. Welche Aussagen über Aufbau und Funktion der Leber sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Leberläppchen bilden die funktionellen Einheiten in der Leber."
+      },
+      {
+       "l": "b",
+       "text": "Die Gallensäurenproduktion wird von der Gallenblase übernommen."
+      },
+      {
+       "l": "c",
+       "text": "Die Leber reguliert über die Sekretion von Insulin den Blutzuckerspiegel."
+      },
+      {
+       "l": "d",
+       "text": "Makroskopisch kann man die Leber in fünf Leberlappen unterteilen."
+      },
+      {
+       "l": "e",
+       "text": "Die Leber produziert mit Hilfe von Vitamin K zahlreiche Blutgerinnungsfaktoren."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      3
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 16,
+     "type": "mc",
+     "text": "Welche Aussagen zum Leberparenchym sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im Glisson-Dreieck münden die Gallengänge."
+      },
+      {
+       "l": "b",
+       "text": "Im Glisson -Dreieck münden Leberarterienäste."
+      },
+      {
+       "l": "c",
+       "text": "Im Glisson -Dreieck münden Pfortaderäste."
+      },
+      {
+       "l": "d",
+       "text": "Die Leber ist das kleinste parenchymatöse Organ des Menschen."
+      },
+      {
+       "l": "e",
+       "text": "Die parenchymatöse Leber liegt im linken Oberbauch."
+      }
+     ],
+     "solution": [
+      "b",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": "b/c: 'Glisson -Dreieck' mit Leerzeichen wie gedruckt."
+    },
+    {
+     "num": 17,
+     "type": "mc",
+     "text": "Was ist keine Leberfunktion beim Erwachsenen?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Stoffwechselfunktion"
+      },
+      {
+       "l": "b",
+       "text": "Gallenproduktion"
+      },
+      {
+       "l": "c",
+       "text": "Entgiftungsfunktion"
+      },
+      {
+       "l": "d",
+       "text": "Abwehrfunktion"
+      },
+      {
+       "l": "e",
+       "text": "Blutzellenbildung"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 18,
+     "type": "mc",
+     "text": "Wo ist der Hauptbildungsort von Harnstoff?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Lunge"
+      },
+      {
+       "l": "b",
+       "text": "Nieren"
+      },
+      {
+       "l": "c",
+       "text": "Magen"
+      },
+      {
+       "l": "d",
+       "text": "Dünndarm"
+      },
+      {
+       "l": "e",
+       "text": "Leber"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 19,
+     "type": "mc",
+     "text": "Welche Aussage zu den Gallensäuren ist richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Im Duodenum werden Gallensäuren gebildet."
+      },
+      {
+       "l": "b",
+       "text": "Die Leber speichert vorübergehend Gallensäuren."
+      },
+      {
+       "l": "c",
+       "text": "Gallensäuren ermöglichen als Lösungsvermittler die Aminosäureresorption."
+      },
+      {
+       "l": "d",
+       "text": "Der überwiegende Teil der Gallensäuren zirkuliert im Körperkreislauf."
+      },
+      {
+       "l": "e",
+       "text": "Gallensäuren aktivieren Phospholipase A2."
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 20,
+     "type": "mc",
+     "text": "Welche Aussagen zu den Gallensäuren sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Gallensäuren sind ein wichtiges Endprodukt des Cholesterinstoffwechsels."
+      },
+      {
+       "l": "b",
+       "text": "Sie regulieren in der Leber die Geschwindigkeit der Cholesterin-Biosynthese."
+      },
+      {
+       "l": "c",
+       "text": "Sie werden im Darm aktiv rückresorbiert."
+      },
+      {
+       "l": "d",
+       "text": "Sie werden in der Niere aktiv rückresorbiert."
+      },
+      {
+       "l": "e",
+       "text": "Sie werden zum größten Teil als Glukuronide mit der Galle ausgeschieden."
+      }
+     ],
+     "solution": [
+      "a",
+      "c"
+     ],
+     "pages": [
+      4
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 21,
+     "type": "mc",
+     "text": "Welcher Stoff kommt in der Gallenflüssigkeit nicht vor?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Cholesterin"
+      },
+      {
+       "l": "b",
+       "text": "Albumin"
+      },
+      {
+       "l": "c",
+       "text": "Phospholipide"
+      },
+      {
+       "l": "d",
+       "text": "Bikarbonat"
+      },
+      {
+       "l": "e",
+       "text": "Bilirubin"
+      }
+     ],
+     "solution": [
+      "b"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 22,
+     "type": "mc",
+     "text": "Welche Aussagen zur Resorption der Nährstoffe sind richtig?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Die Resorption der Nährstoffe beginnt im Duodenum und ist in der Regel nach Passage des Jejunums abgeschlossen."
+      },
+      {
+       "l": "b",
+       "text": "Die Resorption der Nährstoffe ist unabhängig vom Alter."
+      },
+      {
+       "l": "c",
+       "text": "Vitamine können nur nach vorheriger Verdauung im Dickdarm resorbiert werden."
+      },
+      {
+       "l": "d",
+       "text": "Während Kohlenhydrate und Lipide direkt in das Blut resorbiert werden, gelangen Proteine auf dem Umweg über die Lymphe in das Blut."
+      },
+      {
+       "l": "e",
+       "text": "Im Dickdarm werden vor allem Wasser und Elektrolyte rückresorbiert."
+      }
+     ],
+     "solution": [
+      "a",
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 23,
+     "type": "mc",
+     "text": "Bei welchen Lipoproteinen ist der Anteil an Triglyceriden/Neutralfetten am größten?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "Chylomikronen"
+      },
+      {
+       "l": "b",
+       "text": "VLDL"
+      },
+      {
+       "l": "c",
+       "text": "LDL"
+      },
+      {
+       "l": "d",
+       "text": "HDL"
+      },
+      {
+       "l": "e",
+       "text": "IDL"
+      }
+     ],
+     "solution": [
+      "a"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 24,
+     "type": "mc",
+     "text": "Der Wirkstoff „Insulin“ wird in oraler Form nicht angeboten, da das Molekül im Verdauungstrakt zerstört würde. Welche Stoffe im Verdauungstrakt würden Insulin bei oraler Applikation zerstören?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 2]",
+     "k": 2,
+     "options": [
+      {
+       "l": "a",
+       "text": "Pankreaslipase"
+      },
+      {
+       "l": "b",
+       "text": "Speichel"
+      },
+      {
+       "l": "c",
+       "text": "Pepsin"
+      },
+      {
+       "l": "d",
+       "text": "Trypsin"
+      },
+      {
+       "l": "e",
+       "text": "Glukosidase (Ptyalin)"
+      }
+     ],
+     "solution": [
+      "c",
+      "d"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 25,
+     "type": "mc",
+     "text": "Wo findet hauptsächlich die Verstoffwechselung (Biotransformation) von Arzneistoffen statt?",
+     "stem": null,
+     "hint": "[Anzahl der korrekten Antworten: 1]",
+     "k": 1,
+     "options": [
+      {
+       "l": "a",
+       "text": "in der Magenschleimhaut"
+      },
+      {
+       "l": "b",
+       "text": "in den Darmzellen"
+      },
+      {
+       "l": "c",
+       "text": "im Dickdarm durch die zahlreichen Mikroorganismen"
+      },
+      {
+       "l": "d",
+       "text": "bereits im Mundspeichel"
+      },
+      {
+       "l": "e",
+       "text": "in der Leber"
+      }
+     ],
+     "solution": [
+      "e"
+     ],
+     "pages": [
+      5
+     ],
+     "unclear": [],
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "name": "Anatomie und Physiologie, Zuordnung",
+   "questions": [
+    {
+     "num": 1,
+     "type": "zuordnung",
+     "text": "Die paarig angelegten Speicheldrüsen geben als exokrine Drüsen ihre Sekrete in die Mundhöhle ab. Ordnen Sie die Fachbegriffe aus Liste 2 den Bezeichnungen in Liste 1 richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "Ohrspeicheldrüse"
+      },
+      {
+       "n": 2,
+       "text": "Unterzungenspeicheldrüse"
+      },
+      {
+       "n": 3,
+       "text": "Unterkieferspeicheldrüse"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Glandula sublingualis"
+      },
+      {
+       "l": "b",
+       "text": "Glandula thyreoidea"
+      },
+      {
+       "l": "c",
+       "text": "Glandula parotidea"
+      },
+      {
+       "l": "d",
+       "text": "Glandula submandibularis"
+      },
+      {
+       "l": "e",
+       "text": "Glandula renalis"
+      }
+     ],
+     "figure": false,
+     "solution": [
+      "1c",
+      "2a",
+      "3d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": ""
+    },
+    {
+     "num": 2,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt eine schematische Darstellung der Magenschleimhaut. Ordnen Sie die richtigen Begriffe den richtigen Positionen der Zeichnung zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Belegzellen"
+      },
+      {
+       "l": "b",
+       "text": "Basalzellen"
+      },
+      {
+       "l": "c",
+       "text": "Nebenzellen"
+      },
+      {
+       "l": "d",
+       "text": "Hauptzellen"
+      },
+      {
+       "l": "e",
+       "text": "Epitheloidzellen"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2a",
+      "3d"
+     ],
+     "pages": [
+      6
+     ],
+     "unclear": [],
+     "notes": "Positionen 1–3 nur als Pfeile/Zellbilder in der Abbildung."
+    },
+    {
+     "num": 3,
+     "type": "zuordnung",
+     "text": "In welcher Reihenfolge durchlaufen die Gallensäuren den enterohepatischen Kreislauf? Beginnen Sie am Bildungsort.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Duodenum (Zwölffingerdarm)"
+      },
+      {
+       "l": "b",
+       "text": "Vesica fellea (Gallenblase)"
+      },
+      {
+       "l": "c",
+       "text": "Vena portae (Pfortader)"
+      },
+      {
+       "l": "d",
+       "text": "Hepar (Leber)"
+      },
+      {
+       "l": "e",
+       "text": "Papilla duodeni major (Vater’sche Papille)"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1d",
+      "2b",
+      "3e",
+      "4a",
+      "5c"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Positionen 1.–5. als Kästchen-Kette gezeichnet."
+    },
+    {
+     "num": 4,
+     "type": "zuordnung",
+     "text": "Mit der Nahrung werden Triglyceride aufgenommen. In welcher Reihenfolge durchlaufen sie auf ihrem Weg durch den Körper die ausgewählten Stationen?",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": ""
+      },
+      {
+       "n": 2,
+       "text": ""
+      },
+      {
+       "n": 3,
+       "text": ""
+      },
+      {
+       "n": 4,
+       "text": ""
+      },
+      {
+       "n": 5,
+       "text": ""
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": "Milchbrustgang"
+      },
+      {
+       "l": "b",
+       "text": "Lungenvene"
+      },
+      {
+       "l": "c",
+       "text": "Darmzotte"
+      },
+      {
+       "l": "d",
+       "text": "Trikuspidalklappe"
+      },
+      {
+       "l": "e",
+       "text": "linker Venenwinkel"
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2a",
+      "3e",
+      "4d",
+      "5b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Positionen 1.–5. als Kästchen-Kette gezeichnet."
+    },
+    {
+     "num": 5,
+     "type": "zuordnung",
+     "text": "Die Abbildung zeigt die Zusammensetzung von vier Lipoproteinen in Prozent (nach Hatch und Lees). Ordnen Sie die Säulen der Abbildung (A - D) den Lipoproteinen der Liste richtig zu.",
+     "stem": null,
+     "liste1": [
+      {
+       "n": 1,
+       "text": "LDL"
+      },
+      {
+       "n": 2,
+       "text": "HDL"
+      },
+      {
+       "n": 3,
+       "text": "Chylomikronen"
+      },
+      {
+       "n": 4,
+       "text": "VLDL"
+      }
+     ],
+     "liste2": [
+      {
+       "l": "a",
+       "text": ""
+      },
+      {
+       "l": "b",
+       "text": ""
+      },
+      {
+       "l": "c",
+       "text": ""
+      },
+      {
+       "l": "d",
+       "text": ""
+      }
+     ],
+     "figure": true,
+     "solution": [
+      "1c",
+      "2d",
+      "3a",
+      "4b"
+     ],
+     "pages": [
+      7
+     ],
+     "unclear": [],
+     "notes": "Säulen A–D existieren nur in der Abbildung (Legende: „Triglyzeride (Neutralfett)“, „Cholesterol + -ester“, „Phosopholipide“, „Proteine“); als liste2 a–d erfasst (im Original Großbuchstaben A–D). Die Liste ist nur mit „Liste:“ überschrieben."
+    }
+   ]
+  }
+ ],
+ "catalogNotes": [
+  "Beide Lösungsseiten tragen die Überschrift „Anatomie und Physiologie, Lösungen“; Seite 1 (1–25) gehört zu den Übungsaufgaben, Seite 2 (1–5) zu den Zuordnungen.",
+  "Zuordnung-Seiten sind separat ab 1 paginiert (Seitenzahlen 1–2 im Original = PDF-Seiten 6–7)."
+ ]
+}
