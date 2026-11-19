@@ -1,53 +1,35 @@
-// Vercel Function: load / save the learning data of one learner, identified by name.
-// Storage: private Vercel Blob store (not publicly readable). Saves are merged with what is stored,
-// so two devices never overwrite each other's answers.
-import { get, put } from '@vercel/blob'
-import { emptyProfile, mergeProfiles, slugName, type ProfileData } from '../src/lib/merge.js'
+// Vercel Function: load / save the learning data of the signed-in learner.
+// Requires "Authorization: Bearer <token>" from /api/auth. Storage: private Vercel Blob store.
+// Saves are merged with what is stored, so two devices never overwrite each other's answers.
+import { emptyProfile, mergeProfiles, type ProfileData } from '../src/lib/merge.js'
+import { json, readBlob, userFromRequest, writeBlob } from './_auth.js'
 
 const MAX_BYTES = 8 * 1024 * 1024
-const json = (data: unknown, status = 200) =>
-  new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store' } })
-
-async function load(slug: string): Promise<ProfileData | null> {
-  const r = await get(`profiles/${slug}.json`, { access: 'private', useCache: false })
-  if (!r || !r.stream) return null
-  const text = await new Response(r.stream).text()
-  return JSON.parse(text) as ProfileData
-}
 
 export async function GET(request: Request) {
-  const name = new URL(request.url).searchParams.get('name') ?? ''
-  const slug = slugName(name)
-  if (!slug) return json({ error: 'Name fehlt' }, 400)
+  const slug = userFromRequest(request)
+  if (!slug) return json({ error: 'Nicht angemeldet' }, 401)
   try {
-    const p = await load(slug)
-    return json({ exists: !!p, profile: p ?? emptyProfile(name.trim()) })
+    const p = await readBlob<ProfileData>(`profiles/${slug}.json`)
+    return json({ exists: !!p, profile: p ?? emptyProfile(slug.toUpperCase()) })
   } catch (e) {
     return json({ error: String(e) }, 500)
   }
 }
 
 export async function PUT(request: Request) {
+  const slug = userFromRequest(request)
+  if (!slug) return json({ error: 'Nicht angemeldet' }, 401)
   const body = await request.text()
   if (body.length > MAX_BYTES) return json({ error: 'Zu groß' }, 413)
   let incoming: ProfileData
-  try {
-    incoming = JSON.parse(body)
-  } catch {
-    return json({ error: 'Ungültige Daten' }, 400)
-  }
+  try { incoming = JSON.parse(body) } catch { return json({ error: 'Ungültige Daten' }, 400) }
   if (incoming?.app !== 'pharma-lernplattform') return json({ error: 'Ungültige Daten' }, 400)
-  const slug = slugName(incoming.name ?? '')
-  if (!slug) return json({ error: 'Name fehlt' }, 400)
   try {
-    const stored = await load(slug)
+    const path = `profiles/${slug}.json`
+    const stored = await readBlob<ProfileData>(path)
     const merged = stored ? mergeProfiles(stored, incoming) : { ...incoming, updatedAt: new Date().toISOString() }
-    await put(`profiles/${slug}.json`, JSON.stringify(merged), {
-      access: 'private',
-      addRandomSuffix: false,
-      allowOverwrite: true,
-      contentType: 'application/json',
-    })
+    await writeBlob(path, merged)
     return json({ ok: true, profile: merged })
   } catch (e) {
     return json({ error: String(e) }, 500)

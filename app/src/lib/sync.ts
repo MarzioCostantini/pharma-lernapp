@@ -8,12 +8,14 @@ import { emptyProfile, mergeProfiles, slugName, type ProfileData } from './merge
 type Status = 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
 const LS_USER = 'lern-user'
 const LS_OWNER = 'lern-db-owner'
+const LS_TOKEN = 'lern-token'
 
 const safeGet = (k: string) => { try { return localStorage.getItem(k) } catch { return null } }
 const safeSet = (k: string, v: string | null) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch { /* ignore */ } }
 
 let state: { user: string | null; status: Status; lastSync: number | null; error: string | null } = {
-  user: safeGet(LS_USER)?.toLocaleUpperCase('de-DE') ?? null,
+  // a stored user without a token (old name-only login) must sign in again
+  user: safeGet(LS_TOKEN) ? (safeGet(LS_USER)?.toLocaleUpperCase('de-DE') ?? null) : null,
   status: 'idle',
   lastSync: null,
   error: null,
@@ -48,32 +50,55 @@ async function writeLocal(p: ProfileData) {
   })
 }
 
-async function api(method: 'GET' | 'PUT', name: string, body?: ProfileData): Promise<ProfileData> {
-  const r = await fetch(method === 'GET' ? `/api/profile?name=${encodeURIComponent(name)}` : '/api/profile', {
+class AuthError extends Error {}
+
+async function api(method: 'GET' | 'PUT', body?: ProfileData): Promise<ProfileData> {
+  const token = safeGet(LS_TOKEN)
+  const r = await fetch('/api/profile', {
     method,
-    headers: body ? { 'content-type': 'application/json' } : undefined,
+    headers: { authorization: `Bearer ${token ?? ''}`, ...(body ? { 'content-type': 'application/json' } : {}) },
     body: body ? JSON.stringify(body) : undefined,
   })
+  if (r.status === 401) throw new AuthError('Bitte erneut anmelden.')
   if (!r.ok) throw new Error(`Server ${r.status}`)
   const d = await r.json()
   return d.profile as ProfileData
 }
 
-/** Sign in with a name: load that learner's data from the cloud (merging what this device has for the same name). */
-export async function login(rawName: string) {
+async function authRequest(action: 'login' | 'register', username: string, password: string) {
+  const r = await fetch('/api/auth', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ action, username, password }) })
+  const d = await r.json().catch(() => ({}))
+  if (!r.ok) throw new Error(d.error ?? `Server ${r.status}`)
+  return d as { token: string; username: string }
+}
+
+/** Sign in (or register) and load that learner's data from the cloud, merged with what this device has for the same user. */
+export async function login(rawName: string, password: string, mode: 'login' | 'register' = 'login') {
   const name = rawName.trim().replace(/\s+/g, '').toLocaleUpperCase('de-DE')
-  if (!slugName(name)) throw new Error('Bitte einen Namen eingeben.')
+  if (!slugName(name)) throw new Error('Bitte einen Benutzernamen eingeben.')
   set({ status: 'syncing', error: null })
-  const owner = safeGet(LS_OWNER)
-  const sameOwner = owner === slugName(name)
-  const remote = await api('GET', name)
-  const local = sameOwner ? await localProfile(name) : emptyProfile(name)
-  const merged = mergeProfiles({ ...remote, name }, local)
-  await writeLocal(merged)
-  safeSet(LS_OWNER, slugName(name))
-  safeSet(LS_USER, name)
-  set({ user: name, status: 'synced', lastSync: Date.now() })
-  if (local.progress.length) void pushNow()
+  try {
+    const { token, username } = await authRequest(mode, name, password)
+    safeSet(LS_TOKEN, token)
+    const owner = safeGet(LS_OWNER)
+    const sameOwner = owner === slugName(username)
+    const remote = await api('GET')
+    const local = sameOwner ? await localProfile(username) : emptyProfile(username)
+    const merged = mergeProfiles({ ...remote, name: username }, local)
+    await writeLocal(merged)
+    safeSet(LS_OWNER, slugName(username))
+    safeSet(LS_USER, username)
+    set({ user: username, status: 'synced', lastSync: Date.now() })
+    if (local.progress.length) void pushNow()
+  } catch (e) {
+    set({ status: 'idle' })
+    throw e
+  }
+}
+
+async function expire() {
+  safeSet(LS_TOKEN, null)
+  set({ user: null, status: 'idle', error: 'Sitzung abgelaufen – bitte erneut anmelden.' })
 }
 
 export async function logout() {
@@ -81,6 +106,7 @@ export async function logout() {
   await writeLocal(emptyProfile(''))
   safeSet(LS_OWNER, null)
   safeSet(LS_USER, null)
+  safeSet(LS_TOKEN, null)
   set({ user: null, status: 'idle', lastSync: null })
 }
 
@@ -93,12 +119,13 @@ async function pushNow() {
   if (!navigator.onLine) { set({ status: 'offline' }); return }
   set({ status: 'syncing' })
   try {
-    const merged = await api('PUT', name, await localProfile(name))
+    const merged = await api('PUT', await localProfile(name))
     // pick up answers made on other devices meanwhile
     const local = await localProfile(name)
     if (merged.progress.length > local.progress.length || merged.answers.length > local.answers.length) await writeLocal(mergeProfiles(merged, local))
     set({ status: 'synced', lastSync: Date.now(), error: null })
   } catch (e) {
+    if (e instanceof AuthError) { await expire(); return }
     set({ status: navigator.onLine ? 'error' : 'offline', error: String((e as Error).message ?? e) })
   }
 }
@@ -120,11 +147,11 @@ export async function refresh() {
   const name = state.user
   if (!name || !navigator.onLine) return
   try {
-    const remote = await api('GET', name)
+    const remote = await api('GET')
     const local = await localProfile(name)
     await writeLocal(mergeProfiles(remote, local))
     set({ status: 'synced', lastSync: Date.now() })
-  } catch { /* keep local */ }
+  } catch (e) { if (e instanceof AuthError) await expire() /* otherwise keep local */ }
 }
 
 if (typeof window !== 'undefined') {
