@@ -20,6 +20,7 @@ export interface Question {
   options?: Option[]
   liste1?: ListItem[]
   liste2?: Option[]
+  columns?: string[] // MC whose options are rows of a printed table: column headings; option text cells are separated by ' | '
   figure?: boolean // Zuordnung whose Liste 2 is only a drawing → show original image
   solution: string[] | null // from the Lösungsbogen, e.g. ["a","e"] or ["1d","2a","3b"]
   crop?: string // image of the question as it appears in the original PDF

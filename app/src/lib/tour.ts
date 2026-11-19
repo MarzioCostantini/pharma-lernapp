@@ -15,7 +15,6 @@ const steps: DriveStep[] = [
   { element: pick('fehlertraining'), popover: { title: 'Fehlertraining', description: 'Hier wiederholst du nur die Fragen, die du zuletzt falsch beantwortet hast.' } },
   { element: pick('themen'), popover: { title: 'Themen', description: 'Lerne gezielt ein Thema – z. B. Hormone oder Sinnesorgane. Dort kannst du auch alle Fragen in Originalreihenfolge durchgehen.' } },
   { element: pick('nav-pruefung'), popover: { title: 'Prüfungsmodus', description: 'Zufällige Fragen aus einem oder mehreren Themen. Die Auswertung siehst du erst am Ende – wie in der echten Prüfung.' } },
-  { element: pick('nav-pruefliste'), popover: { title: 'Prüfliste', description: 'Einige wenige Fragen konnten nicht 100 % sicher aus den PDFs übernommen werden. Hier vergleichst du sie mit dem Original und gibst sie frei.' } },
   { element: pick('user'), popover: { title: 'Dein Profil', description: 'Oben siehst du, wer angemeldet ist. Der grüne Punkt heißt: alles in der Cloud gespeichert – auf Handy und PC hast du denselben Lernstand.' } },
   { popover: { title: 'So beantwortest du Fragen', description: 'Wähle so viele Antworten, wie in der Frage angegeben sind, und tippe auf „Antwort prüfen“. Grün = richtig, Rot = falsch. Danach erklärt dir ein Fenster kurz, warum. Viel Erfolg!' } },
 ]

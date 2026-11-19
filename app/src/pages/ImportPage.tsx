@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 import { useContent } from '../lib/store'
 import { db } from '../lib/db'
 import { scheduleSync } from '../lib/sync'
@@ -63,7 +62,7 @@ export default function ImportPage() {
     <div className="mx-auto max-w-3xl space-y-6">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Neue Fragen importieren</h1>
-        <p className="mt-1 text-muted">Fragenkatalog und Lösungsbogen hochladen, Thema zuordnen, Ergebnis prüfen. Vorhandene Fragen werden nie überschrieben.</p>
+        <p className="mt-1 text-muted">Fragenkatalog und Lösungsbogen hochladen, Thema zuordnen, erkannte Fragen prüfen und übernehmen. Vorhandene Fragen werden nie überschrieben.</p>
       </div>
 
       <div className="card space-y-4 p-5">
@@ -97,7 +96,7 @@ export default function ImportPage() {
             <span className="text-muted">·</span>
             <span><b>{preview.qs.filter((q) => q.solution).length}</b> mit Lösung</span>
             <span className="text-muted">·</span>
-            <span><b>{preview.qs.filter((q) => q.reasons.length > 1).length}</b> mit Auffälligkeiten</span>
+            <span><b>{preview.qs.filter((q) => q.reasons.length > 0).length}</b> mit Auffälligkeiten</span>
             {preview.dupes > 0 && <><span className="text-muted">·</span><span className="text-warn"><b>{preview.dupes}</b> mögliche Dubletten</span></>}
           </div>
           <div className="max-h-[60vh] space-y-2 overflow-auto pr-1">
@@ -115,10 +114,10 @@ export default function ImportPage() {
           </div>
           {saved ? (
             <div className="rounded-xl bg-good-soft p-4 text-sm text-good">
-              Gespeichert. Die Fragen stehen in der <Link to="/pruefliste" className="font-semibold underline">Prüfliste</Link> und werden nach deiner Bestätigung in den Lernbereich übernommen.
+              Gespeichert. Die Fragen mit Lösung sind ab sofort im Lernbereich unter dem gewählten Thema.
             </div>
           ) : (
-            <button className="btn-primary w-full py-3" onClick={save}>Übernehmen (zur Prüfliste)</button>
+            <button className="btn-primary w-full py-3" onClick={save}>In den Lernbereich übernehmen</button>
           )}
         </div>
       )}

@@ -72,6 +72,11 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
     <div className="space-y-5">
       <Header q={q} />
       <div className="space-y-2.5" role={max > 1 ? 'group' : 'radiogroup'}>
+        {q.columns && (
+          <div lang="de" className="grid gap-2 px-4 pl-[3.25rem] text-[11px] font-semibold leading-tight text-muted sm:text-xs" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
+            {q.columns.map((c) => <span key={c} className="min-w-0 hyphens-auto [overflow-wrap:normal]">{c}</span>)}
+          </div>
+        )}
         {q.options?.map((o) => {
           const picked = chosen.includes(o.l)
           const isSol = sol.has(o.l)
@@ -96,7 +101,13 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
                   : picked ? 'border-accent bg-accent text-white' : 'border-line text-muted')}>
                 {state === 'hit' ? '✓' : state === 'wrong' ? '✕' : o.l}
               </span>
-              <span className="min-w-0 flex-1 font-medium">{o.text || <em className="font-normal opacity-80">(siehe Abbildung im Original)</em>}</span>
+              {q.columns ? (
+                <span className="grid min-w-0 flex-1 gap-2 font-medium tabular-nums" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
+                  {o.text.split(' | ').map((cell, ci) => <span key={ci} className="min-w-0">{cell}</span>)}
+                </span>
+              ) : (
+                <span className="min-w-0 flex-1 font-medium">{o.text || <em className="font-normal opacity-80">(siehe Abbildung im Original)</em>}</span>
+              )}
               {state === 'missed' && <span className="chip shrink-0 bg-good text-white">richtig</span>}
             </button>
           )

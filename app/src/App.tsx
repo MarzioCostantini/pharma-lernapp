@@ -7,7 +7,6 @@ import Dashboard from './pages/Dashboard'
 import TopicPage from './pages/TopicPage'
 import SessionPage from './pages/SessionPage'
 import ExamSetup from './pages/ExamSetup'
-import ReviewPage from './pages/ReviewPage'
 import SettingsPage from './pages/SettingsPage'
 import LoginPage from './pages/LoginPage'
 import { Icon } from './components/Icon'
@@ -17,7 +16,6 @@ const ImportPage = lazy(() => import('./pages/ImportPage'))
 const NAV = [
   { to: '/', label: 'Lernen', icon: 'home' as const, end: true, tour: 'nav-lernen' },
   { to: '/pruefung', label: 'Prüfung', icon: 'exam' as const, tour: 'nav-pruefung' },
-  { to: '/pruefliste', label: 'Prüfliste', icon: 'check' as const, tour: 'nav-pruefliste' },
   { to: '/einstellungen', label: 'Profil', icon: 'settings' as const, tour: 'nav-profil' },
 ]
 
@@ -78,7 +76,6 @@ export default function App() {
             <Route path="/thema/:topic" element={<TopicPage />} />
             <Route path="/lernen" element={<SessionPage />} />
             <Route path="/pruefung" element={<ExamSetup />} />
-            <Route path="/pruefliste" element={<ReviewPage />} />
             <Route path="/import" element={<Suspense fallback={<div className="text-muted">Lädt …</div>}><ImportPage /></Suspense>} />
             <Route path="/einstellungen" element={<SettingsPage />} />
           </Routes>
@@ -86,7 +83,7 @@ export default function App() {
       </main>
 
       {!inSession && (
-        <nav className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 pb-[env(safe-area-inset-bottom)] md:hidden">
+        <nav className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-20 grid grid-cols-3 pb-[env(safe-area-inset-bottom)] md:hidden">
           {NAV.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.end} data-tour={n.tour}
               className={({ isActive }) => clsx('flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold', isActive ? 'text-accent' : 'text-muted')}>

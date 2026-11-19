@@ -56,7 +56,6 @@ export default function SettingsPage() {
         <div className="label">Weitere Funktionen</div>
         <div className="flex flex-wrap gap-2">
           <Link to="/import" className="btn-outline">Neue PDFs importieren</Link>
-          <Link to="/pruefliste" className="btn-outline">Prüfliste</Link>
           <Link to="/" className="btn-outline" onClick={() => setTimeout(startTour, 400)}>Einführungstour</Link>
         </div>
       </section>

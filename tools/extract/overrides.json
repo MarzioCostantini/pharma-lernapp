@@ -1,34 +1,120 @@
 {
  "patho-onko|0|21": {
-  "reasons": [
-   "Darstellung: Tabellenspalten wurden mit „ – “ verbunden (im Original eine zweispaltige Tabelle) – bitte mit dem Originalbild vergleichen"
-  ]
+  "columns": [
+   "Eigenschaft",
+   "Erläuterungen"
+  ],
+  "options": [
+   {
+    "l": "a",
+    "text": "Ätzend | Gewebezerstörung"
+   },
+   {
+    "l": "b",
+    "text": "Allergen | überschießende Abwehrreaktion gegen bestimmte Stoffe"
+   },
+   {
+    "l": "c",
+    "text": "Teratogen | Fruchtentwicklungsstörung während der Schwangerschaft"
+   },
+   {
+    "l": "d",
+    "text": "Mutagen | vorübergehende Gesundheitsschäden"
+   },
+   {
+    "l": "e",
+    "text": "Kanzerogen | krebserzeugend"
+   }
+  ],
+  "stem": null,
+  "resolved": true,
+  "note": "Tabelle wie im Original, Spalten im App-Layout dargestellt"
  },
  "chemie|0|1": {
-  "reasons": [
-   "Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen"
-  ]
+  "columns": [
+   "Formelzeichen",
+   "Massenzahl",
+   "Anzahl Protonen",
+   "Anzahl Neutronen",
+   "Anzahl Elektronen"
+  ],
+  "options": [
+   {
+    "l": "a",
+    "text": "H | 1 | 1 | 1 | 1"
+   },
+   {
+    "l": "b",
+    "text": "D | 2 | 1 | 1 | 1"
+   },
+   {
+    "l": "c",
+    "text": "D | 2 | 2 | 2 | 1"
+   },
+   {
+    "l": "d",
+    "text": "T | 3 | 2 | 1 | 1"
+   },
+   {
+    "l": "e",
+    "text": "T | 3 | 1 | 2 | 2"
+   }
+  ],
+  "stem": null,
+  "resolved": true,
+  "note": "Tabelle wie im Original, Spalten im App-Layout dargestellt"
  },
  "chemie|0|3": {
-  "reasons": [
-   "Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen"
-  ]
+  "columns": [
+   "Massezahl",
+   "Anzahl Protonen",
+   "Anzahl Neutronen",
+   "Anzahl Elektronen"
+  ],
+  "options": [
+   {
+    "l": "a",
+    "text": "40 | 20 | 20 | 20"
+   },
+   {
+    "l": "b",
+    "text": "42 | 20 | 22 | 22"
+   },
+   {
+    "l": "c",
+    "text": "43 | 20 | 21 | 20"
+   },
+   {
+    "l": "d",
+    "text": "46 | 20 | 26 | 20"
+   },
+   {
+    "l": "e",
+    "text": "48 | 20 | 24 | 24"
+   }
+  ],
+  "stem": null,
+  "resolved": true,
+  "note": "Tabelle wie im Original, Spalten im App-Layout dargestellt"
  },
  "recht|0|64": {
   "figure": true,
-  "reasons": [
-   "Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen"
-  ]
+  "resolved": true
  },
  "recht|0|65": {
   "figure": true,
-  "reasons": [
-   "Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen"
-  ]
+  "resolved": true
  },
  "recht|0|42": {
-  "reasons": [
-   "Im Original ist die fünfte Antwort fälschlich mit „a)“ statt „e)“ beschriftet – hier als e) geführt"
-  ]
+  "resolved": true
+ },
+ "immuno-ppk|0|2": {
+  "resolved": true
+ },
+ "gesundheitsoekonomie|0|58": {
+  "resolved": true
+ },
+ "haut-ppk|0|14": {
+  "resolved": true
  }
 }

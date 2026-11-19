@@ -122,12 +122,14 @@ def main():
                         reasons += [f'Lösung: {f}' for f in ent['flags']]
                     reasons.append('Text per Texterkennung gelesen – noch nicht mit dem Original abgeglichen')
                 o = OVR.get(qid, {})
-                for fld in ('text', 'stem', 'hint', 'options', 'liste1', 'liste2', 'figure'):
+                for fld in ('text', 'stem', 'hint', 'options', 'liste1', 'liste2', 'figure', 'columns'):
                     if fld in o:
                         q[fld] = o[fld]
                 if 'solution' in o:
                     key = o['solution']
                 reasons += o.get('reasons', [])
+                if o.get('resolved'):
+                    reasons = []  # checked by hand against the original page image
                 if key is None:
                     reasons.append('Keine Lösung im Lösungsbogen gefunden')
                 elif q['type'] == 'mc':
@@ -175,7 +177,7 @@ def main():
                     'source': {'qFile': e['qName'], 'lFile': e['lName'], 'pages': q.get('pages') or [pg0],
                                'origin': 'verified' if verified else q.get('source', 'ocr')},
                 }
-                for fld in ('hint', 'k', 'stem', 'options', 'liste1', 'liste2', 'figure', 'notes'):
+                for fld in ('hint', 'k', 'stem', 'options', 'liste1', 'liste2', 'figure', 'notes', 'columns'):
                     if q.get(fld) not in (None, [], ''):
                         item[fld] = q[fld]
                 if dup:

@@ -1,6 +1,6 @@
 # Prüfbericht
 
-1122 Fragen, davon 1113 ohne Befund, 9 zur Prüfung.
+1122 Fragen, davon 1122 ohne Befund, 0 zur Prüfung.
 
 ## hormone-nmg (30 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Die Fragen-PDF enthält handschriftliche Markierungen einer/s Lernenden (rote Kreise, Buchstaben, Zeichnung im Regelkreis von Zuordnung 1); ignoriert. Lösungen ausschließlich aus dem Lösungsbogen.
@@ -14,11 +14,9 @@
 - **Katalog:** Hinweis: Beide Abschnitte stehen unter der Überschrift „PHYSIK“; Seitenzählung der Zusatz-Übungsaufgaben beginnt im PDF neu bei 1 (Bildseiten 7–9).
 - **Katalog:** Hinweis: Lösung zu Übungsaufgabe 13 im Entwurf war Konflikt (OCR a,e vs. Glyphen d,e); Lösungsbogen zeigt eindeutig „d, e“.
 
-## chemie (32 Fragen, 2 zur Prüfung)
+## chemie (32 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Seitenzahlen in 'pages' = Bildindex der Fragen-PDF (p01–p09); die Zusatz-Übungsaufgaben haben eigene gedruckte Seitennummern 1–4 (= Bilder p06–p09).
 - **Katalog:** Hinweis: Lösungsbogen: Seite 1 'Lösungen zu den Übungsaufgaben' (1–23), Seite 2 'Lösungen zu den Zusatz-Übungsaufgaben' (1–9); alle Lösungen vorhanden und lesbar.
-- CHEMIE, Übungsaufgaben Nr. 1: Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen
-- CHEMIE, Übungsaufgaben Nr. 3: Darstellung: Tabellenzeilen, Zellen mit „ | “ getrennt (im Original eine Tabelle) – bitte mit dem Originalbild vergleichen
 
 ## biologie (42 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Lösungsbogen hat zwei Seiten: 'Lösungen zu den Übungsaufgaben' (1–34) und 'Lösungen zu den Zusatz-Übungsaufgaben' (1–8); alle Nummern stimmen mit dem Fragen-PDF überein.
@@ -36,9 +34,8 @@
 - **Katalog:** Hinweis: Zuordnungsteil (Dateiseiten 4–5) ist im PDF separat mit Seitenzahlen 1–2 paginiert; 'pages' verwendet die Dateiseitennummern.
 - **Katalog:** Hinweis: Zuordnung 6 – Lösung im Lösungsbogen gut lesbar (1a, 2b, 3a, 4b, 5b); der Lösungs-Entwurf hatte sie fälschlich als unlesbar markiert.
 
-## immuno-ppk (25 Fragen, 1 zur Prüfung)
+## immuno-ppk (25 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Haupttitel „IMMUNOLOGIE“ über beiden Abschnitten. Zuordnungen beginnen auf eigener Seite (Seite 6 der Datei, gedruckte Seitenzahl 1).
-- Krankheitslehre und Therapie, Übungsaufgaben Nr. 2: Unklar im Original: Bindestrich in „Response-Syndroms“ evtl. als Halbgeviertstrich (–) gesetzt; als „-“ übernommen
 
 ## sinne-nmg (20 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Zuordnungen-Seite (Fragen-PDF Seite 5) trägt die gedruckte Seitenzahl 1.
@@ -71,21 +68,16 @@
 ## pharmakologie (40 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Lösungsbogen-Überschriften: „Lösungen zu den Übungsaufgaben single“ ↔ Übungsaufgaben (MC 1–32); „Lösungen zu den Übungsaufgaben Zuordnung“ ↔ Übungsaufgaben Zuordnung (1–8).
 
-## recht (120 Fragen, 3 zur Prüfung)
+## recht (120 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Abschnittsüberschriften im PDF: „RECHT“ / „Übungsaufgaben“ (Fragen 1–111) und „RECHT“ / „Übungsaufgaben Zuordnung“ (Zuordnungen 1–9, eigene Seitennummerierung 1–3 im Fragen-PDF = Seiten 32–34). Lösungsbogen: „Lösungen zu den Übungsaufgaben“ (1–111) und „Lösungen, Zuordnungen“ (1–9).
 - **Katalog:** Hinweis: Zuordnung 3 wurde im Draft fälschlich als MC erkannt; es ist eine Reihenfolge-Aufgabe (zuordnung).
-- RECHT, Übungsaufgaben Nr. 42: Im Original ist die fünfte Antwort fälschlich mit „a)“ statt „e)“ beschriftet – hier als e) geführt
-- RECHT, Übungsaufgaben Nr. 64: Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen
-- RECHT, Übungsaufgaben Nr. 65: Kasten/Abbildung aus dem Original ist nur im Originalbild enthalten – bitte Original ansehen
 
-## gesundheitsoekonomie (66 Fragen, 1 zur Prüfung)
+## gesundheitsoekonomie (66 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Heading printed as "GESUNDHEITSÖKONOMIE" / "Übungsaufgaben"; Lösungsbogen "GESUNDHEITSÖKONOMIE Lösungen" covers 1-66, matching all questions.
-- GESUNDHEITSÖKONOMIE, Übungsaufgaben Nr. 58: Unklar im Original: Schließende Klammer der Angabe „[Anzahl der korrekten Antworten: 1]“ im Original evtl. durch das Wasserzeichen verdeckt (sieht aus wie „|“) – als „]“ übernommen
 
-## patho-onko (40 Fragen, 1 zur Prüfung)
+## patho-onko (40 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Headings printed as "ALLGEMEINE PATHOLOGIE UND ONKOLOGIE" + "Übungsaufgaben" / "Übungsaufgaben Zuordnung"; matched to "Lösungen zu den Übungsaufgaben" / "Lösungen zu den Übungsaufgaben Zuordnung".
 - **Katalog:** Hinweis: Zuordnung 1 uses "Liste:" (single list) plus a figure with labels A–C.
-- Allgemeine Pathologie und Onkologie, Übungsaufgaben Nr. 21: Darstellung: Tabellenspalten wurden mit „ – “ verbunden (im Original eine zweispaltige Tabelle) – bitte mit dem Originalbild vergleichen
 
 ## histologie (20 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Übungsaufgaben 1 und 6 haben nur 3 Antwortmöglichkeiten (a–c).
@@ -118,9 +110,8 @@
 
 ## haut-nmg (20 Fragen, 0 zur Prüfung)
 
-## haut-ppk (20 Fragen, 1 zur Prüfung)
+## haut-ppk (20 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Überschrift 'HAUT' über dem Abschnitt; Lösungsbogen-Abschnitt 'Krankheitslehre und Therapie, Lösungen zu den Übungsaufgaben' (1–20) vollständig.
-- Krankheitslehre und Therapie, Übungsaufgaben Nr. 14: Unklar im Original: Ende der Einleitungszeile: Auslassungszeichen als „…“ gelesen, im Original evtl. drei einzelne Punkte „...“
 
 ## resp-nmg (30 Fragen, 0 zur Prüfung)
 - **Katalog:** Hinweis: Beide Abschnitte unter der Überschrift 'Respirationstrakt'; Seitenzählung der Zuordnungen beginnt neu bei 1 (PNG-Seiten 6–7).

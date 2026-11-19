@@ -156,7 +156,6 @@ export function toQuestions(drafts: Draft[], sols: Map<number, string[]>[], meta
     const reasons = [...d.flags]
     if (!sol) reasons.push('Keine Lösung im Lösungsbogen gefunden')
     else if (d.type === 'mc' && d.k && sol.length !== d.k) reasons.push(`Anzahl Lösungen ${sol.length} ≠ ${d.k}`)
-    reasons.push('Importiert – bitte mit dem Original vergleichen')
     return {
       id: `${meta.catalogId}|${d.sectionIndex}|${d.num}`,
       catalogId: meta.catalogId,
@@ -174,7 +173,7 @@ export function toQuestions(drafts: Draft[], sols: Map<number, string[]>[], meta
       liste2: d.type === 'zuordnung' ? d.liste2 : undefined,
       solution: sol,
       source: { qFile: meta.qFile, lFile: meta.lFile, pages: [d.page], origin: 'text' },
-      status: 'review',
+      status: 'ok', // reviewed by the user in the import preview before saving
       reasons,
     }
   })
