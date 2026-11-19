@@ -13,7 +13,7 @@ const safeGet = (k: string) => { try { return localStorage.getItem(k) } catch { 
 const safeSet = (k: string, v: string | null) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch { /* ignore */ } }
 
 let state: { user: string | null; status: Status; lastSync: number | null; error: string | null } = {
-  user: safeGet(LS_USER),
+  user: safeGet(LS_USER)?.toLocaleUpperCase('de-DE') ?? null,
   status: 'idle',
   lastSync: null,
   error: null,
@@ -61,7 +61,7 @@ async function api(method: 'GET' | 'PUT', name: string, body?: ProfileData): Pro
 
 /** Sign in with a name: load that learner's data from the cloud (merging what this device has for the same name). */
 export async function login(rawName: string) {
-  const name = rawName.trim().replace(/\s+/g, ' ')
+  const name = rawName.trim().replace(/\s+/g, '').toLocaleUpperCase('de-DE')
   if (!slugName(name)) throw new Error('Bitte einen Namen eingeben.')
   set({ status: 'syncing', error: null })
   const owner = safeGet(LS_OWNER)

@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { login } from '../lib/sync'
 
-// Usernames: no spaces, only letters, digits, dot, dash, underscore – so the same name is typed the same way everywhere.
-const clean = (v: string) => v.replace(/\s+/g, '').replace(/[^\p{L}\p{N}._-]/gu, '').slice(0, 40)
+// Usernames: always UPPERCASE, no spaces, only letters, digits, dot, dash, underscore – so the same name is typed the same way everywhere.
+const clean = (v: string) => v.replace(/\s+/g, '').replace(/[^\p{L}\p{N}._-]/gu, '').slice(0, 40).toLocaleUpperCase('de-DE')
 
 export default function LoginPage() {
   const [name, setName] = useState('')
@@ -30,11 +30,11 @@ export default function LoginPage() {
             value={name}
             onChange={(e) => setName(clean(e.target.value))}
             autoComplete="username"
-            autoCapitalize="none"
+            autoCapitalize="characters"
             autoCorrect="off"
             spellCheck={false}
             enterKeyHint="go"
-            placeholder="z. B. marzio"
+            placeholder="z. B. MARZIO"
             className="w-full rounded-xl border border-line bg-surface px-4 py-3.5 text-lg outline-none focus:border-accent focus:ring-4 focus:ring-accent/15"
           />
         </label>
