@@ -44,7 +44,7 @@ export default function SettingsPage() {
             </div>
           </div>
         </div>
-        <p className="text-sm text-muted">Melde dich auf jedem Gerät mit genau diesem Namen an – dann hast du überall denselben Lernstand.</p>
+        <p className="text-sm text-muted">Mit diesem Benutzernamen hast du auf jedem Gerät deinen Lernstand.</p>
         <div className="flex flex-wrap gap-2">
           <button className="btn-outline" onClick={() => flush()}>Jetzt speichern</button>
           <button className="btn-ghost" onClick={() => logout()}>Abmelden</button>

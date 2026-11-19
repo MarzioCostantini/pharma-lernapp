@@ -12,6 +12,7 @@ const PATHS = {
   back: 'M19 12H5m6 6-6-6 6-6',
   image: 'M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01',
   close: 'M6 6l12 12M18 6 6 18',
+  chevron: 'M6 9l6 6 6-6',
 }
 
 export type IconName = keyof typeof PATHS
