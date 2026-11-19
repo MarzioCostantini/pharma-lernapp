@@ -84,3 +84,12 @@ img { max-width: 100%; height: auto; }
   @starting-style { .fade-in { opacity: 0; transform: none; } }
   .bar-seg { transition: none; }
 }
+
+/* onboarding tour (driver.js) in the app's look */
+.driver-popover.lern-tour { border-radius: 18px; padding: 18px 18px 14px; max-width: min(340px, calc(100vw - 32px)); font-family: inherit; color: rgb(var(--ink)); box-shadow: 0 12px 40px rgb(15 32 45 / 0.25); }
+.driver-popover.lern-tour .driver-popover-title { font-size: 17px; font-weight: 700; }
+.driver-popover.lern-tour .driver-popover-description { font-size: 15px; line-height: 1.5; color: rgb(var(--muted)); }
+.driver-popover.lern-tour .driver-popover-progress-text { font-size: 12px; color: rgb(var(--muted)); }
+.driver-popover.lern-tour .driver-popover-navigation-btns button { min-height: 40px; padding: 6px 14px; border-radius: 10px; font: inherit; font-size: 14px; font-weight: 600; text-shadow: none; border: 1px solid rgb(var(--line)); background: rgb(var(--surface)); color: rgb(var(--ink)); }
+.driver-popover.lern-tour .driver-popover-next-btn { background: rgb(var(--accent)) !important; border-color: rgb(var(--accent)) !important; color: #fff !important; }
+.driver-popover.lern-tour .driver-popover-close-btn { color: rgb(var(--muted)); }

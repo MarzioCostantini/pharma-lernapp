@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { exportBackup, importBackup, type Backup } from '../lib/db'
 import { useContent } from '../lib/store'
 import { flush, logout, scheduleSync, useSync } from '../lib/sync'
+import { startTour } from '../lib/tour'
 
 export default function SettingsPage() {
   const [msg, setMsg] = useState<string | null>(null)
@@ -56,6 +57,7 @@ export default function SettingsPage() {
         <div className="flex flex-wrap gap-2">
           <Link to="/import" className="btn-outline">Neue PDFs importieren</Link>
           <Link to="/pruefliste" className="btn-outline">Prüfliste</Link>
+          <Link to="/" className="btn-outline" onClick={() => setTimeout(startTour, 400)}>Einführungstour</Link>
         </div>
       </section>
 

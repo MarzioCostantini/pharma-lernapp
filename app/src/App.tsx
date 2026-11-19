@@ -15,10 +15,10 @@ import { Icon } from './components/Icon'
 const ImportPage = lazy(() => import('./pages/ImportPage'))
 
 const NAV = [
-  { to: '/', label: 'Lernen', icon: 'home' as const, end: true },
-  { to: '/pruefung', label: 'Prüfung', icon: 'exam' as const },
-  { to: '/pruefliste', label: 'Prüfliste', icon: 'check' as const },
-  { to: '/einstellungen', label: 'Profil', icon: 'settings' as const },
+  { to: '/', label: 'Lernen', icon: 'home' as const, end: true, tour: 'nav-lernen' },
+  { to: '/pruefung', label: 'Prüfung', icon: 'exam' as const, tour: 'nav-pruefung' },
+  { to: '/pruefliste', label: 'Prüfliste', icon: 'check' as const, tour: 'nav-pruefliste' },
+  { to: '/einstellungen', label: 'Profil', icon: 'settings' as const, tour: 'nav-profil' },
 ]
 
 function SyncDot() {
@@ -53,13 +53,13 @@ export default function App() {
           </NavLink>
           <nav className="hidden gap-1 md:flex">
             {NAV.map((n) => (
-              <NavLink key={n.to} to={n.to} end={n.end}
+              <NavLink key={n.to} to={n.to} end={n.end} data-tour={n.tour}
                 className={({ isActive }) => clsx('press rounded-lg px-3 py-2 text-sm font-semibold', isActive ? 'bg-accent-soft text-accent' : 'text-muted hover:text-ink')}>
                 {n.label}
               </NavLink>
             ))}
           </nav>
-          <NavLink to="/einstellungen" className="press ml-auto flex min-w-0 max-w-[60%] items-center gap-2 rounded-full border border-line bg-surface py-1 pl-1 pr-3" aria-label={`Angemeldet als ${user}`}>
+          <NavLink to="/einstellungen" data-tour="user" className="press ml-auto flex min-w-0 max-w-[60%] items-center gap-2 rounded-full border border-line bg-surface py-1 pl-1 pr-3" aria-label={`Angemeldet als ${user}`}>
             <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-white">{user.trim()[0]?.toUpperCase()}</span>
             <span className="truncate text-sm font-semibold">{user}</span>
             <SyncDot />
@@ -88,7 +88,7 @@ export default function App() {
       {!inSession && (
         <nav className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 pb-[env(safe-area-inset-bottom)] md:hidden">
           {NAV.map((n) => (
-            <NavLink key={n.to} to={n.to} end={n.end}
+            <NavLink key={n.to} to={n.to} end={n.end} data-tour={n.tour}
               className={({ isActive }) => clsx('flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] font-semibold', isActive ? 'text-accent' : 'text-muted')}>
               <Icon name={n.icon} className="h-6 w-6" />
               {n.label}

@@ -88,6 +88,9 @@ export async function login(rawName: string, password: string, mode: 'login' | '
     await writeLocal(merged)
     safeSet(LS_OWNER, slugName(username))
     safeSet(LS_USER, username)
+    if (mode === 'register') safeSet('lern-tour-pending', '1')
+    // always land on the "Lernen" start page after signing in
+    if (typeof window !== 'undefined') window.location.hash = '#/'
     set({ user: username, status: 'synced', lastSync: Date.now() })
     if (local.progress.length) void pushNow()
   } catch (e) {
