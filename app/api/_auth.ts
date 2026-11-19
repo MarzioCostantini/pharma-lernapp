@@ -18,9 +18,17 @@ function secret(): string {
 }
 
 export async function readBlob<T>(path: string): Promise<T | null> {
-  const r = await get(path, { access: 'private', useCache: false })
-  if (!r || !r.stream) return null
-  return JSON.parse(await new Response(r.stream).text()) as T
+  // the blob service occasionally answers 5xx – retry briefly before giving up
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const r = await get(path, { access: 'private', useCache: false })
+      if (!r || !r.stream) return null
+      return JSON.parse(await new Response(r.stream).text()) as T
+    } catch (e) {
+      if (attempt >= 2) throw e
+      await new Promise((res) => setTimeout(res, 250 * (attempt + 1)))
+    }
+  }
 }
 
 export async function writeBlob(path: string, data: unknown) {
