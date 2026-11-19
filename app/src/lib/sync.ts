@@ -100,6 +100,10 @@ export async function login(rawName: string, password: string, mode: 'login' | '
 }
 
 async function expire() {
+  // account gone or token invalid: drop this device's copy too, so it can't resurrect deleted data
+  try { await writeLocal(emptyProfile('')) } catch { /* ignore */ }
+  safeSet(LS_OWNER, null)
+  safeSet(LS_USER, null)
   safeSet(LS_TOKEN, null)
   set({ user: null, status: 'idle', error: 'Sitzung abgelaufen – bitte erneut anmelden.' })
 }
