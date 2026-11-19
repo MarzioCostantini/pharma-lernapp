@@ -14,7 +14,7 @@ interface Props {
   submitted: boolean
 }
 
-function Header({ q }: { q: Question }) {
+function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
@@ -24,7 +24,13 @@ function Header({ q }: { q: Question }) {
       <h2 className="whitespace-pre-line text-lg font-bold leading-snug md:text-xl">
         <span className="mr-1.5 text-muted">{q.num}.</span>{q.text}
       </h2>
-      {q.hint && <p className="text-sm font-medium text-muted">{q.hint}</p>}
+      {(q.hint || counter) && (
+        <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm">
+          {/* original "[Anzahl der korrekten Antworten: k]" shown without the brackets */}
+          {q.hint && <span className="min-w-0">{q.hint.replace(/^\s*[[(]\s*/, '').replace(/\s*[\])|]\s*$/, '')}</span>}
+          {counter}
+        </div>
+      )}
       {q.stem && <p className="whitespace-pre-line text-[15px] leading-relaxed">{q.stem}</p>}
       {q.figure && <OriginalImage q={q} defaultOpen label="Abbildung ansehen" />}
     </div>
@@ -70,7 +76,12 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
 
   return (
     <div className="space-y-5">
-      <Header q={q} />
+      <Header q={q} counter={!submitted && (
+        <span className={clsx('ml-auto shrink-0 whitespace-nowrap tabular-nums', chosen.length === max && 'font-semibold text-accent')} aria-live="polite">
+          <span className="sm:hidden">{chosen.length}/{max} gewählt</span>
+          <span className="hidden sm:inline">{chosen.length} von {max} {max === 1 ? 'Antwort' : 'Antworten'} gewählt</span>
+        </span>
+      )} />
       <div className="space-y-2.5" role={max > 1 ? 'group' : 'radiogroup'}>
         {q.columns && (
           <div lang="de" className="grid gap-2 px-4 pl-[3.25rem] text-[11px] font-semibold leading-tight text-muted sm:text-xs" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
@@ -114,12 +125,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
         })}
       </div>
       {!submitted && (
-        <div className="space-y-2">
-          <p className="text-center text-sm text-muted" aria-live="polite">
-            {max > 1 ? `${chosen.length} von ${max} Antworten gewählt` : 'Eine Antwort wählen'}
-          </p>
-          <button className="btn-primary w-full py-3.5 text-base" disabled={chosen.length !== max} onClick={submit}>Antwort prüfen</button>
-        </div>
+        <button className="btn-primary w-full py-3.5 text-base" disabled={chosen.length !== max} onClick={submit}>Antwort prüfen</button>
       )}
     </div>
   )
