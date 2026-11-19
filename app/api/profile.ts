@@ -2,7 +2,7 @@
 // Storage: private Vercel Blob store (not publicly readable). Saves are merged with what is stored,
 // so two devices never overwrite each other's answers.
 import { get, put } from '@vercel/blob'
-import { emptyProfile, mergeProfiles, slugName, type ProfileData } from '../src/lib/merge'
+import { emptyProfile, mergeProfiles, slugName, type ProfileData } from '../src/lib/merge.js'
 
 const MAX_BYTES = 8 * 1024 * 1024
 const json = (data: unknown, status = 200) =>
