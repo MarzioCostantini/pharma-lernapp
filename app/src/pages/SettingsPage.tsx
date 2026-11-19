@@ -1,34 +1,11 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { exportBackup, importBackup, type Backup } from '../lib/db'
 import { useContent } from '../lib/store'
-import { flush, logout, scheduleSync, useSync } from '../lib/sync'
+import { flush, logout, useSync } from '../lib/sync'
 import { startTour } from '../lib/tour'
 
 export default function SettingsPage() {
-  const [msg, setMsg] = useState<string | null>(null)
   const { generatedAt, catalogs, all } = useContent()
   const { user, status, lastSync } = useSync()
-
-  const doExport = async () => {
-    const b = await exportBackup()
-    const blob = new Blob([JSON.stringify(b)], { type: 'application/json' })
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = `lernstand-${new Date().toISOString().slice(0, 10)}.json`
-    a.click()
-    URL.revokeObjectURL(a.href)
-  }
-  const doImport = async (f: File) => {
-    try {
-      await importBackup(JSON.parse(await f.text()) as Backup)
-      scheduleSync(100)
-      setMsg('Lernstand importiert und zusammengeführt.')
-    } catch (e) {
-      setMsg(`Import fehlgeschlagen: ${(e as Error).message}`)
-    }
-  }
-
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
@@ -58,19 +35,6 @@ export default function SettingsPage() {
           <Link to="/import" className="btn-outline">Neue PDFs importieren</Link>
           <Link to="/" className="btn-outline" onClick={() => setTimeout(startTour, 400)}>Einführungstour</Link>
         </div>
-      </section>
-
-      <section className="card space-y-3 p-5">
-        <div className="label">Sicherungskopie</div>
-        <p className="text-sm text-muted">Zusätzlich zur Cloud kannst du deinen Lernstand als Datei sichern und wieder einlesen.</p>
-        <div className="flex flex-wrap gap-2">
-          <button className="btn-primary" onClick={doExport}>Exportieren</button>
-          <label className="btn-outline cursor-pointer">
-            Importieren
-            <input type="file" accept="application/json" className="hidden" onChange={(e) => e.target.files?.[0] && doImport(e.target.files[0])} />
-          </label>
-        </div>
-        {msg && <p className="text-sm text-accent">{msg}</p>}
       </section>
 
       <section className="card space-y-2 p-5 text-sm">
