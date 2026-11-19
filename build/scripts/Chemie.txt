@@ -1,0 +1,5868 @@
+
+
+######## DATEI: Skript Chemie.pdf (81 Seiten, 1 ohne Text)
+
+--- Skript Chemie.pdf · Seite 1 ---
+ 
+ 
+1
+Grundlagen der Chemie 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Benzol 
+ 
+Der § 3 der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Pharmareferent /Geprüfte Pharmareferentin nennt für den 
+Fortbildungsgang folgende 4 Qualifikationsbereiche: 
+ 
+1. Naturwissenschaftliche und medizinische Grundlagen 
+2. Pharmakologie, Pharmakotherapie und Krankheitsbilder 
+3. Arzneimittelrecht, Gesundheitsmanagement und –ökonomie 
+4. Kommunikation, Pharmamarkt, Pharmamarketing 
+ 
+Die Qualifikationsbereiche 1 bis 3 werden durch die IHK schriftlich in Papier- oder elektronischer Form geprüft. 
+Für den Qualifikationsbereich 4 erfolgt die Prüfung bei der IHK mündlich im Rahmen eines Fachgesprächs. 
+Den ausführlichen Ablauf und weitere Details zu den Prüfungen entnehmen Sie bitte der oben genannten Verordnung  unter 
+https://www.bmbf.de/upload_filestore/upload/fvo_pdf/17_11_30_Pharmareferent.pdf  
+Die Inhalte des vorliegenden Skripts sind Gegenstand des farblich hervorgehobenen Qualifikationsbereiches. 
+
+--- Skript Chemie.pdf · Seite 2 ---
+ 
+ 
+2
+ 
+Zur Bearbeitung Ihres Skripts: 
+ 
+ 
+ 
+ 
+ 
+Hier steht die Thematik…
+ 
+ 
+eine fett gedruckte Überschrift leitet die Thematik des folgenden  Lernabschnittes ein. Im 
+ Inhaltsverzeichnis Ihres Skripts finden Sie diese Überschriften wieder. 
+ 
+ 
+Der Rahmenplan der DIHK nennt auf der Grundlage der Verordnung über die Prüfung zum 
+anerkannten Abschluss Geprüfter Pharmareferent / Geprüfte Pharmareferentin für die einzelnen 
+Lerninhalte die entsprechenden Lernziele in Form der so genannten Anwendungstaxonomien. In 
+Anlehnung hieran nennt das Skript diese Lernziele ebenfalls einleitend zu Beginn eines Kapitels: 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Anwendungstaxonomien des Rahmenplanes der DIHK beschreiben handlungsorientiert, wie 
+und in welchem Umfang die Qualifikationselemente in die Tätigkeiten des Geprüften 
+Pharmareferenten/der Geprüften Pharmareferentin eingehen. Sie sind auf das Ziel hin formuliert, 
+also den Abschluss Geprüfter Pharmareferent/Geprüfte Pharmareferentin. Dabei werden drei 
+Ebenen unterschieden: 
+ 
+ WISSEN 
+ 
+beschreibt den Erwerb von Kenntnissen (Daten, Fakten,  
+ 
+ 
+ 
+Sachverhalte), die notwendig sind, um Zusammenhänge zu  
+ 
+ 
+ 
+verstehen. 
+ VERSTEHEN  
+beschreibt das Erkennen und Verinnerlichen von  
+ 
+ 
+ 
+Zusammenhängen, um komplexe Aufgabenstellungen und  
+ 
+ 
+ 
+Problemfälle einer Lösung zuführen zu können. 
+ ANWENDEN  
+beschreibt die aus dem Verstehen der Zusammenhänge  
+ 
+ 
+ 
+resultierende Fähigkeit zu sach- und fachgerechtem Handeln. 
+ 
+Die Zuordnung der Anwendungstaxonomie sieht wie folgt aus: 
+ WISSEN 
+ 
+kennen, überblicken 
+ VERSTEHEN  
+ableiten, analysieren, auswerten, begründen, beurteilen,  
+ 
+ 
+ 
+bewerten, einordnen, einsehen, …  
+ ANWENDEN  
+abstimmen, anleiten, aufbereiten, ausüben, auswählen, 
+ 
+ 
+ 
+beachten, bearbeiten, beherrschen, berechnen,  
+ 
+ 
+ 
+berücksichtigen, darstellen, definieren, durchführen,  
+ 
+ 
+ 
+einleiten, einsetzen, einweisen, entwerfen, entwickeln,  
+ 
+ 
+ 
+erarbeiten, ergreifen, …  
+ 
+Indem Sie sich die Lernziele und die Bedeutung der Begriffe aus der Anwendungstaxonomie 
+bewusst machen, erfassen Sie die Tiefe und den Umfang, mit dem die nachfolgenden Inhalte des 
+jeweiligen Kapitels zu bearbeiten sind. 
+ 
+ 
+ 
+ 
+ 
+ 
+erläutern 
+Lernziele 1. Kapitel: 
+ 
+Text 
+
+--- Skript Chemie.pdf · Seite 3 ---
+ 
+ 
+3
+Wonach sind die Elemente im PSE 
+geordnet?  
+ 
+Auf welche beiden Forscher geht das 
+PSE zurück?  
+Der gelb umrandete Text zu Beginn eines Kapitels (rechts) 
+beinhaltet Übungsfragen zum jeweiligen Themenabschnitt, 
+die Sie nach der Bearbeitung zur Überprüfung Ihres 
+Verständnisses beantworten können. 
+ 
+Die Antworten entnehmen Sie dem Text! 
+ 
+ 
+ 
+Ein rot umrandetes Kästchen verweist auf thematisch 
+ 
+bedeutsame Schlagworte, deren Bedeutung Ihnen nach 
+ 
+der Bearbeitung des Textes geläufig sein sollte. Sie sollten 
+ 
+in der Lage sein, die Frage: „Was bedeutet das Schlagwort  
+xyz?“ beantworten zu können. Bei der Erklärung solcher Schlagworte handelt es sich meistens um 
+kurze Definitionen. 
+ 
+Für das Gesamtverständnis wichtige Worte oder Wortgruppen können fett-schwarz hinterlegt sein. 
+Sie können natürlich selbst weitere für Sie als wichtig erscheinende Textpassagen individuell 
+kennzeichnen, z.B. indem Sie den Text mit einem Marker farblich hinterlegen. 
+ 
+Außerdem finden Sie in Ihrem Skript manchmal markierte Internetlinks. Diesen geht der folgende 
+Hinweis voraus: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+z. B.: http://www.google.de  
+ 
+ 
+ 
+ 
+ 
+ 
+Am Ende eines jeden Kapitels fasst Ihr Skript nochmals wichtige Lerninhalte in Bezug auf die 
+eingangs genannten Lernziele in einem Textkasten zusammen.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Beispiel 
+ 
+Ergänzende Informationen oder Bildmaterial finden Sie auf den Internetseiten des 
+folgenden Links: 
+Zusammenfassung 1. Kapitel 
+
+--- Skript Chemie.pdf · Seite 4 ---
+ 
+ 
+4
+Bitte beachten Sie: 
+ 
+Dieses vorliegende Skript ist zur Nutzung im Rahmen des Fortbildungsganges zum Geprüften 
+Pharmareferenten bei der Pharmaakademie geeignet. 
+ 
+Quellenangaben wie Literaturhinweise und Links befinden sich zusammengefasst auf der(n) letzten 
+Seite(n) dieses Unterrichtsmittels. 
+ 
+Die Pharmaakademie ist nach besten Kräften bemüht, in diesem Skript nur Zutreffendes und 
+aktuelle Informationen anzubieten. Eine Garantie für die Vollständigkeit oder Richtigkeit 
+dieser Informationen können wir jedoch nicht übernehmen. 
+ 
+ 
+Das vorliegende Skript der Pharmaakademie enthält Links zu Webseiten. Die Pharmaakademie ist für 
+die Datenschutz-Policies oder den Inhalt dieser Webseiten nicht verantwortlich. Deren Nutzung 
+erfolgt somit auf eigenes Risiko des Nutzers. 
+ 
+Bei der Ansprache von Personen, Berufs- oder Amtsbezeichnungen wurde meistens nur das 
+männliche Substantiv im Text verwendet, um einen besseren Lesefluss zu ermöglichen. 
+Selbstverständlich sind in den entsprechenden Fällen im Sinne der Gleichberechtigung auch alle 
+weiblichen Personen, Berufs- oder Amtsbezeichnungen gemeint. Gleiches gilt im Einzelfall auch 
+umgekehrt. 
+Für Ihr Verständnis danken wir Ihnen. 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 5 ---
+ 
+ 
+5
+ 
+ 
+Inhalt 
+Kapitel 1 Grundlagen, Teil A .............................................................................................................................................................. 6 
+Chemie - Allgemeines und Anorganik ............................................................................................................................................... 7 
+Atomaufbau .............................................................................................................................................................................................. 10 
+Stoffe ............................................................................................................................................................................................................ 14 
+Verbindungen .......................................................................................................................................................................................... 15 
+Aggregatzustände .................................................................................................................................................................................. 16 
+Radioaktivität ............................................................................................................................................................................................ 18 
+Chemische Bindungen .......................................................................................................................................................................... 20 
+Chemische Reaktion .............................................................................................................................................................................. 24 
+Massenwirkungsgesetz ........................................................................................................................................................................ 26 
+ 
+Kapitel 2 Grundlagen, Teil B ........................................................................................................................................................... 28 
+Lösungen.................................................................................................................................................................................................... 29 
+Diffusion und Osmose ........................................................................................................................................................................... 31 
+Elektrolyte und Dissoziation ............................................................................................................................................................... 33 
+Säure, Base, Salz ....................................................................................................................................................................................... 34 
+pH-Wert....................................................................................................................................................................................................... 36 
+Puffer ............................................................................................................................................................................................................ 38 
+Luft ................................................................................................................................................................................................................ 39 
+ 
+Kapitel 3 Organik, Teil A ................................................................................................................................................................... 42 
+Organik -  Alkane und Alkylreste ....................................................................................................................................................... 43 
+Alkene .......................................................................................................................................................................................................... 46 
+Alkine ........................................................................................................................................................................................................... 48 
+Zyklische Kohlenwasserstoffe, Aromaten, Steran ...................................................................................................................... 50 
+Isomerie ...................................................................................................................................................................................................... 56 
+Alkohol ........................................................................................................................................................................................................ 59 
+Ether ............................................................................................................................................................................................................. 61 
+ 
+Kapitel 4 Organik, Teil B .................................................................................................................................................................... 63 
+Aldehyd und Keton, Aldosen und Ketosen ................................................................................................................................... 64 
+Carbonsäuren / Fettsäuren ................................................................................................................................................................. 70 
+Ester .............................................................................................................................................................................................................. 72 
+Aminosäuren ............................................................................................................................................................................................ 74 
+Organische Schwefel- und Stickstoffverbindungen ................................................................................................................. 78 
+Literaturverzeichnis:............................................................................................................................................................................... 81 
+Linkverzeichnis: ....................................................................................................................................................................................... 81 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 6 ---
+ 
+ 
+6
+ 
+Der Rahmenplan formuliert für die Thematik in diesem Skript folgende Zielsetzung: 
+„Es sollen Grundkenntnisse, die zum Verständnis der anderen Lernbereiche erforderlich sind, 
+vermittelt werden. Der Schwerpunkt ist hierbei auf Struktur, Stoffumsetzung und Reaktionsablauf zu 
+legen, insbesondere soweit sie zum Verständnis von Biochemie und Arzneimittelwirkungen 
+erforderlich sind. 
+ 
+ 
+ 
+Kapitel 1 Grundlagen, Teil A 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+kennen 
+ 
+ 
+ 
+unterscheiden 
+ 
+Lernziele 1. Kapitel: 
+ 
+Im ersten Kapitel lernen Sie den Atomaufbau, das Periodensystem der 
+Elemente und wichtige Begriffe, wie Element, Atom, Molekül, Reinstoff, 
+Gemenge, Legierung, Verbindung kennen.  
+ 
+Reagieren Elemente oder Stoffe miteinander, bilden Sie so genannte 
+chemische Verbindungen in verschiedenen, stoffabhängigen 
+Bindungsarten. Diese sollen Sie anschließend kennen und unterscheiden 
+können. 
+ 
+Die Elemente und deren Verbindungen sind in verschiedenen 
+Aggregatzuständen anzutreffen, so dass wir hier diese Thematik kurz 
+streifen, zumal sie schon im Skript „Grundlagen der Physik“ eine Rolle 
+gespielt hat. 
+ 
+Radioaktivität wird vertiefend wiederholt. Da Sie hier den grundlegenden 
+Aufbau eines Atoms kennen lernen, werden Sie die drei radioaktiven 
+Strahlungsarten besser verstehen und unterscheiden können.  
+ 
+Sie sollen unterscheiden lernen, was eine Oxidation und was eine 
+Reduktion ausmacht.  
+Es werden die Unterschiede zwischen Säure und Base dargelegt.  
+Sie lernen das Massenwirkungsgesetz kennen und werden erfahren, was 
+eine Gleichgewichtsreaktion von einer einfachen Reaktion unterscheidet.  
+
+--- Skript Chemie.pdf · Seite 7 ---
+ 
+ 
+7
+Wonach sind die Elemente im PSE 
+geordnet?  
+ 
+Auf welche beiden Forscher geht das 
+PSE zurück?  
+ 
+Wie heißen die Hauptgruppen?  
+ 
+Was besagt die Periodennummer eines 
+Hauptgruppenelements?  
+ 
+Nennen Sie Halogene!  
+ 
+Nennen Sie Vertreter der Edelgase!  
+ 
+Wo stehen die Elemente Natrium, 
+Calcium, Aluminium und Kalium im 
+PSE?  
+ 
+Chemie - Allgemeines und Anorganik 
+ 
+ 
+ 
+ 
+ 
+ 
+Grundsätzlich wollen wir die Chemie in zwei große Bereiche 
+unterteilen, die anorganische und die organische Chemie. 
+Die organische Chemie ist bis auf wenige Ausnahmen die 
+Chemie der Kohlenstoffverbindungen. Alles, was dieser 
+Definition nicht entspricht, ist damit der anorganischen 
+Chemie zuzurechnen.  
+Doch mitunter werden auch andere Einteilungen der Chemie 
+vorgenommen. So gibt es beispielsweise die  
+„analytische Chemie“, die „physikalische Chemie“ oder auch 
+die „Biochemie“, die Ihnen in einem späteren Skript noch 
+begegnen wird. 
+Eingangs möge folgende Definition der Chemie gelten: 
+ 
+Chemie: 
+Die Chemie ist die Wissenschaft, die sich mit den Stoffen, ihren reaktiven Umwandlungen und 
+ihren Verbindungen beschäftigt. 
+ 
+In diesem Satz kommen zwei wichtige Begriffe vor, „Stoffe“ und „Verbindungen“. Doch bevor es mit 
+der Begriffsklärung von Stoffen auf den nächsten Seiten losgeht, sei uns bewusst gemacht, dass die 
+Materie (also die gesamte stoffliche Welt) zunächst aus Grundstoffen, den chemischen Elementen 
+besteht.  
+Doch was sind Elemente? 
+ 
+Chemisches Element: 
+Die Elemente sind die Grundbestandteile unserer Materie und sie sind mit einfachen 
+chemischen Methoden nicht weiter zerlegbar. 
+Die Atome sind die kleinsten Teilchen eines Elements und besitzen alle die gleiche Anzahl 
+wichtiger Atombausteine, wodurch ihr Platz im Periodensystem der Elemente festgelegt ist. 
+ 
+Heute sind der Wissenschaft insgesamt 118 Elemente, aber nur 94 natürliche, bekannt. Alle 
+chemischen Elemente werden in einer Tabelle nach Eigenschaften geordnet, die man 
+Periodensystem der Elemente (= PSE) nennt.  Ein solches Periodensystem finden Sie auf der 
+nächsten Seite. 
+ 
+Der größte Teil der chemischen Elemente ist bei Zimmertemperatur fest (in obiger Darstellung mit 
+schwarzen Buchstaben), einige sind gasförmig (in der Abbildung mit roten Buchstaben), drei flüssig 
+(Quecksilber, Brom und Copernicium, mit blauen Buchstaben). 
+Schauen Sie nach, wo sich im Periodensystem die Edelgase befinden…  
+ 
+Genau, die Edelgase befinden sich auf der rechten Seite! 
+ 
+ 
+ 
+Schlagworte: Chemie, Periodensystem der Elemente, 
+Hauptgruppen, Metalle, Nichtmetalle, Halogene, 
+Edelgase 
+
+--- Skript Chemie.pdf · Seite 8 ---
+ 
+ 
+8
+ 
+
+--- Skript Chemie.pdf · Seite 9 ---
+ 
+ 
+9
+Die Elemente haben Namen bekommen und werden mittels einer festgelegten Buchstabenkennung 
+im Periodensystem der Elemente dargestellt, die Sie im Folgenden kennenlernen werden. 
+ 
+Etwa 1870 waren der Wissenschaft nur 63 Elemente bekannt, die in Abhängigkeit von ihrer 
+Atommasse und ähnlichen Eigenschaften durch die Wissenschaftler Mendelejew und Meyer 
+systematisch geordnet wurden. Das Periodensystem der Elemente (= PSE) war geboren. Dabei hatte 
+man festgestellt, dass sich die Eigenschaften der Elemente mit wachsender Protonenzahl periodisch 
+wiederholten. Beim heutigen PSE muss man eigentlich sagen, dass die Elemente nicht mehr nach 
+der Atommasse, sondern nach der Anzahl ihrer Protonen (= Ordnungszahl) geordnet vorliegen. Sie 
+ist beispielsweise das 18. Element „Argon“ schwerer als das 19. Element „Kalium“ (siehe Link unten 
+auf dieser Seite). 
+ 
+Die Elemente werden mit steigender Kernladung (Protonen sind positiv geladene 
+Elementarteilchen des Atomkerns!) entsprechend ihrer chemischen Eigenschaften in Perioden 
+(„Zeilen“) sowie Hauptgruppen („lange Spalten“) und Nebengruppen (mittlere Spalten) eingeteilt. 
+Da nur die Protonen als Elementarteilchen im Kern eine Ladung tragen, kann man statt 
+Protonenzahl auch Kernladungszahl sagen. Und da die Elemente nach ihrer Protonenzahl 
+geordnet sind, entspricht die Protonen- oder Kernladungszahl auch der so genannten 
+Ordnungszahl: Protonenzahl = Kernladungszahl = Ordnungszahl 
+ 
+Die Nebengruppenelemente dürften bei Ihrer bevorstehenden IHK-Prüfung keine große Rolle 
+spielen. Vielleicht merken Sie sich als Beispiel für ein Nebengruppenelement das Eisen. Es ist ein 
+wichtiger Bestandteil des roten Blutfarbstoffes „Hämoglobin“ und für unseren Sauerstofftransport 
+im Blut zuständig. Manchmal kann es passieren, dass vereinzelte Elemente, wie das szintigrafisch 
+bedeutungsvolle Radioelement Technetium ( Tc
+99
+43
+) in Prüfungsfragen vorkommen, Ordnungszahl 
+und Eigenschaften lassen sich dann aber der Fragestellung entnehmen. 
+ 
+Uns sollen hier im Skript „Grundlagen der Chemie“ neben den waagerecht angeordneten Perioden 
+nur die senkrecht aufgeführten Hauptgruppen des PSE (= HG) interessieren. 
+ 
+ 
+Die insgesamt 8 Hauptgruppen wurden mit Namen belegt. Lernen Sie diese gut: 
+ 
+ 
+1. Hauptgruppe = Alkalimetalle 
+ 
+2. Hauptgruppe = Erdalkalimetalle 
+ 
+3. Hauptgruppe = Borgruppe, Erdmetalle 
+ 
+ 
+4. Hauptgruppe = Kohlenstoffgruppe 
+ 
+5. Hauptgruppe = Stickstoffgruppe 
+ 
+6. Hauptgruppe = Sauerstoffgruppe (Chalkogene, „Erzbildner“)
+ 
+ 
+7. Hauptgruppe = Halogene („Salzbildner“)  
+ 
+8. Hauptgruppe = Edelgase 
+ 
+ 
+ 
+Die Hauptgruppennummer (1 bis 8) gibt an, wie viel Außenelektronen das Element besitzt. Hierbei 
+ 
+gibt es jedoch eine Ausnahme. Helium steht als Edelgas zwar in der 8. HG, hat aber nur zwei 
+ 
+Außenelektronen. Um das zu verstehen, ist erst einmal die Lektüre der nächsten Seiten zum 
+ 
+allgemeinen Atomaufbau sinnvoll.  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+
+--- Skript Chemie.pdf · Seite 10 ---
+ 
+ 
+10
+Welche Elementarteilchen kennen Sie 
+und wie sind diese geladen?  
+ 
+Welche Elementarteilchen haben 
+Masse?  
+ 
+Was sind Moleküle?  
+ 
+Was sind Isotope?  
+ 
+Was ist ein Mol?  
+ 
+Wie viele Masseteilchen hat Helium?  
+ 
+Atomaufbau 
+ 
+ 
+ 
+ 
+ 
+ 
+Atom: 
+das kleinste, mit chemischen Mitteln nicht weiter spaltbare 
+Teilchen eines chemischen Elements. Atom heißt im 
+Griechischen „unteilbar“.  
+Verbinden sich Atome desselben oder verschiedener 
+Elemente miteinander, so nennt man das ein Molekül.  
+ 
+Übrigens: das Atom ist mit physikalischen Mitteln, die 
+energiereicher sein können als chemische Umsetzungen, 
+weiter zerlegbar; doch haben die einzelnen Bestandteile dann 
+nicht mehr die charakteristischen chemischen Eigenschaften des jeweiligen Atoms/Elements. 
+ 
+Jede Atomart entspricht also einem Element. Elemente bzw. Atome können in unterschiedlichen 
+Massen vorkommen, so genannten Isotopen, was klar werden sollte, wenn Sie sich mit dem 
+Atomaufbau unten und auf den nächsten Seiten beschäftigen. 
+ 
+Die Atome der Elemente sind physikalisch zerlegbar in so genannte Elementarteilchen. Die 
+wichtigsten, angelehnt an das Atommodell nach Nils Bohr, heißen Elektronen, Protonen und 
+Neutronen. Hierbei bilden Protonen und Neutronen die Hauptmasse  mit jeweils ca. 1u (engl. 
+„unit“). Dabei ist u die Einheit der so genannten Atommasse. Ein u ist 1⁄12 der Masse eines Atoms 
+des Kohlenstoff-Isotops 12C. In der organischen oder Biochemie wird die Einheit auch Dalton (Da) 
+genannt. Man könnte ein u natürlich auch in der Basiseinheit kg angeben, was wegen der sehr 
+kleinen Zahl jedoch sehr umständlich wäre. 
+1u = 1,660 539 066… x 10 -27 kg. (Diese Umrechnung müssen Sie nicht lernen.)  
+ 
+Die Masse der Elektronen ist vernachlässigbar klein. Addiert man die Massen von Protonen und 
+Neutronen, erhält man also die Masse des Atoms = die Atommasse mit der Einheit u. 
+ 
+Protonen sind positiv geladene Elementarteilchen, die Elektronen sind negativ geladen und 
+die Neutronen sind neutral, haben also nur Masse, aber keine Ladung. 
+Da bei einem Atom die Protonenzahl immer gleich der Elektronenzahl ist, sind Atome nach außen 
+elektrisch neutral, denn die positiven und negativen Ladungen heben sich gegenseitig auf. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Atomkern, Hülle/Schalen, Atommasse, 
+Elementarteilchen, Aufenthaltswahrscheinlichkeiten, 
+Loschmidt-Zahl, Mol, Molekülmasse, Isotop 
+Elektronen 
+Protonen 
+Neutronen 
+Atomkern = Nucleus = Summe 
+aus Protonen und Neutronen 
+
+--- Skript Chemie.pdf · Seite 11 ---
+ 
+ 
+11
+Bezug nehmend auf das Atommodell nach Nils Bohr bzw. ähnlicher Modelle besitzt ein Atom einen 
+Atomkern und eine Atomhülle. Aus der Abbildung oben wird ersichtlich, dass im Atomkern die 
+Protonen und Neutronen zu finden sind und dass sich um den Kern herum die Elektronen bewegen. 
+Abhängig vom Abstand zum Atomkern sind die Elektronen auf unterschiedlichen Energiestufen 
+(Bahnen / Schalen oder Orbitalen) verteilt, die zugleich bestimmten 
+Aufenthaltswahrscheinlichkeiten der Elektronen entsprechen. 
+Die Protonen und Neutronen des Atomkerns werden zusammen auch Nukleonen („Kernteilchen“) 
+genannt. Ihre Summe ergibt die Nukleonenzahl (Nucleus = Kern). 
+ 
+Bis zu zwei Elektronen befinden sich meistens sehr dicht am Kern. Dieser Aufenthaltsraum ist die 
+K-Schale der Atomhülle, die mit 2 Elektronen als „voll besetzt“ gilt! 
+Weitere 8 Elektronen befinden sich maximal auf der nächsten Schale, der L-Schale und weitere 18 
+sind maximal auf der dritten Schale, der M-Schale. Insgesamt gibt es maximal 7 Schalen der 
+Atomhülle, die nach dem Alphabet K, L, M, N…, Q benannt sind.
+ 
+ 
+Die Zahl der 7 Perioden (Reihen) im PSE gibt an, wie viele Schalen das jeweilige 
+Hauptgruppenelement besitzt, z.B. : 
+Natrium: Es befindet sich im PSE in der 1. Hauptgruppe und in der 3. Periode. Da die HG-Nummer 
+die Anzahl der Außenelektronen symbolisiert und die Nummer der Periode die Anzahl der Schalen, 
+muss Natrium ein Außenelektron auf der äußersten von insgesamt 3 Schalen besitzen. Und so sieht 
+das aus: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Vergleichen Sie mit dem Periodensystem oben. 
+Natrium steht an der 11. Stelle im PSE. Es besitzt die Ordnungszahl 11. Diese Zahl entspricht der 
+Anzahl der Protonen im Kern = der Kernladungszahl und auch der Anzahl der Elektronen. Die 
+aufgerundete Massenzahl ist 23. Natrium hat also 23 Masseteilchen im Atom. Bei 11 Protonen, 
+erkennbar an der Ordnungszahl, ergibt die Differenz zu 23 die Anzahl der Neutronen, also 12. 
+ 
+ 
+ 
+11 
+ Na 
+23 
+Atomkern mit 
+11 Protonen und 
+12 Neutronen 
+K-Schale 
+Atomhülle mit K-, L- 
+und M-Schale 
+2e- 
+8e- 
+1e- 
+L-Schale 
+M-Schale 
+
+--- Skript Chemie.pdf · Seite 12 ---
+ 
+ 
+12
+Und hier das Helium-Atom: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Helium in der 1. Periode besitzt nur eine Schale, die K-Schale. Diese gilt bereits mit 2 Elektronen als 
+voll besetzt. Das Edelgas Helium ist deshalb in einem reaktionsträgen Zustand. Alle Edelgase sind 
+reaktionsträge. Im Atomkern von Helium gibt es insgesamt 4 Masseteilchen, 2 Protonen und 2 
+Neutronen. Das ergibt die Massenzahl 4. Einen solchen Kern nennt man Alpha-Teilchen. 
+ 
+Schauen wir uns bei Wasserstoff um. 
+ 
+Wasserstoff steht an der ersten Stelle im PSE. Es besitzt im Atomkern somit nur 1 Proton. Auf der 
+einzigen Schale, der K-Schale, verfügt es über 1 Elektron. Doch wenn man die Massenzahl genauer 
+betrachtet erkennt man, dass sie mit 1,007 auch beim Wasserstoff einen ungeraden Wert annimmt. 
+Das liegt daran, dass die Massenzahl ein Durchschnittswert aller in der Natur vorkommenden 
+Wasserstoff-Isotope (Wasserstoffatome mit unterschiedlichen Massen bzw. Neutronenzahlen) 
+darstellt. So gibt es auch Atome vom Element Wasserstoff, die im Kern 1 Neutron oder sogar 2 
+Neutronen besitzen. Das erklärt die Formulierung, dass Elemente aus Atomen bestehen. 
+Diese unterschiedlich schweren Atome mit unterschiedlicher Neutronenzahl, aber natürlich gleicher 
+Protonen- und Elektronenzahl, werden Isotope genannt. Sie stehen im PSE an der gleichen Stelle 
+(isos = gleich; topos = Ort), haben aber unterschiedliche Massen, bedingt durch eine 
+unterschiedliche Neutronenzahl. Daher ist die Massenzahl im PSE eine ungerade Zahl. Die Isotope 
+von Wasserstoff haben Namen bekommen und heißen: 
+ 
+• 
+Protium  
+(1 Proton und kein Neutron im Kern): hat mit einer relativen Häufigkeit von 
+ 
+ 
+ 
+99,98 % den weitaus größten Anteil am natürlich vorkommenden  
+ 
+ 
+ 
+Wasserstoff 
+ 
+• 
+Deuterium 
+(1 Proton und 1 Neutron im Kern): schwerer Wasserstoff 
+ 
+• 
+Tritium  
+(1 Proton und 2 Neutronen im Kern): überschwerer Wasserstoff 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+ He 
+4 
+2e- 
+
+--- Skript Chemie.pdf · Seite 13 ---
+ 
+ 
+13
+Die Stoffmenge (Einheit: Mol): 
+Es sei an dieser Stelle daran erinnert, dass Sie bereits im Skript „Grundlagen der Physik“ die 
+Stoffmenge als Basisgröße des SI kennengelernt haben. Die Einheit der Stoffmenge ist das Mol. 
+Dabei ist ein Mol die Anzahl von rund 6,022 x 1023 Teilchen. Bei diesen Teilchen könnte es sich z. B. 
+um Atome oder Moleküle abhängig vom Stoff (Element oder Verbindung) handeln. 
+ 
+Die Zahl 6,022 x 1023 ist die Loschmidt-Zahl bzw. Avogadro-Konstante. 
+ 
+Wenn man sich von einem Stoff das Molekulargewicht durch einfache Addition der Atommassen 
+berechnet, kann man ableiten, welche Masse die Anzahl von 6,022 x 1023 Teilchen dieses Stoffes 
+hätte. 
+ 
+Also machen wir das mal. Hier ein Beispiel: 
+ 
+Die Summenformel von Traubenzucker (= Glukose) lautet C6H12O6 
+In einem Molekül Glukose kommen somit 6 Kohlenstoffatome, 12 Wasserstoffatome und 6 
+Sauerstoffatome vor. 
+Im Periodensystem der Elemente sind die Atommassen ausgewiesen. Demnach besitzt ein Atom 
+Kohlenstoff die Masse 12u, ein Atom Wasserstoff die Masse 1u und ein Atom Sauerstoff die Masse 
+von 16u. 
+Daraus folgt für Glukose: 
+ 
+6 Atome Kohlenstoff im Molekül = 72u 
+12 Atome Wasserstoff im Molekül = 12u 
+6 Atome Sauerstoff im Molekül 
+= 96u 
+ 
+ 
+ 
+ 
+  180u 
+Addiert man nun die einzelnen Atommassen, so ergibt sich für die Molekülmasse eines Moleküls 
+Glukose der Wert von 180u. 
+ 
+Würde man nun 6,022 x 1023 Moleküle Glukose auf eine Waage legen, so würde diese 180g 
+anzeigen. 
+ 
+Damit ist die Loschmidt-Zahl ein Umrechnungsfaktor von der physikalischen Größe der 
+„Stoffmenge“ in die physikalische Größe der „Masse“. 
+Das nutzen selbstverständlich auch die Chemiker, denn wer möchte schon die Anzahl von 6,022 x 
+1023 Molekülen Glukose für 1 Mol mühevoll abzählen, wenn er statt dessen einfach 180g 
+Traubenzucker abwiegen kann…  
+ 
+Berechnen Sie selbst einmal, was 1 Mol Kochsalz (NaCl) wiegt. 
+ 
+Antwort: es sind rund 58 Gramm. 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 14 ---
+ 
+ 
+14
+Was versteht man unter dem Begriff 
+„Phase“? 
+ 
+Was ist ein Gemenge?  
+ 
+Welche Aggregatzustände sind Ihnen 
+bekannt?  
+ 
+Stoffe 
+ 
+ 
+ 
+ 
+ 
+ 
+Stoff: 
+Stellen wir uns nun die Frage, was Stoffe sind. 
+Eine Hilfe liefert zunächst die Unterteilung in Reinstoffe und 
+Gemische (Gemenge). Das erleichtert das Verständnis! 
+ 
+Reinstoffe: 
+bestehen nur aus ein und derselben Teilchenart eines Elements oder eines bestimmten Moleküls! Sie 
+sind durch einfache physikalische Methoden nicht weiter zerlegbar. Somit bestehen Reinstoffe 
+entweder aus einheitlichen Atomen oder einheitlichen Molekülen. 
+Um Reinstoffe zu beschreiben, erfasst man ihre entsprechenden Charakteristika wie z.B.: 
+ 
+Farbe 
+ 
+ 
+ 
+ 
+physikalische Eigenschaft 
+Geschmack 
+ 
+ 
+ 
+chemische Eigenschaft 
+Geruch  
+ 
+ 
+ 
+chemische Eigenschaft 
+Löslichkeit 
+ 
+ 
+ 
+chemische Eigenschaft 
+Dichte bei Zimmertemperatur 
+ 
+physikalische Eigenschaft 
+Siede- und Schmelzpunkte 
+ 
+physikalische Eigenschaften 
+ 
+Gemisch / Gemenge: 
+Ein Gemisch enthält mindestens zwei Reinstoffe. Ein Gemenge ist ein Gemisch aus Feststoffen. 
+Jedes Gemisch kann durch physikalische Methoden in seine stofflichen Bestandteile zerlegt 
+werden, d.h. die einzelnen Stoffe des Gemisches haben nicht miteinander reagiert. 
+Dabei kann man homogene und heterogene Gemische unterscheiden. 
+ 
+Die stofflichen Anteile des Gemisches nennt man Phasen. 
+Sind die unterschiedlichen Phasen mit bloßem Auge erkennbar, ist das Gemisch heterogen. Kann 
+man die einzelnen Phasen nicht voneinander unterscheiden, handelt es sich um ein homogenes 
+Gemisch. 
+ 
+Beispiele: 
+Homogenes Gemisch: 
+• 
+Raumluft 
+• 
+Tinte in Wasser 
+ 
+Heterogenes Gemisch: 
+• 
+Granitstein 
+• 
+Badeschaum 
+• 
+Bimsstein 
+• 
+ein Gemenge aus Salz und Pfeffer 
+ 
+Überlegen Sie: Ist Ihrer Meinung nach die Verbindung Kochsalz, NaCl, ein Reinstoff oder ein 
+Gemenge gemäß der obigen Definitionen? 
+Antwort: NaCl ist ein Reinstoff! 
+ 
+Und wie ist das z.B. bei Milch? 
+Antwort: Milch ist ein flüssiges homogenes Gemisch.  
+ 
+Im Skript zur Pharmazie spielen diese Begriffe ebenfalls eine wichtige Rolle, wenn es z.B. um die 
+Definition von Hautcremes geht. 
+ 
+ 
+ 
+Schlagworte: Reinstoffe, Gemenge, 
+homogen/heterogen, Phase, Legierung 
+ 
+Legierung:  
+Von einer Legierung ist die Rede, wenn ein homogenes 
+Gemisch mit metallischem Charakter vorliegt 
+(mindestens ein beteiligtes Element muss dabei ein 
+Metall sein). Eine Legierung aus Platin und Iridium ist 
+Ihnen z. B. bereits als Urmeter bzw. als Urkilogramm aus 
+dem Skript „Grundlagen der Physik“ bekannt  
+
+--- Skript Chemie.pdf · Seite 15 ---
+ 
+ 
+15
+Nennen Sie die Summenformel von 
+Wasser und skizzieren Sie seine 
+Strukturformel!  
+ 
+Verbindungen 
+ 
+ 
+ 
+ 
+Häufiger als einzelne Atome kommen in der Natur Moleküle 
+vor, also Verbindungen aus den einzelnen Atomen miteinander. Wie ist die Verbindung definiert 
+und auf welche Arten kann sie zustande kommen? 
+ 
+Verbindung: 
+In der Chemie entstehen Verbindungen, wenn Reinstoffe miteinander reagieren. Dabei verlieren 
+sich die Eigenschaften dieser Reinstoffe und es entstehen neue Reinstoffe mit neuen 
+Eigenschaften. 
+ 
+Als Grundbaustein der Materie haben wir die Elemente kennen gelernt. Reagieren die Atome der 
+einzelnen Elemente miteinander, so entstehen Moleküle („verbundene Atome“). Auch können 
+Atome mit Molekülen oder Moleküle mit anderen Molekülen reagieren. 
+In jedem Fall entstehen neue Reinstoffe = neue Verbindungen bzw. neue Moleküle. 
+ 
+Die Moleküle bzw. Verbindungen werden durch Angabe von Formeln dargestellt. Hierbei 
+unterscheidet man die Summenformeln von den Strukturformeln. In der Summenformel erhält 
+man die Angabe über die Gesamtheit der im Molekül vorkommenden Atome bzw. Elemente. So 
+kommen in einem Molekül Wasser H2O zwei Atome Wasserstoff und ein Sauerstoffatom vor. Üben 
+wir: 
+Wie viele Atome der jeweiligen Elemente besitzen Schwefelsäure und die Lauge 
+Aluminiumhydroxid? 
+ 
+H2SO4:  
+2 Atome Wasserstoff 
+ 
+ 
+1 Atom Schwefel 
+ 
+ 
+4 Atome Sauerstoff 
+ 
+Al(OH)3:  
+1 Atom Aluminium 
+ 
+ 
+3 Atome Sauerstoff 
+ 
+ 
+3 Atome Wasserstoff 
+ 
+Sie sehen, wenn bei einem Symbol eines Atoms keine Ziffer als Fußnote angegeben ist, wie 
+beispielsweise beim S in der Schwefelsäure, so handelt es sich automatisch immer um nur ein Atom, 
+welches in dem Molekül vorhanden ist. So ist es auch mit dem Atom Aluminium (Al) im 
+Aluminiumhydroxid. 
+ 
+Bei einer Strukturformel wird zweidimensional die räumliche Struktur des Moleküls angedeutet,  
+z. B.: 
+ 
+Wasser:      Strukturformel: 
+ 
+ 
+ 
+Summenformel: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+H2O 
+ 
+ 
+Methan:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CH4 
+ 
+ 
+ 
+ 
+Schlagworte: Summen- und Strukturformel, Verbindung, 
+Molekül 
+
+--- Skript Chemie.pdf · Seite 16 ---
+ 
+ 
+16
+Wie heißen die einzelnen 
+Umwandlungspunkte, bei denen sich 
+die Aggregatzustände ändern? 
+ 
+Aggregatzustände 
+ 
+ 
+ 
+Jedem ist eigentlich bekannt, dass die Stoffe in unserer 
+Umwelt entweder fest, flüssig oder gasförmig vorkommen. 
+Man nennt diese stofflichen Zustandsformen 
+„Aggregatzustände“. 
+Dabei haben Sie schon im Skript „Grundlagen der Physik“ davon gelesen, dass dies etwas mit  der 
+Wärme des Stoffes und den Teilchenbewegungen in diesem Stoff zu tun hat. 
+ 
+Aggregatzustände: 
+Die drei Aggregatzustände (fest, flüssig, gasförmig) sind also die Erscheinungsformen der Materie.  
+ 
+Im Gas überwiegt die Wärmebewegung über die Anziehungskräfte. Die Moleküle fliegen geradlinig 
+frei umher, bis sie an andere Teilchen anstoßen (Billardeffekt). Daher sind Gestalt und Rauminhalt 
+dieses Stoffes frei veränderlich.  
+ 
+ 
+Kaneiderdaniel, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=8669998  
+ 
+In Flüssigkeiten lagern sich zahlreiche Moleküle zu kleinen Gebilden zusammen, die ihrerseits dicht 
+nebeneinander liegen. Daher ist die Gestalt veränderlich und der Rauminhalt fest. Die Teilchen 
+müssen sich bei Bewegung zwischen den anderen Teilchen hindurch bewegen (Diffusion, 
+Brownsche Molekularbewegung).  
+ 
+ 
+Kaneiderdaniel, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=8346522  
+ 
+In festen Körpern bilden Moleküle meist Kristallgitter, in denen die Teilchen meist nur in ihrer 
+Ruhelage schwingen (z.B. Metalle), seltener entstehen amorphe (=„gestaltlose“, unregelmäßige) 
+Massen (z. B. Glas, Bitumen). 
+ 
+Schlagworte: Umwandlungspunkte, Aggregatzustände 
+
+--- Skript Chemie.pdf · Seite 17 ---
+ 
+ 
+17
+ 
+ 
+Kaneiderdaniel, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=8397550  
+ 
+ 
+Wann verändert sich der Aggregatzustand eines bestimmten Stoffes? 
+Die Übergänge zwischen den verschiedenen Aggregatzuständen haben spezielle Bezeichnungen 
+und spezielle Übergangsbedingungen, die bei Reinstoffen aus Druck und Temperatur bestehen. 
+Betrachten wir mal den Druck, der auf unseren Stoff von außen einwirkt. Wenn man den Druck von 
+außen erhöht, werden es die Teilchen nicht so leicht haben, zu entfliehen und das stoffliche System 
+zu verlassen. 
+In einem offenen Topf kocht erhitztes Wasser dann, wenn sein Dampfdruck den Luftdruck der 
+Umgebung übersteigt, üblicherweise bei 100 °C. Wie der Luftdruck variiert auch die 
+Siedetemperatur des Wassers mit dem Wetter und nimmt mit zunehmender Hohe über Normalnull 
+(Meter über dem Meeresspiegel) ab. In 2000 m Höhe kocht das Wasser bereits bei 93 °C, in 8000 m 
+Höhe bei 74 °C. 
+ 
+Der Aggregatzustand ist also von Druck und Temperatur abhängig. 
+ 
+Die Übergangstemperaturen (= Umwandlungspunkte) von einem Aggregatzustand in einen 
+anderen werden jeweils als Kondensations-, Siede-, Schmelz- und Erstarrungspunkt (bei Wasser 
+Gefrierpunkt) bezeichnet, dazu die beiden weniger geläufigen Sublimations- und 
+Resublimationspunkte. 
+ 
+Wechsel der Aggregatzustände(= Umwandlungspunkte): 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1: Schmelzen 
+(Schmelzpunkt) 4: Kondensieren (Kondensationspunkt) 
+2: Erstarren (Erstarrungspunkt) 
+5: Sublimieren (Sublimationspunkt) 
+3: Verdampfen (Siedepunkt) 
+6: Resublimieren (Resublimationspunkt) 
+ 
+ 
+ 
+ 
+ 
+Gasförmig 
+Fest 
+Flüssig 
+6 
+3 
+5 
+4 
+1 
+2 
+
+--- Skript Chemie.pdf · Seite 18 ---
+ 
+ 
+18
+Was versteht man unter Alpha-, Beta- 
+und Gamma-Strahlung?  
+ 
+Was ist die radioaktive Halbwertzeit?  
+ 
+Wann wurde die Radioaktivität entdeckt 
+und von wem?  
+ 
+Radioaktivität 
+ 
+ 
+ 
+ 
+ 
+Im Skript „Grundlagen der Physik“ war schon von 
+Radioaktivität die Rede. Hier nun noch einige Ergänzungen 
+dazu: 
+ 
+Radioaktivität: 
+ist die die Eigenschaft mancher chemischer Elemente (Radionuklide, Radioisotope), unter 
+Aussendung einer Strahlung und meistens Bildung anderer Elemente zu zerfallen (Kernzerfall). 
+ 
+1896 entdeckte Antoine Henri Becquerel, dass Uran enthaltende Stoffe eine Strahlung 
+ 
+aussenden, die undurchsichtige Stoffe durchdringen kann. Dies stellte er fest, als er in Papier 
+ 
+gehüllte photographische Platten geschwärzt vorfand. Zudem entdeckte er, dass bestimmte 
+ 
+Strahlung magnetisch ablenkbar ist. Weitere Wissenschaftler mit namhafter Forschung auf dem 
+ 
+Gebiet der natürlichen Radioaktivität waren Marie Curie, Pierre Curie und Ernest Rutherford. 
+ 
+ 
+ 
+Radioaktive Strahlungsarten: 
+ 
+Alphastrahlung, α-Strahlung besteht aus positiv geladenen Heliumkernen (= 2 Protonen + 2 
+Neutronen = Alphateilchen. Sie wird im elektrischen Feld zum Minuspol abgelenkt, hat eine hohe 
+Energie und aufgrund ihrer Masse nur eine geringe Eindringtiefe. Der Restkern, Tochterkern, hat 
+nach dem Vorgang also eine um 4 verringerte Nukleonenzahl und eine um 2 verringerte 
+Ordnungszahl. 
+ 
+Betastrahlung, β-Strahlung, bei der entweder Elektronen (β −) oder Positronen (β
++) den Kern mit 
+beinahe Lichtgeschwindigkeit verlassen.  
+Beim Beta-Minus-Zerfall wird im Kern ein Neutron in ein Proton umgewandelt. Die Nukleonenzahl 
+des Kerns ändert sich also nicht, aber die Ordnungszahl erhöht sich um 1. Beta-Minus-Strahlung lässt 
+sich z.B. durch wenige Meter Luft vollständig abschirmen. 
+Beim Beta-Plus-Zerfall wird im Kern ein Proton in ein Neutron umgewandelt. Dabei werden ein 
+Positron e+ und ein Elektron-Neutrino abgestrahlt. Die Nukleonenzahl des Kerns ändert sich dabei 
+wiederum nicht, aber die Ordnungszahl verringert sich um 1. 
+ 
+Gammastrahlung, γ -Strahlung ist eine Strahlung ohne Veränderung des Kerns. Dieser gibt 
+hochenergetische elektromagnetische Strahlung ab und geht dabei in einen Zustand geringerer 
+Energie über. Diese Strahlung hat ein hohes Durchdringungsvermögen. Oft tritt sie im Gefolge 
+anderer Kernzerfälle auf. Je nach Strahlungsquelle sind dicke Blei- oder Betonwände notwendig, um 
+die Strahlung abzuschirmen. 
+ 
+ 
+In der Natur kommen die Uran-, die Thorium- und die Actiniumzerfallsreihen vor, die von den 
+Elementen Uran, Thorium und Actinium ausgehen. Bei diesen Zerfallsreihen ist nach 
+Durchschreiten zahlreicher Zwischenstufen das Blei Endprodukt des Zerfalls. Die Geschwindigkeit 
+des radioaktiven Zerfalls wird durch die Halbwertszeit angegeben, die bei den verschiedenen 
+radioaktiven Elementen zwischen Bruchteilen von Sekunden und Millionen von Jahren betragen 
+kann.  
+Aufgrund der Kenntnis der Halbwertszeit und des Gehalts an radioaktiven Elementen und 
+Zerfallsprodukten kann z. B. auf das Alter eines fossilen Skelettfundes (14C) geschlossen werden.  
+Zur Messung der Radioaktivität wird die durch die radioaktive Strahlung bewirkte Ionisation der Luft 
+gemessen (mit Hilfe des so genannten Geiger-Müller-Zählrohrs). 
+ 
+Halbwertszeit: 
+ist bei radioaktiven Stoffen und instabilen Elementarteilchen die Zeit, in der jeweils die Hälfte der 
+Atome des Elements bzw. der Teilchen zerfallen ist. 
+Schlagworte: Alpha-, Beta-, Gamma-Strahlung, 
+Halbwertzeit 
+
+--- Skript Chemie.pdf · Seite 19 ---
+ 
+ 
+19
+ 
+Darstellung des Technetium-Zerfalls in einem Zerfallsschema, das die Halbwertszeit von 6 Stunden 
+und die als γ -Strahlung frei werdende Energie abbildet. Dieses Technetium-Isotop wird verbreitet in 
+der nuklearmedizinischen Diagnostik eingesetzt. Es wird z.B. an knochenaffine Bisphosphonate 
+gekoppelt, um im Skelett Stellen erhöhter Stoffwechselaktivität (Tumore, Metastasen, Wachstum) zu 
+lokalisieren. 
+ 
+Beispiel für eine Tc-Skelettszintigraphie mit deutlich verstärkten Anreicherungen im Gesichtsschädel 
+oder der Wirbelsäule. 
+ 
+Allgemein werden in der Medizin Radionuklide z.B. bei der Behandlung bösartiger Tumore oder der 
+Schilddrüsenüberfunktion /-vergrößerung (Strahlentherapie), in der Labordiagnostik und in der 
+bildgebenden Diagnostik (z. B. Szintigramm, Positronen-Emissions-Tomographie) eingesetzt (siehe 
+hierzu auch das Skript „Grundlagen der Physik“).  
+ 
+Je nachdem, ob die Radionuklide in der Natur vorkommen oder künstlich durch Kernreaktionen 
+erzeugt werden, unterscheidet man zwischen natürlicher oder künstlicher Radioaktivität. In 
+größeren Mengen können radioaktive Isotope im Kernreaktor durch Umwandlung natürlicher 
+Elemente mittels Neutronenbeschuss gewonnen werden. 
+ 
+Die Radioaktivität eines Strahlers wird in Becquerel (Bq) gemessen. 
+ 
+ 
+1 Becquerel = 1 radioaktiver Zerfall pro Sekunde 
+ 
+Die Größenordnung der Zerfälle macht meistens die Verwendung der Präfixe Kilo, Mega, Giga und 
+ 
+Tera notwendig (siehe Skript „Grundlagen der Physik“).  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 20 ---
+ 
+ 
+20
+Wonach streben alle Elemente?  
+ 
+Welche Bindungsarten kennen Sie und 
+wodurch werden diese jeweils 
+gekennzeichnet?  
+ 
+Nennen Sie Beispiele für die 
+entsprechenden Bindungen!  
+ 
+Chemische Bindungen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Chemische Bindung 
+Die chemische Bindung ist die Kraft, die den Zusammenhalt 
+zweier oder mehrerer Atome bzw. Moleküle bewirkt. 
+ 
+Atome chemischer Elemente haben das Bestreben, je nach der Stellung der Elemente im PSE durch 
+Abgabe, Aufnahme oder Paarbildung von Elektronen die Edelgaskonfiguration zu erreichen und 
+verbinden sich daher mehr oder weniger heftig mit Atomen von anderen Elementen oder desselben 
+Elements (chemische Reaktion). 
+ 
+Dabei scheint es für die Elemente erstrebenswert zu sein, einen energetisch niedrigen, 
+stabilen (d.h. reaktionsträgen) Zustand einzunehmen, wie ihn die Edelgase aufweisen. 
+Edelgaskonfiguration bedeutet, eine Atomhülle, also eine Elektronenverteilung, zu besitzen, 
+die der eines Edelgases entspricht, ohne dass es im Atomkern zu einer Veränderung der 
+Protonen- oder Neutronenzahl kommt. 
+ 
+Innerhalb der Verbindung/Molekül handelt es sich also immer noch um dasselbe Element (da sich 
+die Protonenzahl nicht verändert hat), jedoch um eine veränderte Atomhülle (mit einer Zunahme 
+oder Abnahme der Elektronenzahl). Für die meisten Elemente ist es erstrebenswert, entsprechend 
+den Edelgasen ab der 2. Periode im PSE 8 Außenelektronen (= 8 Elektronen auf der äußersten 
+Schale) zu besitzen. Das nennt man Oktettregel. Für die erste Periode ist die Edelgaskonfiguration 
+von Helium bereits mit 2 Elektronen auf der ersten und einzigen Schale erreicht: Aufnahme eines 
+Elektrons bei Wasserstoff H oder Abgabe bei Lithium Li. Gerade in den höheren Perioden gibt es von 
+der Oktettregel Abweichungen.  
+ 
+Man kann folgende Hauptbindungsarten unterscheiden: 
+ 
+Atombindung: 
+(= Elektronenpaarbindung, kovalente Bindung, Kovalenzbindung): 
+Hierbei entsteht die Bindung durch ein gemeinsames Elektronenpaar, das zwei Atomen 
+gleichzeitig angehört. Dadurch erreichen beide Atome die Edelgaskonfiguration. Fehlen mehr 
+Elektronen zu dieser sind auch Elektronenmehrfachbindungen möglich, z. B. Doppel- oder 
+Dreifachbindungen mit zwei beziehungsweise drei bindenden Elektronenpaaren. Die Elektronen 
+werden nicht übertragen, sondern treten in Wechselwirkung miteinander, da alle beteiligten 
+Bindungspartner in etwa gleich stark dazu tendieren, Elektronen aufzunehmen. 
+ 
+ 
+ 
+ 
+ 
+ 
+Beispiel: 4 Wasserstoffatome H mit je einem Elektron • und ein Kohlenstoffatom C mit vier  
+ 
+Elektronen • verbinden sich zu einem Molekül Methan CH4 mit vier Elektronenpaaren zwischen C 
+ 
+und H (C–H). 
+  
+Auch Atome ein und desselben Elements können Bindungen untereinander eingehen und 
+zweiatomige Moleküle bilden, mit Ausnahme der Edelgase. Dies betrifft besonders Gase der Luft 
+Schlagworte: Oktettregel, Edelgaskonfiguration, 
+Atombindung/Elektronenpaar, 
+Ionenbindung/Elektronentransfer, 
+Metallbindung/Elektronenwolke-Elektronengitter, 
+Komplexbindung 
+
+--- Skript Chemie.pdf · Seite 21 ---
+ 
+ 
+21
+(Sauerstoff O2, Stickstoff N2, Wasserstoff H2), aber auch Halogene, wie Fluor F2, Jod I2, Chlor Cl2 oder 
+Brom Br2. 
+Die Atombindung oder kovalente Bindung kommt in zwei Formen vor: 
+polare und unpolare (apolare) Atombindung 
+ 
+Um den Unterschied zu verstehen, braucht man den Begriff der Elektronegativität von Elementen. 
+Diese meint das Bestreben, Elektronen zur Vervollständigung der Edelgaskonfiguration anzuziehen 
+oder aufzunehmen. Wir wissen: es gibt Elemente, die gerne Elektronen abgeben, um das Ziel von 8 
+Außenelektronen (Edelgaskonfiguration) zu erreichen. Dazu gehören die Metalle, die man daher 
+elektropositive Elemente nennt und die links im PSE stehen. Auf der anderen Seite existieren 
+Elemente, die gerne Elektronen aufnehmen, so genannte elektronegative Elemente, wie die 
+Halogene (7. Hauptgruppe, rechts im PSE). 
+Zusammengefasst: elektropositive Elemente, also Metalle, finden sich im Periodensystem (PSE) links 
+von der Kohlenstoff-Hauptgruppe, elektronegative Elemente rechts davon.  
+Wir können also sagen, die Elektronegativität der Elemente nimmt im PSE bzw. innerhalb einer 
+Periode („Zeile“) von links nach rechts zu
+.  
+Innerhalb einer Gruppe („Spalte“) nimmt sie von oben nach unten ab
+, da die jeweiligen 
+Außenelektronen bei mehr Schalen weiter vom positiven anziehenden Kern entfernt sind. So ist 
+Fluor in seinem Bestreben, sich Elektronen anzueignen, aggressiver als das unter ihm stehende 
+Chlor, dieses wiederum elektronegativer als das tiefer folgende Brom etc. Die Kohlenstoffgruppe 
+bildet eine neutrale Mitte mit ausgeglichenen Tendenzen zur Elektronenaufnahme und -abgabe. 
+ 
+Die Elektronegativitätsdifferenz zwischen Bindungspartnern (Elementen) entscheidet darüber, 
+welche Bindungsart eingeschlagen wird. 
+Ist die Elektronegativitätsdifferenz hoch, d.h. befinden sich die reagierenden Elemente weit 
+voneinander entfernt im Periodensystem, z.B. ein stark elektropositives Element wie Natrium, und 
+ein starkes elektronegatives Element, wie Chlor, so findet eine vollständige 
+Elektronenübertragung von Natrium auf Chlor statt, und es entsteht keine Atombindung, sondern 
+eine Ionenbindung (Natriumchlorid = Kochsalz) zwischen den nunmehr geladenen Atomen (= 
+Ionen). 
+ 
+Ist die Elektronegativitätsdifferenz dagegen klein bzw. überhaupt nicht vorhanden, so kommt es 
+zur Ausbildung einer unpolaren Atombindung, bei der die beiden Bindungselektronen 
+gleichmäßig zwischen den Bindungspartnern (Atomen) verteilt werden. Dieses trifft man in 
+Verbindungen zwischen Kohlenstoff und Wasserstoff sowie zwischen Bindungen gleicher Elemente 
+untereinander an: C-C-Bindung, H2, O2, N2. Die unpolare Atombindung begegnet uns hauptsächlich 
+bei Verbindungen von Kohlenstoff und Wasserstoff, den Kohlenwasserstoffen (siehe Kapitel zur 
+Organischen Chemie). Dazu gehören Gase wie Methan, Propan und Butan, aber auch 
+Benzingemische und viele Verbindungen aus Erdöl. Sie sind fettlöslich (lipophil) und 
+wasserabweisend (hydrophob). Mit Waschbenzin lassen sich z.B. Fette entfernen, während Öl-
+verschmierte Hände sich mit reinem Wasser nicht waschen lassen. 
+ 
+Liegt die Elektronegativitätsdifferenz zwischen den beiden Extremen, so ergibt sich eine polare 
+Atombindung, bei der das elektronegativere Element die gemeinsamen Bindungselektronen vom 
+elektropositiveren Element zu sich hin verlagert, wobei ein positiver und ein negativer Pol (Dipol) 
+ausgebildet wird, also Teilladungen innerhalb des Moleküls entstehen. Eine der wichtigsten 
+polaren Atombindungen findet sich beim Wassermolekül (siehe unten, 
+Wasserstoffbrückenbindungen). Wasser löst andere polare Verbindungen (z.B. Zucker) oder 
+allgemein geladene Atome und Atomgruppen, viele Ionen (Salze). Diese Eigenschaft bezeichnet 
+man als wasserliebend (hydrophil) und fettabweisend (lipophob), weil Wasser unpolare 
+Verbindungen nicht lösen kann. Mit Molekülen, die sowohl polare als auch unpolare Anteile besitzen 
+(amphiphile Moleküle, Emulgatoren), kann man auch eine Vermischung von wässrigen Lösungen 
+mit Fetten erzielen (Emulsion), oder in Gestalt der Seifen und Waschmittel auch eine Aufnahme von 
+Fetten in Wasser erreichen. 
+ 
+Ionenbindung (ionische Bindung oder heteropolare Bindung): 
+Die Reaktionspartner erreichen durch Abgabe beziehungsweise Aufnahme von Elektronen 
+(=Elektronentransfer) die Edelgaskonfiguration. Dabei entstehen negativ geladene Anionen und 
+
+--- Skript Chemie.pdf · Seite 22 ---
+ 
+ 
+22
+positiv geladene Kationen, zwischen denen eine Bindung über elektrostatische Anziehungskräfte 
+erfolgt. 
+ 
+Besonders einfache Beispiele sind die Ionenbindungen zwischen Elementen der 1. und der 7. 
+Hauptgruppe (Halogene = „Salzbildner“) , z. B. Kochsalz = Natriumchlorid (siehe Abbildung unten). 
+Natrium erreicht die Edelgaskonfiguration durch Abgabe eines Elektrons und Chlor erreicht sie 
+durch Aufnahme des Elektrons. Natrium hat sein Elektron für alle Zeiten an Chlor übertragen, es fand 
+ein Elektronentransfer statt. Daraufhin entstehen elektrostatische Anziehungskräfte zwischen den 
+entgegengesetzt geladenen Ionen, die sich in einem Ionengitter anordnen und häufig Kristalle 
+bilden. Ihr Aufbau ist abhängig von der Ladung und den Größenverhältnissen der Ionen. 
+Ionenbindungen haben hohe Schmelz- und Siedepunkte. Die starken Anziehungskräfte zwischen 
+den Teilchen können durch Lösungsmittel, z. B. Wasser, überwunden werden. Feste (kristalline) 
+Ionenverbindungen leiten keinen elektrischen Strom. Im gelösten oder geschmolzenen Zustand 
+leiten sie elektrischen Strom, weil sich dann die elektrisch geladenen Teilchen frei bewegen 
+können. Das bedeutet auch, dass im wieder getrennten Zustand das Natriumion vom Chloridion 
+sein Elektron nicht zurück bekommt, die Atome verbleiben im geladenen Zustand.  
+ 
+ 
+ 
+2 Na + Cl2 ➔ 2 NaCl 
+ 
+Modell eines Ionengitters 
+ 
+Metallbindung: 
+Metalle sind elektropositive Elemente, die gern Außenelektronen abgeben, um die Edelgas-
+Konfiguration zu erreichen. Die resultierenden positiv geladenen Atomrümpfe (positiv geladene 
+Metallionen) bilden ein Metallgitter, in dem sich die abgegebenen Elektronen unterschiedlicher 
+Herkunft als negativ geladene Elektronenwolken frei bewegen, dabei die Metallionen 
+zusammenhalten bzw. binden. Die Bewegung der Elektronenwolken bedingt die elektrische 
+Leitfähigkeit, Wärmeleitfähigkeit und Biegsamkeit vieler Metalle, wie Kupfer Cu, Eisen Fe und 
+Aluminium Al. 
+ 
+Die folgende Abbildung zeigt ein Metallgitter mit positiven Atomrümpfen und frei beweglichen 
+(Außen-)Elektronen: 
+ 
+
+--- Skript Chemie.pdf · Seite 23 ---
+ 
+ 
+23
+ 
+ 
+Komplexbindung: 
+Die Komplexbindung als so genannte „Bindung höherer Ordnung“ sei nur erwähnt. Hier werden 
+einzelne Metallatome innerhalb größerer Moleküle von mehreren Bindungspartnern (Atome / 
+Atomgruppen) gleichzeitig gebunden, wie z.B. das Eisen-Atom im roten Blutfarbstoff (Hämoglobin). 
+Die Erforschung der Komplexbindung hat der Chemie aber ganz wesentliche Fortschritte auf 
+Gebieten wie der Färbung von Textilien, der Metallurgie, der Elektrochemie, der Biochemie etc. zu 
+verdanken. Die ersten fundierten Untersuchungen zur Komplexchemie stammen von dem 
+Schweizer Chemiker Alfred Werner (1866-1919). 
+ 
+Wasserstoffbrückenbindung: 
+Wasserstoffbrückenbindungen, auch kurz Wasserstoffbrücken oder H-Brücken sind chemische 
+Bindungen mit einer deutlich geringeren Bindungsenergie als sie die Atombindungen oder 
+Ionenbindungen aufweisen. Sie entstehen durch Wechselwirkungen polarisierter 
+Atombindungen, an denen Wasserstoff beteiligt ist (z.B. –OH, -NH2). Die partiellen 
+Ladungsdifferenzen dieser polaren Gruppen (Dipole) bauen schwache, elektrische 
+Anziehungskräfte auf, die besonders in den Sekundärstrukturen großer Moleküle, wie der DNA-
+Doppelhelix oder den Proteinen eine zentrale Rolle spielen. Auch zwischen Wassermolekülen 
+bestehen Wasserstoffbrückenbindungen, die den Zusammenhalt zu einem Wassertropfen 
+verständlichen machen (Kohäsionskräfte). 
+ 
+Schauen wir uns das zwischen zwei Wassermolekülen an (Wasser mit der Summenformel H2O): 
+ 
+ 
+ 
+ 
+H2O (Wasser) ist ein so genanntes Dipol-Molekül, da sich seine beiden Wasserstoffatome und das 
+Sauerstoffatom in einem bestimmten Winkel zu einander anordnen und dadurch auf der Seite des 
+Sauerstoff räumlich gesehen mehr Elektronen anzutreffen sind als auf der Seite der beiden 
+Wasserstoffatome: Wenn sich nun zwei Wassermoleküle nah genug kommen, bilden sich 
+Bindungen zwischen dem („positiven“) Wasserstoff des einen Moleküls und dem 
+(„negativen“) Sauerstoff des anderen Moleküls aus (siehe Zeichnung oben). Dies sind die 
+Wasserstoffbrückenbindungen.  
+ 
+Van-der–Waals–Bindungen (= Van-der-Waals-Kräfte), benannt nach einem holländischen Physiker, 
+stellen eine äußerst schwache Wechselwirkung dar, wie man sie zwischen unpolaren Molekülen 
+bzw. unpolaren Molekülbereichen antrifft, z.B. bei Kohlenwasserstoffen. Sie ergeben sich aus kleinen 
+Ladungsdifferenzen (kleine Dipole) infolge der Bewegung der Bindungselektronen in einem 
+Molekül. Sie wirken nur auf eng benachbarte Moleküle. 
+Anziehungskräfte zwischen zwei Wassermolekülen 
+
+--- Skript Chemie.pdf · Seite 24 ---
+ 
+ 
+24
+Was bedeuten die Begriffe exotherm 
+und  endotherm?  
+ 
+Definieren Sie Oxidation und 
+Reduktion!  
+ 
+Chemische Reaktion 
+ 
+ 
+ 
+ 
+ 
+ 
+Chemische Reaktion: 
+Jeder Vorgang, bei dem chemische Verbindungen 
+(Moleküle) gebildet oder zerlegt werden, ist eine chemische Reaktion. 
+ 
+Die Folge ist eine stoffliche Umwandlung. Wie bereits auf den vorherigen Seiten erwähnt, finden 
+solche Reaktionen mit dem Ziel statt, das die beteiligten Elemente möglichst eine 
+Edelgaskonfiguration erreichen. Die Wechselwirkungen, die zwischen den Elementen bei 
+chemischen Reaktionen stattfinden, sind im Wesentlichen immer Wechselwirkungen zwischen den 
+jeweiligen Außenelektronen. So haben Sie schon gesehen, dass sich gemeinsame Elektronenpaare 
+bilden können (= Atombindung) oder die Elektronen werden von dem einen Element auf das andere 
+verschoben (= Ionenbindung) oder die Außenelektronen bilden so genannte Elektronenwolken (= 
+Metallbindung). 
+Wie auch immer, es wird das Ziel verfolgt, auf der Außenschale auszusehen wie ein Edelgas. Das ist 
+der Fall, wenn das Element entweder nur 2 Elektronen auf seiner einzigen Schale, der K-Schale, 
+besitzt wie das Edelgas Helium. Wenn das Element 2 oder mehr Schalen besitzt, versucht es auf der 
+Außenschale 8 Elektronen zu besitzen. Letzteres ist die bereits erwähnte Oktettregel. 
+ 
+Überlegen Sie! Wie viele Elektronen besitzt z. B. das Element Kalium, wie viele Schalen hat es? Was 
+müsste Kalium im Rahmen einer chemischen Reaktion tun, um anschließend auszusehen wie ein 
+Edelgas? 
+ 
+Antwort: 
+Kalium steht im PSE in der 1. Hauptgruppe, 4. Periode. Es besitzt also ein Außenelektron auf der 
+äußersten, der 4. Schale. Prinzipiell gibt es für Kalium nun zwei Möglichkeiten, wie ein Edelgas in der 
+Hülle auszusehen: 
+Kalium könnte ein Elektron abgeben oder 7 Elektronen aufnehmen. Für Kalium ist es wohl leichter, 
+ein Elektron abzugeben als 7 weitere aufzunehmen, um Edelgaskonfiguration zu erlangen 
+(elektropositives Element). Und so gibt es tatsächlich im Rahmen einer chemischen Reaktion ein 
+Außenelektron ab, besitzt dann nur noch 3 Schalen und dort auf der äußersten aber 8 Elektronen. Es 
+ist außen nun konfiguriert wie das Edelgas Argon. 
+ 
+Doch wer hat das Elektron von Kalium aufgenommen? 
+Das könnte ein Element der 7. Hauptgruppe gewesen sein. Diese Elemente streben ja auch danach, 
+edelgaskonfiguriert zu sein. Doch bevor sie 7 Elektronen abgeben und ihre Schalenanzahl 
+verringern, nehmen sie lieber noch ein weiteres Elektron auf (elektronegatives Element). Diese Art 
+der eingegangenen Bindung zwischen den Elementen der ersten und siebten Hauptgruppe haben 
+Sie schon als Ionenbindung kennen gelernt. 
+ 
+Mit der Abgabe und Aufnahme von Elektronen im Rahmen von chemischen Bindungen kommen 
+weitere wichtige Begriffe ins Spiel: 
+ 
+Oxidation (klassisch): im ursprünglich Sinne versteht man unter Verbrennung eine exotherme = 
+Energie freisetzende Reaktion mit Sauerstoff (Oxygenium). Die Verbrennungsprodukte heißen 
+dementsprechend „Oxide“. Ein bekanntes Verbrennungsprodukt, welches bei der Verbrennung 
+organischer, also Kohlenstoff-haltiger Materialien (Holz, Kohle, Benzin, Wachs) entsteht, ist das 
+Kohlendioxid (CO2). 
+ 
+Oxidation (= Elektronenabgabe): 
+Im weiteren Sinne ist die Oxidation die Abgabe von Elektronen, 
+Schlagworte: Ausgangs- und Reaktionsprodukt, chem. 
+Gleichung, Gleichgewichtsreaktion, 
+exotherm/endotherm, Oxidation, Reduktion 
+
+--- Skript Chemie.pdf · Seite 25 ---
+ 
+ 
+25
+Zum Beispiel gibt bei der Reaktion von Natrium und Chlor zu Natriumchlorid das Natriumatom ein 
+Elektron an das Chloratom ab, Natrium wird also oxidiert. Im Gegenzug wird Chlor dabei reduziert 
+(siehe unten). 
+Im engeren Sinne versteht man unter Oxidation auch die Aufnahme von Sauerstoff oder den 
+Entzug von Wasserstoff (Dehydrierung). 
+ 
+Beispiele: 
+C + O2 ➔ CO2: dabei wird C oxidiert, es gibt Elektronen ab, bzw. nimmt auch  
+ 
+ 
+Sauerstoff auf 
+ 
+Im Skript „Grundlagen der Biochemie“ werden Sie die Oxidation des Wasserstoffs als 
+Knallgasreaktion bzw. Atmungskette in den Mitochondrien kennenlernen. Diese Reaktion: 2H2 + 
+O2 ➔ 2H2O, ist der grundlegende Energielieferant für den Aufbau unseres chemischen 
+Energieträgers ATP in unseren Zellen, weil es sich um eine Energie freisetzende Reaktion handelt. 
+ 
+Reduktion (= Elektronenaufnahme): 
+Analog zur obigen Definition ist die Reduktion die Aufnahme von Elektronen, bzw. im engeren 
+Sinne die Abgabe von Sauerstoff oder die Anlagerung von Wasserstoff. 
+ 
+Redoxreaktion: 
+Da oft Oxidation und Reduktion parallel auftreten, werden solche chemische Reaktionen 
+Redoxreaktionen genannt. 
+ 
+Beispiel: Entstehung der Ionenbindung im Kochsalz 
+ 
+Oxidation:  Na ⟶ Na+ + e−  
+ 
+Natrium gibt ein Elektron ab. 
+ 
+Reduktion: Cl + e− ⟶ C l−  
+ 
+Chlor durch Aufnahme dieses Elektrons reduziert. 
+ 
+Gesamtreaktion (Redoxreaktion): N a + C l ⟶ Na+ + Cl−  
+ 
+Es ist üblich, die Ausgangsstoffe einer Reaktion immer auf die linke Seite der Gleichung zu 
+schreiben. Die Reaktionsprodukte dagegen befinden sich auf der rechten Seite der Gleichung. Der 
+Pfeil symbolisiert deutlich, von wo nach wo die Reaktion abläuft. 
+Zählen Sie nach, auf der linken Seite stehen genauso viele Atome der jeweiligen Elemente, wie auf 
+der rechten. Das muss auch so sein, denn es kann doch schließlich nichts irgendwo verloren gehen 
+(Massenerhaltungssatz) …  
+ 
+Eine chemische Reaktion wird exotherm (= exergonisch) genannt, bei der Wärme (Energie) an die 
+Umgebung abgegeben wird. Das chemische System verliert Energie. 
+ 
+Eine chemische Reaktion wird endotherm (= endergonisch) genannt, bei der Wärme (Energie) aus 
+der Umgebung aufgenommen wird. Das chemische System wird dadurch energiereicher. 
+ 
+Es gibt auch chemische Reaktionen, die zeitgleich in beide Richtungen ablaufen können. Damit sind 
+die Ausgangsstoffe sozusagen auch Reaktionsprodukte und die Reaktionsprodukte werden im 
+nächsten Moment zum Ausgangsstoff. Solche Reaktionen werden Gleichgewichtsreaktionen (mit 
+Hin- und Rückreaktion) genannt. Bei anderen chemischen Reaktionen funktioniert das nicht. Sie 
+laufen nur in einer Richtung ab. Beispiel: Eisen verbindet sich mit Sauerstoff zu Eisenoxid. Doch von 
+allein wird aus Eisenoxid nicht wieder Eisen und Sauerstoff. 
+Auf den nächsten Seiten sollen die Gleichgewichtsreaktionen etwas näher betrachtet werden. 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 26 ---
+ 
+ 
+26
+Welche Bedeutung hat die 
+Massenwirkungskonstante?  
+ 
+Wie lautet das Massenwirkungsgesetz?  
+ 
+Bei welchen chemischen Gleichungen 
+findet das MWG Anwendung?  
+ 
+Was kennzeichnet einen Kata- 
+lysator?  
+ 
+Massenwirkungsgesetz 
+ 
+ 
+ 
+ 
+ 
+ 
+Das Massenwirkungsgesetz (MWG): 
+Das Massenwirkungsgesetz ist ein grundlegendes chemisches 
+Gesetz über den Verlauf chemischer 
+Gleichgewichtsreaktionen, nach dem der Quotient aus dem 
+Produkt der Konzentrationen der Reaktionsendprodukte und 
+dem Produkt der Konzentrationen der Ausgangsstoffe bei 
+bestimmten Temperatur und Druck konstant ist. 
+ 
+Der Zahlenwert k des Quotienten wird als Massenwirkungskonstante bzw. 
+Gleichgewichtskonstante bezeichnet. 
+Im Gleichgewichtszustand sind die Geschwindigkeiten der Bildung und des Zerfalls der 
+Produkte, das heißt der Hin- und der Rückreaktion gleich. 
+ 
+Kurzformulierung des MWG: Die Mengen der Ausgangs- und Endstoffe pendeln sich in einem 
+bestimmten Zahlenverhältnis (Reaktionsgleichgewicht) nach einer bestimmten Zeit ein 
+(abhängig von den Geschwindigkeiten der Hin- und Rückreaktion) 
+ 
+Gehen wir von dem Gedanken aus, dass in einem abgeschlossenen System keine Stoffe verloren 
+gehen, so sollten wir ferner annehmen, dass unsere chemische Reaktion sowohl eine Hin- als auch 
+eine Rückreaktion habe. Es bilden sich somit unentwegt aus den Ausgangsstoffen die 
+Reaktionsprodukte und aus den Reaktionsprodukten bilden sich wieder die Ausgangsstoffe. Solche 
+Reaktionen werden Gleichgewichtsreaktionen genannt und kommen nicht bei Feststoffen, 
+sondern eher bei Flüssigkeiten und Gasen bzw. bei der Umwandlung organischer Stoffe vor. 
+Man könnte zu Beginn dieser Reaktion sicherlich einen mehr oder minder heftig ablaufenden 
+Reaktionsvorgang beobachten. Doch nach einer Weile, wenn sich das chemische Gleichgewicht 
+eingestellt hat, sich also Hin- und Rückreaktion die Waage halten, scheint es äußerlich, als würden 
+sämtliche Reaktionen zur Ruhe gekommen sein. In Wirklichkeit aber laufen die Hin- und die 
+Rückreaktionen nur kontinuierlich, im absoluten Gleichgewicht, ab, so dass uns von außen keine 
+Reaktionsvorgänge mehr erscheinen. Man sagt nun: “Zwischen der Hin - und der Rückreaktion hat 
+sich das chemische Gleichgewicht eingestellt.“ Symbolisiert wird eine Gleichgewichtsreaktion durch 
+die Anbringung zweier entgegengesetzt gerichteter Pfeile in der Reaktionsgleichung: 
+ 
+A 
++ 
+B 
+ 
+ 
+C 
++ 
+D 
+ 
+Würde man die Konzentrationen der einzelnen an der Reaktion beteiligten Partner messen, so 
+könnte man diese ins Verhältnis zu einander setzen. Aus dem Skript „Grundlagen der Physik“ wissen 
+Sie noch, dass die Konzentration angibt, wie viel Stoff in einem Flüssigkeitsvolumen vorhanden ist 
+(Einheiten z. B. mg/dl oder mol/l), also die Stoffmenge pro Volumeneinheit. 
+ 
+Die Konzentrationen (K) der Reaktionsprodukte werden miteinander multipliziert, ebenso die 
+Konzentrationen der Ausgangsstoffe. Setzt man die Konzentrationen der Reaktionsprodukte ins 
+Verhältnis zur Konzentration der Ausgangsstoffe, so erhält man dann die Gleichgewichtskonstante k 
+(s.o.). 
+Die Bedeutung von k liegt darin, dass sich bei einer Gleichgewichtsreaktion unter definierten Druck- 
+und Temperaturverhältnissen immer die Konzentrationen der Ausgangsstoffe und der 
+Reaktionsprodukte vorhersagen lassen. Dies ist neben der wissenschaftlichen Bedeutung bezüglich 
+der Erfassung von Reaktionsmengen auch für die technische Umsetzung in der Industrie bedeutsam. 
+ 
+ 
+ 
+Schlagworte: Massenwirkungskonstante, Katalyse, 
+Katalysator 
+
+--- Skript Chemie.pdf · Seite 27 ---
+ 
+ 
+27
+Formulierung des MWG als Quotient: 
+ 
+[KC] x [KD] / [KA] x [KB] = k (Massenwirkungskonstante) 
+ 
+ 
+Der Katalysator: 
+Viele Reaktionen laufen bei Raumtemperatur extrem langsam oder gar nicht ab. Beschleunigt man 
+die Reaktionsgeschwindigkeit unter Hinzunahme eines so genannten Katalysators, so spricht man 
+von Katalyse. Der Katalysator beeinflusst nicht die Lage eines chemischen Gleichgewichts. Das 
+Gleichgewicht wird durch den Katalysator nur schneller erreicht.  
+ 
+ 
+Ein Katalysator 
+• 
+beschleunigt eine Reaktion (schnelles Einstellen des Gleichgewichts), 
+• 
+senkt die Anfangsenergie (Aktivierungsenergie) der Reaktion und 
+• 
+verbraucht sich selbst dabei nicht (wird selbst nicht umgewandelt!). 
+ 
+Diese drei wesentlichen Kennzeichen merken Sie sich bitte unbedingt! Wir Menschen verfügen über 
+zahlreiche Katalysatoren. In unserem Stoffwechsel werden sie Biokatalysatoren oder Enzyme 
+genannt, z. B. die Verdauungsenzyme wie Pepsin, Trypsin, Chymotrypsin, Glucosidase. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 1. Kapitel: 
+ 
+Nun wissen Sie, dass man bei einem Atom die Hülle und den Kern unterscheidet, kennen die 
+Elementarteilchen (Proton, Neutron und Elektron), können das Periodensystem erläutern und 
+wissen auch, was man an der Hauptgruppennummer und der Anzahl der Perioden ablesen kann. 
+ 
+Die wichtigsten Hauptgruppenelemente aus den Perioden 1 bis 3 (K-, L-, M-Schale) können Sie 
+dem PSE zuordnen. Die Bezeichnungen der Hauptgruppen sind Ihnen ebenfalls bekannt.  
+ 
+Wichtige Begriffe wie Atom, Element, Ion, Reinstoff, Gemenge, Verbindung usw. können Sie 
+definieren und mit Beispielen belegen. 
+ 
+Sie wissen, dass die Elemente beim Eingehen von Bindungen nach der Edelgaskonfiguration 
+streben und Sie wissen, was die Oktettregel besagt. Nicht für jedes Element ist es erstrebenswert, 
+der Oktettregel zu folgen. Das ist dann nicht der Fall, wenn die Konfiguration der von Helium 
+gleichen soll. Das Edelgas Helium hat nur 2 Außenelektronen und nicht 8. Auch für viele Elemente 
+ab der vierten Periode und für die Nebengruppenelemente gilt die Oktettregel nicht mehr. 
+ 
+Sie sind in der Lage, die chemischen Bindungen (Atom-, Ionen- und Metallbindung) zu 
+unterscheiden und können Beispiele dafür nennen. 
+Sie können mit eigenen Worten darlegen, weshalb Wasser als Dipol bezeichnet wird und nur 
+schlecht in seine Ionen zerfällt (polare Atombindung). 
+ 
+Sie wissen, dass man die Ausgangsstoffe einer chemischen Gleichung links und die 
+Reaktionsprodukte rechts vom Reaktionspfeil, der die Richtung des Reaktionsablaufes angibt, 
+aufschreibt. Gleichgewichtsreaktionen werden durch den nach beiden Seiten zeigenden 
+Doppelpfeil gekennzeichnet. 
+Die Bedeutung der Massenwirkungskonstante ist Ihnen verständlich. 
+ 
+Sie können definitionsgemäß auch die Begriffe der Oxidation und Reduktion unterscheiden und 
+wissen nun, was eine Redoxreaktion ist. 
+
+--- Skript Chemie.pdf · Seite 28 ---
+ 
+ 
+28
+ 
+Kapitel 2 Grundlagen, Teil B 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lernziele 2. Kapitel: 
+ 
+Im zweiten Kapitel werden zunächst der Begriff der Lösung und ihre 
+Unterscheidung in echte und kolloidale Lösungen eine Rolle spielen. 
+ 
+Die Begriffe der Diffusion und der Osmose spielen hier eine Rolle, und Sie 
+sollen beide anschließend definitionsgemäß unterscheiden können. 
+ 
+Danach folgt die Dissoziation der elektrolytischen Stoffe, also der Säuren, 
+Basen und Salze. Das unterschiedliche Verhalten insbesondere im 
+Hinblick auf die Wasserstoffionen bedingt die Definitionen der Säuren 
+und Basen (= Laugen).  
+Sie werden die Unterschiede kennenlernen.  
+ 
+Abgeleitet aus der Dissoziation von Wasser lernen Sie den pH-Wert und 
+verschiedene Puffersysteme des Menschen  kennen, deren Aufgabe es ist, 
+den pH-Wert einer Lösung möglichst gegenüber sauren oder basischen 
+Einflüssen konstant zu halten. 
+ 
+In diesem Kapitel werden abschließend die Luftzusammensetzung und 
+verschiedene die Luft verschmutzende Gase und der Treibhauseffekt 
+angesprochen. Danach sollen Sie die wichtigsten Luft verschmutzenden 
+Gase unterscheiden können. 
+ 
+ 
+unterscheiden 
+ 
+
+--- Skript Chemie.pdf · Seite 29 ---
+ 
+ 
+29
+Definieren Sie den Begriff Lösung!  
+ 
+Welche Einteilung der Lösungen 
+kennen Sie?  
+ 
+Wann ist eine Lösung gesättigt?  
+ 
+Was ist ein Lösungsmittel?  
+ 
+Warum ist Wasser ein Dipol?  
+ 
+Wie groß ist der Winkel zwischen den 
+beiden Wasserstoffatomen im 
+Wassermolekül?  
+ 
+Was ist der Tyndall-Effekt?  
+ 
+Lösungen 
+ 
+ 
+ 
+ 
+ 
+ 
+Lösung: 
+Eine Lösung ist ein homogenes Gemisch aus mindestens 
+zwei chemischen Stoffen. Sie besteht aus einem 
+Lösungsmittel (meist flüssig) und einem darin gelösten 
+Stoff (fest, flüssig oder gasförmig). 
+Die Lösungen werden in echte und kolloidale Lösungen 
+unterschieden. 
+ 
+Echte Lösung: 
+Bei einer echten Lösung sind die darin gelösten Stoffe sehr 
+klein. Ihr Durchmesser liegt unter 10-7cm. 
+ 
+Kolloidale Lösung: 
+Die gelösten Teilchen einer kolloidalen Lösung haben einen Durchmesser zwischen 10-4cm und 10-
+7cm. Dadurch sind die gelösten Teilchen in der Lage, einfallendes Licht zu brechen. Es entsteht ein 
+bläulich-grauer Lichtkegel, den man nach seinem Beschreiber Tyndall-Effekt nennt: 
+Tyndall-Effekt: Streuung von Licht an kleinen schwebenden Teilchen. 
+Übrigens: weil blaues Licht an den Staubteilchen der Luft stärker gestreut wird als rotes, ist unser 
+Himmel blau und nicht rot…  
+Mittels des lichtstreuenden Tyndall-Effektes lässt sich ein Reagenzglas mit Kochsalzlösung von 
+einem Reagenzglas mit kolloidaler Lösung unterscheiden, was mit bloßem Auge nicht machbar 
+wäre! 
+ 
+Tyndall-Effekt: Opaleszierende 
+Mikroemulsion in einem Reagenzglas 
+ 
+ 
+Lösungsmittel:  
+Bekannte Lösungsmittel sind vor allem Wasser, Alkohol, Aceton, Ether, Benzin oder Benzol. Sie 
+zeigen für verschiedene Stoffe ein verschiedenes Lösungsvermögen. Ebenso ist die Löslichkeit, 
+das heißt die gelöste Menge eines Stoffs pro Volumen des Lösungsmittels, für verschiedene Stoffe 
+verschieden groß, so dass man leicht lösliche, schwer lösliche und (praktisch) unlösliche Stoffe 
+unterscheidet. Für die Löslichkeit eines Stoffs in einem Lösungsmittel gilt die Regel, dass meist 
+der Stoff von dem Lösungsmittel am leichtesten gelöst wird, das ihm in chemischer Hinsicht 
+ähnlich ist. Das Lösungsvermögen von Lösungsmitteln hängt von der Temperatur und natürlich 
+der Konzentration der gelösten Stoffe ab. Je höher die Temperatur, desto besser die Löslichkeit. Im 
+menschlichen Organismus ist üblicherweise Wasser das Lösungsmittel. Wird beispielsweise bei der 
+Lösung von Salzen in Wasser ein bestimmter Wert für das Produkt der Konzentrationen der gelösten 
+(dissoziierten) Ionen überschritten (Löslichkeitsprodukt = [Ion+] x [Ion-]), so gilt die Lösung als 
+gesättigt.  
+ 
+ 
+Schlagworte: echte/kolloidale Lösung, 
+gesättigte/ungesättigte Lösung, Konzentration, 
+Lösungsmittel 
+
+--- Skript Chemie.pdf · Seite 30 ---
+ 
+ 
+30
+Gesättigte / Ungesättigte Lösung: 
+Eine Lösung wird als ungesättigt bezeichnet, so lange ihr Vermögen Stoff zu lösen, noch nicht 
+erschöpft ist. Ist das der Fall, würde sich ein so genannter Bodensatz oder eine zweite feste 
+Phase bilden. Nun ist die Lösung gesättigt und nicht mehr homogen.  
+ 
+Die physikalische Größe, die angibt, wie viel Stoff oder wie viel Masse eines Stoffes in der Lösung 
+gelöst sind, wird Konzentration genannt. Die Konzentration kann dementsprechend als Masse / 
+Volumen eines Lösungsmittels oder als Stoffmenge pro Flüssigkeitsvolumen aufgefasst werden. Die 
+Einheiten lauten beispielsweise mg/cm3 oder mol/ml oder auch mg/dl usw. 
+ 
+Wasser als Dipol und Lösungsmittel (s. auch oben „Wasserstoffbrückenbindung“) : 
+Das Lösungsmittel Wasser soll uns ein wenig intensiver beschäftigen. Beim Wasser ist die räumliche 
+Anordnung seiner beiden Wasserstoffatome interessant.  
+ 
+ 
+ 
+Es fällt auf, dass die Winkelverhältnisse räumlich nicht gleich sind.  
+Es existiert ein Winkel von 104° zwischen den beiden Wasserstoffatomen. Man könnte auch 
+sagen, die beiden Wasserstoffatome befinden sich eher auf der einen Seite und der Sauerstoff steht 
+ihnen gegenüber. Der Elektronegativitätsunterschied zwischen Sauerstoff und Wasserstoff bedingt 
+nun im Molekül selbst ein Ladungsungleichgewicht. Der elektronegativere Sauerstoff zieht die 
+gemeinsamen Bindungselektronen von den Wasserstoffatomen zu seiner Seite hin. Schließlich 
+bringt Sauerstoff 6 und Wasserstoff jeweils nur 1 anziehendes positives Proton im Kern mit. Die 
+Wasserstoffseite wird deshalb als die positive im Molekül und die Sauerstoffseite als die negative 
+bezeichnet. Insgesamt nennt man das Wasser dadurch einen Dipol und ein polares Lösungsmittel.  
+Betrachtet man mehrere Wassermoleküle, so stellt man fest, dass sich die negative Sauerstoffseite 
+mit den positiven Wasserstoffseiten anderer Moleküle zusammenlagert (Wasserstoffbrückenbindun-
+gen, s.o.). 
+Die Abbildung zeigt die Lösung eines Natriumions Na+ in Wasser: 
+ 
+
+--- Skript Chemie.pdf · Seite 31 ---
+ 
+ 
+31
+Definieren Sie die Begriffe Diffusion und 
+Osmose!  
+ 
+Wie definiert man den Druck in der 
+Physik? 
+ 
+Was bedeutet kolloidosmotischer 
+Druck!  
+ 
+Diffusion und Osmose 
+ 
+ 
+ 
+ 
+ 
+Diffusion: 
+Diffusion ist der Konzentrationsausgleich durch die 
+Wanderung eines Stoffes vom Ort der höheren Konzentration 
+zum Ort der niedrigeren Konzentration. 
+Diese Teilchenwanderung geschieht passiv, also ohne 
+Energieaufwand. 
+ 
+Eine Membran, die die beiden unterschiedlich konzentrierten Räume trennt, ist nicht erforderlich. 
+Sollte aber eine Membran wie die Zellmembran existieren, so darf sie im Sinne der reinen Diffusion 
+kein Hindernis für die stoffliche Wanderung darstellen. 
+ 
+Ein typisches Beispiel für die Diffusion im menschlichen Körper ist der Gasaustausch in der Lunge. 
+Der sauerstoffreichen eingeatmeten Luft in den Lungenbläschen steht das Kapillarblut mit dem 
+niedrigeren Sauerstoffgehalt gegenüber. Die existierende Membran, die die Alveolen und die 
+Kapillaren trennt, ist voll permeabel (stoff-durchlässig) und stellt kein Strömungshindernis dar. So 
+wandert also „per diffusionem“ automatisch der Sauerstoff aus der Einatemluft in die Kapillaren. Es 
+kommt zum gewollten Konzentrationsausgleich. Für Kohlendioxyd ist der Vorgang genau 
+umgekehrt. CO2 wandert entsprechend seinem Konzentrationsgefälle aus den Kapillaren in die 
+Alveolarluft und wird anschließend abgeatmet. 
+ 
+Osmose: 
+Die Osmose ist ebenfalls ein Vorgang des Konzentrationsausgleichs, jedoch findet dieser vom Ort 
+der niedrigeren Konzentration zum Ort der höheren statt. Dazu kann es nur kommen, weil das 
+Lösungsmittel (z. B. Wasser), nicht aber der gelöste Stoff, durch eine nur für das Lösungsmittel 
+durchlässige Membran passiv wandert, bis auf beiden Seiten der Membran ein 
+Konzentrationsausgleich stattgefunden hat. Wegen der Wanderung des Lösungsmittels kommt es 
+zur Volumenverschiebung. 
+ 
+ 
+Johannes Schneider - Eigenes Werk, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=50292017 
+ 
+Kurzbeschreibung Osmose: „ Diffusion des Lösungsmittels durch eine halbdurchlässige 
+Membran!“  
+ 
+ 
+Schlagworte: Diffusion, Osmose, osmotischer Druck, 
+semipermeable Membran 
+
+--- Skript Chemie.pdf · Seite 32 ---
+ 
+ 
+32
+Für den Vorgang der Osmose ist eine halbdurchlässige (= nur für das Lösungsmittel durchlässige = 
+semipermeable) Membran unbedingt erforderlich. Die Osmose findet beispielsweise im Darm oder 
+an den Zellmembranen bei der Flüssigkeitsaufnahme statt. Ist die Salzkonzentration z. B. in der Zelle 
+höher als außerhalb, so wandert Wasser osmotisch angetrieben in die Zelle ein. 
+ 
+Ähnlich ist das mit dem Eiweißgehalt in der Blutbahn. Die Proteine besitzen ebenso wie Salze eine so 
+genannte 
+ 
+W A S S E R B I N D U N G S K A P A Z I T Ä T. 
+ 
+Betrachten wir einen Moment unsere Blutgefäße mit den darin enthaltenen Salzen und Proteinen. 
+Wenn man den Salzen und Proteinen eine Affinität zu Wasser zubilligt, so sind die Salze und Eiweiße 
+erheblich am vorhandenen Flüssigkeitsvolumen der Blutbahn verantwortlich. Das entstehende 
+Blutvolumen muss sich natürlich zwangsweise auf die vorhandenen Blutgefäße verteilen und drückt 
+dabei gegen die Gefäßwände. Diesen z. B. durch unsere Blut-Salze und ihre 
+Wasserbindungskapazität entstehenden Druck nennt man osmotischen Druck. Den Druck, der 
+durch kolloidale Teilchen und deren Wasserbindungskapazität entsteht, nennt man 
+kolloidosmotischen Druck. Beide Drücke sind wesentlich am Aufbau unseres Blutdruckes beteiligt. 
+Den größten Einfluss auf den in den Blutgefäßen herrschenden Druck hat aber unser Herz. Es 
+erzeugt den so genannten hydrostatischen Druck. 
+Doch zurück zum osmotischen und kolloidosmotischen Druck in unseren Blutgefäßen. Stellen Sie 
+sich einmal vor, durch eine Krankheit bedingt, würde der Eiweißgehalt in der Blutbahn sinken. Sofort 
+würde das nicht mehr an Eiweiße gebundene Wasser die Blutbahn verlassen, da die Eiweiße mit 
+ihrer Fähigkeit, das Wasser an sich zu binden, abgenommen haben. Dies würde durch die 
+Gesetzmäßigkeiten der Osmose bedingt sein. 
+Ein Kompartiment (= durch Membranen abgegrenzter Raum), in dem man dann das Wasser 
+verstärkt vorfinden würde, wäre der interstitielle Raum, also der Raum zwischen den einzelnen 
+Zellen unserer Gewebe. Dort kommt zwar immer etwas Gewebsflüssigkeit vor, aber eine 
+pathologische Wasseransammlung im Gewebe würde man Ödem nennen (siehe Skript „Allgemeine 
+Pathologie“). 
+Therapiert man den Eiweißmangel, so wandert das Wasser osmotisch bedingt automatisch wieder in 
+die Blutbahn zurück und das Ödem verschwindet wieder. 
+ 
+
+--- Skript Chemie.pdf · Seite 33 ---
+ 
+ 
+33
+Welche Stoffklassen sind Elektrolyte?  
+ 
+Welche Ladung trägt das Anion und zu 
+welcher Elektrode wandert es im 
+elektrischen Spannungsfeld?  
+ 
+Nennen und skizzieren Sie die 
+Dissoziationsgleichungen von Wasser, 
+von anorganischen Säuren und Basen!  
+ 
+Elektrolyte und Dissoziation 
+ 
+ 
+ 
+ 
+ 
+Elektrolyte: 
+Elektrolyte sind Stoffe, die Ionenbindungen besitzen und in 
+wässriger Lösung in ihre Ionen = geladene Teilchen zerfallen. 
+Legt man an diese Lösung eine elektrische Spannung an, 
+würde Ionenstrom fließen. 
+Elektrolyte sind Säuren, Basen und Salze. 
+ 
+Das Zerfallen der Elektrolyte in ihre Ionen wird auch elektrolytische Dissoziation genannt. 
+Säuren, Basen und Salze dissoziieren also. 
+ 
+Dissoziation: 
+ist der Vorgang des Zerfalls in Ionen. Dieser Prozess wird durch die entsprechenden 
+Dissoziationsgleichungen beschrieben. Üben Sie diese! 
+ 
+Beispiele: 
+ 
+Schwefelsäure: H2SO4 
+➔ 
+2H+ 
++ 
+(SO4)2- 
+ 
+Salzsäure: 
+HCl 
+➔ 
+H+ 
++ 
+Cl- 
+ 
+Phosphorsäure: H3PO4 
+➔ 
+3H+ 
++ 
+(PO4)3- 
+ 
+Natronlauge: 
+NaOH 
+➔ 
+Na+ 
++ 
+OH- 
+ 
+Kalilauge: 
+KOH 
+➔ 
+K+ 
++ 
+OH- 
+ 
+Kochsalz: 
+NaCl 
+➔ 
+Na+ 
++ 
+Cl- 
+(= Natriumchlorid) 
+ 
+ 
+Die positiv geladenen Ionen heißen Kationen, die negativ geladenen Ionen werden Anionen 
+genannt! Man kann sich das leicht merken. In dem Wort Anion ist vorn ein „n“ enthalten – so wie in 
+dem Wort negativ…  
+Die negativen Anionen wandern im Spannungsfeld zur positiven Anode und die positiven 
+Kationen zur negativen Kathode. 
+ 
+Dissoziationsgleichung von Wasser: 
+Für Wasser gibt es auch eine Dissoziationsgleichung. Jedoch zerfällt Wasser nur ganz selten in seine 
+Ionen, da es ein Dipol mit stabilen Bindungsverhältnissen ist. 
+ 
+Wasser:  
+H2O 
+➔ 
+H+ 
++ 
+OH- 
+ 
+Wasser ist weder eine Säure noch eine Base (= Lauge) bzw. nur eine äußerst geringfügig schwache 
+Säure bzw. Base (Ampholyt). Es ist praktisch neutral und wird auch nicht Elektrolyt genannt. Da 
+Wasser schlecht in seine Ionen zerfällt, hat es auch nur eine ganz geringe elektrische Leitfähigkeit. 
+ 
+Doch für die Erklärung des pH-Wertes ist die Kenntnis der Dissoziationsgleichung von Wasser 
+äußerst wichtig! 
+ 
+Schlagworte: Anion, Kation, Anode, Katode, 
+Dissoziationsgleichung von Wasser 
+
+--- Skript Chemie.pdf · Seite 34 ---
+ 
+ 
+34
+Definieren Sie die Begriffe Säure, Base, 
+Salz!  
+ 
+Schreiben  Sie die 
+Neutralisationsreaktion von NaCl auf!  
+ 
+ 
+Säure, Base, Salz 
+ 
+ 
+ 
+ 
+ 
+Säure: 
+Säuren sind Stoffe, die bei ihrer Dissoziation in Wasser 
+Protonen (H+-Ionen) abgeben. Sie werden 
+Protonendonatoren genannt (lat.: donare = geben). 
+ 
+Machen wir uns nochmals klar, dass ein Wasserstoffatom üblicherweise im Kern nur ein Proton, 
+aber kein Neutron besitzt und dass es in der Atomhülle nur über ein Elektron verfügt. Beim Eingehen 
+einer Ionenbindung hat Wasserstoff sein Elektron an den Bindungspartner „v erschenkt“ (siehe 
+Ionenbindung). Wenn nun also ein Stoff mit einer solchen Ionenbindung, an der Wasserstoff 
+beteiligt ist, dissoziiert, bekommt Wasserstoff bei der Trennung dieser Bindung sein Elektron nicht 
+zurück. Gemäß der Ionenbindung könnte man bezüglich des Elektronentransfers sagen: Geschenkt 
+ist geschenkt! 
+Folglich bleibt nur der Atomkern von Wasserstoff übrig. Die Wasserstoffionen H+ sind somit nichts 
+anderes als ein Proton. Gibt ein Stoff bei der Dissoziation ein H+-Ion ab, so hat es ein Proton 
+abgegeben. Die Abgabe der Protonen bzw. Wasserstoffionen ist das typische Kennzeichen von 
+Säuren. 
+ 
+Base (Lauge): 
+Ein basischer Stoff, in Lösung auch Lauge genannt, dissoziiert in wässriger Lösung ebenfalls in seine 
+Ionen, wäre aber nun in der Lage über die entstandenen Hydroxidionen (s.u.) Protonen (= 
+Wasserstoffionen) aufzunehmen (= Protonenakzeptor): 
+ 
+Beispiel: 
+Natronlauge: 
+ 
+NaOH 
+➔ 
+Na+ 
++ 
+OH- 
+ 
+ 
+ 
+ 
+ 
+OH- 
++ 
+H+ 
+➔ 
+H2O 
+Das Natriumhydroxid zerfällt in ein Natriumion und ein Hydroxidion. Das Hydroxidion wäre nun in 
+der Lage, sich mit einem Proton zu binden. Es würde Wasser entstehen. So ist zu verstehen, wenn 
+man sagt, Basen (Laugen) sind Protonenakzeptoren! 
+ 
+ 
+Salz: 
+Doch was geschieht, wenn man eine Säure mit einer Base reagieren lässt? 
+Salze sind das Reaktionsprodukt einer Säure mit einer Base. 
+Bei dieser Reaktion entsteht nebenbei auch noch Wasser. 
+ 
+Die Reaktion einer Säure und einer Base wird Neutralisationsreaktion genannt. 
+ 
+Hier ein Beispiel: 
+HCl        +        NaOH  
+➔ 
+       NaCl     +      H2O 
+ 
+Säure     +        Base 
+➔ 
+       Salz      +    Wasser 
+ 
+Dabei entsteht immer Salz und Wasser. Diese Reaktion merken Sie sich bitte gut! 
+ 
+In unserem Beispiel ist ein Salz der Salzsäure entstanden, das Natriumchlorid. Hätte man Salzsäure 
+mit KOH, Kaliumhydroxid, reagieren lassen, wäre Kaliumchlorid, KCl, entstanden. Man erkennt daran, 
+dass die Salze der Salzsäure Chloride heißen. 
+ 
+Die Salze der Kohlensäure werden Carbonate genannt, die der Schwefelsäure heißen Sulfate und 
+die der Phosphorsäure Phosphate. Die Salze der Salpetersäure, HNO3 heißen Nitrate und die der 
+organischen Zitronensäure Zitrate. 
+Schlagworte: Protonendonator, Protonenakzeptor, 
+Neutralisationsreaktion 
+
+--- Skript Chemie.pdf · Seite 35 ---
+ 
+ 
+35
+ 
+Hier noch eine Ergänzung zur Dissoziation. Sie wissen nun, dass Säuren in Wasser ein oder mehrere 
+Protonen (= H+ - Ionen) abzugeben vermögen. Wir werden dies auch weiterhin so formulieren. Für 
+den besonders Interessierten sei aber einmal festgestellt, dass freie H+ - Ionen so in Wasser in natura 
+nicht vorkommen, da sich das H+ - Ion nach seiner Abgabe sofort an ein Wassermolekül anheftet. 
+Dabei entsteht also aus H20 ein H3O+ - Ion, das so genannte Oxonium-Ion (auch Hydronium-Ion). 
+Sobald nun ein OH- - Ion in der Nähe vorbei kommen würde, würde sich dieses OH- mit dem locker 
+an H20 gebundenen H+ - Ion zu H2O verbinden. Damit sind die Oxonium-Ionen als 
+Protonendonatoren die wichtigsten Säuren in der Natur überhaupt. 
+Oxonium darf nach den Nomenklaturvorschriften der Chemie aber auch als Wasserstoffion 
+bezeichnet werden. Da schließt sich der Kreis wieder zu unserem schon bekannten H+ - Ion…  
+Die OH- - Ionen sind als „Aufnehmer“ von H + - Ionen Protonenakzeptoren und damit die 
+bedeutendsten Basen in der Natur. 
+ 
+Ampholyt: 
+Stoffe, die sowohl als Base und als Säure reagieren können, nennt man Ampholyte. 
+ 
+z. B. : Wasser, Ammoniak und Aminosäuren. 
+ 
+Sie haben schon die folgende Gleichung gesehen: 
+ 
+ 
+ 
+H2O 
+➔ 
+H+ 
++ 
+OH- 
+ 
+Hier hat Wasser als Säure reagiert und ein H+ - Ion abgegeben. 
+Wir haben aber gerade auch beschrieben, dass Wasser ein weiteres H+ - Ion aufnehmen kann: 
+ 
+H2O 
++       H+            ➔              H3O+ 
+ 
+Hier hat Wasser als Base reagiert und sich als Protonenakzeptor gezeigt. 
+ 
+Ähnlich ist auch Ammoniak ein Ampholyt: 
+ 
+NH3         ➔             H+        +         
+NH2- 
+ 
+NH3     +       H+         ➔ 
+ NH4+  (Ammonium-Ion) 
+ 
+Später in der Organik werden Sie die Aminosäuren kennen lernen. Sie sind auch Ampholyte. Das 
+klingt jetzt unverständlich, denn schließlich heißen die Aminosäuren doch „–säuren“. Wie können sie 
+da als Basen reagieren? Das soll auf den entsprechenden Seiten erst später erklärt werden. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 36 ---
+ 
+ 
+36
+Wie definiert man den 
+pH-Wert?  
+ 
+Was gibt der pH-Wert an?  
+ 
+Erklären Sie den pH-Wert von pH=7!  
+ 
+Um welchen Faktor nimmt die H+-
+Ionen-Konzentration zu oder ab, wenn 
+man den pH-Wert einer Lösung von 
+pH 3 auf pH 6 anhebt? 
+ 
+pH-Wert 
+ 
+ 
+ 
+ 
+ 
+Nun soll uns mal die Frage interessieren, ob es sich bei einer 
+unbekannten, vor uns „stehenden“ Lösung um eine Säure 
+oder um eine Base handelt. Wie kann man das heraus 
+bekommen, ohne möglicherweise dabei körperlichen 
+Schaden zu nehmen? 
+Da wir schon wissen, dass die Säuren Protonen abgeben und 
+die Laugen Protonen aufnehmen, lässt sich schlussfolgern, 
+dass bei einer Säure viele H+-Ionen in der Lösung vorhanden 
+sein müssten und bei einer Lauge wenig. 
+ 
+Es gilt also, die Wasserstoffionenkonzentration zu messen. Man stellt den so genannten pH-Wert 
+fest. Dabei bedeutet pH = pondus Hydrogenii = Gewicht des Wasserstoffs oder auch potentia 
+Hydrogenii = Kraft des Wasserstoffs. 
+ 
+Bei einem pH-Wert von 7,0 ist eine Lösung neutral, z.B. Wasser. Und das kommt so: 
+ 
+Sie haben schon gelernt, dass Wasser eine sehr schlechte Leitfähigkeit hat. Der Grund: es zerfällt nur 
+schlecht in seine Ionen, da es ein starker Dipol mit stabilen Bindungsverhältnissen ist. Wasser gibt 
+also kaum Wasserstoffionen (H+) und Hydroxidionen (OH-)ab. An der Leitfähigkeit des Wassers hat 
+man berechnet, dass es nötig wäre 10 000 000 Liter Wasser zu sammeln, um 1 Mol freie 
+Wasserstoffionen vorliegen zu haben. Die Stoffmenge von einem Mol Wasserstoffionen entspräche 
+der Masse von 1g. 
+Nun ist es aber so, dass der pH-Wert als Messgröße nur auf einen Liter einer Flüssigkeit bezogen 
+angegeben wird. In einem Liter Wasser kommen demzufolge 0,000 000 1g freie Wasserstoffionen 
+vor. Die Zahl 0,000 000 1 gibt man in der Mathematik auch mit 10-7 an. Um die Darstellung dieser 
+Zahl (Zehnerpotenz) zu vereinfachen, wird nun der negative dekadische Logarithmus gebildet. 
+Dieser bezeichnet die Hochzahl ohne das Minuszeichen, also bei: 10-7 = 7. 
+Der pH-Wert von Wasser ist somit bei 7 = neutral. Der pH-Wert wird zwischen 0 und 14 angegeben. 
+Die Spanne von 0 bis unterhalb 7 kennzeichnet den sauren Bereich, der von oberhalb 7 bis 14 den 
+alkalischen (basischen) Bereich. 
+ 
+Bedenken Sie, die Konzentration einer Lösung und die Wasserstoffionen-Konzentration des pH-
+Wertes werden in „mol / l“ angegeben, d.h. bei reinem Wasser, pH-Wert 7, liegen also 10-7 mol H+-
+Ionen / Liter (10-7 = 0,000 000 1) vor. 
+ 
+1 mol Wasserstoff(ionen) entspricht der Masse 1g mit der Zahl 6 x1023 Wasserstoffionen 
+(Avogadrozahl, siehe oben). 
+ 
+Bei einem sauren pH-Wert von 2 haben wir 10-2 (0,01) mol H+-Ionen / Liter, also 105 (= 100.000) H+-
+Ionen mehr als in reinem Wasser! Das heißt, je kleiner die Hochzahl, je kleiner der pH-Wert, desto 
+mehr H+-Ionen liegen vor und desto saurer ist die Lösung! 
+ 
+Bei einem pH-Wert von 8, haben wir nur 10-8 (0,000 000 01) mol H+-Ionen / Liter vorliegen, also ein 
+Zehntel weniger Wasserstoffionen als bei reinem, „neutralem“ Wasser (10-7 mol H+-Ionen / Liter). 
+Dieser Bereich ist damit leicht alkalisch! Je größer die Hochzahl, je kleiner der pH-Wert, je weniger 
+Wasserstoffionen, desto alkalischer ist die Lösung! 
+ 
+ 
+ 
+Schlagworte: Indikator, Mol, Dipol, pH-Wert, 
+Lackmuspapier 
+
+--- Skript Chemie.pdf · Seite 37 ---
+ 
+ 
+37
+Zusammenfassend die Definition des pH-Wertes. 
+pH-Wert: 
+ist der negative dekadische Logarithmus der Wasserstoffionenkonzentration bezogen auf 
+einen Liter einer Flüssigkeit (mol / l). 
+ 
+Indikator: 
+Indikatoren liefern ein Indiz („Anzeige“). Man könnte auch sagen, Indikatoren zeigen durch eine 
+typische Veränderung ihrerseits an, dass ein bestimmter anderer Stoff vorhanden oder ein 
+bestimmter Vorgang abgelaufen ist. 
+ 
+Der pH-Wert kann auf verschiedene Art und Weise im Labor gemessen werden. Dabei werden 
+ebenfalls Indikatoren verwendet. Ein einfacher und grob orientierender Indikator ist das 
+Lackmuspapier. Dieser Papierstreifen ist blauviolett. Hält man ihn in eine Säure, verfärbt er sich je 
+nach Stärke der Säure mehr oder weniger stark rot. Bei einer Base wäre der Farbausschlag in den 
+blauen Bereich. An einer farblichen Vergleichsskala kann man nun den pH-Wert der Lösung ablesen. 
+ 
+ 
+ 
+Genauer als das Lackmuspapier sind technische Indikatoren wie das pH-Meter. 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+
+--- Skript Chemie.pdf · Seite 38 ---
+ 
+ 
+38
+Wie definiert man den Begriff Puffer?  
+ 
+Welche wichtigen Puffer des Menschen 
+kennen Sie?  
+ 
+Puffer 
+ 
+ 
+ 
+ 
+ 
+Puffer: 
+sind Gemische aus schwachen Säuren und ihrer 
+korrespondierenden Base (bzw. des entsprechenden Salzes) oder aus schwachen Basen und 
+ihrer korrespondierenden Säure. 
+ 
+Sinn und Zweck eines Puffers ist es, den pH-Wert einer Lösung gegenüber äußeren Einflüssen 
+konstant zu halten. Die Fähigkeit eines Puffersystems, Säuren oder Basen zu puffern, wird als 
+Pufferkapazität bezeichnet. 
+ 
+So ist es beispielsweise für das Blut des Menschen wichtig, dass sich sein pH-Wert immer um den 
+Wert 7,4 herum bewegt (7,36 – 7,44). Ansonsten würden Stoffwechselvorgänge und 
+Enzymfunktionen im Blut zum Erliegen kommen und sich der vom pH-Wert stark abhängige Spiegel 
+des freien Calcium-Ions zu stark verändern. Ist der pH-Wert zu hoch (> 7,45), liegt eine Alkalose vor. 
+Ein pH-Wert über 7,7 ist in der Regel tödlich. Ist der pH-Wert zu niedrig, spricht man von einer 
+Azidose (< 7,35). Beide Störungen können ihre Ursache in Veränderungen der normalen Atmung 
+haben = respiratorische Störungen, oder im Stoffwechsel = metabolische Störungen. 
+ 
+Ein sehr wichtiges Puffergemisch im Blut ist der so genannte Kohlensäure / 
+Hydrogenkarbonatpuffer („Bikarbonat -Puffer“) . Die schwache Säure ist die Kohlensäure H2CO3 , 
+und das Bicarbonation (besser: Hydrogencarbonation HCO3−) ist die Base. Ist das Blut nicht sauer 
+genug, dissoziert die Kohlensäure vermehrt in ein Proton (H+) und ein Bicarbonation (linke Seite der 
+Gleichung unten). Sind dagegen zu viele Protonen enthalten, ist das Blut also zu sauer, bindet das 
+Bicarbonation ein Proton und wird zur Kohlensäure. Diese zerfällt im hydrophilen Medium Blut zu 
+Wasser (H2O) und Kohlenstoffdioxid (CO2) (rechte Seite der Gleichung unten).  
+Der Gehalt an Kohlenstoffdioxid lässt sich nun gut steuern, und damit das Gleichgewicht dieses 
+Puffersystems beeinflussen, indem über die Lunge vermehrt oder vermindert Kohlenstoffdioxid 
+abgeatmet wird. Daher nennt man diesen wichtigsten Blutpuffer auch ein offenes Puffersystem. 
+ 
+H2O    +   CO2    ⇄  H2CO3   ⇄  H+    +   HCO3- 
+ 
+ 
+Wichtige Puffer beim Menschen: 
+• 
+der Kohlensäure/Hydrogenkarbonatpuffer („Bikarbonat-Puffer“) (53 % der 
+Gesamtpufferkapazität des Blutes) 
+• 
+der Hämoglobinpuffer (35 % der Gesamtpufferkapazität des Blutes) 
+• 
+der Proteinpuffer (7 % der Gesamtpufferkapazität des Blutes)  
+• 
+der Phosphatpuffer (5 % der Gesamtpufferkapazität des Blutes, wichtigster Puffer 
+intrazellulär) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Puffer, Pufferkapazität, Kohlensäure / 
+Natriumhydrogenkarbonat-Puffer 
+
+--- Skript Chemie.pdf · Seite 39 ---
+ 
+ 
+39
+Wie ist die Luft chemisch 
+zusammengesetzt?  
+ 
+Welche Schadstoffe der Luft kennen 
+Sie?  
+ 
+Luft 
+ 
+ 
+ 
+ 
+ 
+Luft: 
+ist das Gasgemisch, das die Erde umhüllt und dem wir den für 
+die Atmung und für Verbrennungsprozesse wichtigen 
+Sauerstoff entnehmen.  
+ 
+Mit zunehmender Entfernung von der Erde nimmt die Dichte der Luft ab. Ihre Zusammensetzung 
+ändert sich jedoch wegen der dauernden Durchmischung durch Luftströmungen erst in ganz 
+großen Höhen. 
+ 
+Unsere Luft ist also ein homogenes Gasgemisch mit folgender Zusammensetzung: 
+ 
+• 
+78% Stickstoff 
+• 
+21% Sauerstoff 
+• 
+0,03% Kohlendioxid 
+• 
+0,97% Edelgase 
+ 
+Interessanterweise ist nicht der für unsere Atmung so wichtige Sauerstoff Hauptbestandteil der Luft, 
+sondern der Stickstoff. Den Sauerstoff erhält die Luft aus der pflanzlichen Photosynthese: 
+ 
+6CO2   +   6H2O      ➔      C6H12O6   +   6O2 
+ 
+ 
+ 
+ 
+ 
++ Lichtenergie 
+ 
+Aus den Reinstoffen Kohlendioxid und Wasser entstehen in den grünen Pflanzenzellen unter 
+Einwirkung von Licht die Reinstoffe Glukose und Sauerstoff. 
+Wir Menschen scheiden Kohlendioxid und Wasser aus, benötigen aber dringend Glukose als Energie 
+liefernde Substanz und Sauerstoff. Die Pflanzen dagegen benötigen quasi unsere 
+Stoffwechselendprodukte und produzieren daraus unseren Hauptenergielieferanten und das O2. 
+Ein geniales Wechselspiel der Natur! Haben Sie sich auch schon an Diskussionen um das Abholzen 
+des Regenwaldes beteiligt? 
+ 
+Seit dem Beginn der Industrialisierung wurde nie mehr über den Erhalt der Umwelt diskutiert als 
+zurzeit. Und jeder muss sich fragen, ob den Diskussionen auch genug Taten folgen werden, und ob 
+sich jeder Einzelne auch in seinem Rahmen am Erhalt der Umwelt beteiligt. Wir sind als Menschen 
+nicht nur auf die Sauerstoffproduktion der Pflanzen angewiesen, sondern müssen auch dafür 
+sorgen, dass sich die Luftverschmutzung in einem erträglichen Rahmen bewegt, der unserer 
+Gesundheit nicht schadet und zum Beispiel den Klimawandel und die Erwärmung der Erde nicht 
+vorantreibt. Nachfolgend sollen einige Schadstoffe in der Luft und ihre Entstehung besprochen 
+werden. 
+ 
+Luftverschmutzung: 
+Für die Luftverschmutzung sind mehrere Gase verantwortlich: 
+ 
+1. 
+Kohlenmonoxid (CO): Kohlenstoffmonooxid ist ein farb-, geruch- und geschmackloses Gas. 
+Es entsteht bei der unvollständigen Oxidation von kohlenstoffhaltigen Substanzen. Es ist ein Abgas 
+von Kraftfahrzeugen oder Öfen, und es entsteht in einigen Industriezweigen. Für den Menschen ist 
+es akut toxisch - letal, da es in unseren roten Blutzellen den Sauerstoff aus seiner Transportbindung 
+an Eisen verdrängt und unsere Gewebe somit nicht mehr mit Sauerstoff versorgt werden. 
+ 
+2. 
+Schwefeldioxid (SO2): ist ein farbloses, stechend riechendes und sauer schmeckendes, 
+giftiges Gas. Es entsteht vor allem bei der Verbrennung von schwefelhaltigen fossilen Brennstoffen 
+Schlagworte: Zusammensetzung, Schadstoffe, Ozon, 
+Treibhauseffekt 
+
+--- Skript Chemie.pdf · Seite 40 ---
+ 
+ 
+40
+wie Kohle oder Erdölprodukten, die bis zu 4 Prozent Schwefel enthalten. Dadurch trägt es in 
+erheblichem Maß zur Luftverschmutzung bei. Es ist der Grund für sauren Regen, wobei sich das 
+Schwefeldioxid mit Wasser zu Schwefliger Säure (H2SO3) umsetzt. Um dies zu verhindern, gibt es 
+verschiedene Verfahren zur Rauchgasentschwefelung. Saurer Regen ist nicht nur schädlich für die 
+Natur, sondern greift viele unserer alten Baudenkmäler an durch die Auflösung von Kalk. 
+ 
+3. 
+Stickstoffoxide (NO, NO2): Sogenannte Nitrose Gase entstehen auch bei der Verbrennung 
+fossiler Brennstoffe, wie Kohle oder Erdöl. Sie sind außerdem Abgase von Kraftfahrzeugen und 
+werden unter anderem bei der Reaktion von Salpetersäure mit organischen Stoffen gebildet. Sie 
+entstehen auch bei der Herstellung von Kunstdünger. NO und NO2 sind ebenfalls am 
+Treibhauseffekt beteiligt. 
+ 
+4. 
+Ozon [O3]: In der Atmosphäre entsteht Ozon, weil energiereiche Sonnenstrahlung 
+zweiatomige Sauerstoffmoleküle spaltet, deren hochreaktive Einzelatome sich dann mit einem 
+weiteren Sauerstoffmolekül zu einem dreiatomigen Molekül wieder verbinden. So entstandenes 
+Ozon ist als Ozonschicht der Stratosphäre in 20 bis 30 km Höhe für uns Menschen ein Schutz vor UV-
+Strahlung, vor allem vor UV-B und UV-C-Strahlung. 
+ 
+5. 
+Auf der Erde entsteht Ozon aus einer Reaktion zwischen Stickstoffdioxid, NO2 und 
+Sauerstoff O2 unter dem Einfluss von UV-Strahlung. Das Ozonloch in der Stratosphäre fördert somit 
+die weitere Entstehung von Ozon auf der Erde. Für uns ist das Ozon auf der Erde aber ein 
+Umweltgift. Insbesondere bewirkt die lokal sehr unterschiedliche Ozonbelastung Reizungen der 
+Atemwege, erhöhte Korrosion und Baumsterben. 
+ 
+6. 
+Verschiedene Kohlenwasserstoffe (einschließlich Methan, Ethan, Ethylen = Ethen, Propan, 
+Butan, Pentan, Acetylen = Ethin): Diese Stoffe sind Bioabgase oder Abgase von Kraftfahrzeugen und 
+verdunsten bei Anwendung von bestimmten Lösungsmitteln. 
+ 
+7. 
+Kohlendioxid (CO2): Entsteht bei allen vollständigen Verbrennungen, auch im Organismus 
+von Lebewesen als Endprodukt der Zellatmung. Kohlendioxid ist ein farb- und geruchloses Gas. 
+Mögliche Gesundheitsschäden können bei hohen Konzentrationen und genügend langer 
+Exposition auftreten. Die atmosphärische Belastung ist im letzten Jahrhundert deutlich angestiegen 
+und trägt wesentlich zum Treibhauseffekt bei. 
+ 
+Treibhauseffekt: 
+Die wichtigsten Treibhausgase sind Wasserdampf, Kohlendioxid und Methan. Insbesondere der 
+Anstieg von CO2 sorgt dafür, dass die Rückstrahlung von langwelliger Infrarot-Wärmestrahlung von 
+der Erde ins All gehemmt wird. Das so erhitzte Gas erwärmt seinerseits stärker die Erde, wodurch es 
+zum Abschmelzen der Polkappen und insgesamt vermutlich zu gravierenden klimatischen 
+Veränderungen kommen wird (Hurrikans, Tornados, globale Erwärmung, … ). 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 41 ---
+ 
+ 
+41
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 2. Kapitel: 
+ 
+Ihnen ist nun bekannt, dass man mit Hilfe des Tyndall – Effektes kolloidale von echten Lösungen 
+unterscheiden kann. Sie können den Begriff „Lösung“ definieren und wissen, was eine gesättigte 
+von einer ungesättigten Lösung unterscheidet: der Bodensatz! 
+ 
+Sie haben keine Schwierigkeiten, definitionsgemäß die Diffusion von der Osmose zu 
+unterscheiden, und Sie wissen, dass gelöste Teilchen eine Wasserbindungskapazität besitzen, 
+wodurch sich osmotischer und kolloidosmotischer Druck erklären lassen. 
+ 
+Sie wissen nicht nur, wie man die Säure und die Base definiert und dass aus deren Reaktion 
+miteinander ein Salz im Rahmen der Neutralisationsreaktion entsteht. Sie können auch einige 
+Säuren, Basen, Salze aus der Anorganik nennen und deren Dissoziationsgleichungen als 
+Elektrolyte aufzeichnen. 
+ 
+Sie wissen was ampholyte Stoffe sind und können Beispiele nennen. 
+ 
+Die Definition des pH-Wertes ist Ihnen geläufig. Sie können aber auch mit eigenen Worten 
+erläutern, was dieser Wert angibt und wie sich die Wasserstoffionenkonzentration verändert, 
+wenn der pH-Wert steigt oder fällt. 
+ 
+Sie können den Kohlensäure/Hydrogenkarbonatpuffer mit einfachen Worten erläutern und 
+andere Puffersysteme des Menschen nennen. Sie wissen, wozu Puffer dienen bzw. was mit ihnen 
+bewirkt werden soll (z. B. im Blut). 
+ 
+Sie können die prozentuale Zusammensetzung unserer Luft (Einatemluft) nennen und einige Luft 
+verschmutzende Gase unterscheiden. 
+ 
+Es ist Ihnen bewusst, dass vor allem Kohlendioxid für den Treibhauseffekt zuständig ist und somit 
+versucht werden muss, weltweit seine Emission zu drosseln. 
+
+--- Skript Chemie.pdf · Seite 42 ---
+ 
+ 
+42
+ 
+Kapitel 3 Organik, Teil A 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lernziele 3. Kapitel: 
+ 
+Das dritte Kapitel befasst sich mit organischer Chemie. Aufbauend auf 
+den Alkanen werden die Alkene und Alkine besprochen. Einfache 
+Kohlenwasserstoffe werden als gesättigt und ungesättigt unterschieden, 
+und Sie werden deren homologe Reihen und allgemeine 
+Summenformeln kennenlernen.  
+ 
+Neben den kettenförmigen Kohlenwasserstoffen werden Sie auch 
+ringförmige (= zyklische) kennenlernen. 
+Die zyklischen Abkömmlinge des Benzols werden Ihnen als so genannte 
+Aromaten vorgestellt. 
+ 
+Dabei hat das Sterangerüst als polyzyklische Verbindung (= aus mehreren 
+Ringen bestehend) eine herausragende Bedeutung, denn es ist die 
+Grundlage sehr vieler Stoffe in der Natur, so z. B. unserer Gallensäure, der 
+Hormone Kortisol und Kortison oder auch des Cholesterins. 
+ 
+Einen besonderen Stellenwert haben des Weiteren heterozyklische 
+Verbindungen, deren Ringe nicht nur aus Kohlenstoff, sondern z. B. auch 
+aus Stickstoffatomen, aufgebaut sind. Hier sind besonders Pyrimidin und 
+Purin zu nennen, da sie im menschlichen Stoffwechsel eine große Rolle 
+spielen und sich von ihnen organische Stickstoffbasen ableiten. Solche 
+Stickstoffbasen, wie Guanin, Cytosin, Adenin, Thymin und Uracil werden 
+für den Aufbau unserer DNA und RNA benötigt. 
+ 
+Sie werden in diesem Kapitel auch den Begriff der Isomerie erfahren und 
+lernen, in welche verschiedenen Formen man die Isomerie untergliedert. 
+ 
+Es wird auch die Definition, Entstehung und Einteilung der Alkohole 
+dargestellt werden und Ihnen erklärt, dass man aus der Reaktion eines 
+Alkohols mit einem anderen Alkoholmolekül Ether und Wasser erhält. 
+ 
+ 
+kennen 
+ 
+
+--- Skript Chemie.pdf · Seite 43 ---
+ 
+ 
+43
+Womit beschäftigt sich die organische 
+Chemie?  
+ 
+Was ist eine homologe Reihe?  
+ 
+Nennen Sie die allgemeine 
+Summenformel der Alkane!  
+ 
+Was sind gesättigte  
+Kohlenwasserstoffe?  
+ 
+Nennen Sie die 6 kleinsten Alkane!  
+ 
+Wo kommt Methangas in der Natur vor?  
+ 
+Was ist ein Alkylrest?  
+ 
+Nennen Sie die homologe Reihe der 
+Alkylreste bis zur Nr. 6!  
+ 
+ 
+ 
+Organik -  Alkane und Alkylreste 
+ 
+ 
+ 
+ 
+ 
+Organische Chemie: 
+Die Organische Chemie beschäftigt sich mit dem 
+Kohlenstoff und seinen Verbindungen, außer 
+Kohlenmonoxid, Kohlendioxid, Kohlensäure und deren 
+Salzen. 
+ 
+Alle übrigen, nicht Kohlenstoff-haltigen Verbindungen 
+gehören somit in die Anorganische Chemie! 
+ 
+Kohlenstoff steht im PSE in der 4. Hauptgruppe. Man sagt er 
+ist 4-wertig. Um Edelgaskonfiguration zu erlangen, nimmt 
+Kohlenstoff 4 Elektronen in Form von 4 Wasserstoff-Liganden 
+(Bindungspartnern) auf. Es entsteht so die kleinste und 
+einfachste Kohlenwasserstoffverbindung, das Methan aus der 
+Klasse der so genannten Alkane mit der Summenformel 
+Methan = CH4: 
+ 
+Strukturformel Methan: 
+ 
+ 
+ 
+ 
+Links und in der Mitte sehen Sie die flächige Strukturformel von Methan. Räumlich zeigen die 
+Wasserstoffatome in die Ecken einer dreiflächigen Pyramide (Tetraederstruktur; Abbildung rechts). 
+Jeder Strich zwischen C und H steht für ein gemeinsames Elektronenpaar (siehe oberes Bild). Damit 
+hat Kohlenstoff die Edelgaskonfiguration von Neon und jeder Wasserstoff die von Helium 
+angenommen. Methan kommt z. B. als leicht brennbares und explosives Grubengas in Bergwerken 
+oder als Gas in Mooren sowie als nutzbares Erdgas vor, außerdem als Hauptkomponente des 
+Biogases in Biogasanlagen. 
+ 
+Es wäre möglich, aus Methan ein Wasserstoffatom abzuspalten. Den Rest nennt man Methyl-Rest. 
+Dabei würde H sein Elektron mitnehmen. Es handelt sich also um den Vorgang einer Oxidation 
+(Elektronenabgabe). An das nun freie Elektron des Kohlenstoffs könnte sich ein anderer geeigneter 
+Ligand mit einem freien Elektron anlagern. 
+ 
+1. Schritt: 
+Abtrennung eines Wasserstoffatoms (Oxidation, da  
+ 
+ 
+Elektronenabgabe) 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Organik, homologe Reihe der Alkane, 
+gesättigte Kohlenwasserstoffe 
+
+--- Skript Chemie.pdf · Seite 44 ---
+ 
+ 
+44
+ 
+2. Schritt: 
+Anlagerung eines anderen Liganden, hier eines weiteren Methylrestes 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die einfachen Kohlenwasserstoffverbindungen, die ausschließlich Einfachbindungen 
+zwischen den Kohlenstoffatomen besitzen, werden gesättigte 
+Kohlenwasserstoffverbindungen bzw. Alkane genannt. Gesättigt deshalb, weil alle Bindungen 
+im Molekül besetzt sind und sich keine weiteren Atome anlagern lassen! 
+Nach Methan haben wir nun schon das zweite Alkan kennengelernt. Es heißt Ethan und besitzt die 
+Summenformel C2H6 
+ 
+Würde man nun erneut z. B. den rechts stehenden Wasserstoff mit einem Methylrest substituieren (= 
+austauschen, ersetzen), so erhielte man das nächst größere Alkan, das Propan. Und so sieht es aus: 
+ 
+ 
+cxwq 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Da jedes Mal ein Wasserstoffatom abgetrennt und ein Methylrest angelagert wurde, vergrößert sich 
+das Molekül von Schritt zu Schritt um den gleichen Faktor, nämlich um „CH
+2“. So etwas nennt man 
+eine homologe Reihe. Hier handelt es sich konkret um die homologe Reihe der Alkane. Die ersten 
+Alkane haben folgende Namen und folgende Summenformel: 
+ 
+• 
+Methan, 
+CH4 
+ 
+ 
+Die einzelnen Namen der ersten 10 Alkane 
+• 
+Ethan, 
+C2H6 
+ 
+ 
+sind nützlich zu wissen, auch für die  
+• 
+Propan, 
+C3H8 
+ 
+ 
+Biochemie und Pharmakologie! 
+• 
+Butan, 
+C4H10 
+ 
+ 
+Ab dem Pentan (grch. „5“) entsprechen sie den  
+• 
+Pentan, 
+C5H12 
+ 
+ 
+griechischen Zahlen „5 – 10“. 
+• 
+Hexan, 
+C6H14 
+ 
+ 
+Damit wird die Zahl der Kohlenstoffatome 
+• 
+Heptan, 
+C7H16 
+ 
+ 
+eines Alkans angesprochen. 
+• 
+Oktan, 
+C8H18 
+• 
+Nonan, 
+C9H20 
+• 
+Dekan, 
+C10H22 
+ 
+Die einzelnen Summenformeln können Sie sich durch Anwendung der allgemeinen Summenformel 
+für Alkane herleiten: 
+ 
+CnH2n+2 
+ 
+
+--- Skript Chemie.pdf · Seite 45 ---
+ 
+ 
+45
+Vorgehensweise: für „n“ wird eine Zahl eingesetzt, z.B. 2, d.h. wir haben ein Alkan mit 2 
+Kohlenstoffatomen, also Ethan. Zur Ermittlung der Zahl der Wasserstoffatome rechnet man „2 x 2 + 
+2“, also „4 + 2 = 6“. Die Summenformel für Ethan lautet somit: C 2H6 
+ 
+Industriell sind Alkane wichtige Ausgangsstoffe für Kunststoffe oder werden als Treibgase 
+eingesetzt. Zum anderen sind sie die wichtigsten Brennstoffe. Methan und Ethan sind die 
+Hauptbestandteile von Erdgas. Propan und Butan lassen sich gut durch Druck verflüssigen und 
+kommen daher im Flüssiggas vor (Gasgrill, Autogas, Feuerzeuge). Pentan bis Octan werden im 
+Benzin verwendet, Alkane bis 16 C-Atome in Dieselkraftstoff oder Flugbenzin, und ab 16 C-Atomen 
+in Heiz- und Schmieröl. 
+ 
+Alkylrest: 
+Was versteht man unter einem Alkylrest? Schon oben war von Methylrest die Rede. Schauen wir uns 
+an, was Alkylreste sind. 
+ 
+Nachdem uns die homologe Reihe der Alkane bekannt ist, muss man sich einfach vorstellen, man 
+würde von dem jeweiligen Alkan nur ein Wasserstoffatom durch Oxidation abtrennen und keinen 
+neuen Liganden anlagern. So erhält man die Alkylreste, die ebenfalls eine homologe Reihe haben. 
+Dabei benutzt man nun statt der Endung –an, wie bei Alkan, die Endung –yl: 
+ 
+• 
+Methyl, 
+CH3 
+• 
+Ethyl, 
+C2H5 
+• 
+Propyl, 
+C3H7 
+• 
+Butyl, 
+C4H9 
+• 
+Pentyl, 
+C5H11 
+• 
+Hexyl, 
+C6H13 
+• 
+Heptyl, 
+C7H15 
+• 
+Oktyl, 
+C8H17 
+• 
+Nonyl, 
+C9H19 
+• 
+Dekyl, 
+C10H21 
+ 
+Wenn man sich nun die Strukturformel eines solchen Alkylrestes ansieht, erkennt man, dass am 
+betroffenen Kohlenstoff, an dem ein Wasserstoffatom abgetrennt wurde, ein Außenelektron ohne 
+Bindung vorliegt. Dem Kohlenstoff fehlt nun die gewünschte Edelgaskonfiguration. Der Alkylrest 
+sucht also rasch nach einer neuen Bindungsmöglichkeit. So sieht man auf dem nächsten Bild z. B. 
+einen Ethylrest als Seitenkette eines Alkans, hier des Hexans: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die allgemeine Summenformel der Alkylreste lautet: 
+ 
+CnH2n+1 
+ 
+Alkylreste haben also generell ein H-Atom weniger als Alkane! 
+
+--- Skript Chemie.pdf · Seite 46 ---
+ 
+ 
+46
+Nennen Sie die allgemeine 
+Summenformel der Alkene! 
+ 
+Sind Alkene ungesättigte 
+Kohlenwasserstoffe und wenn ja, 
+warum? 
+ 
+Wie heißt das kleinste Alken?  
+ 
+Nennen Sie die homologe Reihe der 
+Alkene! 
+ 
+Alkene 
+ 
+ 
+ 
+ 
+ 
+Alken: 
+Würde man ein Alkan an zwei benachbarten 
+Kohlenstoffatomen derart oxidieren, dass von jedem dieser 
+benachbarten C-Atome ein Wasserstoffatom abgetrennt wird, 
+so bildet sich zwischen den beiden C-Atomen eine 
+Doppelbindung aus. 
+ 
+Die Kohlenwasserstoffverbindungen, die eine 
+Doppelbindung besitzen, werden Alkene genannt. 
+ 
+Sie sind durch die Doppelbindung im Molekül ungesättigt und reaktionsfreudig. „Ungesättigt“  
+deshalb, weil sich an die Doppelbindung auch wieder Atome anlagern könnten, also neue 
+Einfachbindungen unter Auflösung der Doppelbindung entstehen könnten. Da es zwei benachbarte 
+C-Atome braucht, um zwischen diesen eine Doppelbindung auszubilden, beginnt die homologe 
+Reihe der Alkene bei Ethen. (Methen ist somit nicht existent!) 
+ 
+1. Schritt: Abtrennung (Oxidation) zweier benachbarter H-Atome, hier am Alkan  
+    namens Butan (C4H10): 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Schritt: Ausbildung einer Doppelbindung, da zwei benachbarte Außenelektronen  
+                bisher nicht in Bindung sind: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In diesem Beispiel ist aus Butan durch Oxidation das Alken Buten (C4H8) entstanden. 
+ 
+Es sei an dieser Stelle erwähnt, dass das Abspalten von Wasserstoff Dehydrierung (= 
+Dehydrogenierung) genannt wird. Diese Reaktionen sind in aller Regel exotherm, also Wärme 
+abgebend. 
+Wird Wasser abgespalten, z. B. bei der Ausbildung von chemischen Bindungen, so nennt das der 
+Chemiker Dehydratisierung (= Dehydratation). Achten Sie also genau auf diese Unterschiede! 
+ 
+ 
+Schlagworte: Homologe Reihe der Alkene, ungesättigte 
+Kohlenwasserstoffe 
+
+--- Skript Chemie.pdf · Seite 47 ---
+ 
+ 
+47
+Auch für die Alkene gibt es eine homologe Reihe: 
+ 
+• 
+Ethen, C2H4 
+• 
+Propen, C3H6 
+• 
+Buten, C4H8 
+• 
+Penten, C5H10 
+• 
+Hexen, C6H12 
+• 
+Hepten, C7H14 
+• 
+Okten, C8H16 
+• 
+Nonen, C9H18 
+• 
+Deken, C10H20 
+ 
+Statt der Endung –an, wie bei Alkan, besitzen die Alkene die typische Endung – en. 
+ 
+Die allgemeine Summenformel der Alkene lautet: 
+ 
+CnH2n 
+ 
+ 
+Aufgrund der reaktiven Doppelbindung sind Alkene wichtige Ausgangsstoffe für viele andere 
+ 
+Grundstoffe der chemischen Industrie, z.B. bei der Herstellung von Kunststoffen oder auch 
+ 
+Halogenkohlenwasserstoffen.  
+ 
+
+--- Skript Chemie.pdf · Seite 48 ---
+ 
+ 
+48
+Nennen Sie die allgemeine 
+Summenformel der Alkine!  
+ 
+Sind Alkine ungesättigte 
+Kohlenwasserstoffe?  
+ 
+Wie heißt das kleinste Alkin?  
+ 
+Wie entstehen Alkine aus den Alkenen?  
+ 
+Alkine 
+ 
+ 
+ 
+ 
+ 
+Alkine: 
+Alkine sind noch reaktionsfreudiger als die Alkene, denn sie 
+besitzen eine Dreifachbindung im Molekül. 
+ 
+Die Alkine sind ebenfalls ungesättigte 
+Kohlenwasserstoffverbindungen, da sie eine 
+Dreifachbindung zwischen zwei Kohlenstoffatomen 
+besitzen. 
+ 
+Die Dreifachbindung entsteht, wenn man bei einem Alken von den beiden an der Doppelbindung 
+beteiligten Kohlenstoffatomen die restlichen beiden Wasserstoffatome durch Oxidation ebenfalls 
+abspaltet. 
+ 
+1. Schritt: Abtrennung der beiden restlichen H-Atome an der Doppelbindung des 
+ 
+     Alkens Buten: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Schritt: Ausbildung einer Dreifachbindung, da zwei weitere Außenelektronen  
+                derzeitig nicht in Bindung sind: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In unserem Beispiel ist aus dem Buten das Alkin Butin entstanden. Auch bei den Alkinen, die die 
+Endung –in verwenden, gibt es eine allgemeine Summenformel: 
+ 
+CnH2n-2 
+ 
+und eine homologe Reihe, die bei dem Alkin Ethin beginnt: 
+ 
+• 
+Ethin, 
+C2H2 
+• 
+Propin, C3H4 
+• 
+Butin, 
+C4H6 
+• 
+Pentin, C5H8 
+• 
+Hexin, C6H10 
+• 
+Heptin, C7H12 
+• 
+Oktin, C8H14 
+• 
+Nonin, C9H16 
+• 
+Dekin, C10H18 
+Schlagworte: Homologe Reihe der Alkine, ungesättigte 
+Kohlenwasserstoffe 
+
+--- Skript Chemie.pdf · Seite 49 ---
+ 
+ 
+49
+ 
+Auch eine Dreifachbindung zwischen zwei benachbarten C-Atomen braucht somit mindestens 2 
+Kohlenstoffatome. Ein Methin ist deshalb ebenfalls nicht existent! 
+ 
+Alkine sind in der Natur nicht sehr verbreitet. Wegen ihrer Reaktionsfreudigkeit kommen sie als Gifte 
+z.B. beim Pfeilgiftfrosch vor. Ringförmige Kohlenwasserstoffe mit zwei Dreifach-Bindungen, die 
+Endiine, bilden eine Klasse hoch aggressiver Krebstherapeutika, die die menschliche Erbsubstanz, 
+die DNA, schädigen. 
+
+--- Skript Chemie.pdf · Seite 50 ---
+ 
+ 
+50
+Nennen Sie die Summenformel von 
+Benzol! 
+ 
+Was sind aromatische Verbindungen?  
+ 
+Welche Aromaten kennen Sie?  
+ 
+Nennen Sie polyzyklische 
+heterozyklische Verbindungen!  
+ 
+Wie viele Kohlenstoffatome finden sich 
+im Steran? 
+ 
+Wofür ist das Steran ein Grundbaustein? 
+ 
+Zyklische Kohlenwasserstoffe, Aromaten, Steran 
+ 
+ 
+ 
+ 
+ 
+Die Alkane, Alkene und Alkine haben wir als kettenförmige 
+Kohlenwasserstoffe beschrieben. Solche Molekülstrukturen 
+werden auch aliphatische Kohlenwasserstoffe genannt. 
+Bilden sich aber Ringstrukturen aus, so heißen diese Moleküle 
+zyklische Kohlenwasserstoffe. 
+ 
+Beispiel: aliphatisches Hexan = C6H14: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Beispiel: zyklisches Hexan = Cyclohexan = C6H12: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Ist Ihnen aufgefallen, dass auch die  
+ 
+ 
+ 
+ 
+ 
+ 
+Summenformeln des aliphatischen und  
+ 
+ 
+ 
+ 
+ 
+ 
+zyklischen Hexans nicht mehr gleich  
+ 
+ 
+ 
+ 
+ 
+ 
+sind? Bitte gut merken! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aromaten: 
+Man stelle sich vor, es wird von jedem Kohlenstoffatom des Cyclohexans ein Wasserstoffatom 
+abgespalten, also insgesamt 6H oder 3H2, so könnte man annehmen, das sich 3 Doppelbindungen 
+im ringförmigen Molekül ausbilden und von diesen Doppelbindungen müsste es zwei verschiedene 
+Strukturvarianten geben: 
+ 
+ 
+ 
+ 
+Schlagworte: aliphatisch, zyklisch, Benzol, Aromaten, 
+polyzyklische Verbindung, heterozyklische Verbindung 
+
+--- Skript Chemie.pdf · Seite 51 ---
+ 
+ 
+51
+1. Schritt: Abtrennung von 6 Wasserstoffatomen durch Oxidation (-3H2), an jedem C-Atom eines: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Nun ist an jedem Kohlenstoffatom ein Außenelektron ohne Bindung. Paarweise könnten sich diese 
+nun zu 3 Doppelbindungen zusammenlagern. 
+ 
+2. Schritt: Ausbildung von 3 Doppelbindungen, 2 Möglichkeiten: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+oder 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Der Stoff, der nun entstanden ist, heißt Benzol (Benzen). 
+Diese beiden Möglichkeiten ein und desselben Moleküls nennt man die Resonanzformeln 
+(Grenzstrukturen) des Benzols. 
+ 
+Benzol (Benzen) besitzt die Summenformel C6H6. Jedoch hat sich herausgestellt, dass die 
+Doppelbindungen gar nicht starr zwischen zwei Kohlenstoffatomen in der einen oder anderen 
+Variante bestehen. Vielmehr bewegen sich die inneren 6 Elektronen (pi-Elektronen, π-Elektronen) 
+wie auf einer Art Umlaufbahn (Orbitalwolke) und verleihen dem Benzol sogar eine besondere 
+Reaktionsträgheit, was man ja von Doppelbindungen ansonsten nicht gerade annehmen würde 
+(siehe Alkane!). 
+ 
+ aus: Roland.chem - https://commons.wikimedia.org/wiki/File:Benzol_RepresentationenV2.svg, CC 
+ 
+ 
+          BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=62706378   
+
+--- Skript Chemie.pdf · Seite 52 ---
+ 
+ 
+52
+Da sich die inneren 6 Elektronen des Moleküls also nicht starr sondern beweglich zeigen, 
+symbolisiert man diesen Umstand in folgender Art und Weise bei der Darstellung des Benzols: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+bzw. 
+ 
+      ohne Element- 
+ 
+ 
+Symbole: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Von diesem Benzol leiten sich sehr viele Stoffe ab, die auch das Grundgerüst des Benzols für 
+ihren Molekülaufbau nutzen. Sie werden Aromaten genannt. 
+ 
+Aromaten: 
+sind dem Benzol verwandte Verbindungen mit oft angenehmem, aromatischem Geruch. Von 
+diesem typischen "Duft" kommt die Bezeichnung Aromat. Diese Definition ist natürlich zu unpräzise 
+(da subjektiv) und antiquiert, da z. B. bei Aromaten mit hohem Molekulargewicht kein Geruch mehr 
+wahrnehmbar ist. 
+Merken Sie sich die Namen von 2 oder 3 Aromaten! Beachten Sie bitte, dass Phenol trotz seiner OH-
+Gruppe kein Alkohol (schwache Säure, auch Karbolsäure) ist und dass Phenole auch mehrere OH-
+Gruppen besitzen können. 
+ 
+Beispiele für Aromaten: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 53 ---
+ 
+ 
+53
+Nach diesen Beispielen für einfache Aromaten wollen wir feststellen, dass mitunter auch mehrere 
+Ringe in einem Molekül verknüpft sein können. Dabei befindet sich aber nur ein Kohlenstoffatom in 
+jeder „Ecke“ eines jeden Ringes! 
+ 
+Molekülstrukturen, die mehrere Ringe in sich vereinen werden polyzyklische Kohlenwasserstoffe 
+oder polyzyklische aromatische Verbindungen genannt. 
+ 
+Beispiele: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Eine besonders wichtige polyzyklische Verbindung mit 17 Kohlenstoffatomen ist das Steran 
+(=Cyclopentanoperhydrophenanthren), auch Steran-Grundgerüst genannt. Die Zählweise der 
+Kohlenstoffatome im Steran ist festgelegt und wird durch die angeführten Zahlen in der Abbildung 
+dargestellt. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 54 ---
+ 
+ 
+54
+Man kann deutlich 3 Sechserringe und einen Fünferring im Molekül dieser polyzyklischen 
+Verbindung erkennen. Vom Steran-Gerüst leiten sich wichtige Stoffe in unserem Körper oder auch 
+sonst in der Natur ab. So besitzt das Cholesterin eine solche Grundstruktur. Ebenso ist es bei den 
+Gallensäuren, die in der Leber aus Cholesterin hergestellt werden. Auch die so genannten 
+Steroidhormone, wie Aldosteron und Cortisol und die Sexualhormone Testosteron und Östrogen 
+sowie das Vitamin D bauen auf diesem Steran-Gerüst auf.  
+Vom Fingerhut, einer giftigen Pflanze, die in unseren Wäldern unter Naturschutz steht, leiten sich 
+einige so genannte Herzglykoside ab. Das sind Stoffe zur Behandlung der Herzinsuffizienz. Auch die 
+Herzglykoside besitzen ein Steran-Grundgerüst. Man sieht, das Steranmolekül findet vielfältigen 
+Einsatz in der Natur. 
+ 
+Heterozyklische Verbindungen: 
+Bislang haben wir uns Moleküle angeschaut, bei denen ausschließlich Kohlenstoffatome im 
+ringförmigen Aufbau vorkommen. Alle diese Verbindungen leiteten sich vom Benzol ab und wurden 
+Aromaten genannt. Darüber hinaus ist es auch möglich, das eine oder andere Kohlenstoffatom 
+durch ein „Fremdatom“, wie Sauerstoff, Stickstoff oder Schwefel zu ersetzen. Da in solchen 
+Ringstrukturen, also zyklischen Verbindungen, nicht nur die Kohlenstoffe am Aufbau beteiligt sind, 
+werden solche Moleküle nun heterozyklische Verbindungen genannt. Bestehen sie aus mehreren 
+Ringen, sind es polyzyklische Heterozyklen. 
+ 
+Ein Beispiel für eine heterozyklische Verbindung mit Stickstoff N mit nur einem Ring: Pyrimidin 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Strukturformel des Pyrimidin müssen Sie sich nicht unbedingt merken, wohl aber seinen Namen. 
+Pyrimidin ist ein Grundbaustein der Stickstoff-Basen, die am Aufbau der DNA bzw. RNA beteiligt 
+sind. Bei den stickstoffhaltigen Basen, die einen Pyrimidinring verwenden, handelt es sich um 
+Cytosin, Thymin und Uracil. Dabei kommt Thymin nur in der DNA und Uracil nur in der RNA vor. 
+ 
+Auch die Purin-Basen auf der folgenden Seite sind organische Basen, denn es bleiben trotz der 
+heterozyklischen Natur mit vereinzelten Stickstoff-Atomen im Ring Kohlenstoffverbindungen…  
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 55 ---
+ 
+ 
+55
+Ein Beispiel für eine polyzyklische (= bizyklische) heterozyklische Verbindung: Purin: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Purin ist ebenfalls ein Grundbaustein von Stickstoff-Basen, die am Aufbau der DNA bzw. RNA 
+beteiligt sind. Bei den stickstoffhaltigen Basen, die einen Purinring verwenden, handelt es sich um 
+Adenin und Guanin. Sie sind beide sowohl in der DNA, als auch in der RNA enthalten. 
+Ein weiterer wichtiger Vertreter der Purine ist die Harnsäure (acidum uricum, Salze: Urate), das 
+Stoffwechselendprodukt des Purinabbaus. Zu hohe Purinspiegel in Gestalt der Harnsäure im Blut 
+(Hyperurikämie) können zur Stoffwechselkrankheit Gicht führen. 
+(Dazu mehr im Skript „Grundlagen der Biochemie“)  
+ 
+Es gibt aber auch noch andere heterozyklische Verbindungen in der Natur. Hier kann man sich das 
+Häm (Abbildung unten) im Hämoglobin (roter Blutfarbstoff), das Chlorophyll (Blattgrün für die 
+Photosynthese) oder auch das Vitamin B12 merken.  
+ 
+Häm: 
+ 
+ 
+ 
+ 
+ 
+Vitamin B12: 
+ 
+ 
+ 
+              
+  
+ 
+
+--- Skript Chemie.pdf · Seite 56 ---
+ 
+ 
+56
+Welche 2 Grundformen der Isomerie 
+kennen Sie?  
+ 
+Was sind Enantiomere?  
+ 
+Was ist ein Racemat?  
+ 
+Isomerie 
+ 
+ 
+ 
+ 
+ 
+Einen weiteren wichtigen Begriff in der Chemie gilt es zu 
+erschließen – die Isomerie. 
+ 
+Isomere: 
+Isomere Stoffe sind chemische Verbindungen mit gleicher Summenformel, aber 
+unterschiedlicher chemischer Struktur und teilweise auch mit unterschiedlichen chemischen, 
+physikalischen und biologischen Eigenschaften. 
+Anmerkung: 
+Isomerasen sind die Enzyme der Zelle, die Isomere, also isomere Stoffe, ineinander umwandeln. 
+ 
+Man unterscheidet grundsätzlich die 
+ 
+• 
+Strukturisomerie und 
+• 
+Stereoisomerie 
+ 
+Diese sollen beide kurz erläutert werden. 
+Strukturisomerie (= Konstitutionsisomerie):  
+Strukturisomere Stoffe besitzen die gleiche Summenformel, aber eine andere Struktur 
+(Konstitution). Die Isomeren sind daher im Allgemeinen verschiedene Substanzen mit 
+unterschiedlichen chemischen und physikalischen Eigenschaften (u. a. Schmelz- und Siedepunkt, 
+Löslichkeit). Man kann verschiedene Fälle unterscheiden: Prüfen Sie durch Zählung der Atome im 
+Molekül, ob die Summenformeln der Beispiele tatsächlich gleich sind!  
+ 
+1. Funktionsisomere besitzen unterschiedliche funktionelle Gruppen bei gleicher Summenformel, 
+z. B. Ethanol (CH3-CH2-OH)   und   Dimethylether CH3-O-CH3   
+ 
+oder auch Glukose und Fruktose (siehe unten). 
+ 
+2. Skelettisomere haben verschieden verzweigte Kohlenstoffgrundgerüste bei gleicher 
+Summenformel. 
+ 
+3. Stellungsisomere oder Ortsisomere haben die gleiche funktionelle Gruppe an unterschiedlichen 
+Positionen. 
+(z. B. CH3-CH-CH2-CH2-CH3   und   CH3-CH2-CH-CH2-CH3) 
+                                      I                                                                  I 
+                              OH  
+ 
+ 
+     OH 
+ 
+4. Bindungsisomere oder Valenzisomere haben Doppelbindungen an unterschiedlichen 
+Positionen, z.B. 3-Nonen mit der Doppelbindung am 3 C-Atom und 2-Nonen 
+ 
+(CH3-CH2-CH=CH-CH2-CH2-CH2-CH2-CH3 und  
+(CH3-CH=CH-CH2-CH2-CH2-CH2-CH2-CH3  
+ 
+ 
+ 
+Schlagworte: Strukturisomerie, Stereoisomerie, cis-trans-
+Isomerie, Optische Isomerie, Racemat, Enantiomere 
+
+--- Skript Chemie.pdf · Seite 57 ---
+ 
+ 
+57
+Stereoisomerie:  
+Stereoisomere haben grundsätzlich die gleiche Struktur (Konstitution), aber eine andere 
+räumliche Anordnung (Konfiguration) der Atome. 
+ 
+1. Verhalten sich Stereoisomere zueinander wie Bild und Spiegelbild, werden sie Enantiomere  
+(Spiegelbildisomere) genannt. Man kann z. B. auch nicht die rechte und die linke Hand aufeinander 
+durch Drehung oder Verschiebung abbilden. Auch das Wort „Chiralität“ („Händigkeit“) bedeutet, 
+dass eine Anordnung der Atome eines Moleküls derart vorliegt, dass man das Molekül durch 
+Drehung oder Spiegelung nicht auf sich selbst abbilden kann. 
+Enantiomere sind optisch aktiv, d.h. sie drehen die Schwingungsebene polarisierten Lichts (im 
+Uhrzeigersinn = rechtsdrehend / + bzw. entgegen des Uhrzeigersinns = linksdrehend / -). Deshalb 
+spricht man auch von optischer Isomerie. Beispiele sind die rechtsdrehende L(+)-Milchsäure oder 
+die linksdrehende D(-)-Milchsäure (siehe unten). Die Anordnung der Atome und Atomgruppen wird 
+über die L, D –Klassifikation definiert. D kommt von dem lateinischen Wort dexter = rechts, L steht 
+für laevus = links. In den gebräuchlichen Strukturformeln steht eine bestimmte funktionelle Gruppe 
+(hier: OH-Gruppe) auf der rechten Seite (D-Konfiguration) oder auf der linken Seite (L-Konfiguration). 
+Bitte die Konfiguration, die räumliche Anordnung, niemals mit dem optischen Drehsinn 
+verwechseln! Wie aus dem Beispiel mit der Milchsäure klar sein sollte: Rechts angeordnete Moleküle, 
+also D-Konfigumere, können linksdrehend sein und umgekehrt! 
+ 
+Beispiel: links: (S)-Milchsäure, rechts: (R)-Milchsäure 
+ 
+ 
+ 
+Racemat: 
+Ein Racemat ist ein äquimolares (= Verhältnis 1:1) Gemisch von zwei Enantiomeren. Ein Racemat ist 
+nicht optisch aktiv, das heißt es dreht die Polarisationsebene von polarisiertem Licht nicht, da beide 
+Enantiomere in gleicher Menge vorhanden sind. Die Unterscheidung, ob eine Verbindung als 
+Racemat oder als eines der Enantiomere vorliegt ist insofern wichtig, da Enantiomere zwar gleiche 
+chemische, aber oft völlig unterschiedliche physiologische Eigenschaften aufweisen. 
+ 
+2. Stereoisomere, die keine Enantiomere sind, bezeichnet man als Diastereomere. 
+Ein Spezialfall davon ist die cis – trans – Isomerie an Doppelbindungen. 
+In der Doppelbindung ist die freie Bewegung (C-C-Achsendrehung) der Kohlenstoffatome 
+(Methylgruppen) eingeschränkt. An den Enden jedoch nicht. Dies stellt sich in der cis- bzw. trans-
+Form dar. Bei der cis-isomeren Form befinden sich die beiden endständigen Kohlenstoffatome 
+(Methylgruppen) auf derselben Seite von einer durch die Doppelbindung gedachten Linie. Bei der 
+trans-isomeren Form ist das nicht der Fall. 
+Diastereomere weisen im Gegensatz zu Enantiomeren Symmetrieachsen auf! 
+ 
+ 
+Beispiel:  cis-Form von Buten 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 58 ---
+ 
+ 
+58
+   trans-Form von Buten: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3. Als Epimere bezeichnet man Paare von Diastereoisomeren eines Moleküls mit mehreren 
+Chiralitätszentren, die sich nur an einem dieser Zentren unterscheiden (z. B. Glucose und Galactose).  
+Epimere sind somit immer auch Diastereomere, aber nicht umgekehrt. 
+Zitat Ende 
+ 
+ 
+Beispiel: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+    
+     D-Glucose 
+ 
+ 
+  
+               D-Galaktose 
+ 
+ 
+Beide Zucker besitzen 6 C-Atome und eine Aldehydgruppe. Sie werden beide Aldohexosen genannt. 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 59 ---
+ 
+ 
+59
+Definieren Sie den Begriff Alkohol!  
+ 
+Welche funktionelle Gruppe 
+kennzeichnet den Alkohol?  
+ 
+Wie kann man Alkohole einteilen?  
+ 
+Alkohol 
+ 
+ 
+ 
+ 
+ 
+ 
+Alkohol: 
+Ersetzt man an einem Alkan ein oder mehrere 
+Wasserstoffatome durch eine oder mehrere Hydroxylgruppen 
+(-OH), so erhält man die Stoffklasse der Alkohole. 
+Alkohole sind Kohlenwasserstoffverbindungen, die als 
+kennzeichnende, funktionelle Gruppe mindestens eine 
+OH-Gruppe (= Hydroxylgruppe) besitzen. In der Benennung wird an den Namen des Alkans 
+die Endung -ol angehängt. 
+ 
+1. Eine Möglichkeit, Alkohole einzuteilen, ist die Unterscheidung nach der Wertigkeit. Die Anzahl 
+der Hydroxylgruppen (= OH-Gruppen) gibt an, wie die Wertigkeit des Alkohols ist. So 
+unterscheidet man einwertigen, zweiwertigen, dreiwertigen, vierwertigen usw. Alkohol. Ab 3 OH-
+Gruppen im Molekül kann man dieses auch Polyalkohol nennen, wobei aber dieser Begriff offen 
+lässt, wie viele OH-Gruppen konkret vorhanden sind. Auch die Zucker, von denen Sie im letzten 
+Kapitel Glucose und Galactose kennengelernt haben, können als Polyalkohole bezeichnet werden. 
+  einwertig      zweiwertig      dreiwertig 
+ 
+2. Eine weitere Unterscheidungsmöglichkeit der Alkohole, ist die Beurteilung der    
+    Stellung der Hydroxylgruppen im Molekül. 
+ 
+Befinden sich OH-Gruppen ausschließlich endständig im Molekül, so handelt es sich um einen 
+primären Alkohol. Befindet sich mindestens eine OH-Gruppe irgendwo an einer Stelle, die nicht 
+endständig genannt werden kann, so ist dies ein sekundärer Alkohol. Und steht mindestens eine 
+OH-Gruppe gegenüber einer Verzweigung im Molekül, so wird der Alkohol tertiärer Alkohol 
+genannt. 
+ 
+ 
+Schlagworte: Funktionelle Gruppe der Alkohole, primäre, 
+sekundäre, tertiäre Alkohole, einwertige, zweiwertige, 
+dreiwertige Alkohole, Polyalkohole 
+
+--- Skript Chemie.pdf · Seite 60 ---
+ 
+ 
+60
+Alkohole besitzen auch eine homologe Reihe. Merken sollte man sich die Namen der primären, 
+einwertigen Alkohole, zu denen auch unser „Trinkalkohol“, das Ethanol, gehört: 
+ 
+• 
+Methanol, 
+ 
+CH3OH 
+• 
+Ethanol, 
+ 
+C2H5OH 
+• 
+Propanol, 
+ 
+C3H7OH 
+• 
+Butanol, 
+ 
+C4H9OH 
+• 
+Pentanol, 
+ 
+C5H11OH 
+• 
+Hexanol, 
+ 
+C6H13OH 
+• 
+Heptanol, 
+ 
+C7H15OH 
+• 
+Oktanol, 
+ 
+C8H17OH 
+• 
+Nonanol, 
+ 
+C9H19OH 
+• 
+Dekanol, 
+ 
+C10H21OH 
+ 
+Die allgemeine Summenformel der einwertigen, primären Alkohole lautet: 
+ 
+CnH2n+1OH 
+ 
+Der Genuss von Methanol kann zur Erblindung führen. Methanol ist in Biodiesel enthalten und kann 
+auch als Raketentreibstoff dienen. 
+ 
+Ein ganz wichtiges Beispiel für einen dreiwertigen, sekundären Alkohol ist das Glycerin = Glycerol 
+(auch Propan-1,2,3-triol genannt). Dieser Stoff ist ein Grundbaustein unserer Fette im Körper 
+(Triglyceride und Phospholipide) und somit von außerordentlicher biochemischer, bzw. 
+physiologischer Bedeutung. 
+ 
+Glycerol: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 61 ---
+ 
+ 
+61
+Was ist ein Ether, und durch welche 
+Reaktion entsteht er?  
+ 
+Welche Bedeutung hat bzw. hatte 
+Diethylether?  
+ 
+Ether 
+ 
+ 
+ 
+ 
+ 
+ 
+Ether: 
+Verbinden sich zwei Alkohole unter Abspaltung von 
+Wasser (Kondensation), so entsteht Ether (früher Äther). 
+ 
+ 
+ 
+Alkohol  +  Alkohol  
+➔ 
+         Ether 
++    H2O 
+ 
+Beispiel: 
+ 
+Ethanol   +   Ethanol 
+➔ 
+         Diethylether   +   Wasser 
+ 
+Schauen wir uns die Vorgänge mittels Strukturformeln an: 
+ 
+1. Schritt: Abspaltung von Wasser 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+         Ethanol                         Ethanol 
+ 
+ 
+2. Schritt: Ausbildung der Etherbindung, einer Sauerstoffbrücke: 
+ 
+ 
+ 
+ 
+ 
+                                                            
+ 
+ 
++       H2O 
+ 
+ 
+ 
+                     
+Diethylether 
+ 
+ 
+Die meisten Ether sind relativ reaktionsträge und werden auch gern als Lösungsmittel in der 
+organischen Chemie verwendet.  
+Diethylether diente seit dem 19. Jahrhundert als Anästhetikum für die Inhalationsanästhesie. 
+Aufgrund der starken Nebenwirkungen (ausgeprägte Erregungsphase, Übelkeit, Brennbarkeit), ist er 
+jedoch in der Anästhesie nur noch von historischem Interesse.  
+In der Pharmakologie fand Diethylether noch vor dem Gebrauch als Anästhetikum in einer Mischung 
+mit Ethanol Verwendung als „Stärkungstropfen“ (Hoffmannstropfen, Hoffmannsgeist).  Als 
+Lösungsmittel für die Herstellung von Tinkturen und Essenzen ist er eine Alternative zu Ethanol 
+(siehe Skript zur Pharmazie und allgemeinen Pharmakologie). 
+ 
+ 
+Schlagworte: Ether, Diethylether, Etherbindung 
+
+--- Skript Chemie.pdf · Seite 62 ---
+ 
+ 
+62
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 3. Kapitel: 
+ 
+Nachdem Sie nun die Alkane als gesättigte einfache Kohlenwasserstoffe mit ihrer homologen 
+Reihe kennen und aufzählen können, wissen Sie auch, dass es Alkene und Alkine erst ab 2 
+Kohlenstoffatomen im Molekül gibt und geben kann. Beide Gruppen von Kohlenwasserstoffen 
+werden ungesättigt genannt, da sie eine Doppel- bzw. eine Dreifachbindung zwischen zwei 
+Kohlenstoffatomen im Molekül besitzen. Deren homologe Reihen können Sie ebenfalls aufzählen. 
+ 
+Sie kennen die Summenformeln von Cyclohexan und Benzol, und Sie können 2 oder 3 Beispiele 
+für Aromaten nennen (z. B. Phenol und Anilin). 
+ 
+Sie wissen auch, wodurch sich zyklische und heterozyklische Kohlenwasserstoffverbindungen 
+prinzipiell unterscheiden. Für die Heterozyklen kennen Sie die wichtigsten biochemischen 
+Vertreter Purin und Pyrimidin, da sich von Purin die Stickstoffbasen Adenin und Guanin bzw. von 
+den Pyrimidinen das Thymin, Cytosin und das Uracil ableiten lassen. Die Purinbasen werden zu 
+Harnsäure abgebaut, was etwas mit der Stoffwechselkrankheit Gicht zu tun haben kann. 
+ 
+Sie können nun einige Isomerieformen unterscheiden, insbesondere kennen Sie die 
+Strukturisomerie und die Stereoisomerie. Zur Strukturisomerie können Sie neben der inhaltlichen 
+Erläuterung das Beispiel „Glukose – Fruktose“ (Funktionsisomere) nennen. Bei der Stereoisomerie 
+nennen Sie die beiden Epimeren „Glukose – Galaktose“. 
+ 
+Sie kennen die Einteilung der Alkohole nach Wertigkeit (Anzahl der funktionellen OH-Gruppen) 
+und nach der Stellung der OH-Gruppen im Molekül (primärer, sekundärer und tertiärer Alkohol). 
+Die ersten Vertreter der homologen Reihe primärer, einwertiger Alkohole können Sie nennen 
+(Methanol, Ethanol, Propanol usw.). 
+ 
+Sie wissen, wie sich Ether bilden lässt (Alkohol + Alkohol), und dass dabei ein Molekül Wasser 
+abgespalten wird. 
+ 
+Diethylether als historisch bedeutsamer Narkoseether ist Ihnen bekannt. 
+
+--- Skript Chemie.pdf · Seite 63 ---
+ 
+ 
+63
+ 
+Kapitel 4 Organik, Teil B 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lernziele 4. Kapitel: 
+ 
+Das vierte Kapitel fährt mit der organischen Chemie fort.  
+Sie lernen zunächst die Aldehyde und Ketone als Oxidationsprodukte von 
+Alkoholen kennen und leiten davon die Zucker (Aldosen und Ketosen) ab. 
+ 
+Sie werden erfahren, wie man die Reaktionsprodukte nennt, die bei der 
+Verbindung von zwei oder mehreren Zuckermolekülen entstehen und 
+wie die Bindung zwischen den Zuckermolekülen genannt wird. 
+ 
+Danach werden die Carbon- und Fettsäuren erläutert, die man als 
+Oxidationsprodukte der Aldehyde auffassen kann.  
+Sie werden sehen, dass man gesättigte und ungesättigte Fettsäuren 
+unterscheiden kann. 
+ 
+Reagieren ein Alkohol und eine Säure (z. B. Fettsäure) miteinander, so 
+entstehen ein Ester und ein Wassermolekül.  
+ 
+Triglyceride werden in diesem Kapitel ebenfalls als Ester benannt und 
+beschrieben. 
+ 
+Aminosäuren besitzen im Unterschied zu den Fettsäuren zusätzlich noch 
+mindestens eine Aminogruppe NH2. Sie werden die 20 proteinogenen 
+Aminosäuren kennenlernen und in essentielle und nicht essentielle 
+unterscheiden. Die Aminosäuren sind die kleinsten Bestandteile unserer 
+Eiweiße, und somit werden wir auch die Bindung zwischen den einzelnen 
+Aminosäuren darstellen, um Proteine an den Ribosomen aufbauen zu 
+können. 
+ 
+Im Anschluss an die Aminosäuren werden Begriffe wie Amine, biogene 
+Amine, Harnstoff, Harnsäure, Urate, Disulfide angesprochen. So wird 
+Ihnen auch das biogene Amin Histamin, ein Entzündungsmediator 
+begegnen (siehe auch  Skript „Allgemeine Pathologie“) . 
+ 
+ 
+kennen 
+ 
+
+--- Skript Chemie.pdf · Seite 64 ---
+ 
+ 
+64
+Definieren Sie die Begriffe Aldehyd und 
+Keton! 
+ 
+Welche funktionellen Gruppen 
+kennzeichnen Aldehyde und Ketone? 
+ 
+Wie könnte ein Aldehyd, wie ein Keton 
+entstehen?  
+ 
+Was ist eine Karbonylgruppe?  
+ 
+Was ist eine Aldose, was eine Ketose? 
+ 
+Aldehyd und Keton, Aldosen und Ketosen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In der organischen Chemie und Biochemie werden häufig die 
+Begriffe „Aldehyd“, „Aldose“, „Keton“ und „Ketose“ genannt. 
+Schauen wir uns also an, worum es sich dabei handelt. 
+ 
+Aldehyd: 
+Ein Aldehyd ist eine Kohlenwasserstoffverbindung mit 
+mindestens einer Aldehydgruppe -CHO. 
+Die Aldehyde nutzen bei der Benennung die 
+Endung –al. 
+ 
+Die Aldehydgruppe, und damit das Aldehyd, entsteht, wenn man einen Alkohol an primärer 
+oder endständiger OH-Gruppe oxidiert: 
+Alternativ könnte man ein Aldehyd auch durch Reduktion einer Carbonsäure herstellen, doch wird 
+dies weniger häufig thematisiert. Die Carbonsäuren lernen Sie erst später kennen. Also, schauen wir 
+uns die Oxidation eines primären Alkohols zum Aldehyd nun einmal an: 
+ 
+ 
+ 
+ 
+ 
+Beispiel: 
+ 
+ 
+ 
+Bei dieser Oxidation wurden somit am primären Alkohol 2 Wasserstoffatome abgetrennt, die dabei 
+auch beide ihr Elektron mitnahmen. Die „freien“ und somit ungebundenen Elektronen des 
+Kohlenstoffs und des Sauerstoffs gehen nun eine Bindung miteinander ein, es entsteht dadurch die 
+Doppelbindung zwischen C und O. 
+Die Aldehydgruppe (= funktionelle Gruppe der Aldehyde) nennt man -CHO. 
+ 
+Die homologe Reihe für die einfachen Aldehyde lautet: 
+ 
+• 
+Methanal, 
+H-CHO  
+= Formaldehyd 
+• 
+Ethanal,  
+CH3-CHO 
+= Acetaldehyd 
+• 
+Propanal, 
+C2H5-CHO 
+• 
+Butanal, 
+C3H7-CHO 
+• 
+Pentanal, 
+C4H9-CHO 
+Schlagworte: Aldehyd-Gruppe, Keto-Gruppe, 
+Karbonylgruppe, Aldose, Ketose, 
+Monomere/Monosaccharide, Dimere/Disaccharide, 
+Oligomere/Oligosaccharide, Polymere/Polysaccharide 
+ Oxidation 
+Primärer Alkohol 
+        ➔  Aldehyd 
+
+--- Skript Chemie.pdf · Seite 65 ---
+ 
+ 
+65
+• 
+Hexanal, 
+C5H11-CHO 
+• 
+Heptanal, 
+C6H13-CHO 
+• 
+Oktanal, 
+C7H15-CHO 
+• 
+Nonanal, 
+C8H17-CHO 
+• 
+Dekanal, 
+C9H19-CHO 
+ 
+Die wässrige gesättigte Formaldehyd-Lösung ist bekannt unter dem Namen Formalin, das zur 
+Konservierung anatomischer und biologischer Präparate breite Verwendung findet oder auch zur 
+Inaktivierung von Impfviren bei der Impfstoffherstellung und auch als Flächendesinfektionsmittel 
+eingesetzt wird. 
+ 
+Eine allgemeine Summenformel der Aldehyde könnte man folgendermaßen definieren: 
+ 
+Cn-1H2n-1-CHO 
+ 
+Sie müssen die allgemeine Summenformel der Aldehyde nicht unbedingt kennen, wohl aber einige 
+Vertreter und die funktionelle Gruppe –CHO. 
+ 
+In modernerer Schreibweise der Summenformeln von Aldehyden werden die Kohlenstoffatome und 
+die Wasserstoffatome summarisch zusammengefasst. Der Nachteil dieser Schreibweise ist aber der, 
+dass man die funktionelle Gruppe der Aldehyde, die Aldehydgruppe -CHO, nicht mehr auf den 
+ersten Blick erkennt. 
+ 
+Beispiel: 
+• 
+Ethanal, 
+ 
+CH3-CHO 
+(alte Schreibweise) 
+• 
+Ethanal, 
+ 
+C2H4O 
+ 
+(neue Schreibweise) 
+ 
+Auch müsste man nun die allgemeine Summenformel neu definieren: 
+ 
+CnH2nO 
+ 
+ 
+Keton: 
+Ein Keton ist eine Kohlenwasserstoffverbindung mit mindestens einer Ketogruppe >C=O. 
+ 
+Der zum Kohlenstoffatom doppelt gebundene Sauerstoff wird auch allgemein als Karbonylgruppe 
+bezeichnet, die sowohl der Aldehydgruppe („endständig“) als auch der Ketogruppe 
+(„mittelständig“) zugrunde liegt . 
+Die Ketone nutzen bei der Benennung die Endung -on. Da Ketone von Alkanen abgeleitet werden 
+können, heißen sie auch Alkanone. Weil für die Oxidation zum Keton ein sekundärer Alkohol 
+erforderlich war, ist das kleinste Keton mit 3 Kohlenstoffatomen ausgestattet und heißt Propanon = 
+Aceton. 
+ 
+Die Ketogruppe, und damit das Keton, entsteht, wenn man einen Alkohol an sekundärer OH-
+Gruppe, also in der Kette des Moleküls, oxidiert. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+       Oxidation 
+Sekundärer Alkohol 
+➔ 
+         Keton 
+
+--- Skript Chemie.pdf · Seite 66 ---
+ 
+ 
+66
+ 
+Wie Sie sehen, wurde durch Oxidation an der sekundär angeordneten OH-Gruppe Wasserstoff 
+abgespalten und ebenso das Wasserstoffatom, welches der OH-Gruppe gegenüber lag (am gleichen 
+C-Atom). Die „freien“ und ungebundenen Elektronen des Sauerstoffs und des Kohlenstoffs gehen 
+nun miteinander eine Bindung ein, es entsteht die Doppelbindung zwischen C und O. 
+ 
+Die homologe Reihe der einfachen Ketone heißt folgendermaßen: 
+ 
+• 
+Propanon,  
+CH3-CO-CH3, Aceton 
+• 
+Butanon, 
+ 
+C2H5-CO-CH3 
+• 
+Pentanon, 
+ 
+C3H7-CO-CH3 
+• 
+Hexanon, 
+ 
+C4H9-CO-CH3 
+• 
+Heptanon,  
+C5H11-CO-CH3 
+• 
+Oktanon, 
+ 
+C6H13-CO-CH3 
+• 
+Nonanon, 
+ 
+C7H15-CO-CH3 
+• 
+Dekanon, 
+ 
+C8H17-CO-CH3 
+ 
+Da eine Ketogruppe immer Kontakt zu zwei benachbarten Kohlenstoffatomen hat, kann es 
+Methanon und Ethanon nicht geben bzw. würde als endständige Karbonylgruppen deren 
+Aldehyden entsprechen! 
+Aceton ist in der chemischen Industrie Ausgangsstoff für z.B. Acrylglas oder Plexiglas. Es wird als 
+Lösungsmittel für Harze, Fette und Öle sowie als Entferner für Nagellack und Plastikkleber benutzt.  
+ 
+Als eine Ketonurie (Acetonurie) bezeichnet man das Auftreten erhöhter Mengen von Ketonen 
+(Aceton, Acetessigsäure und Betahydroxybuttersäure) im Urin z.B. bei hohem Fieber, schwerem 
+Erbrechen (z.B. Schwangerschaftserbrechen), oder bei Stoffwechselentgleisungen wie unzureichend 
+eingestelltem  Diabetes mellitus mit Insulinmangel. 
+ 
+Von den Aldehyden und Ketonen leiten sich auch die Zucker ab. Die Zucker werden auch 
+Kohlenhydrate oder Saccharide genannt. 
+ 
+Man unterscheidet Zucker mit Aldehydgruppe und Zucker mit Ketogruppe. Typische Endung der 
+Zucker ist -ose (z. B. Glukose). 
+ 
+Sehen wir uns zunächst bei den Zuckern mit der Aldehydgruppe um. 
+ 
+Aldose: 
+Aldosen sind Zucker, die mindestens eine Aldehydgruppe besitzen. 
+ 
+Damit eine Aldehydgruppe entstehen kann, müssen wir auch hier den Alkohol endständig, also am 
+primären Ende, oxidieren. Es ist jedoch außerdem erforderlich, dass unser Alkohol als 
+Ausgangsstoff an jedem seiner Kohlenstoffatome eine Hydroxylgruppe (-OH-Gruppe) aufweist 
+(Polyalkohole). Dann nur entsteht ein Zucker, in diesem Fall eine Aldose. 
+ 
+Beispiel: Ausgangsstoff hat an jedem C eine –OH-Gruppe und ist somit ein 6-wertiger Alkohol, es 
+folgte eine endständige, primäre Oxidation: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      -H2 
+ 
+ 
+ 
+ 
+       ➔ 
+ 
+ 
+ 
+Aldehydgruppe -COH 
+Glukose 
+
+--- Skript Chemie.pdf · Seite 67 ---
+ 
+ 
+67
+ 
+ 
+ 
+Entstanden ist ein Zucker, der den Aldosen angehört. Dabei deutet Ald- auf das Vorhandensein 
+einer Aldehydgruppe hin und die Endung -ose sagt uns, dass es sich um einen Zucker handelt. Da 
+unser Zucker im Beispiel 6 Kohlenstoffatome besitzt, ist es eine Hexose (von griech.: héktos = 6), 
+genauer gesagt eine Aldohexose. Zu den Aldohexosen gehören z. B. Glukose und Galaktose, die 
+sich nur geringfügig durch die Anordnung der H-Atome und OH-Gruppen unterscheiden würden 
+(siehe auch Kaptitel zur Isomerie). 
+ 
+Natürlich müssen die Ausgangsstoffe Alkohol und die gebildeten Aldosen nicht immer 6 
+Kohlenstoffatome besitzen. Es gibt auch kleinere Zucker mit 3, 4, oder 5 Kohlenstoffatomen. Auch 
+größere mit 7 Kohlenstoffen kommen im menschlichen Körper vor. Diese heißen je nach Anzahl der 
+Kohlenstoffatome Triose (3), Tetrose (4), Pentose (5) oder Heptose (7). Alle diese Zucker sind 
+Einzelmoleküle, so genannte Monomere. Verbindet man sehr viele dieser monomeren Zucker 
+miteinander, können riesige Saccharidmoleküle entstehen, die Polymeren. 
+Die Monomeren werden im Allgemeinen bei Zuckern Monosaccharide genannt. Die Polymeren 
+heißen dem entsprechend Polysaccharide (sprechen Sie das -cch- nur als -ch-). 
+ 
+Beispiele für Monosaccharide: 
+ 
+• 
+Glucose (Hexose, also ein Zucker mit 6 C-Atomen), „Traubenzucker“  
+• 
+Galactose (Hexose, also ein Zucker mit 6 C-Atomen) 
+• 
+Fructose (Hexose, also ein Zucker mit 6 C-Atomen), „Fruchtzucker“ 
+• 
+Ribose (Pentose, also ein Zucker mit 5 C-Atomen) 
+• 
+Desoxyribose (Pentose, also ein Zucker mit 5 C-Atomen) 
+ 
+Die Fruktose ist aber keine Aldose. Sie gehört schon zu den Ketosen: 
+ 
+Ketose: 
+Ketosen sind Zucker, die mindestens eine Ketogruppe, C=O,  besitzen. 
+ 
+Damit eine Ketogruppe entstehen kann, müssen wir auch hier den Alkohol sekundär, also innerhalb 
+der Kette, oxidieren. Es ist außerdem wieder erforderlich, dass unser Alkohol als Ausgangsstoff an 
+jedem seiner Kohlenstoffatome eine Hydroxylgruppe (-OH-Gruppe) aufweist (Polyalkohol). Dann 
+nur entsteht ein Zucker, in diesem Fall eine Ketose. 
+ 
+Beispiel: Ausgangsstoff hat an jedem C eine -OH-Gruppe, ist also ein 6-wertiger Alkohol, es folgt die 
+sekundäre Oxidation in der Kette, in unserem Beispiel konkret am 2. C-Atom: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+-H2 
+ 
+ 
+ 
+ 
+ 
+ ➔ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Entstanden ist ein Zucker, der den Ketosen angehört. Die Buchstaben 
+Ket- deuten an, dass es im Molekül eine Ketogruppe geben muss. Die Endung –ose sagt uns, dass es 
+Fruktose mit der 
+typischen Ketogruppe 
+
+--- Skript Chemie.pdf · Seite 68 ---
+ 
+ 
+68
+sich dabei um einen Zucker handelt. Da unser Zucker in der Abbildung 6 Kohlenstoffatome besitzt, 
+ist er eine Hexose, genauer gesagt eine Ketohexose. Zu den Ketohexosen gehört die Fruktose, die 
+die Ketogruppe am 2. C-Atom besitzt.  
+ 
+Zu beachten ist, dass Fruktose und Glukose zueinander strukturisomere Stoffe sind (siehe oben 
+Kapitel zur Funktionsisomerie). 
+ 
+Nun haben wir einige Monosaccharide (monomere Zuckermoleküle) aus der Gruppe der Aldosen 
+und Ketosen kennengelernt. 
+Bisher haben wir diese Zucker als aliphatische (= kettenförmige) Verbindungen betrachtet, wie sie 
+kristallin vorliegen. Doch in solch einem Molekül herrscht Reaktionsbereitschaft, da eine 
+Doppelbindung vorhanden ist. In wässriger Lösung reagiert der doppelt gebundene Sauerstoff 
+der Aldehyd- oder Ketogruppe, indem er durch Öffnung den kettenförmigen Zucker in eine 
+ringförmige Struktur überführt. 
+Beispiel:  Glucose, ringförmig – die Doppelbindung in der ehemaligen  
+Aldehydgruppe ist nun aufgehoben: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die kleinen roten Zahlen geben die definierte 
+ 
+ 
+ 
+ 
+ 
+Zählweise der Kohlenstoffatome im 
+ 
+ 
+ 
+ 
+ 
+Glukosemolekül an! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Durch den Ringschluss entstehen am ersten C-Atom (C1) zwei mögliche neue isomere 
+Konfigurationen: liegt die OH-Gruppe unterhalb der Ringebene (wie oben), dann sprechen wir von 
+Alpha(α) -Glucose, und oberhalb der Ringebene (nicht gezeigt) von Beta(β) -Glucose. 
+ 
+Diese monomeren, ringförmigen Zucker können natürlich auch Bindungen miteinander eingehen. 
+Dabei bildet sich immer zwischen zwei Monosacchariden eine so genannte glycosidische Bindung 
+unter Wasserabspaltung und es entsteht ein Disaccharid: 
+ 
+1. Schritt: Abspaltung von Wasser am 1. und 4. C-Atom: 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 69 ---
+ 
+ 
+69
+2. Schritt: Ausbildung der 1,4-alpha-glycosidischen Bindung, Sauerstoffbrücke 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Auf Grund der zwischen dem 1. und 4. C-Atom entstandenen Sauerstoffbrücke wird diese Bindung 
+1,4-glycosidische Bindung genannt. Die Stellung der H-Atome direkt neben der Sauerstoffbrücke ist 
+so, dass man von einer so genannten alpha-1,4-glycosidischen Bindung spricht. Solche Bindungen 
+sind für den Menschen und seine Verdauungsenzyme spaltbar. 
+ 
+Für beta-glycosidische Bindungen, wie sie in der Zellulose (Polysaccharid aus Beta-Glucose, 
+siehe unten) vorkommen, haben wir keine Enzyme. Diese Bindungen sind für menschliche 
+Enzyme nicht spaltbar! Damit gehört Zellulose (als Bestandteil pflanzlicher Nahrung) zu den 
+unverdaulichen Ballaststoffen, die mit dem Stuhl ausgeschieden werden. 
+ 
+In obigen Abbildungen haben wir Glucose mit Glucose unter Wasserabspaltung verbunden. Das 
+entstandene Molekül heißt nun Maltose = Malzzucker und ist ein Disaccharid („Zweifachzucker“), 
+weil es aus zwei Monosacchariden (α-Glucose) aufgebaut ist. 
+Weitere Disaccharide sind z. B. die Laktose = Milchzucker, bestehend aus einem Molekül Glukose 
+und einem Molekül Galaktose, sowie die Saccharose = Rohrzucker = Rübenzucker, bestehend aus 
+Glukose und Fruktose. 
+Wenn man 3 – 10 Monosaccharide glycosidisch verbindet, entstehen Oligosaccharide 
+(„Zuckerketten geringerer Länge“) . 
+ 
+Sind es noch mehr Monosaccharide, die miteinander eine glycosidische Bindung eingehen, so 
+spricht man von Polysacchariden („Vielfachzuckern“). Mehrere Tausend Monomere können hierbei 
+zu langen Ketten verknüpft sein. Beispiele für Polysaccharide sind: 
+Stärke (= Amylum), Zellulose oder auch das körpereigene Glycogen (siehe Skript „Grundlagen der 
+Biochemie“). 
+ 
+ 
+ 
+ 
+  
+  
+ 
+
+--- Skript Chemie.pdf · Seite 70 ---
+ 
+ 
+70
+Was  ist eine Fett- oder Carbonsäure? 
+ 
+Wie entsteht eine Carbonsäure / 
+Fettsäure, und welche funktionelle 
+Gruppe besitzt sie?  
+ 
+Nennen Sie Fettsäuren!  
+ 
+Wo braucht unser Körper Fettsäuren?  
+ 
+Carbonsäuren / Fettsäuren 
+ 
+ 
+ 
+ 
+ 
+ 
+Carbonsäure: 
+Carbonsäuren (= Karbonsäuren) sind 
+Kohlenwasserstoffverbindungen, die mindestens eine 
+Carboxylgruppe -COOH besitzen. 
+ 
+Die Carboxylgruppe, -COOH, entsteht, wenn eine 
+Aldehydgruppe oxidiert wird. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Beispiel: Oxidation von Methanal zur kleinsten Carbonsäure, der Ameisensäure. Dabei wird das 
+Wasserstoffatom aus der Karbonylgruppe des Aldehyds abgespalten und durch eine 
+Hydroxylgruppe (-OH-Gruppe) substituiert. 
+ 
+1. Schritt: Abspaltung von Wasserstoff aus der Aldehydgruppe: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Schritt: Anlagerung einer Hydroxylgruppe und Ausbildung der Carboxylgruppe, -COOH: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+An der Carboxylgruppe –COOH hängt im Falle unseres Beispiels, der Ameisensäure, also nur noch 
+ein Wasserstoffatom. Die Ameisensäure (lat. acidum formicum) ist somit die kleinste Carbonsäure. 
+ 
+Ameisensäure kommt in den Giftsekreten der Ameisen, in Brennnesseln und Tannennadeln vor. Die 
+nächst größere Carbonsäure ist die Essigsäure. Sie ist um CH2 größer und würde demnach 2 C-
+Atome besitzen. Essigsäure spielt eine zentrale Rolle im Energiehaushalt unseres Körpers. Darauf 
+wird im Skript „Grundlagen der Biochemie“ eingegangen.  
+ 
+Die längerkettigen und langkettigen Carbonsäuren (ab 4 C-Atome im Molekül, Butansäure = 
+Buttersäure) werden auch Fettsäuren genannt, weil ihr fettiger Charakter (Lipophilie) mit der Länge 
+der Kohlenstoffkette immer mehr zunimmt. Die Fettsäuren, die wir als Bestandteile unserer 
+Schlagworte: Carbonsäure, Fettsäure, Karboxylgruppe, 
+homologe Reihe 
+     Oxidation 
+Aldehyd         ➔ 
+Fett-/Carbonsäure 
+
+--- Skript Chemie.pdf · Seite 71 ---
+ 
+ 
+71
+Triglyceride und Phospholipide benutzen, haben meistens 16, 18 oder 20 Kohlenstoffatome im 
+Molekül. Neben den gesättigten Fettsäuren, die nur Einfachbindungen zwischen den C-Atomen 
+aufweisen, gibt es auch welche mit einer oder mehreren Doppelbindungen. Diese werden 
+ungesättigte Fettsäuren genannt. 
+ 
+Hier erst einmal einige Carbon- bzw. Fettsäuren, die Sie kennen sollten. Sie besitzen alle nur eine 
+Carboxylgruppe und werden deshalb auch Monocarbonsäuren genannt: 
+ 
+• 
+Ameisensäure, 
+ 
+H-COOH 
+• 
+Essigsäure,  
+ 
+CH3-COOH 
+• 
+Propionsäure, 
+ 
+C2H5-COOH 
+• 
+Buttersäure, 
+ 
+C3H7-COOH  (ab hier auch Fettsäure genannt) 
+ 
+ 
+ 
+ 
+• 
+Palmitinsäure, 
+ 
+C15H31-COOH (C16) 
+• 
+Stearinsäure, 
+ 
+C17H35-COOH (C18) 
+ 
+Als allgemeine Summenformel kann man folgende Definition nennen: 
+ 
+Cn-1H2n-1-COOH 
+ 
+Allerdings wird nach moderner Schreibweise auch hier, wie bei den Aldehyden, die Anzahl der 
+Kohlenstoff- und Wasserstoffatome summarisch zusammengefasst. Dadurch ist auch bei den 
+Carbonsäuren die typische funktionelle Gruppe, die Carboxylgruppe –COOH, nicht mehr auf den 
+ersten Blick erkennbar. 
+ 
+Beispiel: 
+ 
+• 
+Propionsäure, 
+ 
+C2H5-COOH 
+ 
+(alte Schreibweise) 
+• 
+Propionsäure, 
+ 
+C3H6O2  
+ 
+(neue Schreibweise) 
+ 
+Die allgemeine Summenformel für die moderne Schreibweise der Monocarbonsäuren lautet dann: 
+ 
+CnH2nO2 
+ 
+ 
+Da sich die Carbon- bzw. Fettsäuren von den Alkanen ableiten lassen, kann man sie auch als 
+Alkansäuren bezeichnen. 
+ 
+Die ungesättigten bzw. mehrfach ungesättigten Fettsäuren werden im Skript „Grundlagen der 
+Biochemie“ behandelt. 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 72 ---
+ 
+ 
+72
+Was ist ein Ester?  
+ 
+Welche Bedeutung haben die Ihnen 
+bekannten Ester im menschlichen 
+Körper?  
+ 
+Wo kommen Phospholipide vor?  
+ 
+Was ist ein Neutralfett?  
+ 
+Ester 
+ 
+ 
+ 
+ 
+ 
+ 
+Ester: 
+Ester sind das Reaktionsprodukt aus Alkohol und Säure, 
+wobei bei der Entstehung dieser Verbindung Wasser 
+abgespalten wird. 
+ 
+Die Esterbindung spielt eine wesentliche Rolle bei der 
+Entstehung der Triglyceride (= Neutralfette). 
+Sie sind der Hauptbestandteil der Fette unserer Nahrung und ebenso Hauptbestandteil unseres 
+Körperfettes (ca. 90% der Nahrungs- und Körperfette sind Triglyceride!). 
+ 
+Die Grundbestandteile dieser Triglyceride, die man auch Neutralfette nennt, sind das Glycerin 
+und drei Fettsäuren. Jede dieser Fettsäuren ist durch eine Esterbindung am dreiwertigen Alkohol 
+Glycerol gebunden. Sehen wir uns an, wie eine Esterbindung beim Triglycerid entsteht. Dabei wird 
+von der betreffenden OH-Gruppe des Glycerols der Wasserstoff und von der zu veresternden 
+Fettsäure die OH-Gruppe aus der Carboxylgruppe abgespalten (es entsteht Wasser, Kondensation). 
+ 
+Was in unserm Beispiel konkret gebildet wurde, ist ein Monoglycerid. Sind zwei Fettsäuren verestert 
+worden, spricht man Diglycerid, bei drei Fettsäuren von einem Triglycerid.  
+ 
+1. Schritt: Abspaltung von Wasser: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Schritt: Ausprägung der Esterbindung eines Monoglycerids: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Glycerol, Fette, Triglycerid, Phospholipid, 
+Verseifung, Wachs 
+
+--- Skript Chemie.pdf · Seite 73 ---
+ 
+ 
+73
+Bei den Phospholipiden werden auch drei Esterbindungen gebildet. Jedoch ist eine dabei 
+veresterte Säure keine Fettsäure, sondern die Phosphorsäure. 
+Symbolisch sieht das so aus: 
+ 
+ 
+= lipophil 
+Glycerol-Gerüst  
+= hydrophil 
+ 
+Das Molekülende mit den Fettsäuren ist lipophil, das Ende mit dem Phosphorsäurerest ist hydrophil. 
+Über den Phosphorsäurerest sind noch andere hydrophile Seitengruppen gebunden (in der 
+Abbildung -X), wie Cholin, Amine oder Aminosäuren.  
+ 
+Die Bindung bei den Triglyceriden und den Phospholipiden heißt also Esterbindung! 
+ 
+Die Ester von langkettigen Alkoholen mit langkettigen Säuren werden übrigens Wachse genannt. 
+ 
+Esterbindungen lassen sich aber auch wieder spalten. Man muss der Bindung wieder H2O zuführen. 
+Die Reaktion muss so zusagen in umgekehrter Richtung ablaufen…
+ 
+Das Spalten von Bindungen durch Wasseranlagerung heißt Hydrolyse (= hydrolytische Spaltung). 
+ 
+ 
+Verseifung:  
+Die Hydrolyse eines Esters durch die wässrige Lösung eines Hydroxids (Base, z.B. Natronlauge 
+NaOH) nennt man Verseifung. Als Produkte dieser Reaktion treten bei der Verseifung von 
+Triglyceriden Glycerol und die Salze der Fettsäuren auf, die man Seifen nennt. Mit Natronlauge erhält 
+man bei der Verseifung Kernseife, mit Kalilauge Schmierseife.  
+ 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 74 ---
+ 
+ 
+74
+Was ist eine Aminosäure (AS)?  
+ 
+Wie viele essentielle Aminosäuren 
+benötigt der Mensch?  
+ 
+Was bauen wir aus AS auf?  
+ 
+Nennen Sie eine Einteilung der AS!  
+ 
+Nennen Sie einige Aminosäuren!  
+ 
+Wie nennt man die Bindung zwischen 
+den AS? 
+ 
+Aminosäuren 
+ 
+ 
+ 
+ 
+ 
+Aminosäure: 
+Aminosäuren sind Kohlenwasserstoffverbindungen, die 
+mindestens eine Aminogruppe (-NH2) und mindestens 
+eine Carboxylgruppe (-COOH) besitzen. 
+ 
+Die Entstehungsweise einer Aminosäure könnte man sich so 
+vorstellen: 
+ 
+An einer Carbon- bzw. Fettsäure wird ein Wasserstoffatom 
+abgespalten (Oxidation) und durch eine Aminogruppe -NH2 
+substituiert. 
+Dabei ist die Aminogruppe ein Abkömmling des Ammoniaks, NH3. Auch das Ammoniak hat einen 
+Liganden in Form eines Wasserstoffatoms verloren. 
+Somit ist hier ein Außenelektron ungebunden und 
+genau mit dieser freien Bindungsstelle verbindet sich die Aminogruppe aus dem Ammoniak mit 
+dem freien Elektron der Carbonsäure: 
+ 
+1. Schritt: Abspaltung eines Wasserstoffatoms von der Essigsäure und Abspaltung eines 
+Wasserstoffatoms vom Ammoniak: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. 
+Schritt: Anlagerung der Aminogruppe -NH2 und Bildung der kleinsten Aminosäure unserer 
+körpereigenen Eiweiße - Glycin: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aminosäuren sind die Grundbausteine für den Aufbau körpereigener Eiweiße (= „Peptide“ sagt 
+man bei unter 100 AS, bei über 100 verbundenen AS spricht man von „ Protein“). Diese 
+Aminosäuren, welche sich zu Ketten verbinden lassen, sind die proteinogenen Aminosäuren. 
+Ferner haben zahlreiche Aminosäuren vielfältige andere Aufgaben im Körper zu erfüllen. Eine kleine 
+Übersicht findet sich auf der folgenden Seite. Doch schauen wir zunächst auf die 20 proteinogenen 
+Aminosäuren des Menschen. 
+20 Aminosäuren verwendet der Mensch für seinen Proteinaufbau. 
+Dabei ist es erforderlich, 8 Aminosäuren unbedingt mit der Nahrung aufzunehmen. Sie werden 
+essentielle Aminosäuren genannt. Die restlichen 12 kann sich der Körper durch Umbauprozesse 
+selbst herstellen (= nicht essentielle Aminosäuren). 
+Schlagworte: Aminosäure, Einteilungen der 
+Aminosäuren, Peptide, Peptidbindung 
+- H2 
+
+--- Skript Chemie.pdf · Seite 75 ---
+ 
+ 
+75
+ 
+1.  essentielle Aminosäuren: 
+• Isoleucin 
+• Leucin 
+• Lysin 
+• Methionin 
+• Phenylalanin 
+• Threonin 
+• Tryptophan 
+• Valin 
+ 
+Bei Kindern auch essentiell: Cystein und Tyrosin 
+ 
+2. nicht essentielle Aminosäuren: 
+• Alanin 
+ 
+ 
+ 
+ 
+• Arginin 
+ 
+ 
+ 
+ 
+• Asparagin 
+ 
+ 
+ 
+ 
+• Asparaginsäure 
+ 
+ 
+ 
+• Cystein 
+ 
+ 
+ 
+ 
+• Glutamin 
+ 
+ 
+ 
+ 
+• Glutaminsäure 
+• Glycin 
+• Histidin 
+• Prolin 
+• Serin 
+• Tyrosin  
+ 
+Hat der Körper von der einen Aminosäure ausreichende Mengen, so kann er diese mitunter auch 
+zum Umbau in andere Stoffe verwenden. Stellen Sie sich vor, Sie würden von einer Aminosäure die 
+Aminogruppe abspalten. 
+Das Abspalten von solchen Aminogruppen wird Desaminierung genannt. Doch was bleibt dann 
+übrig?  
+Antwort: eine Kohlenwasserstoffverbindung mit einer Carboxylgruppe, - COOH. Und genau das ist 
+die Definition für eine Carbon- bzw. Fettsäure. 
+ 
+Werden Aminogruppen auf andere Grundstrukturen (Moleküle) übertragen, so spricht man von 
+einer Transaminierung. Es dürfte vorstellbar sein, dass man sich so die „nicht essentiellen 
+Aminosäuren“ herstellen kann, nicht wahr? 
+ 
+Noch ein paar Hinweise zu möglichen Einteilungen von Aminosäuren: 
+ 
+Aminosäuren, die die gleiche Anzahl an Carboxylgruppen und Aminogruppen besitzen, 
+werden neutrale Aminosäuren genannt. 
+Beispiel: Alanin, Glycin 
+ 
+Aminosäuren, die mehr Carboxylgruppen als Aminogruppen besitzen, heißen saure 
+Aminosäuren. 
+Beispiel: Glutaminsäure, Asparaginsäure 
+Aminosäuren, die mehr Aminogruppen als Carboxylgruppen besitzen, werden basische 
+Aminosäuren genannt. 
+Beispiel: Arginin, Lysin 
+ 
+Aus manchen Aminosäuren kann sich der Körper mit Hilfe seiner Enzyme auch Glucose herstellen. 
+Solche umwandelbaren Aminosäuren werden als glucoplastische Aminosäuren bezeichnet.  
+Beispiel: Prolin, Serin, Valin 
+ 
+Einige Aminosäuren baut der Körper zu Ketokörper ab. Sie werden ketoplastische Aminosäuren 
+genannt: Threonin, Tryptophan, Lysin und Leucin. 
+
+--- Skript Chemie.pdf · Seite 76 ---
+ 
+ 
+76
+ 
+Nicht alle AS sind kettenförmig (= aliphatische AS). Aromatische Aminosäuren besitzen einen 
+Benzolring im Molekül. Davon gibt es drei Aminosäuren: Phenylalanin, Tryptophan und Tyrosin 
+ 
+Auch die Stellung der Aminogruppe im Verhältnis zur Carboxylgruppe bietet 
+Einteilungsmöglichkeiten an. 
+Befindet sich die Aminogruppe am zweiten C-Atom, also unmittelbar neben der Carboxylgruppe, so 
+handelt es sich um eine -Aminosäure. Einfachster Vertreter ist Glycin: 
+ 
+Merke: Alle proteinogenen Aminosäuren sind -Aminosäuren! 
+ 
+Befindet sich die Aminogruppe am dritten C-Atom, also am zweiten C-Atom nach der 
+Carboxylgruppe, so nennt man diese AS eine -Aminosäure (z. B. -Alanin). 
+Bei der -Aminosäure würde sich die Aminogruppe am 4. C-Atom befinden (GABA = 
+Gammaaminobuttersäure, eine nicht proteinogene Aminosäure, aber ein wichtiger Botenstoff im 
+Nervensystem des Menschen). 
+ 
+Zur Erinnerung: 
+Schon auf früheren Seiten haben Sie gelernt, dass auch die Aminosäuren Ampholyte sind, Stoffe 
+also, die sowohl als Säure (= Protonendonator) als auch als Base (= Protonenakzeptor) reagieren 
+können. Nun, wo Sie wissen, dass eine Aminosäure mindestens eine Säuregruppe –COOH und eine 
+basische Aminogruppe NH2 besitzt, ist der ampholyte Charakter leicht verständlich. 
+Das Wasserstoffion (H+) kann aus der Säuregruppe in wässriger Lösung abgespalten werden (Säure-
+Dissoziation). Es entstünde ein Säureanion (COO-) und ein H+-Ion (H+ würde sich mit H2O zu H3O+ = 
+Oxonium - Ion verbinden). 
+Viele Aminosäuren reagieren in neutralem Wasser als amphotere Zwitterionen, d.h. das abgetrennte, 
+dissoziierte H+-Ion der sauren Carboxylgruppe (COO-) wandert zur basischen Aminogruppe und 
+protoniert diese (-NH3+), d.h. zwei ionale Gruppen entgegen gesetzter Ladung kommen im Molekül 
+vor (Zwitterion). 
+ 
+Peptidbindung: 
+Die Bindung zwischen den einzelnen Aminosäuren heißt Peptidbindung. 
+Verbindet man zwei Aminosäuren, entsteht ein Dipeptid. Werden 3 bis 10 Aminosäuren verknüpft, 
+spricht man von einem Oligopeptid. Sind über 10 bis 100 Aminosäuren verbunden, heißt das Ganze 
+Polypeptid und bei einer Verknüpfung von mehr als 100 Aminosäuren handelt es sich um ein 
+Protein bzw. Eiweiß. Diese Bezeichnungen beziehen sich also auf die Länge der jeweiligen 
+Aminosäurenkette! 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 77 ---
+ 
+ 
+77
+Die Peptidbindung entsteht, in dem sich die Carboxylgruppe der einen Aminosäure mit der 
+Aminogruppe der anderen Aminosäure unter Wasserabspaltung verbindet. Diese Bindung 
+sieht vereinfacht so aus: CO – NH 
+ 
+1. Schritt: Abspaltung von –OH aus der Carboxylgruppe und Abspaltung eines  
+Wasserstoffatoms aus der Aminogruppe, hier bei zwei Glycin-Molekülen:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2. Schritt: Ausbildung der Peptidbindung: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Neben den 20 Aminosäuren, die unser Körper für den Aufbau der eigenen Proteine nutzt, gibt es 
+weitere Aminosäuren mit anderer Bedeutung, z.B. Ornithin als Zwischenprodukt im Harnstoffzyklus, 
+L-Thyroxin, ein Hormon der Schilddrüse, L-DOPA, eine Vorstufe des Botenstoffs Dopamin oder 
+Gammaaminobuttersäure (s.o.).  
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 78 ---
+ 
+ 
+78
+Was sind Amine?  
+ 
+Nennen Sie biogene Amine und deren 
+Bedeutung?  
+ 
+Wobei und wo entsteht Harnstoff?  
+ 
+Wie wird Harnstoff ausgeschieden?  
+ 
+Organische Schwefel- und Stickstoffverbindungen 
+ 
+ 
+ 
+ 
+ 
+In der organischen Chemie haben wir es natürlich nicht nur 
+mit Verbindungen aus Kohlenstoff, Wasserstoff und Sauerstoff 
+zu tun. 
+So haben Sie auf den vorherigen Seiten die Aminosäuren 
+kennengelernt, in denen neben C, O und H auch 
+Stickstoffatome vorkommen. Es gibt noch weitere 
+Verbindungen, in denen wir Stickstoff oder auch Schwefel antreffen können. Nachfolgend sollen 
+einige Verbindungen dieser Art erläutert werden. 
+ 
+Amine: 
+Sind Kohlenwasserstoffverbindungen, die mindestens eine Aminogruppe besitzen. Sie sind 
+alle Abkömmlinge des Ammoniaks, NH3. 
+ 
+Sie können sich bestimmt vorstellen, dass durch Dekarboxylierung von Amino-säuren Amine 
+entstehen. Dabei bedeutet „ Dekarboxylierung“, die Carboxylgruppe wird in Form von CO2 
+abgespalten. Zurück bleibt die Aminogruppe ohne ihre Säuregruppe (Amin). Wenn die dadurch 
+entstehenden Amine biologischen, also organischen, Ursprungs sind, und im menschlichen Körper 
+vorkommen, werden sie biogene Amine genannt. 
+ 
+Beispiel: im Histidin (eine Aminosäure) wird aus der Carboxylgruppe das CO2 abgespalten (= 
+Dekarboxylierung), es entsteht das biogene Amin Histamin: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Es sei angemerkt, dass man nicht nur Aminosäuren dekarboxylieren kann. 
+Das geht natürlich auch mit anderen Karbon- bzw. Fettsäuren, da diese ja auch eine Karboxylgruppe, 
+-COOH, besitzen. Weitere biogene Amine, die ihren Ursprung in diversen Aminosäuren haben sind: 
+ 
+Aminosäure: 
+ 
+Biogenes Amin: 
+Tyrosin  
+ 
+Dopamin, Noradrenalin, Adrenalin (Katecholamine) 
+Tryptophan 
+ 
+Serotonin 
+Tyrosin  
+ 
+Tyramin 
+Histidin  
+ 
+Histamin 
+ 
+Dopamin, Noradrenalin, Adrenalin und Serotonin können als wichtige Neurotransmitter bezeichnet 
+werden. Durch sie werden elektrische Signale von Nerven als chemische Information (Botenstoffe) 
+fortgeleitet. Tyramin entsteht auch bei der Eiweißzersetzung. Histamin ist ein Entzündungsmediator, 
+der auch bei Allergien eine wichtige Rolle spielt. Er hat wesentlichen Einfluss auf die Ausprägung der 
+Kardinalsymptome einer Entzündung. 
+ 
+ 
+Schlagworte: Amine, biogene Amine, Harnstoff, 
+Harnsäure, Urate, Disulfide 
+ 
+  
+
+--- Skript Chemie.pdf · Seite 79 ---
+ 
+ 
+79
+Harnstoff: 
+Auch Harnstoff ist eine organische stickstoffhaltige Verbindung. Harnstoff ist Endprodukt des 
+Stoffwechsels stickstoffhaltiger Verbindungen wie der Aminosäuren, so dass man ihn auch als 
+Endprodukt des Eiweißstoffwechsels bezeichnet.  
+ 
+Strukturformel von Harnstoff: 
+ 
+ 
+ 
+Als Harnstoffzyklus bezeichnet man den biochemische Ablauf in der Leber, stickstoffhaltige 
+Abbauprodukte, vor allem das Ammonium-Ion -NH4+ (Nervenzellgift), zu nicht toxischem Harnstoff 
+umzuwandeln. Den Namen bekam Harnstoff (latein. Urea) davon, dass er über die Niere 
+ausgeschieden wird. In der Kosmetik und in der Dermatologie wird Urea verwendet, da es in 
+niedrigeren Konzentrationen Feuchtigkeit in die Oberhaut trägt, in höheren Konzentrationen die 
+Hornschicht der Oberhaut abzulösen vermag. 
+ 
+Harnsäure: 
+Nicht zu verwechseln mit dem Harnstoff (Urea) ist die Harnsäure (Salz: Urat). Sie ist das 
+Abbauprodukt aus dem Abbau der Purinbasen, die ihrerseits aus Nukleinsäuren eigener und 
+körperfremder Zellen stammen. 
+Als Purinbasen hatten wir Adenin und Guanin im Zusammenhang mit dem Purinring als 
+polyzyklisch-heterozyklische Verbindung genannt. Harnsäure ist nur mäßig gut wasserlöslich, so 
+dass die Urate relativ schnell auskristallisieren. Sie können sich z. B. im Gewebe der Gelenke, in den 
+Blutgefäßen oder ableitenden Harnwegen und anderen Organen ablagern. Klinisch entstehen 
+dadurch der Gichtanfall der Gelenke (Skript zum Bewegungsapparat), die Sklerosierung der 
+Blutgefäße und die Nierensteine. 
+ 
+ 
+Disulfide: 
+sind Verbindungen, die über 2 Schwefelatome Disulfidbrücken bilden. 
+ 
+So ist Cystein eine schwefelhaltige proteinogene Aminosäure. Verbinden sich zwei Cystein-Moleküle 
+entsteht Cystin, das wesentlich zur Stabilität von so genannten Tertiär- und Quartärstrukturen der 
+Proteine mit seiner Disulfidbrücke beiträgt (z.B. Zusammenhalt von Protein-Ketten z.B. bei Insulin, 
+bei Antikörpern). 
+Doch die insgesamt vier verschiedenen Proteinstrukturen und deren Beschreibungen, zu denen 
+auch die Tertiär- und Quartärstruktur gehören, sollen Sie erst im Skript „Grundlagen der Biochemie“ 
+beschäftigen. 
+ 
+ 
+ 
+
+--- Skript Chemie.pdf · Seite 80 ---
+ 
+ 
+80
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 4. Kapitel: 
+ 
+Nach diesem Kapitel ist Ihnen bekannt, dass aus einem Alkohol bei primärer Oxidation ein 
+Aldehyd und bei einer sekundären Oxidation ein Keton entsteht. 
+Die funktionellen Gruppen können Sie nennen. 
+ 
+Sie können auch die Aldosen und Ketosen unterscheiden: 
+Hat der Ausgangsstoff an jedem Kohlenstoff eine OH-Gruppe und oxidiert man diesen Alkohol 
+primär, entsteht eine Aldose, also ein Zucker mit einer Aldehydgruppe. 
+Oxidiert man diesen Ausgangsstoff sekundär, erhielte man eine Ketose, einen Zucker mit einer 
+Ketogruppe, –C=O. 
+ 
+Sie können die Bindungsart zwischen den Zuckermolekülen als glykosidische Bindung benennen 
+und wissen, was Mono-, Di-, Oligo- und Polysaccharide sind. Außer bei den Oligosacchariden 
+können Sie bei den Sacchariden mindestens je ein Beispiel nennen. 
+ 
+Sie wissen, dass man durch die Oxidation der Aldehydgruppe eines Aldehyds eine Carbon- bzw. 
+Fettsäure herstellen kann. Dabei entsteht die Carboxylgruppe, -COOH. Einige Vertreter der 
+Carbonsäuren und der langkettigen Fettsäuren können Sie nennen. 
+ 
+Da 90% unserer Nahrungsfette und des Körperfetts Triglyceride (= Neutralfette) sind, können Sie 
+diese Ester als Verbindung von Glycerol (= 3-wertiger Alkohol) und von drei Fettsäuren 
+definieren. Sie wissen auch um den Unterschied zu den Phospholipiden, und dass hier an der 
+Stelle einer Fettsäure ein Phosphorsäurerest verestert wurde. 
+ 
+Sie wissen, dass Aminosäuren die kleinsten Bausteine unserer Eiweiße sind. 
+20 so genannte proteinogene Aminosäuren gibt es, wobei Sie die eine oder andere beispielhaft 
+nennen können (z. B. Glycin als kleinste oder auch Histidin, Tyrosin, Prolin, Valin usw.). Ihnen ist 
+die Entstehung der Peptidbindung zwischen den einzelnen Aminosäuren verständlich. Sie 
+könnten den Vorgang mit Ihren eigenen Worten beschreiben, und Sie wissen, dass bei der 
+Bildung der Peptidbindung Wasser abgespalten wird. 
+ 
+Die Bedeutung des Harnstoffs als Stoffwechselendprodukt beim Eiweißabbau, die Bedeutung der 
+Harnsäure im Zusammenhang mit dem Purin-Abbau und pathologisch mit Gicht können Sie 
+nennen. Sie wissen, dass man Amine durch Decarboxylierung von Aminosäuren herstellen kann. 
+Die Bedeutung einiger biogener Amine und einige Beispiele mit den Ausgangs-Aminosäuren 
+können Sie nennen. 
+
+--- Skript Chemie.pdf · Seite 81 ---
+ 
+ 
+81
+ 
+Literaturverzeichnis: 
+ 
+DIHK 
+DIHK - Rahmenplan „Geprüfter Pharmareferent /  
+Geprüfte Pharmareferentin“, November 2007  
+ 
+Bannwarth, H. 
+ 
+ 
+ Basiswissen  Physik, Chemie und Biochemie 
+Kremer, B. P. 
+ 
+ 
+ Springer Spektrum, 2019, 4. Auflage 
+Schulz, A. 
+ 
+Mortimer, C. E. 
+Chemie:  Das Basiswissen der Chemie 
+Müller, U. 
+Thieme, 13. Auflage, 2019 
+ 
+Reiche, D. 
+Roche-Lexikon Medizin 
+Urban & Fischer bei Elsevier, 2003, 5. Auflage 
+ 
+ 
+Linkverzeichnis: 
+ 
+https://commons.wikimedia.org/w/index.php?curid=8669998 
+https://commons.wikimedia.org/w/index.php?curid=8346522 
+https://commons.wikimedia.org/w/index.php?curid=8397550 
+https://commons.wikimedia.org/w/index.php?curid=50292017 
+https://commons.wikimedia.org/w/index.php?curid=62706378   
+ 
+ 
+ 
+Stand: 
+Sämtliche Links wurden letztmalig im April 2023 auf ihre Funktionalität geprüft. Diese Überprüfung 
+ergab keine Beanstandungen. Sollten Sie trotzdem einmal einen Link nicht öffnen können, so bitten 
+wir Sie, dies bei onlinekurs@pharmaakademie.com bekannt zu geben. Vielen Dank. 
+ 
+Änderungen vorbehalten 
+ 
+
+
+######## DATEI: Chemie_Begleitmaterial_Langer.pdf (9 Seiten, 0 ohne Text)
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 1 ---
+© Dr. Julia Langer 
+Grundlagen der Chemie 
+Bestandteile eines Atoms 
+Eigenschaften 
+Ordnungszahl / Kernladungszahl und Massenzahl / Atommasse 
+1. Regel:
+2. Regel:
+3. Regel:
+Element 
+Element 
+Zeichen 
+Ordnungszahl 
+Massezahl 
+Anzahlen der    p+, 
+ e-, 
+ n 
+Mol, Avogadro-Konstante, Molare Masse 
+Protonen
+positiv: p+ Masse 1
+Neutronen
+Neutral: n Masse 1
+Elektronen
+negativ: e Masse 0
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 2 ---
+© Dr. Julia Langer 
+Isotope 
+radioaktive Strahlung  
+ 
+ 
+ 
+Halbwertszeit 
+elektromagnetische Strahlung 
+Wellenlänge: 
+Frequenz: 
+Beispiele für elektromagnetische Strahlung 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 3 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Schalenmodell des Atoms 
+ 
+ 
+ 
+ 
+ 
+Periodensystem 
+Bedeutung 
+Zeilen  = Perioden 
+ 
+(Haupt-)Spalten  = Hauptgruppen 
+ 
+ 
+ 
+Element 
+Zeichen 
+Periode 
+Hauptgruppe 
+Anzahl Schalen 
+Anzahl e- auf der  
+äußersten Schale 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Edelgaskonfiguration 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 4 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Beispiele für Bildung von Ionen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Elektronegativität 
+ 
+ 
+ 
+ 
+Ionen (Kationen, Anionen) 
+ 
+ 
+ 
+ 
+ 
+ 
+Oxidation 
+ 
+ 
+ 
+ 
+Reduktion 
+ 
+ 
+ 
+Beispiel: Umwandlung von Eisenionen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 5 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Beispiele Molekülbindung 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Element 
+Bindigkeit 
+H 
+ 
+O 
+ 
+N 
+ 
+C 
+ 
+ 
+ 
+Redoxreaktion – Beispiel: Verbrennung von Kohlenstoff mit Sauerstoff 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Beispiele molare Masse 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Metalle 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 6 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Bindungstypen 
+Eigenschaften 
+Ionenbindung 
+ 
+ 
+Metallbindung 
+ 
+ 
+Atombindung 
+ 
+ 
+ 
+ 
+ 
+ 
+Wasser-Molekül 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+wichtige Eigenschaften von Wasser 
+Dipolcharakter der einzelnen Moleküle → Wasserstoffbrücken („molekulares Netz“) 
+→ 
+→ 
+→ 
+→ 
+ 
+ 
+Aggregatzustände 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 7 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Temperatur, Teilchenbewegung und Dichte 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Salze 
+ 
+ 
+Dissoziation: 
+ 
+ 
+ 
+Hydrathülle 
+ 
+ 
+ 
+ 
+Diffusion 
+ 
+ 
+ 
+ 
+Konzentration 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 8 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Reinstoffe vs. Gemische 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lösung und Reaktion von Säuren und Basen 
+ 
+ 
+ 
+ 
+ 
+ 
+Säure, Base 
+Säure: 
+ 
+Base: 
+ 
+ 
+ 
+Benennung der Salze 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Chemie_Begleitmaterial_Langer.pdf · Seite 9 ---
+ 
+ 
+© Dr. Julia Langer 
+ 
+ 
+Dissoziation von Wasser 
+ 
+ 
+ 
+ 
+ 
+ 
+pH-Wert 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+pH-Skala 
+ 
+ 
+ 
+ 
+ 
+Beispiele 
+ 
+ 
+ 
+ 
+Ampholyt  
+ 
+ 
+ 
+ 
+Puffer 
+ 
+ 
+ 

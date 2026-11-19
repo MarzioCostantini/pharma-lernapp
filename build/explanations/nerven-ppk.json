@@ -1,0 +1,130 @@
+{
+ "0|1": {
+  "text": "Analgetika wirken schmerzstillend und nicht primär auf die Psyche. Antidepressiva, Tranquillantien, Analeptika und Neuroleptika beeinflussen Stimmung, Antrieb oder Psychose und zählen zu den Psychopharmaka.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|2": {
+  "text": "Neuroleptika blockieren Dopamin-D₂-Rezeptoren. Dadurch kann als Nebenwirkung ein Parkinson-Syndrom (extrapyramidale Störungen) entstehen. Sie sind weder GABA-Antagonisten noch MAO-Hemmer.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|3": {
+  "text": "Benzodiazepine verstärken die GABA-Wirkung und wirken sedierend, anxiolytisch, muskelrelaxierend und antikonvulsiv. Eine antiphlogistische (entzündungshemmende) Wirkung haben sie nicht.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|4": {
+  "text": "Zentrale Muskelrelaxantien wirken GABA-erg, z.B. Baclofen (GABA-B-Agonist) und Benzodiazepine, und dämpfen Motoneurone im Rückenmark.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|5": {
+  "text": "Procain und Lidocain sind Lokalanästhetika (Na⁺-Kanalblocker, hemmen die Erregungsleitung der Nervenäste). Halothan ist ein Inhalationsnarkotikum, Paracetamol ein Analgetikum und Antipyretikum.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|6": {
+  "text": "Pethidin ist ein Opioid und wirkt über Opioidrezeptoren. Indometacin, Ibuprofen, ASS und Diclofenac hemmen die Cyclooxygenase.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|7": {
+  "text": "Coxibe (z.B. Celecoxib, Etoricoxib) hemmen selektiv die COX-2. Salicylate und Oxicame hemmen COX unselektiv.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|8": {
+  "text": "Antiphlogistisch wirken saure NSAR wie ASS und Diclofenac durch Hemmung der Prostaglandinsynthese am Entzündungsort. Paracetamol und Opioide sind kaum entzündungshemmend.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|9": {
+  "text": "Indirekte Sympathomimetika (z.B. Amphetamine, Ephedrin) setzen Noradrenalin aus den Vesikeln frei bzw. hemmen die Wiederaufnahme und erhöhen so die Noradrenalinkonzentration im synaptischen Spalt.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|10": {
+  "text": "Amitriptylin ist ein trizyklisches Antidepressivum, das die Wiederaufnahme von Noradrenalin und Serotonin hemmt. Durch die Histaminrezeptorblockade wirkt es zusätzlich deutlich sedierend.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|11": {
+  "text": "Bei Depression sind Noradrenalin und Serotonin vermindert; man steigert sie, z.B. mit SNRI. Noradrenalin-Antagonisten würden den Mangel verstärken und werden nicht eingesetzt. Lichttherapie, Schlafentzug und EKT sind etablierte Verfahren.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|12": {
+  "text": "Depression: Mangel an Noradrenalin und Serotonin (Monoaminmangelhypothese). Schizophrenie: Dopamin-Überschuss, behandelt mit Neuroleptika.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|13": {
+  "text": "Morbus Parkinson heißt auch Schüttellähmung (Paralysis agitans) wegen Tremor und Akinese. Ursache ist der Untergang dopaminerger Neurone der Substantia nigra (Mittelhirn, Basalganglien), nicht des Cortex.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|14": {
+  "text": "Beim Parkinson fehlt Dopamin, wodurch das Gleichgewicht zugunsten von Acetylcholin verschoben ist. Levodopa füllt den Dopaminmangel auf und mildert die Minussymptome wie Akinese. Anticholinergika bessern v.a. Tremor und Rigor.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|15": {
+  "text": "Bei Alzheimer gehen cholinerge und später auch glutamaterge Neurone zugrunde. Acetylcholinesterase-Hemmer (z.B. Donepezil) erhöhen Acetylcholin und werden therapeutisch genutzt. Amyloid-Plaques finden sich im Cortex und Hippocampus, nicht im Hirnstamm.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|16": {
+  "text": "Ein hirnorganisches Psychosyndrom folgt aus Schädigungen des Gehirns, z.B. durch Traumen oder akute Durchblutungsstörungen. Hypersomnie und juvenile Plastizität sind keine Ursachen, raumfordernde Prozesse müssten intrakraniell sein.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|17": {
+  "text": "MS verläuft schubförmig oder chronisch-progredient. Die MRT ist das Mittel der Wahl zum Nachweis der Herde. Die Entmarkungsherde liegen in der weißen Substanz, Beginn meist im jungen Erwachsenenalter, Antibiotika sind nicht indiziert.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|18": {
+  "text": "MS ist eine Autoimmunerkrankung mit Zerstörung der Oligodendrozyten und Glianarben. Hochdosierte Glukokortikoide verkürzen Schübe. Typisch sind aber vielfältige Ausfälle (motorisch, sensibel, Sehnerv), nicht vorzugsweise sensible. d ist daher falsch.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|19": {
+  "text": "Butyrophenone (z.B. Haloperidol) sind Neuroleptika, die als Dopamin-Antagonisten (D₂-Blocker) die Positivsymptomatik der Schizophrenie bessern.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|20": {
+  "text": "Der Schizophrenie liegen nach heutigem Wissen eine dopaminerge Überaktivität (Dopaminhypothese) und eine Glutamat-Hypofunktion (NMDA-Rezeptor) zugrunde.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|21": {
+  "text": "Plötzlicher Sprachverlust mit rechtsseitiger Hemiparese spricht für einen Schlaganfall in der linken Hemisphäre (Sprachzentrum links, Bahnkreuzung). ASS darf erst nach Ausschluss einer Blutung per CT gegeben werden, ein ausgedehnter hämorrhagischer Insult wird durch die leichte Symptomatik nicht gestützt, strenge Bettruhe ist nicht sinnvoll.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|22": {
+  "text": "Die TIA zeigt kurzzeitige neurologische Ausfälle wie Aphasie oder Hemiparese, die sich typischerweise innerhalb von Minuten bis maximal 24 Stunden vollständig zurückbilden, nicht erst nach 72 Stunden.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|23": {
+  "text": "Hämorrhagische Schlaganfälle entstehen durch Blutung, z.B. Ruptur einer Hirnarterie oder eines Aneurysmas. Thrombose und Thrombembolie verursachen dagegen ischämische Infarkte.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|24": {
+  "text": "Im REM-Schlaf sind zentrale Neurone besonders aktiv (EEG ähnlich dem Wachzustand), daher heißt er auch paradoxer Schlaf. Aussage c ist falsch; Muskeltonus ist niedrig, Augen bewegen sich schnell, intensive Träume treten auf.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|25": {
+  "text": "Bei akuter Migräne hilft Metoclopramid gegen Übelkeit und Erbrechen, bei schweren Attacken werden Triptane (5-HT₁B/₁D-Agonisten) gegeben. Licht verschlimmert, eine erbliche Disposition besteht, und Serotonin (nicht Noradrenalin) ist zentral.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|26": {
+  "text": "Die Trigeminusneuralgie äußert sich in anfallartigen, einschießenden Schmerzen, meist im Bereich der Äste V2 (N. maxillaris) und V3 (N. mandibularis). Sie ist meist einseitig, Frauen sind häufiger betroffen, Mittel der ersten Wahl ist Carbamazepin.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|27": {
+  "text": "Antiepileptika dämpfen die Erregbarkeit, z.B. durch Na⁺-Kanalblockade (Carbamazepin, Phenytoin) oder durch verstärkte GABA-Wirkung, etwa Hemmung des GABA-Abbaus (Vigabatrin).",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|28": {
+  "text": "Pilocarpin ist ein direktes Parasympathomimetikum (Miotikum), das den Kammerwasserabfluss verbessert und damit den Augeninnendruck senkt. Clonidin, Mannit, Acetazolamid und Sorbit sind keine Parasympathomimetika.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|29": {
+  "text": "Lichtempfindlichkeit (Pupillenerweiterung) und Akkommodationsstörung entstehen durch Mydriatika, die als Parasympatholytika (z.B. Atropin, Tropicamid) Pupillenverengung und Naheinstellung blockieren.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|1": {
+  "text": "Reihenfolge der Narkose nach Guedel: Analgesie, Exzitation (Erregung), Toleranz (chirurgische Narkose), Asphyxie (Atemlähmung, Überdosierung).",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|2": {
+  "text": "Hirnrinde → Psychopharmaka, Hypothalamus → Antipyretika (Temperaturzentrum), Medulla oblongata → Antiemetika (Brechzentrum), Nervenäste → Lokalanästhetika, glatte Muskulatur → Parasympatholytika (Spasmolyse).",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|3": {
+  "text": "Phobie, hypochondrische Störung und Anorexia nervosa werden hier den neurotischen Störungen zugeordnet, Schizophrenie ist eine Psychose und Narzissmus eine Persönlichkeitsstörung.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ }
+}

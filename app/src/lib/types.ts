@@ -28,6 +28,8 @@ export interface Question {
   status: 'ok' | 'review'
   reasons: string[]
   explanation?: string // optional, clearly marked additional explanation (never replaces original text)
+  explanationSource?: string
+  explanationConflict?: boolean
 }
 
 export interface CatalogMeta {

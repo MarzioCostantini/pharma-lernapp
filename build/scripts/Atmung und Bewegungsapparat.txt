@@ -1,0 +1,3148 @@
+
+
+######## DATEI: Lernskript_Atmung_Bewegungsapparat.pdf (27 Seiten, 0 ohne Text)
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 1 ---
+Lernskript Atmung & Bewegungsapparat
+IHK Geprüfte/r Pharmareferent/in – Modul Respirationstrakt und Bewegungsapparat Grundlage: Übungsaufgaben 2021 (je
+30 Aufgaben „Anatomie und Physiologie“ und „Krankheitslehre und Therapie“ pro Organsystem = 120 Aufgaben) sowie die Folgesätze
+V2 (Respirationstrakt 25 + 25, Bewegungsapparat 19 + 27 MC-Aufgaben) mit den Zuordnungsheften (5 + 5 bzw. 11 + 3), jeweils mit
+Lösungsbögen der PharmaAkademie.
+Hinweis zum Aufbau: Das Skript deckt zwei Organsysteme ab. Die Wissensteile A–E sind deshalb jeweils zweigeteilt: „.1“ =
+Respirationstrakt, „.2“ = Bewegungsapparat (z. B. A.1 Anatomie der Atemwege, A.2 Anatomie des Bewegungsapparats). Die
+Teile F–I folgen wie beim Arzneimittelrecht der Vorlage: F.1 löst alle 2021-Aufgaben ausführlich, F.2 ordnet die V2-Aufgaben ihrer
+Vorlage zu und markiert die Umformulierung, F.3 listet Unstimmigkeiten im Lösungsschlüssel.
+Therapiestand: Die Prüfungsfragen spiegeln den Stand der Unterlagen (ca. 2021). Wo sich Leitlinien oder der Markt seitdem
+geändert haben (z. B. Asthma-Stufentherapie, Goldsalze, JAK-Inhibitoren), steht ein Hinweis „Aktuell“. In der IHK-Prüfung zählt
+die Logik der Unterlagen.
+Quellenhinweis: Die Datei „Übungsaufgaben Respirationstrakt NMG V2 1“ ist ein exaktes Duplikat von „NMG V2“ und wurde nur
+einmal berücksichtigt.
+Roter Faden – 6 Leitprinzipien für Atmung & Bewegungsapparat
+1. Bau folgt Funktion. Die Atemwege leiten, wärmen, befeuchten und reinigen die Luft (Totraum, Flimmerepithel). Nur die
+Alveolen tauschen Gase aus. Beim Bewegungsapparat stützen Knochen, verbinden Gelenke, Bänder und Knorpel (passiv)
+und bewegen Muskeln über Sehnen (aktiv).
+2. Gase wandern passiv – gesteuert wird über CO₂. O₂ und CO₂ diffundieren entlang ihres Partialdruckgefälles durch die
+dünne Blut-Luft-Schranke (kein aktiver Transport). Das Atemzentrum in der Medulla oblongata reagiert vor allem auf den
+arteriellen pCO₂ (und pH): mehr CO₂ oder Azidose → mehr Atmung.
+3. Das vegetative Nervensystem stellt die Bronchien ein. Sympathikus (β₂) → Bronchodilatation. Parasympathikus (N.
+vagus, M₃) → Bronchokonstriktion und Schleimbildung. Daraus folgt die Pharmakologie: β₂-Sympathomimetika und
+Parasympatholytika (Anticholinergika) erweitern, Theophyllin ebenfalls. Nachts überwiegt der Vagus → Asthmaanfälle
+nachts.
+4. Obstruktiv oder restriktiv? Obstruktiv = Atemwege verengt, die Ausatmung ist erschwert, FEV₁ und Tiffeneau-Index
+sinken (Asthma, chronische Bronchitis/COPD, Emphysem). Restriktiv = Lunge kann sich nicht ausdehnen, Vitalkapazität
+sinkt (Fibrose, Pneumonie, Pleuraerguss, Thoraxdeformität).
+5. Entzündlich, degenerativ oder stoffwechselbedingt? Beim Bewegungsapparat entscheidet die Ursache über die Therapie:
+entzündlich-autoimmun (rheumatoide Arthritis, Morbus Bechterew, SLE, Psoriasis-Arthritis) → Immunmodulation.
+Degenerativ (Arthrose) → Schmerz- und Funktionstherapie. Stoffwechselbedingt (Gicht = Purine, Osteoporose =
+Knochenumbau) → Stoffwechsel korrigieren.
+6. Symptomatisch vs. kausal – Bedarf vs. Dauer. Fast jede Erkrankung hat eine Akut-/Bedarfstherapie und eine Dauer-
+/Basistherapie: Asthma (Reliever vs. Controller), rheumatoide Arthritis (NSAR/Glukokortikoide vs.
+Basistherapeutika/DMARDs), Gicht (Colchicin/NSAR im Anfall vs. Allopurinol/Benzbromaron dauerhaft). Kausal sind
+nur wenige Maßnahmen (Allergenkarenz, Hyposensibilisierung, Harnsäuresenkung).
+Teil A – Anatomie
+A.1 Anatomie des Respirationstrakts
+A.1.1 Gliederung (Schlüssel-Logik der Unterlagen)
+Abschnitt
+Organe
+Merkpunkt
+Obere Atemwege
+Nasenhöhle (mit Nasennebenhöhlen),
+Rachen (Pharynx)
+Erwärmen, befeuchten, reinigen, riechen
+Untere Atemwege
+Kehlkopf (Larynx), Luftröhre (Trachea),
+Bronchien, Bronchiolen, Lunge
+Laut Schlüssel gehört der Kehlkopf zu den unteren
+Atemwegen (Aufgabe 2 und 14)
+Luftleitender Teil (= anatomischer
+Totraum, ca. 150 ml)
+Nase bis Bronchioli terminales
+Kein Gasaustausch
+Gasaustauschender Teil
+Bronchioli respiratorii, Alveolargänge,
+Alveolen
+Gasaustausch per Diffusion
+A.1.2 Nase, Nasennebenhöhlen, Rachen, Kehlkopf
+Nasenscheidewand (Septum nasi): vorne knorpelig, hinten knöchern (Siebbein, Pflugscharbein).
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 1 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 2 ---
+Dach der Nasenhöhle = Siebbeinplatte (Lamina cribrosa), durchzogen von den Fasern des N. olfactorius. Der Boden
+der Nasenhöhle ist der harte und weiche Gaumen (häufiger Distraktor: „Dach = Gaumen“ ist falsch).
+Riechfähigkeit nimmt im Alter ab. Gerüche von Speisen regen über den Vagus die Speichel- und Magensaftsekretion
+(Salzsäure) an (kephale Phase).
+Nasennebenhöhlen (4 Paare): Stirnhöhle (Sinus frontalis), Kieferhöhle (Sinus maxillaris), Siebbeinzellen (Cellulae
+ethmoidales), Keilbeinhöhle (Sinus sphenoidalis).
+Rachen (Pharynx) mit drei Etagen: Nasenrachen (Epipharynx, mit Rachenmandel), Mundrachen (Mesopharynx, Kreuzung
+von Speise- und Atemweg), Kehlkopfrachen (Hypopharynx). Larynx und Epiglottis sind keine Unterteilungen des Rachens.
+Lymphatischer Rachenring (Waldeyer): Gaumenmandeln, Rachenmandel, Zungenmandel (+ Tubenmandeln,
+Seitenstränge). Funktion: Immunabwehr an der Eintrittspforte. Es gibt keine Kehlkopf-, Wangen- oder Kiefermandeln. Die
+Rachenmandel hat eine Funktion (vor allem im Kindesalter), sie wird nur bei Vergrößerung („Polypen“) entfernt.
+Kehlkopf (Larynx): Knorpelgerüst aus Schildknorpel, Ringknorpel, zwei Stellknorpeln (Aryknorpel) und dem Kehldeckel
+(Epiglottis), der den Kehlkopfeingang beim Schlucken überdeckt. Die Stimmbänder sind zwischen Schildknorpel und
+Stellknorpeln ausgespannt. Die Stimmritze (Glottis) ist die engste Stelle des Kehlkopfs.
+A.1.3 Trachea und Bronchialbaum
+Struktur
+Wandbau
+Merkpunkt
+Trachea
+16–20 U-förmige Knorpelspangen aus hyalinem
+Knorpel, hinten glatte Muskulatur (Paries membranaceus)
+ca. 10–12 cm lang, liegt vor der Speiseröhre, teilt
+sich an der Bifurkation in die zwei Hauptbronchien
+Hauptbronchien,
+Lappen-,
+Segmentbronchien
+Knorpelspangen → Knorpelplättchen, glatte
+Muskulatur
+Rechter Hauptbronchus steiler → Fremdkörper landen
+häufiger rechts
+Bronchiolen
+knorpelfrei, viel glatte Muskulatur
+Weite wird vegetativ gesteuert (nicht somatisch!)
+Alveolen
+einschichtiges Plattenepithel (Pneumozyten Typ I)
+ca. 300–500 Mio., Oberfläche ca. 80–140 m² (nicht
+300 m²)
+Schleimhaut der Trachea und großen Bronchien: mehrreihiges Flimmerepithel (respiratorisches Epithel) mit Kinozilien und
+Becherzellen sowie Schleimdrüsen in der Submukosa. Zusammen bilden sie die mukoziliäre Clearance: Schleim fängt Partikel,
+Zilien schlagen ihn rachenwärts. Keine quergestreifte Muskulatur in Trachea und Bronchien.
+Histologie – Zuordnung (Aufgabe 4): Knorpelspangen → Trachea; Pneumozyt Typ I → Alveolen; Knorpelplättchen → „große
+Bronchiolen“ laut Schlüssel (fachlich: kleine Bronchien, siehe F.3).
+A.1.4 Alveolen
+Zelle
+Funktion
+Pneumozyt Typ I (Alveolarepithelzelle Typ I)
+Flache Deckzellen, bilden die Blut-Luft-Schranke (ca. 95 % der Oberfläche)
+Pneumozyt Typ II
+Bilden Surfactant, sind die Stammzellen des Alveolarepithels (Regeneration möglich)
+Alveolarmakrophagen
+„Staubzellen“, phagozytieren Partikel
+Das Alveolarepithel hat keine Kinozilien, keine Becherzellen und wird nicht von glatter Muskulatur unterlagert. Seine Oberfläche
+ist von Surfactant bedeckt.
+A.1.5 Lunge und Pleura
+Rechte Lunge: 3 Lappen (Ober-, Mittel-, Unterlappen), getrennt durch 2 Fissuren. Linke Lunge: 2 Lappen (Platz für das
+Herz).
+Pleura: Pleura visceralis (Lungenfell, liegt der Lunge an) und Pleura parietalis (Rippenfell, kleidet die Brustwand aus).
+Dazwischen der flüssigkeitsgefüllte Pleuraspalt mit Unterdruck, der die Lunge an der Brustwand „festhält“.
+Zwerchfell (Diaphragma): wichtigster Atemmuskel, trennt Brust- und Bauchraum, nach der Ausatmung kuppelförmig zum
+Brustraum hochgewölbt.
+A.2 Anatomie des Bewegungsapparats
+A.2.1 Aktiver und passiver Bewegungsapparat
+Passiver Bewegungsapparat
+Aktiver Bewegungsapparat
+Knochen (inkl. Sesambeine wie die Patella), Gelenke, Haften (Synarthrosen), Bänder,
+Knorpel, Bandscheiben
+Skelettmuskulatur (quergestreift) mit
+ihren Sehnen
+Merke: Bänder verbinden Knochen mit Knochen. Sehnen verbinden Muskel mit Knochen. Die Skelettmuskulatur ist
+quergestreift, nicht glatt.
+A.2.2 Skelett im Überblick
+Bereich
+Wichtige Knochen
+Schädel
+Stirnbein, Scheitelbein, Hinterhauptsbein, Schläfenbein, Siebbein (Schädelbasis, Lamina cribrosa mit Riechfasern), Keilbein
+Rumpf
+Wirbelsäule (inkl. Kreuz- und Steißbein), Rippen, Brustbein (Sternum)
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 2 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 3 ---
+p
+pp
+Schultergürtel
+/ Arm
+Schlüsselbein, Schulterblatt, Oberarm (Humerus), Elle (Ulna), Speiche (Radius), Handwurzel-, Mittelhand-, Fingerknochen
+Beckengürtel
+/ Bein
+Hüftbein (aus Darmbein, Sitzbein = Os ischii, Schambein verschmolzen), Oberschenkel (Os femoris), Kniescheibe
+(Patella), Schienbein (Tibia), Wadenbein (Fibula), Fußwurzel-, Mittelfuß-, Zehenknochen
+Abbildung Aufgabe 1 (Bewegungsapparat): B = Sternum, C = Humerus, D = Ulna, A = Os ischii (Sitzbein), E = Os femoris.
+A.2.3 Knochenformen
+Typ
+Beispiele
+Röhrenknochen (lange
+Knochen)
+Oberarm, Elle, Speiche, Oberschenkel, Schienbein, Wadenbein (auch Mittelhand- und Fingerknochen als
+„kurze Röhrenknochen“)
+Kurze Knochen
+Hand- und Fußwurzelknochen
+Platte Knochen
+Schulterblatt, Rippen, Brustbein, Schädeldach, Darmbeinschaufel
+Sesambeine
+Kniescheibe (Patella) – in eine Sehne eingelagert. Der Oberschenkelknochen ist kein Sesambein
+Lufthaltige Knochen
+Stirnbein, Oberkiefer, Siebbein, Keilbein (Nasennebenhöhlen)
+A.2.4 Aufbau eines Röhrenknochens
+Abschnitt
+Beschreibung
+Epiphyse
+Gelenkende, mit Spongiosa (Schwammknochen) und rotem Knochenmark, außen hyaliner Gelenkknorpel
+Epiphysenfuge
+Wachstumsfuge aus Knorpel zwischen Epi- und Metaphyse → Längenwachstum. Eine Knorpelhaft, keine Knochenhaft
+Metaphyse
+Übergangszone
+Diaphyse
+Schaft aus Kompakta (dichter Rindenknochen) mit Markhöhle (beim Erwachsenen gelbes, fettreiches Knochenmark)
+Periost
+Knochenhaut: gefäß- und nervenreich (Schmerz!), sorgt für Dickenwachstum und Frakturheilung. Ist nicht mit
+Knochenmark gefüllt
+Endost
+Kleidet die Markhöhle aus
+Knochenmark beim Erwachsenen: rotes (blutbildendes) Mark in platten und kurzen Knochen und in den Epiphysen
+(Darmbeinschaufel, Brustbein, Wirbelkörper, Schädel, Rippen). Gelbes Fettmark in der Diaphyse der Röhrenknochen.
+A.2.5 Knochengewebe und Knorpel
+Bestandteile des Knochens: Zellen (Osteoblasten = Aufbau, Osteozyten = eingemauerte Erhaltungszellen, Osteoklasten =
+Abbau) und Matrix (organisch: Kollagen Typ I → Elastizität; anorganisch: Calciumphosphat als Hydroxylapatit → Härte). Keratin
+ist ein Protein der Haut, Haare und Nägel und kein Knochenbestandteil.
+Knorpelart
+Vorkommen
+Merkpunkt
+Hyaliner Knorpel
+Gelenkflächenüberzug, Trachealringe, Rippenknorpel, Kehlkopf (großteils), Epiphysenfuge
+Häufigster Knorpel
+Elastischer Knorpel
+Ohrmuschel, Kehldeckel (Epiglottis)
+Biegsam
+Faserknorpel
+Bandscheiben, Menisken, Symphyse
+Zugfest, druckelastisch
+Knorpel ist gefäßfrei, wird über Diffusion (im Gelenk aus der Synovia) ernährt und ist deshalb schlecht regenerationsfähig.
+A.2.6 Knochenverbindungen
+Unechte Gelenke = Haften (Synarthrosen): kein Gelenkspalt, keine Gelenkkapsel.
+Haft
+Gewebe
+Beispiele
+Bandhaft (Syndesmose)
+Bindegewebe
+Fontanellen, Schädelnähte, distale Verbindung Schien-/Wadenbein, Membrana
+interossea
+Knorpelhaft
+(Synchondrose)
+Knorpel
+Symphyse, 1. Rippe – Brustbein, Epiphysenfuge, Bandscheiben
+Knochenhaft
+(Synostose)
+Verknöcherte ehemalige
+Haft
+Kreuzbein (verschmolzene Sakralwirbel), Hüftbein
+Echte Gelenke (Diarthrosen): Gelenkflächen mit hyalinem Knorpel, Gelenkspalt, Gelenkkapsel (außen Membrana fibrosa,
+innen Membrana synovialis, die die Synovia bildet), Hilfseinrichtungen (Bänder, Menisken, Schleimbeutel).
+Synovialflüssigkeit: ernährt den Gelenkknorpel und vermindert die Reibung (Schmiermittel). Sie versorgt nicht den Knochen
+und „verhindert kein Knacken“.
+Gelenktyp
+Freiheitsgrade (Schlüssel)
+Beispiel
+Scharniergelenk
+1
+Interphalangealgelenke (Fingermittel-/-endgelenke), Ellenbogen
+(Humeroulnargelenk)
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 3 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 4 ---
+Zapfen-
+/Radgelenk
+1
+Distales und proximales Radioulnargelenk, Atlas–Axis
+Eigelenk
+2
+Handgelenk (proximales)
+Sattelgelenk
+2
+Daumenwurzelgelenk
+Kugelgelenk
+3
+Schultergelenk, Hüftgelenk
+Planes Gelenk
+0 laut Schlüssel (nur geringe Gleitbewegungen,
+straffe Gelenke)
+Wirbelbogengelenke, ISG, Hand-/Fußwurzel
+A.2.7 Wirbelsäule
+Abschnitt
+Wirbel
+Physiologische Krümmung
+Halswirbelsäule (zervikal)
+7 (C1 = Atlas, C2 = Axis)
+Lordose (nach ventral konvex)
+Brustwirbelsäule (thorakal)
+12
+Kyphose (nach dorsal konvex)
+Lendenwirbelsäule (lumbal)
+5
+Lordose
+Kreuzbein (sakral)
+5 verschmolzene
+Kyphose
+Steißbein
+3–5
+gehört zur Wirbelsäule
+Skoliose = seitliche Verkrümmung, immer pathologisch. Das Gegenteil der Lordose ist die Kyphose, nicht die Skoliose.
+Brustwirbel: Körper, Bogen, 1 Dornfortsatz, 2 Querfortsätze, 4 Gelenkfortsätze (+ Gelenkflächen für die Rippen).
+Bandscheiben (Faserknorpelring Anulus fibrosus + Gallertkern Nucleus pulposus) liegen zwischen den Wirbelkörpern,
+aber nicht zwischen Atlas und Axis (und nicht zwischen Schädel und Atlas).
+Die Hüftbeine sind über die Iliosakralgelenke (ISG) mit dem Kreuzbein verbunden, nicht mit dem Steißbein. Das Os
+femoris ist im Hüftgelenk mit dem Hüftbein verbunden.
+Lagebezeichnungen: cervical = zum Hals, occipital = zum Hinterhaupt, thorakal = zur Brust, lumbal = zum Lendenbereich,
+sakral = zum Kreuzbeinbereich. Dazu ventral/dorsal (bauch-/rückenseitig), kranial/kaudal (kopf-/steißwärts), proximal/distal
+(rumpfnah/rumpffern), medial/lateral.
+A.2.8 Aufbau des Skelettmuskels
+Muskel (mit Faszie)
+ └─ Muskelfaserbündel
+     └─ Muskelfaser = vielkernige Riesenzelle (Kerne am RAND), Zellmembran = Sarkolemm,
+        Zytoplasma = Sarkoplasma, Ca²⁺-Speicher = sarkoplasmatisches Retikulum (glattes ER)
+         └─ Myofibrillen (kontraktile Elemente)
+             └─ Sarkomere (von Z-Scheibe zu Z-Scheibe) = kleinste funktionelle Einheit
+                 └─ Filamente: dünn = Aktin (+ Troponin, Tropomyosin), dick = Myosin
+Querstreifung: helle (I-) und dunkle (A-)Banden liegen quer zur Faserrichtung.
+Am Muskel unterscheidet man den kontraktilen Muskelbauch und die Sehnen.
+Ursprung = meist rumpfnah am weniger bewegten Knochen, Ansatz = am bewegten Knochen.
+Synergisten wirken gleichsinnig, Antagonisten gegensinnig (Bizeps ↔ Trizeps).
+Mimische Muskulatur setzt in der Haut an.
+Skelettmuskulatur macht ca. 40 % der Körpermasse aus (nicht 20 %).
+Skelettmuskel
+Herzmuskel
+Glatte Muskulatur
+Form
+lange Fasern, viele randständige Kerne
+verzweigte Zellen, 1–2
+zentrale Kerne, Glanzstreifen
+spindelförmige Zellen, ein zentraler Kern
+Streifung
+quergestreift
+quergestreift
+keine
+Steuerung
+willkürlich, somatisch (Motoneuron,
+Acetylcholin an der motorischen Endplatte)
+autonom (Sinusknoten),
+vegetativ moduliert
+unwillkürlich, vegetativ (Acetylcholin,
+Noradrenalin), Hormone, lokale Faktoren
+Vorkommen
+Skelett
+Herz
+Gefäße, Bronchien, Darm, Blase, Uterus
+Teil B – Physiologie
+B.1 Physiologie der Atmung
+B.1.1 Äußere und innere Atmung
+Begriff
+Bedeutung (Schlüssel-Logik)
+Inspiration / Exspiration
+Ein- und Ausatmung (Ventilation)
+Äußere Atmung
+Gasaustausch zwischen Alveolen und Blut in der Lunge
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 4 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 5 ---
+Innere Atmung
+Gasaustausch zwischen Blut und Gewebe/Zellen (und Zellatmung in den Mitochondrien)
+Blutgastransport
+Transport von O₂ und CO₂ im Blut zwischen Lunge und Gewebe
+Die Abbildung in Aufgabe 1 (A → Alveolen, B ← Alveolen, C = Alveolen ↔ Blut, D = Blut ↔ Gewebe): A = Inspiration, B =
+Exspiration, C = Blutgastransport der äußeren Atmung, D = Blutgastransport der inneren Atmung.
+Ausgetauscht werden Sauerstoff gegen Kohlendioxid. Kohlenmonoxid, Methan und Ozon gehören nicht dazu.
+B.1.2 Atemmechanik
+Inspiration (Einatmung)
+Exspiration (Ausatmung)
+Charakter
+immer aktiv (Muskelarbeit)
+in Ruhe passiv (elastische Rückstellkräfte), forciert aktiv
+Zwerchfell
+kontrahiert und flacht ab → Brustraum größer
+erschlafft, wölbt sich hoch
+Zwischenrippenmuskeln
+Mm. intercostales externi heben die Rippen
+Mm. intercostales interni senken die Rippen
+(forciert)
+Weitere Muskeln
+Atemhilfsmuskeln (Mm. scaleni, M.
+sternocleidomastoideus)
+Bauchpresse (Bauchmuskeln) verstärkt die
+Exspiration
+Brustraum / Druck
+Volumen ↑, intrapulmonaler Druck ↓ → Luft strömt ein
+Volumen ↓, Druck ↑ → Luft strömt aus
+Elastische Fasern der Lunge unterstützen die Ausatmung: Die Lunge zieht sich ihrer Elastizität folgend zusammen.
+B.1.3 Surfactant
+Zusammensetzung: Gemisch aus Phospholipiden (vor allem Lecithin/Dipalmitoylphosphatidylcholin) und Proteinen,
+gebildet von Pneumozyten Typ II.
+Wirkung: senkt die Oberflächenspannung in den Alveolen und verhindert das Kollabieren der Alveolen am Ende der
+Ausatmung (Antiatelektase-Faktor).
+Ort: kleidet die Alveolen aus, nicht die Bronchioli.
+Therapeutisch: Bei Frühgeborenen mit Atemnotsyndrom wird Surfactant aus Rinder- oder Schweinelungen (Beractant,
+Poractant alfa) intratracheal gegeben.
+B.1.4 Gasaustausch und Gastransport
+Diffusion entlang des Partialdruckgefälles. Kein aktiver Transport. Ort: Alveolen, nicht Bronchien.
+Blut-Luft-Schranke: einschichtiges Plattenepithel der Alveole (Pneumozyt I) + gemeinsame Basalmembran +
+einschichtiges Kapillarendothel (ca. 0,5 µm).
+O₂-Transport: ca. 98 % an Hämoglobin gebunden, Rest physikalisch gelöst.
+CO₂-Transport: überwiegend als Bicarbonat (HCO₃⁻) im Plasma (ca. 70–80 %), ca. 10–20 % an Hämoglobin (Carbamino-Hb),
+Rest gelöst. Die Aussage „CO₂ wird fast vollständig am Hämoglobin gebunden“ ist falsch.
+Ein hoher O₂-Partialdruck in der Alveole treibt den Gasaustausch an, ein geringer verschlechtert ihn.
+Partialdruck (ca.)
+Alveolen
+Arterielles Blut
+Gemischt-venöses Blut
+pO₂
+100 mmHg
+95 mmHg
+40 mmHg
+pCO₂
+40 mmHg
+40 mmHg
+46 mmHg
+Der pO₂ ist im Gewebe/in den Mitochondrien am niedrigsten, nicht im Alveolarraum.
+Luft
+O₂
+CO₂
+N₂
+Einatmungsluft
+ca. 21 % (≈ „ca. 20 %“)
+0,04 %
+78 %
+Ausatmungsluft
+ca. 16–17 %
+ca. 4 % (nicht 16 %!)
+78 % (unverändert)
+B.1.5 Steuerung der Atmung
+Atemzentrum in der Medulla oblongata (verlängertes Mark) erzeugt den Rhythmus von Inspiration und Exspiration (nicht
+Cortex, nicht Hypothalamus-Hypophysen-Achse).
+Chemische Steuerung: wichtigster Atemantrieb ist der arterielle pCO₂ (zentrale Chemorezeptoren, über pH im Liquor). Dazu
+pH (Azidose) und pO₂ (periphere Chemorezeptoren in Glomus caroticum/aorticum). Nervale Steuerung: Dehnungsrezeptoren
+(Hering-Breuer-Reflex), Willkür, Emotionen. Der Rhythmus wird sowohl nerval als auch chemisch gesteuert.
+pCO₂ ↑ oder pH ↓ (Azidose, < 7,36) → Hyperventilation (CO₂ wird abgeatmet, z. B. Kussmaul-Atmung beim diabetischen
+Koma). „Azidose → Hypoventilation“ ist falsch.
+Bronchialweite: Sympathikus (β₂) → Dilatation (spasmolytisch, z. B. in der Inspirationsphase und unter Belastung).
+Parasympathikus → Konstriktion. Spasmolyse also durch Sympathikusreizung oder Parasympathikus-Dämpfung.
+Blutgasbegriff
+Bedeutung
+Hypoxie / Hypoxämie
+erniedrigter O₂-Partialdruck (im Gewebe bzw. im Blut)
+Hyperoxie
+erhöhter pO₂
+Hyperkapnie
+erhöhter CO₂-Partialdruck
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 5 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 6 ---
+Hypokapnie
+erniedrigter pCO₂ (z. B. bei Hyperventilation)
+B.1.6 Atemvolumina und Lungenfunktion
+Größe
+Abk.
+Wert (Erwachsener, ca.)
+Abbildung Aufgabe 27
+Atemzugvolumen
+AZV
+0,5 l
+B
+Inspiratorisches Reservevolumen
+IRV
+2,5–3 l
+A
+Exspiratorisches Reservevolumen
+ERV
+1–1,5 l
+C
+Residualvolumen
+RV
+1–1,5 l (bleibt auch nach maximaler Ausatmung in der Lunge)
+D
+Vitalkapazität = AZV + IRV + ERV
+VC
+4,5–5 l
+E
+Totalkapazität = VC + RV
+TLC
+ca. 6 l
+Anatomischer Totraum
+ca. 150 ml (ca. 30 % des Atemzugvolumens)
+AZV < Residualvolumen (0,5 l < 1,2 l) und Totalkapazität > Vitalkapazität (um das RV).
+Spirometer misst ventilierbare Volumina: Vitalkapazität, AZV, IRV, ERV, FEV₁. Nicht messbar: Residualvolumen und
+Totalkapazität (→ Bodyplethysmographie, Gasverdünnung). Die Zusammensetzung der Atemluft misst es auch nicht.
+Einsekundenkapazität (FEV₁): Volumen, das nach maximaler Einatmung in der ersten Sekunde ausgeatmet wird → Maß
+zur Beurteilung der Lungenfunktion (Obstruktion).
+Tiffeneau-Index = FEV₁/VC, normal ≥ 70–75 %. Bei Obstruktion (Asthma, COPD) unter der Norm.
+Atemfrequenz Erwachsener 12–16/min, Atemminutenvolumen ca. 7–8 l/min, Lungendurchblutung in Ruhe =
+Herzzeitvolumen 5–6 l/min.
+Totraum: Nase, Rachen, Kehlkopf, Trachea, Bronchien bis Bronchioli terminales. Er erwärmt, reinigt und befeuchtet (sättigt mit
+Wasserdampf) die Atemluft und besitzt in seinen unteren Abschnitten Flimmerepithel. Er nimmt definitionsgemäß nicht am
+Gasaustausch teil.
+Atemform
+Bedeutung
+Eupnoe
+normale, ruhige Atmung
+Tachypnoe
+beschleunigte Atmung
+Bradypnoe
+verlangsamte, träge Atmung
+Dyspnoe
+Atemnot, erschwerte Atmung
+Apnoe
+Atemstillstand
+Hyperpnoe / Hyperventilation
+vertiefte Atmung / Mehratmung über den Bedarf (pCO₂ ↓)
+Orthopnoe
+stärkste Atemnot, nur mit aufrechtem Oberkörper und Atemhilfsmuskulatur
+B.1.7 Schutzmechanismen
+Husten: Schutzreflex, gesteuert über das Hustenzentrum in der Medulla oblongata, reinigt die unteren Atemwege
+(Kehlkopf, Trachea, Bronchien) und befördert z. B. Fremdkörper aus der Trachea nach außen. Husten ist ein Symptom (z. B. der
+chronischen Bronchitis), keine Erkrankung.
+Niesen reinigt die oberen Atemwege (Nase).
+Mukoziliäre Clearance, Alveolarmakrophagen, lymphatischer Rachenring, IgA in den Schleimhäuten.
+B.2 Physiologie des Bewegungsapparats
+B.2.1 Knochenbildung und Knochenstoffwechsel
+Knochen entwickeln sich aus embryonalem Bindegewebe (Mesenchym): desmal (direkt, z. B. Schädeldach, Schlüsselbein)
+oder chondral (über ein Knorpelmodell, die meisten Knochen).
+Osteoblasten bilden zunächst weiches, unverkalktes Osteoid. Es wird durch Einlagerung von Calciumphosphat
+(Hydroxylapatit, „Kalksalze“) hart. Nicht durch Knorpel.
+Längenwachstum an der Epiphysenfuge, Dickenwachstum über das Periost.
+Knochenmasse steigt bis zur maximalen Knochenmasse (Peak Bone Mass) um das 30. Lebensjahr und nimmt danach
+ab. Frauen verlieren nach der Menopause besonders schnell (Östrogenmangel).
+Knochen wird lebenslang umgebaut (Remodeling: Osteoklasten bauen ab, Osteoblasten bauen auf).
+Regulator
+Wirkung auf Calcium und Knochen
+Vitamin D
+(Calcitriol)
+Resorption von Calcium aus dem Darm ↑, Mineralisation ↑. Mangel → Rachitis (Kind), Osteomalazie (Erwachsener)
+Parathormon
+(PTH)
+Blutcalcium ↑ (Knochenabbau, Rückresorption in der Niere, Vitamin-D-Aktivierung). Intermittierend gegeben wirkt es
+knochenaufbauend (Teriparatid)
+Calcitonin
+Blutcalcium ↓, Osteoklasten gehemmt
+Östrogene
+Schützen vor Knochenabbau
+Glukokortikoide
+Fördern Knochenabbau (sekundäre Osteoporose)
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 6 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 7 ---
+Glukokortikoide
+Fördern Knochenabbau (sekundäre Osteoporose)
+B.2.2 Bewegungsbegriffe
+Begriff
+Bedeutung
+Flexion
+Beugung
+Extension
+Streckung
+Abduktion
+Wegführen vom Körper (Abspreizen)
+Adduktion
+Heranziehen an den Körper
+Außenrotation
+Drehung von der Körpermitte weg
+Innenrotation
+Drehung zur Körpermitte hin
+Pronation
+Drehung der Handfläche nach unten (bzw. hinten)
+Supination
+Drehung der Handfläche nach oben („Suppe tragen“)
+B.2.3 Muskelkontraktion – der Ablauf
+1. Aktivierung des Motoneurons (Aktionspotenzial)
+2. Freisetzung von Acetylcholin an der motorischen Endplatte
+   → Bindung an den (nikotinischen) Acetylcholin-Rezeptor
+3. Aktionspotenzial über Sarkolemm und T-Tubuli
+   → Einstrom (Freisetzung) von Ca²⁺ aus dem sarkoplasmatischen Retikulum ins Sarkoplasma
+4. Ca²⁺ bindet an Troponin → Bildung des Aktin-Myosin-Komplexes (Querbrücken)
+5. Verkürzung der Muskelfaser (Filamentgleiten) unter ATP-Verbrauch
+6. Relaxation: Ca²⁺ wird aktiv (ATP!) ins sarkoplasmatische Retikulum zurückgepumpt;
+   ATP löst die Myosinköpfe vom Aktin
+Phase
+Kernvorgang
+Innervation
+Reizübermittlung durch Motoneurone
+Kontraktion
+Freisetzung von Ca²⁺ aus dem sarkoplasmatischen Retikulum
+Relaxation
+Transport von Ca²⁺ zurück in das sarkoplasmatische Retikulum
+Auslösendes Ion für das Filamentgleiten: Ca²⁺.
+Motorische Einheit: ein Motoneuron innerviert mehrere Muskelfasern (Augenmuskeln wenige, Rückenmuskeln
+Hunderte). Eine Myofibrille enthält keine Muskelfasern, sondern umgekehrt.
+Willkürliche Kontraktion = Überlagerung vieler rasch aufeinanderfolgender Einzelzuckungen (Tetanus/Summation).
+Muskeltonus = Grundspannung in Ruhe, nicht die Spannung bei maximaler Kontraktion.
+Energie: ATP wird bei der Kontraktion verbraucht, nicht gespeichert. Nachschub über Kreatinphosphat, Glykolyse,
+Atmungskette. Ein großer Teil der Energie wird als Wärme frei.
+Der normale Reiz für den Skelettmuskel ist der Nervenimpuls des zerebrospinalen (somatischen) Nervensystems, der an
+der motorischen Endplatte Acetylcholin freisetzt. Nicht Adrenalin.
+Glatte Muskulatur wird vegetativ über Acetylcholin und Noradrenalin gesteuert. Histamin ist ein Gewebshormon, kein
+Überträgerstoff des vegetativen Nervensystems.
+Teil C – Krankheitslehre
+C.1 Erkrankungen des Respirationstrakts
+C.1.1 Obere Atemwege
+Erkrankung
+Kernpunkte
+Akute Rhinitis
+(Schnupfen)
+Virusinfektion (Rhino-, Adeno-, Coronaviren), anfangs dünnflüssiges Sekret, Dauer meist ca. 7–10 Tage (nicht drei
+Wochen)
+Allergische
+Rhinitis
+IgE-vermittelt (Typ I). Saisonal (Pollen, „Heuschnupfen“, Frühjahr/Sommer) oder perennial (ganzjährig: Hausstaubmilben,
+Tierhaare, Schimmel). Risiko für „Etagenwechsel“ zum Asthma
+Trockene /
+atrophische
+Rhinitis
+Ursachen: Abusus abschwellender Nasensprays (Rhinitis medicamentosa, „Privinismus“), chronischer Kokain-
+Abusus, Autoimmunerkrankungen (z. B. Sjögren-Syndrom, Granulomatose mit Polyangiitis), trockene Luft. Bei der
+atrophischen Rhinitis (Ozaena, „Stinknase“) häufig bakterielle Besiedelung
+Sinusitis
+Entzündung der Nasennebenhöhlen: frontalis = Stirnhöhle, maxillaris = Kieferhöhle (am häufigsten), ethmoidalis =
+Siebbeinzellen, sphenoidalis = Keilbeinhöhle
+Dentogene
+Sinusitis
+maxillaris
+Keime gelangen über die Mundhöhle/Zähne in die Kieferhöhle: Wurzelentzündungen der Oberkiefer-Backenzähne,
+Periimplantitis, Zysten, Zahnextraktion, Wurzelspitzenresektion, Implantation. Erfolgreich nur, wenn die
+Zahnursache saniert wird. Parodontitis/Gingivitis sind nicht das höchste Risiko
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 7 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 8 ---
+Laryngitis
+Entzündung des Kehlkopfs (Heiserkeit). Nicht verwechseln: Otitis = Ohr, Stomatitis = Mundschleimhaut, Rhinitis = Nase,
+Sinusitis = Nasennebenhöhlen
+Glottisödem
+Schwellung der Kehlkopfschleimhaut → Erstickungsgefahr. Ursachen: Allergien (Insektenstich, Nahrungsmittel),
+Medikamente (z. B. ACE-Hemmer-Angioödem, Kontrastmittel), Infektionen wie Diphtherie („echter Krupp“), Epiglottitis,
+Verbrühung
+Streptokokken-
+Angina
+(Tonsillitis)
+Komplikationen: Peritonsillar-/Tonsillarabszess, rheumatisches Fieber mit rheumatischer Endokarditis
+(Herzklappen!), Glomerulonephritis. Nicht: rheumatoide Arthritis (Autoimmunerkrankung anderer Ursache), Pyelonephritis
+(aufsteigende Harnwegsinfektion)
+C.1.2 Ventilationsstörungen
+Obstruktiv
+Restriktiv
+Problem
+Atemwegswiderstand ↑ (Verengung), v. a.
+Ausatmung erschwert
+Dehnbarkeit/Volumen der Lunge ↓
+Leitbefund
+FEV₁ ↓, Tiffeneau-Index ↓, RV ↑ (Überblähung)
+Vitalkapazität ↓, TLC ↓, Tiffeneau normal
+Beispiele
+Asthma bronchiale, chronische Bronchitis/COPD,
+Lungenemphysem
+Lungenfibrose, Pneumonie, Pleuraerguss, Silikose (Spätstadium),
+Thoraxdeformitäten, Adipositas
+C.1.3 Asthma bronchiale
+Definition: chronisch entzündliche Erkrankung der Atemwege mit bronchialer Hyperreagibilität und variabler,
+(weitgehend) reversibler Obstruktion.
+Trias der Obstruktion: Bronchospasmus (glatte Muskulatur), Schleimhautödem (Entzündung), Dyskrinie (zäher Schleim).
+Formen nach Auslöser: allergisch (extrinsisch, exogen: Pollen, Milben, Tierhaare) und nicht-allergisch (intrinsisch):
+Infekte, Analgetika (ASS/NSAR-Intoleranz, „Analgetika-Asthma“), chemisch-toxische/irritative Reize (Rauch, Dämpfe),
+Kälte, Anstrengung, Reflux. Mischformen häufig. Schlafstörungen (Dyssomnie) sind keine Ursache.
+Symptome: anfallsartige Atemnot, Giemen/Pfeifen, verlängertes, erschwertes Exspirium, Husten, Engegefühl. Im Anfall
+eher Hyperventilation und Hypoxie (Schlüssel: weder „typisch Hyper-“ noch „Hypoventilation“). Lebensgefahr: Status
+asthmaticus.
+Lungenfunktion: Tiffeneau-Test unter der Norm, Reversibilität nach Bronchodilatator, Peak-Flow-Variabilität.
+Nächtliche Anfälle sind typisch: nachts überwiegt der Parasympathikus (Vagus), die Sympathikusaktivität ist niedrig,
+der Cortisolspiegel hat seinen Tiefpunkt um Mitternacht (Maximum am frühen Morgen) und die bronchokonstriktorische
+Histaminwirkung ist nachts stärker → höhere Dosis bzw. lang wirksames β₂-Sympathomimetikum abends
+(Chronopharmakologie).
+Eine Sympathikusaktivierung wirkt dem Asthma entgegen (β₂ → Bronchodilatation).
+C.1.4 Chronische Bronchitis, COPD, Lungenemphysem
+Krankheitsbild
+Kernpunkte
+Chronische
+Bronchitis
+WHO: Husten und Auswurf an den meisten Tagen über mindestens 3 Monate in 2 aufeinanderfolgenden
+Jahren. Ursachen: Rauchen (Hauptursache), Luftverschmutzung, Staub, wiederholte Infekte. Folge: Verlust des
+Flimmerepithels, Becherzellvermehrung, Schleimansammlung → Einengung der Bronchien. Obstruktive (nicht
+restriktive) Ventilationsstörung. Akute Exazerbationen müssen konsequent behandelt werden
+COPD
+Chronisch obstruktive Lungenerkrankung (= chronisch obstruktive Bronchitis ± Emphysem). Leitsymptome „AHA“:
+Auswurf, Husten, Atemnot (Belastungsdyspnoe), Verlust funktionsfähigen Flimmerepithels. Obstruktion nicht
+vollständig reversibel, Diagnose per Spirometrie (FEV₁/FVC < 70 % nach Bronchodilatation). Typischer Befund:
+Raucher, Husten mit Auswurf, Rasselgeräusche, FEV₁ ↓, Röntgen und EKG o. B.
+Folgeerkrankungen
+der COPD
+Lungenemphysem, pulmonale Hypertonie, Cor pulmonale (Rechtsherzbelastung), Herzrhythmusstörungen,
+respiratorische Insuffizienz, Exazerbationen, Pneumonien. Nicht: Mitralklappeninsuffizienz (linkes Herz)
+Lungenemphysem
+Überblähung der Lunge durch Zerstörung der Alveolarsepten und elastischen Fasern → große, funktionslose
+Blasen, verminderte Gasaustauschfläche. Ursachen: Rauchen, α₁-Antitrypsin-Mangel. „Fassthorax“
+Differenzialdiagnose Asthma vs. chronische Bronchitis/COPD – der Hausarzt klärt: seit wann und wie oft Husten besteht, ob
+Auswurf dabei ist (Bronchitis: produktiv, morgens) und ob der Husten in bestimmten Situationen auftritt (Asthma: Allergen,
+Kälte, Anstrengung).
+Asthma
+COPD
+Beginn
+oft Kindheit/Jugend
+meist > 40 Jahre, Raucher
+Verlauf
+anfallsartig, variabel
+schleichend progredient
+Obstruktion
+reversibel
+nicht vollständig reversibel
+Allergie
+häufig
+selten
+Entzündungszellen
+Eosinophile, Mastzellen
+Neutrophile, Makrophagen
+Ansprechen auf ICS
+gut
+eingeschränkt
+C.1.5 Infektionen der unteren Atemwege
+Lobärpneumonie: meist Pneumokokken (Streptococcus pneumoniae, nicht Staphylokokken), befällt einen ganzen
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 8 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 9 ---
+Lungenlappen. Plötzlicher Beginn mit hohem Fieber, Schüttelfrost, Husten mit rostbraunem (nicht serösem) Auswurf,
+atemabhängigen Schmerzen. Komplikationen: Pleuraerguss, Abszess, Sepsis. Vorbeugung durch Pneumokokken-Impfung
+möglich.
+Bronchopneumonie (Herdpneumonie): herdförmig, oft im Anschluss an Bronchitis, häufig bei Älteren. Atypische Pneumonien
+(Mykoplasmen, Chlamydien, Legionellen, Viren): schleichend, trockener Husten.
+Pneumonie = restriktive Ventilationsstörung.
+Tuberkulose: Erreger Mycobacterium tuberculosis. Befällt vor allem, aber nicht ausschließlich die Lunge (auch
+Lymphknoten, Knochen, Niere, Meningen). Weltweit häufig (ca. 10 Mio. Neuerkrankungen/Jahr). Therapie immer als
+Kombinationstherapie über mindestens 6 Monate (siehe D.1).
+C.1.6 Weitere Lungenerkrankungen
+Erkrankung
+Beschreibung
+Mukoviszidose
+(Cystische
+Fibrose)
+Autosomal-rezessiver Defekt des CFTR-Chloridkanals → zäher Schleim in Bronchien, Pankreas, Darm. Chronische Infekte
+(Pseudomonas), Bronchiektasen
+Silikose
+Staublunge durch eingeatmeten Quarzstaub (Bergbau, Steinmetz) → Fibrose, Berufskrankheit
+Sarkoidose
+(Morbus
+Boeck)
+Systemische Granulomerkrankung unklarer Ursache mit knotenartigen Veränderungen (Granulome) im Lungengewebe
+und in Lymphknoten
+Lungenfibrose
+Bindegewebiger Umbau → restriktiv
+Cor pulmonale
+Rechtsherzbelastung/-hypertrophie als Reaktion des Herzens auf eine Drucksteigerung im Lungenkreislauf
+(pulmonale Hypertonie), also eine Sonderform der Rechtsherzinsuffizienz. Akut: Lungenembolie. Chronisch: COPD,
+Emphysem, Fibrose. Kann zum lebensbedrohlichen Rechtsherzversagen führen. Ursachen im linken Herzen
+(Aortenstenose, Linksherzinsuffizienz) zählen per Definition nicht dazu. Es ist selbst keine Lungenerkrankung
+C.1.7 Diagnostik
+Bei Husten, Brustschmerz und Leistungsabfall veranlasst der Hausarzt: EKG (kardiale Ursache ausschließen), Röntgen-Thorax,
+Spirometrie (Lungenfunktion), ggf. Bronchoskopie. Ein EEG (Hirnströme) ist nicht sinnvoll. Weitere: Peak-Flow-Messung
+(Selbstkontrolle Asthma), Bodyplethysmographie, Blutgasanalyse, Allergietests (Prick, IgE), Sputumdiagnostik, CT.
+C.2 Erkrankungen des Bewegungsapparats
+C.2.1 Einteilung des „Rheumas“
+Gruppe
+Beispiele
+Entzündlich-
+rheumatische
+Erkrankungen (meist
+autoimmun)
+Rheumatoide Arthritis (= chronische Polyarthritis, cP), Spondyloarthritiden (Spondylitis ankylosans /
+Morbus Bechterew, Psoriasis-Arthritis, reaktive Arthritis), Kollagenosen (SLE, Sklerodermie, Sjögren),
+Vaskulitiden, Polymyalgia rheumatica
+Degenerative
+Erkrankungen
+Arthrose (Cox-, Gon-, Fingerarthrose), Spondylose, Osteochondrose
+Weichteilrheuma
+(extraartikulär)
+Fibromyalgie, Myogelosen (Muskelverhärtungen), Pannikulitis, Myositis, Tendovaginitis, Bursitis,
+Periarthropathien
+Stoffwechselbedingte
+Erkrankungen
+Gicht (Arthritis urica), Osteoporose, Chondrokalzinose
+Die Spondylitis ankylosans gehört eindeutig nicht zum Weichteilrheuma (sie ist eine entzündliche Gelenk-
+/Wirbelsäulenerkrankung). Tendovaginitis (Sehnenscheidenentzündung durch Überlastung) und Coxarthrose sind nicht
+autoimmun.
+C.2.2 Arthrose
+Degenerative Gelenkerkrankung: Missverhältnis zwischen Belastung und Belastbarkeit → Knorpelabbau.
+Begünstigende Faktoren: Gelenkfehlstellung (O-/X-Beine, Dysplasie), Übergewicht, Überlastung, Trauma, Alter,
+vorausgegangene Arthritis und chronische Synovitis. Kreislaufstörungen (orthostatische Dysregulation, Tachykardien)
+spielen keine Rolle.
+Symptome: Anlaufschmerz (typisch!), Belastungsschmerz, später Ruheschmerz, Bewegungseinschränkung, Krepitation.
+Aktivierte Arthrose = entzündlicher Schub mit Schwellung und Erguss.
+Röntgen: Gelenkspaltverschmälerung, Randzacken (Osteophyten), subchondrale Sklerose, Zysten.
+Labor: unauffällig, Rheumafaktor nicht erhöht, keine Autoantikörper.
+Formen: Coxarthrose (Hüftgelenk), Gonarthrose (Kniegelenk), Heberden-/Bouchard-Arthrose (Fingerend-/-mittelgelenke).
+Die Coxarthrose ist eine Erkrankung des höheren Lebensalters, keine typische Erkrankung junger Frauen.
+C.2.3 Rheumatoide Arthritis (chronische Polyarthritis, cP)
+Autoimmune, chronisch-entzündliche Systemerkrankung mit Synovitis → Pannus → Knorpel- und Knochenzerstörung.
+Frauen 3 : 1 häufiger, Gipfel 30–60 Jahre.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 9 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 10 ---
+Leitsymptome: Morgensteifigkeit (> 30–60 min), symmetrischer Befall der kleinen Finger- und Zehengelenke
+(Grund- und Mittelgelenke, Endgelenke meist ausgespart), Schwellung, Schmerz, später Deformitäten (Ulnardeviation,
+Schwanenhals-, Knopflochdeformität). Allgemeinsymptome: Müdigkeit, subfebrile Temperaturerhöhung am Abend,
+Gewichtsverlust. Rheumaknoten.
+Labor: spezifische Antikörper (Rheumafaktor, Anti-CCP/ACPA – hochspezifisch), CRP und BSG erhöht. Nicht: erhöhte
+Harnsäure (das ist Gicht).
+C.2.4 Spondylitis ankylosans (Morbus Bechterew)
+Entzündlich-rheumatische Erkrankung (Spondyloarthritis) der Wirbelsäule und der Sakroiliakalgelenke. Assoziation mit
+HLA-B27.
+Betrifft bevorzugt junge Männer (Beginn 20.–40. Lebensjahr).
+Tiefsitzender, nächtlicher/morgendlicher Rückenschmerz, der sich bei Bewegung bessert. Schreitet meist von unten
+nach oben fort (ISG → LWS → BWS → HWS).
+Spätfolge: Verknöcherung („Bambusstab-Wirbelsäule“), verstärkte Kyphose der BWS (nicht frühzeitig!), eingeschränkte
+Atemexkursion.
+Keine Post-Streptokokken-Erkrankung (das ist das rheumatische Fieber).
+C.2.5 Systemischer Lupus erythematodes (SLE)
+Autoimmunerkrankung aus der Gruppe der Kollagenosen. Frauen (ca. 9 : 1) im gebärfähigen Alter. Männer erkranken
+seltener.
+Antinukleäre Antikörper (ANA), spezifisch Anti-dsDNA.
+Schmetterlingserythem im Gesicht, Lichtempfindlichkeit, Gelenk- und Muskelschmerzen (auch Deformierungen), Serositis,
+Lupusnephritis, Blutbildveränderungen.
+C.2.6 Gicht (Arthritis urica)
+Störung des Purinstoffwechsels → Hyperurikämie (Harnsäure > 6,4–6,8 mg/dl) → Ausfällung von Uratkristallen in
+Gelenken. Keine Hypourikämie.
+Primäre Gicht (ca. 90 %): erblich, meist verminderte renale Harnsäureausscheidung. Exogene Auslöser: Alkohol (v. a.
+Bier), purinreiche Kost (Fleisch, Innereien, Meeresfrüchte), Fasten, Diuretika. Sekundäre Gicht: Niereninsuffizienz, Zytostatika
+(Zellzerfall).
+Leitsymptom: akuter Gichtanfall, meist nachts, hochschmerzhaft, gerötet, überwärmt. Am häufigsten im
+Großzehengrundgelenk (Podagra), nicht in den Fingergelenken.
+Chronische Gicht: Tophi (Knoten an Ohrmuschel, Gelenken), Gelenkzerstörung, Gichtniere, Uratsteine.
+C.2.7 Osteoporose
+Systemische Skeletterkrankung mit verminderter Knochenmasse und gestörter Mikroarchitektur → erhöhtes
+Frakturrisiko.
+Typ I postmenopausal (Östrogenmangel → der Östrogenspiegel ist erniedrigt, nicht erhöht), Typ II senil (> 70 J.),
+sekundär (Glukokortikoide, Heparin, Immobilisation, Hyperthyreose).
+Typische Befunde: Knochenmasseverlust (Knochendichtemessung DXA, T-Score ≤ −2,5),
+Wirbelkörper(einbruch)frakturen → Abnahme der Körpergröße, Rundrücken (Hyperkyphose der BWS, „Witwenbuckel“),
+„Tannenbaumphänomen“ der Hautfalten, chronische Rückenschmerzen. Typische Frakturen: Wirbelkörper, Schenkelhals,
+distaler Radius.
+Die Hyperkyphose entsteht durch eingebrochene Wirbelkörper, nicht durch abgebrochene Dornfortsätze. Sie kann das
+Atemvolumen verringern.
+C.2.8 Wirbelsäule: Fehlhaltungen und Bandscheibenvorfall
+Befund
+Beschreibung
+Lordose
+nach ventral konvex gekrümmt, physiologisch in HWS und LWS
+Hyperlordose
+verstärkte LWS-Lordose = Hohlkreuz
+Kyphose
+nach dorsal konvex, physiologisch in der BWS. Gegenteil der Lordose
+Hyperkyphose
+Rundrücken (verstärkte BWS-Kyphose, z. B. Osteoporose, Morbus Scheuermann, Bechterew)
+Skoliose
+seitliche Verbiegung mit Rotation der Wirbel, pathologisch
+Bandscheibenvorfall (Prolaps): Der Faserknorpelring (Anulus fibrosus) reißt, der Gallertkern (Nucleus pulposus) tritt aus und
+kann Nervenwurzeln oder das Rückenmark drücken. - Am häufigsten Lendenwirbelsäule (L4/L5, L5/S1), dann HWS. -
+Rückenschmerzen mit oder ohne Ausstrahlung ins Bein (Ischialgie) bzw. in den Arm (HWS), Taubheit, Lähmungen. Notfall: Blasen-
+/Mastdarmstörung (Cauda-equina-Syndrom). - Diagnostik der Wahl: MRT. - Typisches Alter 30–50 Jahre, nicht hohes Lebensalter
+(dann ist die Bandscheibe ausgetrocknet).
+C.2.9 Weichteil- und Sportverletzungen
+Fachbegriff
+Deutsch
+Fraktur
+Bruch
+Luxation
+Verrenkung (Ausrenkung)
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 10 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 11 ---
+Distorsion
+Verdrehung, Verstauchung
+Ruptur
+Riss (Bänder, Sehnen, Muskeln)
+Kommotion
+Erschütterung (z. B. Commotio cerebri)
+Kontusion
+Prellung
+Bursitis (Schleimbeutelentzündung) tritt häufig an Schulter (Bursa subacromialis), Ellenbogen (Bursa olecrani,
+„Studentenellenbogen“) und Knie (Bursa praepatellaris) auf. Nicht an Wirbelsäule, Mittelfuß oder Großzehe (dort Gicht).
+Erstversorgung stumpfer Sportverletzungen: PECH-Regel – Pause, Eis (Kryotherapie), Compression, Hochlagern.
+Rheumatisches Fieber (Post-Streptokokken-Erkrankung, 2–3 Wochen nach Angina): wandernde Arthritis großer Gelenke,
+Karditis/Endokarditis (Herzklappenschäden), Chorea minor, Erythema marginatum. Nicht verwechseln mit der rheumatoiden
+Arthritis.
+Teil D – Pharmakologie
+D.1 Arzneimittel für die Atemwege
+D.1.1 Rhinologika und Antiallergika
+Gruppe
+Wirkstoffe
+Wirkprinzip / Merkpunkt
+α-Sympathomimetika
+(Dekongestiva,
+abschwellende
+Nasentropfen)
+Xylometazolin,
+Oxymetazolin, Tramazolin,
+Naphazolin
+α₁-(und α₂-)Agonisten → Vasokonstriktion der Schleimhautgefäße → Abschwellung.
+Höchstens 5–7 Tage, sonst Rhinitis medicamentosa (Gewöhnung, Rebound,
+trockene Schleimhaut). Für Kinder eigene Konzentrationen. Nicht α-Sympatholytika!
+H₁-Antihistaminika
+Cetirizin, Levocetirizin,
+Loratadin, Desloratadin,
+Fexofenadin; lokal Azelastin,
+Levocabastin
+Blockieren H₁-Rezeptoren → Niesen, Juckreiz, Sekretion ↓. Wirken bei viraler Rhinitis
+praktisch nicht
+Mastzellstabilisatoren
+Cromoglicinsäure (DNCG),
+Nedocromil
+Blockieren die Mediatorfreisetzung aus Mastzellen. Nur prophylaktisch,
+Wirkung erst nach Tagen, sehr gut verträglich
+Intranasale
+Glukokortikoide
+Mometason, Fluticason,
+Budesonid, Beclometason
+Wirksamste Einzeltherapie der allergischen Rhinitis
+Leukotrienrezeptor-
+Antagonist
+Montelukast
+Bei allergischer Rhinitis mit Asthma
+Spezifische
+Immuntherapie (SIT)
+= Hyposensibilisierung
+subkutan (SCIT) oder
+sublingual (SLIT), 3 Jahre
+Einzige kausale Therapie der Allergie (neben Allergenkarenz), beugt
+Etagenwechsel vor
+D.1.2 Bronchospasmolytika (Bronchodilatatoren)
+Gruppe
+Wirkstoffe
+Merkpunkte
+β₂-
+Sympathomimetika,
+kurz wirksam
+(SABA)
+Salbutamol, Terbutalin,
+Fenoterol
+Wirkeintritt Minuten, Dauer 4–6 h → Bedarfsmedikation (Reliever)
+β₂-
+Sympathomimetika,
+lang wirksam
+(LABA)
+Formoterol (schneller
+Wirkeintritt), Salmeterol;
+ultralang: Indacaterol,
+Olodaterol, Vilanterol
+12–24 h, bei Asthma nur zusammen mit ICS
+Parasympatholytika
+/ Anticholinergika
+Ipratropiumbromid
+(SAMA), Tiotropium,
+Aclidinium, Glycopyrronium,
+Umeclidinium (LAMA)
+Blockieren M₃-Rezeptoren → Bronchodilatation, Sekretion ↓. Basistherapie der COPD
+(LAMA), bei Asthma Zusatztherapie
+Methylxanthine
+(Xanthin-Derivate)
+Theophyllin
+PDE-Hemmung, Adenosin-Antagonismus. Enge therapeutische Breite
+(Plasmaspiegel 5–15 mg/l), UAW: Tachykardie, Unruhe, Übelkeit, Krampfanfälle.
+Interaktionen über CYP1A2 (Rauchen senkt den Spiegel, Ciprofloxacin/Erythromycin
+erhöhen ihn). Heute Reservemittel
+UAW der β₂-Sympathomimetika: Tremor, Tachykardie, Unruhe, Hypokaliämie. Keine Bronchospasmolytika sind
+Expektorantien, Antitussiva, α-Sympathomimetika, β₁-Sympathomimetika (Herz!) und Parasympathomimetika (verengen die
+Bronchien).
+Achtung Wortverwechslung: „β₂-Sympatholytika“ (= Betablocker) sind bei Asthma kontraindiziert, weil sie Bronchospasmen
+auslösen. Die V2-Fragen tauschen gern „-mimetika“ gegen „-lytika“.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 11 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 12 ---
+D.1.3 Antiinflammatorische Therapie (Controller)
+Gruppe
+Wirkstoffe
+Merkpunkte
+Inhalative
+Glukokortikoide (ICS)
+Budesonid, Beclometason, Fluticason, Ciclesonid,
+Mometason
+Basis der Asthma-Dauertherapie. UAW lokal:
+Mundsoor, Heiserkeit → nach Inhalation Mund
+ausspülen bzw. vor dem Essen inhalieren
+Systemische
+Glukokortikoide
+Prednisolon (oral, i.v.)
+Akute Exazerbation, schweres Asthma. Nicht
+subkutan
+Leukotrienrezeptor-
+Antagonisten
+Montelukast
+Add-on bei Asthma (auch Analgetika-
+/Belastungsasthma). Aktuell: Warnhinweis auf
+neuropsychiatrische UAW
+Mastzellstabilisatoren
+Cromoglicinsäure
+Prophylaxe, heute bei Asthma kaum noch verwendet
+PDE-4-Hemmer
+Roflumilast
+Schwere COPD mit chronischer Bronchitis und
+Exazerbationen
+Biologika
+Omalizumab (Anti-IgE), Mepolizumab, Reslizumab (Anti-
+IL-5), Benralizumab (Anti-IL-5-Rezeptor), Dupilumab
+(Anti-IL-4Rα), Tezepelumab (Anti-TSLP)
+Schweres Asthma (Stufe 5), meist zentral (EMA)
+zugelassen (monoklonale Antikörper)
+Keine Asthmamittel: H₂-Blocker (Magen), Histaminika, „Leukotrien-agonisten“ (gibt es therapeutisch nicht).
+D.1.4 Husten- und Schleimtherapie
+Gruppe
+Wirkstoffe
+Einsatz
+Antitussiva
+(Hustenstiller)
+Codein, Dihydrocodein (BtM-Grenzen beachten),
+Dextromethorphan, Noscapin, Pentoxyverin
+Trockener Reizhusten, v. a. nachts. Nicht mit Expektorantien
+kombinieren (Sekretstau)
+Expektorantien
+(Auswurf fördernd)
+Oberbegriff für Mukolytika und Sekretolytika
+Produktiver Husten mit zähem Schleim
+Mukolytika
+Acetylcystein (ACC), Carbocistein; Dornase alfa
+(CF), hypertone NaCl-Lösung (CF)
+Spalten Disulfidbrücken des Schleims → Viskosität ↓
+Sekretolytika
+Ambroxol, Bromhexin; pflanzlich: Efeu, Thymian,
+Primel, Cineol, Myrtol
+Dünnflüssigeres Sekret, Zilienaktivität ↑. Achtung: Laut Schlüssel
+(Zuordnung 30) wird Ambroxol den Mukolytika zugeordnet
+Expektorantien sind Arzneimittel wie Acetylcystein. Sie hemmen den Auswurf nicht, fördern nicht die Exspiration und sind nicht bei
+trockenem Reizhusten indiziert. ASS ist kein Expektorans.
+D.1.5 Antiinfektiva und Spezialtherapien
+Antituberkulotika (1. Wahl): Isoniazid (INH) (Neuropathie → Vitamin B₆), Rifampicin (orange Körperflüssigkeiten, starker
+Enzyminduktor → Pille unwirksam), Pyrazinamid (Hyperurikämie), Ethambutol (Sehnervschäden). Standardschema: 2
+Monate Vierfachkombination (INH + RMP + PZA + EMB), dann 4 Monate INH + RMP = 6 Monate. Nie Monotherapie
+(Resistenzen). Multiresistente TB: Bedaquilin u. a.
+Pneumonie: Aminopenicilline (Amoxicillin), Makrolide (Clarithromycin, Azithromycin), Doxycyclin, bei Risiko
+Amoxicillin/Clavulansäure, Cephalosporine. Pneumokokken-Impfung zur Prävention.
+Mukoviszidose (Atemwege): inhalative Antibiotika (Tobramycin, Colistin, Aztreonam), Mukolytika/Sekretolytika
+(Dornase alfa, hypertone NaCl, Ambroxol), Bronchodilatatoren (z. B. Formoterol), Physiotherapie/Atemgymnastik. Nicht: β₁-
+Blocker, Antihistaminika.
+Surfactant (Poractant alfa, Beractant) für Frühgeborene.
+Aktuell: Bei Mukoviszidose sind seit 2020 CFTR-Modulatoren (Elexacaftor/Tezacaftor/Ivacaftor) Standard für die meisten
+Patienten. Die STIKO empfiehlt seit 2023 für alle ab 60 Jahren und für Risikogruppen den Pneumokokken-Konjugatimpfstoff
+PCV20.
+D.1.6 Inhalationssysteme (Beratungswissen)
+Dosieraerosol (DA, ggf. mit Spacer/Vorschaltkammer), Pulverinhalator (DPI, braucht kräftigen Atemzug), Soft-Mist-Inhaler,
+Vernebler. Inhalationsfehler sind die häufigste Ursache für Therapieversagen → Technik regelmäßig prüfen.
+D.2 Arzneimittel für den Bewegungsapparat
+D.2.1 Analgetika und nichtsteroidale Antirheumatika (NSAR)
+Gruppe
+Wirkstoffe
+Merkpunkte
+Nichtselektive
+NSAR
+Ibuprofen, Diclofenac, Naproxen, Indometacin,
+Ketoprofen, Piroxicam, Meloxicam, ASS (hochdosiert)
+COX-Hemmung → Prostaglandine ↓ → analgetisch,
+antiphlogistisch, antipyretisch. Symptomatisch, kein
+Basistherapeutikum!
+COX-2-
+Celecoxib, Etoricoxib
+Weniger GI-UAW, aber kardiovaskuläres Risiko
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 12 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 13 ---
+Hemmer
+(Coxibe)
+Topische
+NSAR
+Diclofenac-Gel, Ibuprofen-Gel
+Lokale Schmerzen, Arthrose. Apothekenpflichtig
+Nichtsaure
+Analgetika
+Paracetamol, Metamizol
+Analgetisch/antipyretisch, kaum antiphlogistisch
+Opioide
+Tramadol, Tilidin/Naloxon, Morphin u. a.
+Starke Schmerzen
+UAW der NSAR: Magen-Darm-Ulzera und Blutungen (→ bei Risiko Protonenpumpenhemmer als Magenschutz),
+Nierenfunktionsstörung, Blutdruckanstieg, Ödeme, kardiovaskuläres Risiko, Analgetika-Asthma. Interaktion: Antikoagulanzien,
+ACE-Hemmer/Diuretika (Nieren-„Triple whammy“), Methotrexat.
+D.2.2 Glukokortikoide
+Prednisolon und Verwandte: stark antiphlogistisch und immunsuppressiv. Bei RA als Überbrückung („Bridging“) bis die
+Basistherapie wirkt, im Schub und intraartikulär. Bei Gicht im Anfall, bei Bechterew nur lokal. UAW: Osteoporose (!), Cushing-
+Syndrom, Diabetes, Infekte, Hautatrophie, Katarakt. Bei Langzeittherapie Osteoporoseprophylaxe (Calcium, Vitamin D). In der RA-
+Therapie systemisch oder intraartikulär, nicht topisch (Hautcremes erreichen das Gelenk nicht).
+D.2.3 Basistherapeutika (DMARDs) bei rheumatoider Arthritis
+DMARDs (disease-modifying antirheumatic drugs) greifen in den Krankheitsprozess ein und verlangsamen die Gelenkzerstörung.
+Wirkeintritt verzögert (Wochen bis Monate) → Überbrückung mit NSAR/Glukokortikoiden.
+Gruppe
+Wirkstoffe
+Merkpunkte
+Konventionelle
+synthetische
+DMARDs
+(csDMARD)
+Methotrexat (MTX) = Folsäureantagonist – Mittel der 1. Wahl
+1× pro Woche! (Verwechslung mit
+täglicher Gabe ist tödlich), Folsäure 24–48
+h danach, Blutbild-/Leberkontrollen,
+teratogen
+Leflunomid, Sulfasalazin, (Hydroxy-)Chloroquin
+Alternativen bzw. Kombinationspartner
+historisch: Goldsalze (Goldkomplexe, z. B. Auranofin,
+Natriumaurothiomalat), D-Penicillamin, Azathioprin, Ciclosporin
+In den Prüfungsfragen noch als
+Basistherapeutika
+Biologika
+(bDMARD)
+TNF-α-Hemmer: Infliximab, Adalimumab, Etanercept, Certolizumab,
+Golimumab; IL-6-Rezeptor-Antikörper: Tocilizumab, Sarilumab;
+Abatacept (T-Zell-Kostimulationshemmer); Rituximab (Anti-CD20);
+Anakinra (IL-1)
+Bei Versagen von MTX. Vorher
+Tuberkulose-Screening
+(Reaktivierungsgefahr), Infektrisiko. Viele
+Biosimilars
+Zielgerichtete
+synthetische
+DMARDs
+(tsDMARD)
+JAK-Inhibitoren: Tofacitinib, Baricitinib, Upadacitinib, Filgotinib
+Oral
+Aktuell: Goldsalze sind in Deutschland nicht mehr im Handel, D-Penicillamin und Chloroquin spielen in der RA-Therapie praktisch
+keine Rolle mehr (Hydroxychloroquin schon). Für JAK-Inhibitoren gilt seit 2023 (EMA-Risikobewertung, Rote-Hand-Brief) eine
+Einschränkung bei Patienten ab 65 Jahren, Rauchern und Patienten mit kardiovaskulärem oder Malignomrisiko.
+Nicht in der RA-Therapie: Platinkomplexe, Anthrazykline, Mitosehemmer (Zytostatika), Antimykotika, Bismut, TNF-α-
+„Aktivatoren“ und TNF-β-Blocker (Distraktoren).
+Nicht-medikamentös bei RA: Kryotherapie (Kälte im akuten Schub), Ergotherapie (Gelenkschutz, Hilfsmittel), Physiotherapie,
+Patientenschulung.
+D.2.4 Therapie der Spondylitis ankylosans und des SLE
+Morbus Bechterew: Bewegung/Physiotherapie (wichtigste Maßnahme), NSAR (1. Wahl), TNF-α-Blocker, IL-17-Inhibitoren
+(Secukinumab, Ixekizumab), JAK-Inhibitoren. MTX wirkt an der Wirbelsäule kaum.
+SLE: Hydroxychloroquin (Basis), Glukokortikoide, Immunsuppressiva (Azathioprin, Mycophenolat, Cyclophosphamid bei
+Lupusnephritis), Belimumab, Anifrolumab.
+D.2.5 Gichttherapie
+Situation
+Wirkstoffe
+Merkpunkte
+Akuter
+Gichtanfall
+Colchicin (Mitosehemmer, hemmt die Leukozytenmigration), NSAR (z. B.
+Indometacin, Naproxen, Diclofenac), Glukokortikoide; Reserve: IL-1-
+Blocker (Canakinumab)
+Schnell beginnen. Colchicin niedrig dosieren
+(UAW Durchfall)
+Dauertherapie
+– Urikostatika
+Allopurinol, Febuxostat
+Xanthinoxidase-Hemmer → Harnsäurebildung
+↓. Interaktion: Azathioprin/6-
+Mercaptopurin (Toxizität ↑)
+Dauertherapie
+– Urikosurika
+Benzbromaron, Probenecid
+Harnsäureausscheidung über die Niere ↑. Viel
+trinken (Nierensteine). Benzbromaron:
+Lebertoxizität
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 13 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 14 ---
+Ziel
+Harnsäure < 6 mg/dl
+Zu Beginn der Harnsäuresenkung kann ein
+Anfall ausgelöst werden → Colchicin-
+Prophylaxe
+Nicht für Gicht: Cyclophosphamid (Zytostatikum, erhöht durch Zellzerfall sogar die Harnsäure), Clofibrat (Lipidsenker), Clonidin
+(Antihypertonikum), Clotrimazol (Antimykotikum), Colestyramin (Lipidsenker). Allopurinol ist kein Urikosurikum und eignet sich
+nicht für den akuten Anfall.
+Allgemein: purinarme Kost, Alkohol (Bier) meiden, Gewicht normalisieren, viel trinken.
+D.2.6 Osteoporosetherapie
+Gruppe
+Wirkstoffe
+Merkpunkte
+Basistherapie
+Calcium (1000 mg/Tag über Nahrung),
+Vitamin D₃ (800–1000 IE/Tag)
+Bewegung, Sturzprophylaxe
+Bisphosphonate
+(antiresorptiv)
+Alendronat (1× wöchentlich), Risedronat,
+Ibandronat, Zoledronat (1× jährlich i.v.)
+Hemmen Osteoklasten. Einnahme nüchtern mit Leitungswasser, 30
+min aufrecht bleiben (Ösophagitis). Selten Kiefernekrose
+RANKL-Antikörper
+Denosumab
+s. c. alle 6 Monate. Nach Absetzen Rebound → Anschlusstherapie
+SERM (selektive
+Östrogenrezeptor-
+Modulatoren)
+Raloxifen, Bazedoxifen
+Östrogenartig am Knochen, antiöstrogen an Brust/Uterus. UAW:
+Thrombosen
+Osteoanabol:
+Parathormon-Analoga
+Teriparatid (PTH 1–34), Abaloparatid
+Intermittierende Gabe (tägliche s. c. Injektion) baut Knochen auf.
+Max. 24 Monate
+Sklerostin-Antikörper
+Romosozumab
+Dual (aufbauend und abbauhemmend)
+Hormonersatz
+Östrogene
+Nur in Ausnahmefällen
+Nicht zur Osteoporosetherapie: Heparin (verursacht bei Langzeitgabe Osteoporose), Interleukin-6-Agonisten, Methotrexat.
+D.2.7 Weitere Mittel
+Muskelrelaxanzien bei schmerzhaften Verspannungen: Methocarbamol, Tolperison, Baclofen, Tizanidin (zentral wirksam,
+Sedierung).
+Hyperämisierende Externa: Capsaicin, Nonivamid (Wärmepflaster).
+Arthrose: NSAR (topisch/systemisch), Paracetamol, intraartikuläre Glukokortikoide, Hyaluronsäure (intraartikulär, als
+Medizinprodukt), Physiotherapie, Gewichtsreduktion, Gelenkersatz (TEP).
+Teil E – Integrierte Therapieübersicht
+E.1 Respirationstrakt
+Erkrankung
+Akut / Bedarf
+Dauer / kausal
+Nicht-medikamentös
+Akute (virale)
+Rhinitis
+α-Sympathomimetika lokal
+(max. 5–7 Tage),
+Meerwasserspray
+– (selbstlimitierend)
+Inhalation, Flüssigkeit
+Allergische
+Rhinitis
+H₁-Antihistaminika,
+Dekongestiva kurzzeitig
+intranasale Glukokortikoide, Cromoglicinsäure
+(prophylaktisch), Montelukast,
+Hyposensibilisierung (kausal)
+Allergenkarenz (kausal)
+Sinusitis
+Dekongestiva, Analgetika,
+Sekretolytika (Cineol, Myrtol),
+ggf. Antibiotika
+dentogen: Zahnsanierung
+Inhalation, Nasenspülung
+Asthma
+bronchiale
+SABA (Salbutamol), im
+schweren Anfall + systemisches
+Glukokortikoid, O₂
+ICS (Basis) ± LABA, LAMA (Tiotropium),
+Montelukast, Biologika, Theophyllin (Reserve)
+Allergenkarenz, Hyposensibilisierung,
+Schulung, Peak-Flow
+COPD
+SABA/SAMA, bei Exazerbation
+Prednisolon ± Antibiotikum
+LAMA ± LABA, ICS nur bei häufigen
+Exazerbationen/Eosinophilie, Roflumilast,
+Mukolytika/Sekretolytika
+Rauchstopp (wichtigste
+Maßnahme), Impfungen,
+Lungensport, O₂-Langzeittherapie
+Pneumonie
+Antibiotika (Amoxicillin,
+Makrolide)
+–
+Pneumokokken- und Grippeimpfung
+Tuberkulose
+–
+Rifampicin + Isoniazid + Pyrazinamid +
+Ethambutol (6 Monate)
+Isolation bei offener TB, Meldepflicht
+Mukoviszidose
+Antibiotika bei Exazerbation
+inhalative Antibiotika, Mukolytika (Dornase alfa,
+Ambroxol), Bronchodilatatoren (Formoterol),
+CFTR-Modulatoren
+Atemphysiotherapie, hochkalorische
+Ernährung, Pankreasenzyme
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 14 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 15 ---
+Cor pulmonale
+Diuretika
+Grunderkrankung behandeln, O₂-Langzeittherapie
+Aktuell – Asthma-Stufentherapie: Nach GINA (seit 2019) und der NVL Asthma (4. Auflage) soll kein Asthmatiker nur mit
+SABA behandelt werden. Grundlage ist in jeder Stufe ein ICS; als Bedarfsmedikation wird zunehmend die Fixkombination ICS +
+Formoterol eingesetzt. Die Stufen reichen von 1 (Bedarf) bis 5/6 (Biologika). COPD: Nach GOLD/NVL COPD ist LAMA + LABA die
+Basis, ICS nur bei Eosinophilen ≥ 300/µl oder häufigen Exazerbationen.
+E.2 Bewegungsapparat
+Erkrankung
+Akut / symptomatisch
+Dauer / Basis / kausal
+Nicht-medikamentös
+Arthrose (Cox-,
+Gonarthrose)
+NSAR (topisch/oral), Paracetamol, bei
+aktivierter Arthrose NSAR + ggf.
+intraartikuläre Glukokortikoide
+– (keine kausale Therapie)
+Gewichtsreduktion,
+Physiotherapie, Bewegung,
+Hilfsmittel, Gelenkersatz
+Rheumatoide
+Arthritis
+NSAR, Glukokortikoide (Bridging,
+intraartikulär)
+MTX (1. Wahl) ± weitere csDMARDs, TNF-α-
+Hemmer und andere Biologika, JAK-Inhibitoren;
+historisch Gold, D-Penicillamin, Chloroquin
+Kryotherapie,
+Ergotherapie,
+Physiotherapie
+Morbus Bechterew
+NSAR
+TNF-α-Blocker, IL-17-Inhibitoren
+Bewegungstherapie
+(entscheidend)
+SLE
+Glukokortikoide
+Hydroxychloroquin, Immunsuppressiva,
+Belimumab
+Lichtschutz
+Gicht
+Colchicin, NSAR (Indometacin),
+Glukokortikoide
+Allopurinol/Febuxostat (Urikostatika),
+Benzbromaron/Probenecid (Urikosurika)
+purinarme Kost,
+Alkoholverzicht, Gewicht
+Osteoporose
+Analgetika bei Frakturschmerz
+Calcium + Vitamin D, Bisphosphonate,
+Denosumab, SERM, Teriparatid (PTH)
+Bewegung,
+Sturzprophylaxe,
+Hüftprotektoren
+Bandscheibenvorfall
+NSAR, Muskelrelaxanzien, ggf.
+Opioide, periradikuläre Infiltration
+–
+Bewegung statt Bettruhe,
+Physiotherapie, OP bei
+Lähmungen
+Sportverletzung
+(Distorsion, Prellung)
+topische/orale NSAR
+–
+PECH-Regel
+E.3 Zusammenfassung „Wo wirkt was?“
+Bronchien weiten     → β₂-Sympathomimetika (Salbutamol, Formoterol)
+                       Parasympatholytika  (Ipratropium, Tiotropium)
+                       Xanthine            (Theophyllin)
+Entzündung hemmen    → ICS (Budesonid), Montelukast, Cromoglicinsäure, Biologika
+Schleim lösen        → Acetylcystein, Ambroxol, Bromhexin, Efeu/Cineol
+Husten stillen       → Codein, Dextromethorphan (nur trockener Husten!)
+Nase abschwellen     → α-Sympathomimetika (Xylometazolin)
+Gelenkschmerz/-entzündung → NSAR (COX-Hemmung), Glukokortikoide
+Krankheit bremsen (RA)    → MTX = Folsäureantagonist, Biologika (TNF-α-Hemmer)
+Gichtanfall               → Colchicin, NSAR, Glukokortikoide
+Harnsäure senken          → Allopurinol (Bildung ↓), Benzbromaron/Probenecid (Ausscheidung ↑)
+Knochenabbau bremsen      → Bisphosphonate, Denosumab, SERM
+Knochen aufbauen          → Teriparatid (PTH), Romosozumab
+Teil F – Vollständig gelöste Prüfungsaufgaben mit Begründung
+Aufbau: F.1 löst alle 120 Aufgaben der Sätze 2021 ausführlich (F.1.1 Respirationstrakt Anatomie/Physiologie = „NMG“, F.1.2
+Respirationstrakt Krankheitslehre/Therapie = „PPK“, F.1.3 Bewegungsapparat NMG, F.1.4 Bewegungsapparat PPK). F.2 ordnet jede V2-
+und Zuordnungsaufgabe ihrer Vorlage zu, nennt den Schlüssel und markiert die Umformulierung. F.3 listet Unstimmigkeiten im
+Lösungsschlüssel.
+Lesehilfe: ✅ = richtig laut Schlüssel, ❌ = falsch. Die Begründung erklärt vor allem, warum die Distraktoren falsch sind, denn
+genau diese werden in V2 umgedreht.
+F.1.1 Respirationstrakt – Anatomie und Physiologie 2021 (1–30)
+1. Vorgänge der Atmung (Abbildung) – ✅ 1b, 2d, 3c, 4a
+Pfeil A führt in die Alveolen = Inspiration, Pfeil B heraus = Exspiration. C (Alveolen ↔ Blut) = Blutgastransport der äußeren
+Atmung, D (Blut ↔ Gewebe) = Blutgastransport der inneren Atmung.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 15 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 16 ---
+2. Obere/untere Atemwege – ✅ 1b, 2b, 3a, 4a, 5a
+Nasenhöhle und Rachen = obere Atemwege. Luftröhre, Kehlkopf und Lunge = untere Atemwege (Schlüssel-Logik: Grenze oberhalb
+des Kehlkopfs).
+3. Obere Atemwege – ✅ b, d, e
+Septum teils knöchern, teils knorpelig ✅. Stimmbänder zwischen Schild- und Stellknorpel ✅. Fremdkörper in der Trachea werden durch
+Husten befördert ✅. ❌ a: Die Riechfähigkeit nimmt im Alter ab. ❌ c: Die Rachenmandel hat eine Abwehrfunktion.
+4. Histologische Strukturen – ✅ 1c, 2e, 3d
+Knorpelspangen → Trachea, Pneumozyt Typ I → Alveolen, Knorpelplättchen → „große Bronchiolen“ (⚠ fachlich Bronchien, siehe F.3).
+5. Atemwege – ✅ a Die Glottis ist die engste Stelle des Larynx.
+❌ b: Die größeren Bronchien haben Knorpelplättchen (Spangen nur in Trachea/Hauptbronchien). ❌ c: Die Bronchialweite steuert das
+vegetative Nervensystem. ❌ d: Rechts drei, links zwei Lappen. ❌ e: Es gibt zwei Lungenflügel mit zusammen fünf Lappen.
+6. Was ist nicht richtig? – ✅ b „Der Rachen ist unterteilt in Larynx und Epiglottis“
+Der Rachen gliedert sich in Naso-, Oro- und Laryngopharynx. Alle anderen Aussagen stimmen (Lungendurchblutung = HZV = 5–6
+l/min).
+7. Trachea und Hauptbronchien – ✅ b, d, e Knorpelgerüst, mehrreihiges Flimmerepithel mit Becherzellen, Schleimdrüsen
+❌ a: kein kubisches Epithel ohne Zilien. ❌ c: keine quergestreifte Muskulatur (nur glatte).
+8. Respirationstrakt – ✅ c Trachea ca. 12 cm lang, liegt vor der Speiseröhre
+❌ a/e: Luft wird durch Erweiterung des Brustraums eingesaugt, durch Verkleinerung ausgeatmet. ❌ b: Rechts zwei Fissuren, drei
+Lappen (inkl. Mittellappen). ❌ d: Der CO₂-Gehalt ist der stärkste Atemantrieb.
+9. Atmung – ✅ a, d, e Residualvolumen bleibt immer, pCO₂ ↑ steigert die Atmung, Atemrhythmus aus der Medulla oblongata
+❌ b: Die Einatmung ist aktiv. ❌ c: Tachypnoe = beschleunigte Atmung.
+10. Atmung – ✅ b, c, d ca. 20 % (21 %) O₂ in der Einatmungsluft, gleicher N₂-Gehalt, innere Atmung = Gasaustausch in den Zellen
+❌ a: Ausatmungsluft enthält ca. 4 % CO₂ (16 % ist der O₂-Gehalt). ❌ e: Äußere Atmung = Gasaustausch in der Lunge.
+11. Respirationstrakt und Atmung – ✅ a Gasaustausch per Diffusion
+❌ b: normale Einatmung ist aktiv. ❌ c: Alveolaroberfläche ca. 80–140 m². ❌ d: Bei der Einatmung flacht sich das Zwerchfell ab. ❌ e:
+Die äußeren Interkostalmuskeln heben die Rippen.
+12. Respirationstrakt – ✅ b Nach der Ausatmung wölbt sich das Zwerchfell zum Brustraum hoch
+❌ a: Die Pleura an der Brustwand ist die Pleura parietalis. ❌ c: Der pO₂ ist im Gewebe am niedrigsten. ❌ d: Links zwei Lappen. ❌ e:
+Trachealknorpel ist hyalin.
+13. Alveolarepithel – ✅ b von Surfactant bedeckt
+❌ keine Kinozilien, keine Becherzellen, keine glatte Muskulatur, kann regenerieren (Pneumozyten Typ II).
+14. Obere Luftwege – falsch? – ✅ d „Dach der Nasenhöhle = harter und weicher Gaumen“
+Der Gaumen ist der Boden. Der Rest stimmt: Kehlkopf laut Schlüssel untere Atemwege, Mundrachen = Kreuzung Speise-/Atemweg,
+Epiglottis überwölbt den Kehlkopfeingang, Riechreize regen die Magensäure an (kephale Phase).
+15. Respirationstrakt – falsch? – ✅ e „pH < 7,36 → Hypoventilation“
+Eine Azidose wird mit Hyperventilation beantwortet (CO₂ abatmen). Richtig: Surfactant senkt Oberflächenspannung, Sympathikus
+erweitert, AZV (0,5 l) < RV (1,2 l), TLC > VC.
+16. Surfactant – nicht richtig? – ✅ a „kleidet die Bronchioli aus“
+Surfactant kleidet die Alveolen aus. Richtig: Phospholipide mit viel Lecithin, senkt Oberflächenspannung, verhindert Kollaps, aus
+Rinderlungen gewinnbar.
+17. Hyperkapnie – ✅ d erhöhter CO₂-Partialdruck
+18. Hypoxie – ✅ a erniedrigter O₂-Partialdruck
+19. Gasaustausch – ✅ c Diffusion durch einschichtiges Plattenepithel von Alveole und Kapillare
+❌ a: kein aktiver Transport. ❌ b: Ort sind die Alveolen. ❌ d: CO₂ wird überwiegend als Bicarbonat transportiert. ❌ e: Ein hoher pO₂-
+Gradient fördert den Austausch.
+20. Lymphatischer Rachenring – ✅ a, b, c Gaumen-, Rachen-, Zungenmandeln
+Wangen- und Kiefermandeln gibt es nicht.
+21. Totraum – trifft nicht zu? – ✅ c „Ca. 30 % des Totraums nehmen am Gasaustausch teil“
+Der Totraum nimmt definitionsgemäß nicht am Gasaustausch teil. (Die „30 %“ sind der Anteil des Totraums am Atemzugvolumen:
+150 von 500 ml.) Richtig: erwärmt, reinigt, befeuchtet, ca. 150 ml, Flimmerepithel.
+22. Untere Luftwege – falsch? – ✅ b „Bronchioli mit reichlich quergestreifter Muskulatur“
+Bronchioli haben glatte Muskulatur. Richtig: U-förmige Knorpelspangen, Spasmolyse durch
+Sympathikusreizung/Parasympathikusdämpfung, ca. 500 Mio. Alveolen (laut Schlüssel), nerval und chemisch gesteuerter
+Atemrhythmus.
+23. Austausch bei der Atmung – ✅ a, c Kohlendioxid und Sauerstoff
+24. Atemmechanik – ✅ a, b, e elastische Fasern unterstützen die Ausatmung, Rippenhebung vergrößert das Lungenvolumen,
+Zwerchfell flacht bei Inspiration ab
+❌ c: Die äußeren Interkostalmuskeln unterstützen die Inspiration. ❌ d: Die inneren senken die Rippen.
+25. Atemmechanik – ✅ a, b, c, e
+❌ d: Die Bauchpresse verstärkt die Exspiration, nicht die Inspiration.
+26. Spirometer misst – ✅ b Vitalkapazität
+Residualvolumen und damit Totalkapazität sind spirometrisch nicht messbar. Die Gaszusammensetzung misst ein Gasanalysator.
+27. Atemvolumina (Abbildung) – ✅ 1d, 2e, 3a, 4c, 5b
+D = Residualvolumen (unterster Abschnitt, nie ausgeatmet), E = Vitalkapazität (A+B+C), A = IRV (oberhalb der Ruheatmung), C =
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 16 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 17 ---
+ERV (unterhalb der Ruheatmung), B = Atemzugvolumen (Ruheatmung).
+28. Ein-Sekunden-Kapazität – ✅ a Lungenfunktion
+29. Husten – ✅ a, b, d Schutzreflex, Symptom der chronischen Bronchitis, Steuerung über die Medulla oblongata
+❌ c: Husten ist ein Symptom, keine Erkrankung. ❌ e: Husten reinigt die unteren Atemwege (Niesen die oberen).
+30. Atemformen – ✅ 1d, 2e, 3c, 4b, 5a
+Eupnoe = normal, Tachypnoe = beschleunigt, Dyspnoe = Atemnot, Bradypnoe = verlangsamt, Apnoe = Atemstillstand.
+F.1.2 Respirationstrakt – Krankheitslehre und Therapie 2021 (1–30)
+1. Kausal oder symptomatisch beim Asthma? – ✅ 1b, 2a, 3a, 4b, 5b
+Kausal sind nur Allergenkarenz und Hyposensibilisierung (setzen an der Ursache an). Bronchospasmolyse, Blockade der
+Mediatorfreisetzung (Cromoglicinsäure) und antiphlogistische Therapie (ICS) behandeln die Folgen.
+2. Rhinitis – falsch? – ✅ c „Alpha-Sympatholytika zum Abschwellen“
+Abschwellend wirken α-Sympathomimetika (Vasokonstriktion). Richtig: Nasenspray-Abusus → trockene Schleimhaut, akute Rhinitis =
+Virusinfekt, Cromoglicinsäure bei allergischer Rhinitis, viral = dünnflüssiger Schleim.
+3. Rhinitis – ✅ a, d, e atrophische Rhinitis oft bakteriell, Hyposensibilisierung zur Prophylaxe, trockene Rhinitis bei
+Autoimmunerkrankungen und Kokain-Abusus
+❌ b: Die akute Rhinitis dauert ca. eine Woche. ❌ c: Perennial = ganzjährig (Frühsommer = saisonal).
+4. Chronische Bronchitis – falsch? – ✅ a „restriktive Ventilationsstörung“
+Sie ist obstruktiv. Richtig: Verlust der Flimmerhaare, Luftverschmutzung und Infekte als Ursachen, Schleimablagerung,
+Exazerbationen konsequent behandeln.
+5. Dentogene Sinusitis maxillaris – ✅ a, b, c, d
+❌ e: Parodontitis/Gingivitis sind nicht das höchste Risiko. Entscheidend sind die Wurzeln der Oberkiefer-Backenzähne und
+zahnärztliche Eingriffe.
+6. Entzündung des Kehlkopfs – ✅ e Laryngitis
+7. Ursachen des Asthmas – ✅ b, c, d, e Infekte, Analgetika, chemisch-toxische Reize, Kälteexposition
+❌ a: Dyssomnie (Schlafstörung) ist keine Asthma-Ursache.
+8. Xylometazolin – ✅ a α₁-Sympathomimetikum
+9. Asthma bronchiale – ✅ e Tiffeneau-Test unter der Norm
+❌ a: obstruktiv. ❌ b/c: laut Schlüssel kein „typisches Symptom“. ❌ d: Der Sympathikus wirkt bronchodilatatorisch, also gegen das
+Asthma.
+10. Asthma-Patientin – ✅ a, d, e nächtliche Anfälle, Histamin nachts stärker, höhere β₂-Dosis abends
+❌ b: Nachts ist die Sympathikusaktivität niedrig (Vagus überwiegt). ❌ c: Am frühen Morgen hat Cortisol sein Maximum (Minimum um
+Mitternacht).
+11. Asthma-Therapieoptionen – ✅ a, b, c, d ICS, inhalative β₂-Sympathomimetika, inhalative Anticholinergika,
+Leukotrienantagonisten
+❌ e: H₂-Blocker wirken am Magen.
+12. Differenzialdiagnose chronische Bronchitis vs. allergisches Asthma – ✅ a, c, e Beginn und Häufigkeit, Auswurf, situatives
+Auftreten
+Sehstörungen und Mundschleimhautentzündungen sind keine Unterscheidungskriterien.
+13. Bronchospasmolytika – ✅ d β₂-Sympathomimetika
+α-Mimetika wirken an Gefäßen, β₁-Mimetika am Herz, Parasympathomimetika verengen die Bronchien.
+14. Ursachen Glottisödem – ✅ b, c, e Medikamente, Diphtherie, Allergien
+❌ Rhinitis und Pneumonie betreffen Nase bzw. Lunge, nicht die Kehlkopfschleimhaut. ⚠ In V2 gilt Diphtherie als falsch (F.3).
+15. Husten, Brustschmerz, Leistungsabfall – ✅ a, b, c, e EKG, Röntgen, Spirometrie, Bronchoskopie
+❌ d: Das EEG misst Hirnströme.
+16. Tuberkulose – ✅ b Rifampicin und Isoniazid = 1. Wahl
+❌ a: TB befällt auch andere Organe. ❌ c: immer Kombinationstherapie. ❌ d: Therapie mindestens 6 Monate. ❌ e: TB ist weltweit
+häufig.
+17. Nasennebenhöhlen – ✅ 1c, 2d, 3a, 4b
+frontalis = Stirnhöhle, sphenoidalis = Keilbeinhöhle, maxillaris = Kieferhöhle, ethmoidalis = Siebbeinzellen.
+18. Keine Bronchospasmolytika – ✅ d, e Expektorantien, Antitussiva
+Xanthine, β-Sympathomimetika und Parasympatholytika erweitern die Bronchien.
+19. Mukoviszidose – Atemwegstherapie – ✅ a, c, e inhalative Antibiotika, LABA (Formoterol), Mukolytika (Ambroxol)
+❌ β₁-Blocker, ❌ Antihistaminika.
+20. Befundkonstellation – ✅ d COPD
+FEV₁ < 70 % (Obstruktion), Raucher, Husten mit Auswurf, Rasselgeräusche, Röntgen und EKG unauffällig. Gegen Pneumonie spricht
+das normale Röntgen, gegen akute Bronchitis die Obstruktion, gegen exogenes Asthma der Raucherhusten mit Auswurf.
+21. Charakteristika der COPD – ✅ a, b, d, e Auswurf, Husten, Verlust des Flimmerepithels, Atemnot
+❌ c: Die „Parasympathikusaktivierung“ gilt laut Schlüssel nicht als Charakteristikum (⚠ F.3).
+22. Therapie obstruktiver Atemwegserkrankungen – ✅ a, c, e β₂-Sympathomimetika, Mukolytika, Sekretolytika
+❌ „Histaminika“ würden die Obstruktion verstärken. ❌ Leukotrien-agonisten gibt es nicht als Therapie (richtig wären Antagonisten).
+23. Folgeerkrankungen der COPD – ✅ a, b, d, e Emphysem, Cor pulmonale, pulmonale Hypertonie, Herzrhythmusstörungen
+❌ c: Die Mitralklappe liegt im linken Herz.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 17 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 18 ---
+24. Erkrankungen und Beschreibungen – ✅ 1d, 2c, 3e, 4a, 5b
+Asthma = Atemnot mit erschwerter Ausatmung, Silikose = Quarzstaub, Sarkoidose = knotenartige Veränderungen, chronische
+Bronchitis = exzessive Schleimproduktion, Emphysem = Überblähung.
+25. Was ist ein Cor pulmonale? – ✅ c, d, e Reaktion des Herzens auf Drucksteigerung im Lungenkreislauf, Sonderform der
+Rechtsherzinsuffizienz, Folge einer COPD
+❌ a: Es ist eine Herzerkrankung. ❌ b: Es betrifft das rechte Herz.
+26. Cor pulmonale – ✅ a, b, d akute/chronische Drucksteigerung, lebensbedrohliches Rechtsherzversagen, Emphysem als Ursache
+❌ c/e: Aortenstenose und Linksherzinsuffizienz sind Ursachen im linken Herzen und per Definition ausgeschlossen.
+27. Lobärpneumonie – ✅ a, c, d hohes Fieber, Impfung möglich, Sepsis möglich
+❌ b: Der Auswurf ist rostbraun-eitrig, nicht serös. ❌ e: Typischer Erreger sind Pneumokokken.
+28. Ventilationsstörungen – ✅ 1b, 2b, 3a, 4a, 5b
+Obstruktiv: Asthma, chronische Bronchitis, Emphysem. Restriktiv: Pneumonie, Lungenfibrose.
+29. Expektorantien – ✅ d Arzneimittel wie Acetylcystein
+❌ Sie fördern den Auswurf, haben nichts mit der Exspiration zu tun und sind bei trockenem Reizhusten nicht indiziert. ASS ist ein
+Analgetikum.
+30. Substanzen und Indikationsgruppen – ✅ 1e, 2d, 3a, 4c, 5b
+Ipratropium = Parasympatholytikum, Ambroxol = Mukolytikum (laut Schlüssel), Theophyllin = Xanthin, Salbutamol = β-
+Sympathomimetikum, Cromoglicinsäure = membranstabilisierend (Mastzellstabilisator).
+F.1.3 Bewegungsapparat – Anatomie und Physiologie 2021 (1–30)
+1. Skelett (Abbildung) – ✅ 1d, 2a, 3b, 4c, 5e
+Ulna = D (Unterarm, kleinfingerseitig), Os ischii = A (Sitzbein, unterer Beckenanteil), Sternum = B, Humerus = C (Oberarm), Os
+femoris = E (Oberschenkel).
+2. Bewegungsapparat – ✅ c, d, e Knochen und Patella = passiv, Steißbein gehört zur Wirbelsäule
+❌ a: Bänder und Gelenke sind passiv. ❌ b: Skelettmuskulatur ist quergestreift.
+3. Siebbein – ✅ e wird von Fasern des N. olfactorius durchzogen
+Es ist ein Schädelknochen (Lamina cribrosa) und weder Hand-, Fußwurzel-, Röhrenknochen noch Teil des Kehlkopfs.
+4. Freiheitsgrade – ✅ 1b, 2d, 3c, 4c, 5a
+Scharnier 1, Kugel 3, Ei 2, Sattel 2, planes Gelenk 0 (laut Schlüssel, ⚠ F.3). Vier Freiheitsgrade gibt es nicht.
+5. Gelenktypen und Beispiele – ✅ 1a, 2d, 3c, 4b, 5e
+Scharnier = Interphalangealgelenk, Kugel = Schulter, Ei = Handgelenk, Sattel = Daumenwurzelgelenk, Rad/Zapfen = distales
+Radioulnargelenk.
+6. Knochentypen – ✅ 1a, 2c, 3d
+Kurz = Hand- und Fußwurzelknochen, platt = Schulterblatt und Rippen, Röhrenknochen = Elle und Schienbein. (Option b scheitert am
+Hüftbein, e an den Schädelknochen.)
+7. Bewegungsapparat – falsch? – ✅ c, d, e
+❌ c: Synarthrosen sind passiv. ❌ d: Das Os femoris ist ein Röhrenknochen, kein Sesambein (das ist die Patella). ❌ e: Die Hüftbeine
+verbinden sich mit dem Kreuzbein (ISG). Richtig sind a (Muskeln aktiv) und b (Osteoid wird durch Kalksalze hart).
+8. Kein Knochenbestandteil – ✅ d Keratin
+9. Drehung der Handfläche nach unten – ✅ e Pronation
+10. Knochenmark beim Erwachsenen – ✅ 1b, 2a, 3a
+Diaphyse = gelbes Mark. Darmbeinschaufel und Schädel = rotes Mark (platte Knochen).
+11. Knochenbildung – ✅ a, c, e aus embryonalem Bindegewebe, Vitamin D für die Ca-Resorption, Härtung durch Calciumphosphat
+❌ b: Die Knochenmasse steigt bis ca. zum 30. Lebensjahr. ❌ d: Härtung durch Mineralsalze, nicht durch Knorpel.
+12. Haften – ✅ 1b, 2c, 3a
+Bandhaft = Fontanellen, Knorpelhaft = 1. Rippe–Brustbein, Knochenhaft = Kreuzbein.
+13. Haften – ✅ b, c, d unechte Gelenke, Symphyse = Knorpelhaft, distale Schien-/Wadenbeinverbindung = Bandhaft
+❌ a: Haften haben keine Gelenkkapsel. ❌ e: Die Epiphysenfuge ist eine Knorpelhaft.
+14. Knorpel im Kniegelenk – ✅ a, c, e hyaliner Gelenkknorpel, Menisken aus Faserknorpel, schlecht regenerierfähig
+❌ Elastischer Knorpel kommt im Knie nicht vor.
+15. Bewegungsbegriffe – ✅ 1e, 2b, 3d, 4c, 5a
+Flexion = Beugung, Extension = Streckung, Adduktion = Heranziehen, Abduktion = Wegführen, Außenrotation = Drehung von der
+Mitte weg.
+16. Knochenaufbau – ✅ b Knochenhaut = Periost
+❌ a: Der Schaft ist die Diaphyse. ❌ c: Das Periost enthält kein Mark. ❌ d: Längenwachstum über die Epiphysenfuge. ❌ e:
+Schwammknochen = Spongiosa.
+17. Knorpelarten – ✅ 1e, 2a, 3d
+Hyalin = Trachealringe und Gelenkflächen, elastisch = Kehldeckel und Ohrknorpel, Faserknorpel = Menisken und Bandscheiben. (Die
+anderen Paare mischen zwei Knorpelarten.)
+18. Bänder und Sehnen – ✅ c, d Sehnen: Muskel ↔ Knochen. Bänder: Knochen ↔ Knochen.
+19. Synovialflüssigkeit – ✅ b, d Reibung vermindern, Gelenkknorpel versorgen
+20. Lagebegriffe – ✅ 1c, 2d, 3b, 4a, 5e
+cervical = Hals, occipital = Hinterhaupt, lumbal = Lende, sakral = Kreuzbein, thorakal = Brust.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 18 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 19 ---
+21. Wirbelsäule – ✅ c Brustwirbel mit Körper, Bogen, Dornfortsatz, 2 Quer- und 4 Gelenkfortsätzen
+❌ a: Skoliosen sind pathologisch. ❌ b: C1 = Atlas, C2 = Axis. ❌ d: Zwischen Atlas und Axis gibt es keine Bandscheibe. ❌ e: Die BWS
+zeigt eine Kyphose.
+22. Innervation, Kontraktion, Relaxation – ✅ 1b, 2a, 3c
+Innervation = Motoneurone, Kontraktion = Ca²⁺-Freisetzung aus dem SR, Relaxation = Ca²⁺-Rücktransport ins SR. K⁺-Einstrom/Na⁺-
+Ausstrom sind physiologisch falsch beschrieben.
+23. Ablauf der Kontraktion – ✅ 1e, 2b, 3c, 4a, 5d
+Motoneuron aktiviert → ACh bindet am Rezeptor → Ca²⁺-Einstrom ins Sarkoplasma → Aktin-Myosin-Komplex → Verkürzung unter ATP-
+Verbrauch.
+24. Skelettmuskulatur – ✅ a, b, d aktiver Teil, Synergisten/Antagonisten, Muskelbauch und Sehnen
+❌ c: Die Streifen liegen quer zur Faserrichtung. ❌ e: Skelettmuskulatur macht ca. 40 % aus.
+25. Kleinste funktionelle Einheit – ✅ b Sarkomer
+26. Skelettmuskulatur – ✅ a, d, e besteht aus Muskelfasern, Myofibrillen = kontraktile Elemente, Myofibrillen aus dicken und
+dünnen Filamenten
+❌ b: Sarkolemm = Zellmembran (Intrazellularsubstanz = Sarkoplasma). ❌ c: Das Sarkomer wird von Z-Scheiben begrenzt.
+27. Skelettmuskulatur – ✅ b, d willkürliche Kontraktion = Summation von Einzelzuckungen, mimische Muskulatur setzt in der Haut
+an
+❌ a: ATP wird verbraucht. ❌ c: Tonus = Ruhespannung.
+28. Ion für das Filamentgleiten – ✅ a Ca²⁺
+29. Quergestreifte Muskulatur – ✅ a, b ein Motoneuron → mehrere Fasern, SR = glattes ER und Ca²⁺-Speicher
+❌ c: Ursprung und Ansatz vertauscht. ❌ d: Die Muskelfaser enthält Myofibrillen, nicht umgekehrt. ❌ e: Überträgerstoff ist
+Acetylcholin.
+30. Welche Aussage ist richtig? – ✅ e Nervenimpuls des zerebrospinalen Systems setzt ACh an der Endplatte frei
+❌ a: Glatte Muskelzellen haben einen zentralen Kern. ❌ b: Skelettmuskelkerne liegen am Rand. ❌ c: Das Sarkolemm umschließt die
+Myofibrillen, nicht umgekehrt. ❌ d: Histamin ist kein Transmitter des vegetativen Nervensystems (richtig wären ACh und
+Noradrenalin).
+F.1.4 Bewegungsapparat – Krankheitslehre und Therapie 2021 (1–30)
+1. Arthrose begünstigende Faktoren – ✅ a, c, d chronische Synovitis, Gelenkfehlstellung, Arthritis
+Kreislaufstörungen (orthostatische Dysregulation, Tachykardien) spielen keine Rolle.
+2. Arthrose – ✅ b, c, e degenerativ, Gelenkspaltveränderung im Röntgen, Anlaufschmerz
+❌ a: Auto-Antikörper → rheumatoide Arthritis. ❌ d: Rheumafaktor ist bei Arthrose nicht erhöht.
+3. Coxarthrose – ✅ b, c, e Arthrose des Hüftgelenks, Knorpelabbau mit Randzacken, NSAR bei aktivierter Coxarthrose
+❌ a: keine Autoimmunerkrankung. ❌ d: Erkrankung des höheren Alters.
+4. SLE – ✅ a, b, c, d Autoimmunkrankheit, Schmetterlingserythem, Gelenk-/Muskelschmerzen, ANA
+❌ e: Frauen erkranken häufiger (ca. 9 : 1).
+5. Spondylitis ankylosans – ✅ b, c, e entzündliches Rheuma, Wirbel- und Sakroiliakalgelenke, Spätfolge verstärkte BWS-Kyphose
+❌ a: nicht degenerativ. ❌ d: bevorzugt junge Männer.
+6. Morbus Bechterew – ✅ a, c, e entzündlich, TNF-α-Blocker, Fortschreiten von unten nach oben
+❌ b: nicht degenerativ. ❌ d: Post-Streptokokken-Erkrankung ist das rheumatische Fieber.
+7. Typisch für rheumatoide Arthritis – ✅ a, b, c, d Morgensteifigkeit, symmetrischer Befall der kleinen Fingergelenke, spezifische
+Antikörper, CRP ↑
+❌ e: Erhöhte Harnsäure spricht für Gicht.
+8. Autoimmunpathogenese – ✅ c, d, e Psoriasis-Arthritis, Morbus Bechterew, rheumatoide Arthritis
+❌ Tendovaginitis (Überlastung), ❌ Coxarthrose (degenerativ).
+9. Therapie der chronischen Polyarthritis – ✅ a, b, c MTX, NSAR, TNF-α-Hemmer
+❌ d: Glukokortikoide werden systemisch/intraartikulär, nicht topisch eingesetzt. ❌ e: Antimykotika wirken gegen Pilze.
+10. Therapie der rheumatoiden Arthritis – ✅ a, d Folsäureantagonisten (MTX), Goldkomplexe
+❌ Platinkomplexe, Mitosehemmer und Anthrazykline sind Zytostatika aus der Onkologie.
+11. 57-jährige Patientin mit Fingerschmerzen, Deformation, Morgensteifigkeit – ✅ b chronische Polyarthritis
+12. Herr Müller (Fingergelenke geschwollen, Deformation, Müdigkeit, abendliche Temperatur) – ✅ b chronische
+Polyarthritis
+Die Allgemeinsymptome (Müdigkeit, Temperatur) zeigen die systemische Entzündung, die bei Arthrose fehlt. Gicht befällt
+typischerweise ein Gelenk akut, Bechterew die Wirbelsäule.
+13. Kein Basistherapeutikum – ✅ a Ibuprofen
+Ibuprofen ist ein NSAR (symptomatisch). D-Penicillamin, Chloroquin, Sulfasalazin und TNF-α-Hemmer sind (bzw. waren)
+Basistherapeutika.
+14. Therapien bei rheumatoider Arthritis – ✅ a, b, d Kryotherapie, NSAR, Ergotherapie
+❌ Platin (Zytostatikum), ❌ Bismut (Magen).
+15. Arthritis urica – ✅ d Purinstoffwechsel
+16. Gicht – ✅ a, c, e Leitsymptom akuter Gichtanfall, erbliche und exogene Faktoren (Alkohol), Synonym Arthritis urica
+❌ b: Am häufigsten ist das Großzehengrundgelenk betroffen. ❌ d: Es liegt eine Hyperurikämie vor.
+17. Urikosurikum – ✅ b Benzbromaron
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 19 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 20 ---
+Colchicin (Anfall), Indometacin (NSAR), Allopurinol (Urikostatikum), Glukokortikoide.
+18. Arzneistoffe gegen Gicht – ✅ b, c, d, e Allopurinol, Benzbromaron, Colchicin, Probenecid
+❌ a: Cyclophosphamid ist ein Zytostatikum.
+19. Akuter Gichtanfall – ✅ d Colchicin
+Clofibrat (Lipidsenker), Clonidin (Blutdruck), Clotrimazol (Antimykotikum), Colestyramin (Lipidsenker) – alle mit „Clo/Co“ als Falle.
+20. Lordose – ✅ a, b, c LWS-Lordose physiologisch, Hyperlordose = Hohlkreuz, nach ventral konvex
+❌ d: Das Gegenteil ist die Kyphose. ❌ e: Beim Rundrücken liegt eine Hyperkyphose vor.
+21. Kein Weichteilrheuma – ✅ d Spondylitis ankylosans
+22. Kyphose – ✅ a, b, c, d verstärkt bei Osteoporose, BWS-Kyphose physiologisch, Hyperkyphose verringert das Atemvolumen,
+Gegenteil = Lordose
+❌ e: Ursache sind Wirbelkörpereinbrüche, nicht abgebrochene Dornfortsätze.
+23. Komplikationen der Streptokokkenangina – ✅ a, b, d Tonsillarabszess, rheumatische Endokarditis, rheumatisches Fieber
+❌ c: Die rheumatoide Arthritis ist eine Autoimmunerkrankung ohne Streptokokken-Auslöser. ❌ e: Pyelonephritis entsteht aufsteigend
+(die Streptokokken-Folge an der Niere wäre die Glomerulonephritis).
+24. Manifeste Osteoporose – ✅ a, b, c, e Rundrücken, chronische Rückenschmerzen, Größenabnahme, Knochenmasseverlust
+❌ d: Der Östrogenspiegel ist postmenopausal erniedrigt.
+25. Osteoporosetherapie – ✅ a, b, c Parathormon (Teriparatid), Bisphosphonate, SERM
+❌ IL-6-Agonisten und MTX haben keinen Platz in der Osteoporosetherapie.
+26. Erkrankungen und Skelettabschnitte – ✅ 1c, 2a, 3b, 4e, 5d
+Bechterew = Wirbelsäule, cP = Finger-/Zehengrund- und -mittelgelenke, Gicht = Großzehengrundgelenk, Coxarthrose = Hüfte,
+Gonarthrose = Knie.
+27. Substanzen und Aussagen – ✅ 1c, 2a, 3b, 4d, 5e
+Glukokortikoide = symptomatisch bei cP, Colchicin = Gichtanfall, Goldsalze = Basistherapie cP, Allopurinol = Dauertherapie Gicht,
+Bisphosphonate = Osteoporose.
+28. Verletzungen – ✅ 1b, 2c, 3d, 4e, 5a
+Luxation = Verrenkung, Distorsion = Verdrehung, Ruptur = Riss, Kommotion = Erschütterung, Fraktur = Bruch.
+29. Bursitis – ✅ a, b, e Schulter, Ellenbogen, Knie
+30. Bandscheibenvorfall – ✅ a, b, c, d Faserknorpelring gerissen, LWS am häufigsten, Schmerzen mit/ohne Ausstrahlung, MRT
+❌ e: Typisch zwischen 30 und 50 Jahren, nicht im hohen Alter.
+F.2 Übungsaufgaben V2 und Zuordnungen – Zuordnung zur Vorlage, Schlüssel und
+Umformulierung
+So funktioniert V2: Wie im Arzneimittelrecht ist fast jede Aufgabe eine 2021-Aufgabe mit zwei typischen Tricks: 1. Verneinung
+(„… nicht zu?“, „Welche Aussage ist falsch?“) → die Lösung ist das Komplement des 2021-Schlüssels. 2. Eine einzelne Option
+wird verfälscht (ein Wort getauscht: „mimetika“ ↔ „lytika“, „Lungenkreislauf“ ↔ „Aortenbogen“, „Spätfolge“ ↔ „frühzeitig“) →
+aus 3 richtigen werden 2.
+Dazu kommt ein dritter Effekt: Die angegebene Anzahl richtiger Antworten sinkt fast immer (aus 3 werden 2, aus 4 werden 2).
+Wer die 2021-Lösung auswendig kann, muss gezielt den „umgedrehten“ Distraktor finden.
+Begründungen siehe F.1 unter der Vorlagennummer. Die Spalte „Was ist anders“ zeigt die Falle.
+F.2.1 Respirationstrakt – Anatomie und Physiologie V2 (25 Aufgaben)
+V2
+Vorlage
+2021
+Schlüssel
+V2
+Was ist anders / Falle
+1
+3
+d, e
+b jetzt „Septum nicht knöchern, sondern nur knorpelig“ ❌
+2
+5
+a
+unverändert
+3
+6
+b
+unverändert
+4
+7
+b, e
+d jetzt „einreihiges Flimmerepithel“ ❌ (richtig: mehrreihig)
+5
+8
+c
+unverändert
+6
+9
+a, d
+e jetzt „Zellgruppen im präfrontalen Cortex“ ❌ (richtig: Medulla oblongata)
+7
+10
+c, d
+b jetzt „ca. 16 % der Einatmungsluft ist O₂“ ❌ (16 % = Ausatmungsluft)
+8
+11
+a
+unverändert
+9
+12
+b
+unverändert
+10
+13
+b
+unverändert
+11
+14
+d
+unverändert
+12
+15
+e
+unverändert
+13
+16
+a
+unverändert
+14
+17
+d
+unverändert
+15
+18
+a
+unverändert
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 20 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 21 ---
+16
+19
+c
+unverändert
+17
+20
+a, c
+b jetzt „Kehlkopfmandeln“ ❌ (statt Rachenmandeln)
+18
+21
+c
+unverändert
+19
+22
+b
+unverändert
+20
+23
+a, c
+unverändert
+21
+24
+a, b
+e jetzt „Bei der Expiration Abflachung des Diaphragmas“ ❌
+22
+25
+b, c
+a jetzt „Bei der Exspiration kontrahiert sich das Zwerchfell“ ❌; e jetzt „Hypothalamus-Hypophysen-
+Achse“ ❌
+23
+26
+b
+unverändert
+24
+28
+a
+unverändert
+25
+29
+a, b
+d jetzt „über das Cerebrum gesteuert“ ❌ (richtig: Medulla oblongata)
+Zuordnungen Respirationstrakt Anatomie/Physiologie (identisch mit 2021, Schlüssel identisch):
+Zuordnung
+Vorlage 2021
+Schlüssel
+1
+1
+1b, 2d, 3c, 4a
+2
+2
+1b, 2b, 3a, 4a, 5a
+3
+4
+1c, 2e, 3d ⚠
+4
+27
+1d, 2e, 3a, 4c, 5b
+5
+30
+1d, 2e, 3c, 4b, 5a
+F.2.2 Respirationstrakt – Krankheitslehre und Therapie V2 (25 Aufgaben)
+V2
+Vorlage 2021
+Schlüssel V2
+Was ist anders / Falle
+1
+2
+c
+unverändert
+2
+3
+a, d
+e jetzt „idiopathische Rhinitis“ ❌ (Autoimmun/Kokain → trockene Rhinitis)
+3
+4
+a
+unverändert
+4
+5
+e
+Verneint: nicht richtig → Parodontitis/Gingivitis höchstes Risiko
+5
+6
+e
+unverändert
+6
+7
+b, d
+c jetzt „Antipyretika“ ❌ (Fachbegriff: Analgetika-Asthma); e jetzt „Wärmeexposition“ ❌ (richtig: Kälte)
+7
+8
+a
+unverändert
+8
+9
+e
+unverändert
+9
+10
+a, d
+e jetzt „höhere Dosis β₂-Sympatholytika abends“ ❌
+10
+11
+c, d
+a jetzt „subkutan Glukokortikoide“ ❌ (richtig: inhalativ); b jetzt „inhalative β₂-Sympatholytika“ ❌
+11
+12
+a, e
+c jetzt „Husten mit Abdominalschmerzen“ ❌ (statt Auswurf)
+12
+13
+d
+unverändert
+13
+14
+b, e
+⚠ c „Diphtherie“ unverändert, aber jetzt falsch (2021 richtig) – siehe F.3
+14
+15
+a, c
+b jetzt „Blutbild bestimmen“ ❌, e jetzt „NMR“ ❌ (Röntgen und Bronchoskopie gestrichen)
+15
+16
+b
+unverändert
+16
+18
+d, e
+unverändert
+17
+19
+a, e
+c jetzt „Langwirkende β₂-Sympatholytika“ ❌
+18
+20
+d
+unverändert (COPD)
+19
+21
+c
+Verneint: falsch → Parasympathikusaktivierung
+20
+22
+c, e
+a jetzt „Beta-4-Sympathomimetika“ ❌ (gibt es nicht)
+21
+23
+a, e
+b jetzt „Trikuspidalklappeninsuffizienz“ ❌, d jetzt „pulmonale Hypotonie“ ❌
+22
+25
+d, e
+c jetzt „Drucksteigerung im Aortenbogen“ ❌ (richtig: Lungenkreislauf)
+23
+26
+a, d
+b jetzt „lebensbedrohliches Linksherzversagen“ ❌
+24
+27
+c, d
+a jetzt „führt zu Emesis“ ❌ (statt hohem Fieber)
+25
+29
+d
+unverändert
+Zuordnungen Respirationstrakt Krankheitslehre/Therapie (identisch mit 2021):
+Zuordnung
+Vorlage 2021
+Schlüssel
+1
+1
+1b, 2a, 3a, 4b, 5b
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 21 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 22 ---
+2
+17
+1c, 2d, 3a, 4b
+3
+24
+1d, 2c, 3e, 4a, 5b
+4
+28
+1b, 2b, 3a, 4a, 5b
+5
+30
+1e, 2d, 3a, 4c, 5b
+F.2.3 Bewegungsapparat – Anatomie und Physiologie V2 (19 Aufgaben)
+V2
+Vorlage
+2021
+Schlüssel
+V2
+Was ist anders / Falle
+1
+2
+c, d
+e jetzt „Steißbein gehört nicht zur Wirbelsäule“ ❌
+2
+3
+e
+unverändert
+3
+7
+c, e
+d jetzt „Os femoris ist mit dem Hüftbein verbunden“ → jetzt richtig, also nicht mehr „falsch“ (2021: „ist
+ein Sesambein“)
+4
+8
+d
+unverändert
+5
+9
+e
+unverändert
+6
+11
+a, e
+c jetzt „Für die Ca-Resorption wird nicht Vitamin D benötigt“ ❌
+7
+13
+c, d
+b jetzt „Haften sind keine unechten Gelenke“ ❌
+8
+14
+a, e
+c jetzt „Menisken aus elastischem Knorpel“ ❌, d jetzt „Menisken aus hyalinem Knorpel“ ❌
+9
+16
+b
+unverändert
+10
+18
+c, d
+unverändert
+11
+19
+b, d
+unverändert
+12
+21
+c
+unverändert
+13
+24
+a, b
+d jetzt „Mittelteil und Bänder“ ❌ (richtig: Sehnen)
+14
+25
+b
+unverändert
+15
+26
+d, e
+a jetzt „Skelettmuskel besteht aus quergestreiften Spindelfasern“ ❌ (Spindelzellen = glatte Muskulatur)
+16
+27
+b, d
+unverändert
+17
+28
+a
+unverändert
+18
+29
+a, b
+unverändert
+19
+30
+e
+unverändert
+Zuordnungen Bewegungsapparat Anatomie/Physiologie (identisch mit 2021):
+Zuordnung
+Vorlage 2021
+Schlüssel
+1
+1
+1d, 2a, 3b, 4c, 5e
+2
+4
+1b, 2d, 3c, 4c, 5a ⚠
+3
+5
+1a, 2d, 3c, 4b, 5e
+4
+6
+1a, 2c, 3d
+5
+10
+1b, 2a, 3a
+6
+12
+1b, 2c, 3a
+7
+15
+1e, 2b, 3d, 4c, 5a
+8
+17
+1e, 2a, 3d
+9
+20
+1c, 2d, 3b, 4a, 5e
+10
+22
+1b, 2a, 3c
+11
+23
+1e, 2b, 3c, 4a, 5d
+F.2.4 Bewegungsapparat – Krankheitslehre und Therapie V2 (27 Aufgaben)
+V2
+Vorlage
+2021
+Schlüssel
+V2
+Was ist anders / Falle
+1
+1
+c, d
+a jetzt „Nicht-chronische Synovitis“ ❌
+2
+2
+b, c
+e jetzt „Anlaufschmerz ist atypisch“ ❌
+3
+3
+c, e
+b jetzt „ist keine Arthrose des Hüftgelenks“ ❌
+4
+4
+e
+Verneint: trifft nicht zu → Männer häufiger
+5
+5
+b, c
+e jetzt „frühzeitig verstärkte Kyphose“ ❌ (richtig: Spätfolge)
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 22 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 23 ---
+6
+6
+a, e
+c jetzt „Tumornekrosefaktor-beta-Blocker“ ❌ (richtig: TNF-α)
+7
+7
+e
+Verneint: nicht typisch → erhöhte Harnsäure
+8
+8
+c, d
+e jetzt „Kniegelenksdistorsion“ ❌ (statt rheumatoider Arthritis)
+9
+9
+a, b
+c jetzt „TNF-alpha-Aktivatoren“ ❌
+10
+10
+a, d
+unverändert
+11
+11
+b
+unverändert
+12
+12
+b
+unverändert
+13
+13
+a
+unverändert
+14
+14
+a, b
+b jetzt „steroidale Antirheumatika“ ✅ (= Glukokortikoide, weiter richtig); d jetzt „Protonenpumpen-
+Inhibitoren“ ❌ (statt Ergotherapie)
+15
+15
+d
+unverändert
+16
+16
+b, d
+Verneint: trifft nicht zu → Fingergelenke, Hypourikämie
+17
+17
+b
+unverändert
+18
+18
+a
+Verneint: nicht geeignet → Cyclophosphamid
+19
+19
+d
+unverändert
+20
+20
+a, b
+c jetzt „nach ventral konkav“ ❌ (richtig: konvex)
+21
+21
+d
+unverändert
+22
+22
+c, d
+a jetzt „kann sich bei Osteoporose nicht entwickeln“ ❌; b jetzt „BWS-Kyphose ist pathologisch“ ❌
+23
+23
+a, d
+b jetzt „Rheumatischer Herzbeutel“ ❌ (statt rheumatische Endokarditis, ⚠ F.3)
+24
+24
+a, c
+b jetzt „chronische Schmerzen des Brustkorbs“ ❌ (statt Rücken); e jetzt „Knochenmassezunahme“ ❌
+25
+25
+b, c
+a jetzt „Heparin“ ❌ (statt Parathormon – Heparin fördert Osteoporose)
+26
+29
+a, b
+e jetzt „Großzehe“ ❌ (statt Knie)
+27
+30
+c, d
+a jetzt „Hyalinknorpelring“ ❌ (richtig: Faserknorpel); b jetzt „Steißbeinwirbel“ ❌ (richtig: Lendenwirbel)
+Zuordnungen Bewegungsapparat Krankheitslehre/Therapie (identisch mit 2021):
+Zuordnung
+Vorlage 2021
+Schlüssel
+1
+26
+1c, 2a, 3b, 4e, 5d
+2
+27
+1c, 2a, 3b, 4d, 5e
+3
+28
+1b, 2c, 3d, 4e, 5a
+F.3 Unstimmigkeiten und Auffälligkeiten im Lösungsschlüssel
+#
+Aufgabe
+Befund
+Empfehlung für die Prüfung
+1
+Resp. PPK
+2021-14 vs.
+V2-13
+(Glottisödem)
+Option c „Diphtherie“ hat in beiden Sätzen den identischen
+Wortlaut, ist 2021 aber richtig (b, c, e) und in V2 falsch (b, e).
+Fachlich ist die Diphtherie (Kehlkopfdiphtherie, „echter Krupp“)
+eine anerkannte Ursache einer Kehlkopfschwellung
+Sicher richtig: Medikamente, Allergien. Diphtherie
+nach der Anzahl der geforderten Antworten
+entscheiden: Bei 3 richtigen Antworten
+mitankreuzen, bei 2 weglassen
+2
+Resp. NMG
+2021-4 /
+Zuordnung
+3
+„Knorpelplättchen → große Bronchiolen“. Bronchiolen sind
+definitionsgemäß knorpelfrei. Knorpelplättchen kennzeichnen die
+Bronchien (Lappen-/Segmentbronchien)
+Schlüssel 3d lernen; fachlich ist „kleine Bronchien“
+gemeint
+3
+Resp. NMG
+2021-2 und
+-14
+Der Kehlkopf wird zu den unteren Atemwegen gezählt. In
+manchen Lehrbüchern gehört er zu den oberen Atemwegen
+(Grenze dann unterhalb des Kehlkopfs)
+Prüfungslogik der PharmaAkademie: Kehlkopf =
+untere Atemwege
+4
+Resp. PPK
+2021-21 /
+V2-19
+(COPD)
+„Parasympathikusaktivierung“ gilt als kein Charakteristikum der
+COPD. Fachlich ist der cholinerge (vagale) Tonus bei COPD
+erhöht, deshalb sind LAMA dort die Basistherapie
+Schlüssel lernen: Die COPD wird über AHA-
+Symptome + Flimmerepithelverlust
+charakterisiert, nicht über den Vagus
+5
+Resp. PPK
+2021-30 /
+Zuordnung
+5
+Ambroxol wird den Mukolytika zugeordnet. Pharmakologisch ist
+es ein Sekretolytikum (Mukolytika im engeren Sinn:
+Acetylcystein)
+In der Zuordnung Ambroxol → Mukolytika, weil
+Sekretolytika als Option fehlen
+6
+Resp. PPK
+2021-7 vs.
+V2-6
+„Analgetika“ ist richtig, „Antipyretika“ falsch. Die auslösenden
+Stoffe (ASS, NSAR) sind beides; der etablierte Begriff ist
+Analgetika-Asthma
+Nur „Analgetika“ als Asthma-Auslöser ankreuzen
+7
+Resp. PPK
+„Blutbild bestimmen“ (14b) und „Trikuspidalklappeninsuffizienz“
+Schlüssel lernen: Bei Husten/Brustschmerz = EKG +
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 23 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 24 ---
+V2-14 und
+V2-21
+(21b) gelten als falsch. Klinisch kann ein Blutbild sinnvoll sein, und
+eine sekundäre Trikuspidalinsuffizienz kommt beim Cor
+pulmonale vor
+Spirometrie (+ Röntgen, Bronchoskopie); COPD-
+Folgen = Emphysem, Cor pulmonale, pulmonale
+Hypertonie, Rhythmusstörungen
+8
+Resp. PPK
+2021-9
+Weder „Hyperventilation“ noch „Hypoventilation“ gilt als typisches
+Asthmasymptom. Im akuten Anfall hyperventilieren Patienten oft,
+im Status asthmaticus droht die Hypoventilation
+Einzige richtige Antwort: Tiffeneau-Test unter der
+Norm
+9
+Bew. NMG
+2021-4 /
+Zuordnung
+2
+Planes Gelenk = „kein Freiheitsgrad“. Plane Gelenke erlauben
+geringe Gleitbewegungen; manche Lehrbücher geben 2
+(Translations-)Freiheitsgrade an
+Schlüssel 5a lernen (Amphiarthrose, praktisch
+unbeweglich)
+10
+Bew. PPK
+V2-23
+„Rheumatischer Herzbeutel“ ist falsch. Das rheumatische Fieber
+kann eine Pankarditis inkl. Perikarditis auslösen; vermutlich ist die
+Formulierung („Herzbeutel“ = Organ, keine Erkrankung) der Fehler
+Gelernt wird: rheumatisches Fieber mit
+rheumatischer Endokarditis
+11
+Bew. PPK
+2021-25
+„Parathormon“ ist richtig. Gemeint ist das intermittierend
+gegebene PTH-Fragment Teriparatid (osteoanabol). Dauerhaft
+erhöhtes PTH (Hyperparathyreoidismus) baut Knochen ab
+Parathormon als Osteoporosetherapie ankreuzen
+12
+Bew. PPK
+2021-10,
+-13, -27
+Goldsalze, D-Penicillamin und Chloroquin gelten als
+Basistherapeutika. Goldsalze sind in Deutschland nicht mehr im
+Handel, D-Penicillamin und Chloroquin werden bei RA kaum noch
+eingesetzt
+Prüfungslogik: alle drei = Basistherapeutika.
+Aktueller Standard: MTX, Biologika, JAK-Inhibitoren
+13
+Bew. PPK
+2021-14 vs.
+V2-14
+2021 sind „nichtsteroidale Antirheumatika“ richtig, in V2
+„steroidale Antirheumatika“. Beides stimmt (NSAR bzw.
+Glukokortikoide)
+Kein Fehler, aber Falle: beide Gruppen sind bei RA
+angezeigt
+14
+Resp. NMG
+2021-22
+„Etwa 500 Mio. Alveolen“ gilt als richtig. Lehrbücher nennen meist
+300 Mio., neuere Zählungen ca. 480 Mio.
+Als richtig ankreuzen (Größenordnung stimmt)
+Teil G – Wichtige Zahlen und Fakten
+G.1 Respirationstrakt
+Thema
+Wert
+Länge der Trachea
+10–12 cm, 16–20 hyaline U-förmige Knorpelspangen, liegt vor dem Ösophagus
+Lungenlappen
+rechts 3 (2 Fissuren), links 2
+Alveolen
+ca. 300–500 Mio., Oberfläche 80–140 m²
+Blut-Luft-Schranke
+ca. 0,5 µm
+Atemzugvolumen
+0,5 l
+Inspiratorisches Reservevolumen
+2,5–3 l
+Exspiratorisches Reservevolumen
+1–1,5 l
+Residualvolumen
+1–1,5 l (> AZV)
+Vitalkapazität
+4,5–5 l
+Totalkapazität
+ca. 6 l (> VC)
+Anatomischer Totraum
+ca. 150 ml (≈ 30 % des AZV)
+Atemfrequenz Erwachsene
+12–16/min
+Atemminutenvolumen
+7–8 l/min
+Lungendurchblutung in Ruhe
+5–6 l/min (= HZV)
+Einatmungsluft
+O₂ 21 %, CO₂ 0,04 %, N₂ 78 %
+Ausatmungsluft
+O₂ 16–17 %, CO₂ ca. 4 %, N₂ 78 %
+pO₂ alveolär / arteriell / venös
+100 / 95 / 40 mmHg
+pCO₂ alveolär / arteriell / venös
+40 / 40 / 46 mmHg
+O₂-Transport
+ca. 98 % an Hämoglobin
+CO₂-Transport
+ca. 70–80 % als Bicarbonat
+Arterieller pH
+7,36–7,44 (< 7,36 = Azidose → Hyperventilation)
+Tiffeneau-Index
+normal ≥ 70–75 %; COPD-Kriterium FEV₁/FVC < 70 %
+Chronische Bronchitis (WHO)
+Husten + Auswurf ≥ 3 Monate in 2 aufeinanderfolgenden Jahren
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 24 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 25 ---
+Akute Rhinitis
+ca. 7–10 Tage
+Dekongestiva-Anwendung
+max. 5–7 Tage
+Theophyllin-Spiegel
+5–15 mg/l (enge therapeutische Breite)
+Tuberkulose-Therapie
+6 Monate: 2 Monate 4-fach (INH, RMP, PZA, EMB), 4 Monate 2-fach (INH, RMP)
+Hyposensibilisierung
+ca. 3 Jahre
+Nasennebenhöhlen
+4 Paare: Stirn-, Kiefer-, Keilbeinhöhle, Siebbeinzellen
+G.2 Bewegungsapparat
+Thema
+Wert
+Wirbel
+7 HWS, 12 BWS, 5 LWS, 5 Kreuzbein (verschmolzen), 3–5 Steißbein
+Physiologische Krümmungen
+HWS Lordose, BWS Kyphose, LWS Lordose, Sakrum Kyphose
+Erster/zweiter Halswirbel
+C1 Atlas, C2 Axis (keine Bandscheibe dazwischen)
+Brustwirbel-Fortsätze
+1 Dorn-, 2 Quer-, 4 Gelenkfortsätze
+Freiheitsgrade
+Scharnier 1, Rad 1, Ei 2, Sattel 2, Kugel 3, plan 0 (Schlüssel)
+Skelettmuskulatur
+ca. 40 % der Körpermasse
+Maximale Knochenmasse
+um das 30. Lebensjahr
+Osteoporose (DXA)
+T-Score ≤ −2,5
+Calcium / Vitamin D (Osteoporose)
+1000 mg/Tag / 800–1000 IE/Tag
+Teriparatid
+max. 24 Monate
+Zoledronat
+1× jährlich i.v.; Alendronat 1× wöchentlich; Denosumab alle 6 Monate
+Harnsäure
+Hyperurikämie > 6,4–6,8 mg/dl; Therapieziel < 6 mg/dl
+Podagra
+Großzehengrundgelenk, bei ca. 50–70 % der Erstanfälle
+RA
+Frauen : Männer ≈ 3 : 1, Morgensteifigkeit > 30–60 min
+SLE
+Frauen : Männer ≈ 9 : 1
+Bechterew
+junge Männer, Beginn 20.–40. Lebensjahr, HLA-B27
+Methotrexat bei RA
+1× pro Woche, Folsäure 24–48 h danach
+Bandscheibenvorfall
+L4/L5, L5/S1, Alter 30–50 Jahre, Diagnostik MRT
+Teil H – Die häufigsten Prüfungsfallen
+1. Verneinung und gesunkene Antwortzahl überlesen. V2 dreht die Frage um („… nicht …“, „… falsch …“) und senkt fast
+immer die Anzahl richtiger Antworten. Vor dem Ankreuzen Fragestellung und Antwortzahl prüfen.
+2. „-mimetika“ ↔ „-lytika“. β₂-Sympathomimetika weiten die Bronchien, β₂-Sympatholytika (Betablocker) verengen sie.
+Abschwellende Nasentropfen sind α-Sympathomimetika, nicht -lytika. Parasympatholytika weiten, Parasympathomimetika
+verengen.
+3. Inspiration ist immer aktiv. Zwerchfell kontrahiert und flacht ab, äußere Interkostalmuskeln heben die Rippen. In Ruhe
+ist die Exspiration passiv; Bauchpresse und innere Interkostalmuskeln verstärken die Exspiration.
+4. Äußere vs. innere Atmung. Äußere = Gasaustausch Lunge ↔ Blut, innere = Blut ↔ Gewebe/Zellen. Der Transport im Blut
+ist keine „äußere Atmung“.
+5. Zahlen der Atemluft verwechseln. 16 % ist der O₂-Gehalt der Ausatmungsluft, nicht CO₂ (≈ 4 %) und nicht O₂ der
+Einatmungsluft (21 %). Stickstoff bleibt gleich.
+6. Totraum nimmt nicht am Gasaustausch teil – auch nicht zu „30 %“. Das Spirometer misst kein Residualvolumen und keine
+Totalkapazität.
+7. Atemzentrum = Medulla oblongata, nicht Cortex, Cerebrum oder Hypothalamus-Hypophysen-Achse. Hauptreiz ist CO₂.
+Azidose → Hyperventilation.
+8. Rechts 3, links 2. Rechte Lunge: 3 Lappen, 2 Fissuren. Pleura parietalis = Brustwand, visceralis = Lunge. Boden (nicht
+Dach) der Nasenhöhle = Gaumen.
+9. Obstruktiv vs. restriktiv. Asthma, chronische Bronchitis, COPD und Emphysem sind obstruktiv; Pneumonie und Fibrose
+restriktiv.
+10. Cor pulmonale = rechtes Herz durch Lungenhochdruck. Aortenstenose, Linksherzinsuffizienz, Mitralklappe, „Aortenbogen“
+und „Linksherzversagen“ sind Distraktoren. Es ist keine Lungenerkrankung.
+11. Kausal heißt Ursache. Bei Asthma sind nur Allergenkarenz und Hyposensibilisierung kausal. Cromoglicinsäure
+(Mediatorblockade) ist symptomatisch-prophylaktisch.
+12. Arthrose ≠ Arthritis. Arthrose: degenerativ, Anlaufschmerz, Rheumafaktor normal, höheres Alter. RA: autoimmun,
+Morgensteifigkeit, symmetrisch kleine Gelenke, Antikörper, CRP ↑, keine Harnsäure.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 25 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 26 ---
+13. Bechterew = junge Männer, Wirbelsäule/ISG, von unten nach oben, Kyphose als Spätfolge. SLE = junge Frauen,
+ANA, Schmetterlingserythem. Post-Streptokokken = rheumatisches Fieber, nicht Bechterew und nicht RA.
+14. Gicht: Großzehe, Hyperurikämie, Purine. Im Anfall Colchicin/NSAR/Glukokortikoide, dauerhaft Allopurinol
+(Urikostatikum, Bildung ↓) bzw. Benzbromaron/Probenecid (Urikosurika, Ausscheidung ↑). Cyclophosphamid und die „Clo-“-
+Distraktoren sind falsch.
+15. NSAR sind keine Basistherapeutika. Basistherapie der RA: MTX (Folsäureantagonist), Gold, D-Penicillamin, Chloroquin,
+Sulfasalazin, TNF-α-Hemmer. Keine Zytostatika wie Platin, Anthrazykline, Mitosehemmer. TNF-β und „TNF-Aktivatoren“ sind
+erfunden.
+16. Lordose ventral konvex, Gegenteil = Kyphose. Rundrücken = Hyperkyphose (nicht Hyperlordose). Skoliose ist immer
+pathologisch. Osteoporose-Kyphose entsteht durch Wirbelkörpereinbrüche.
+17. Knorpelarten richtig paaren. Hyalin = Gelenkflächen + Trachea; elastisch = Ohr + Kehldeckel; Faser = Menisken +
+Bandscheiben + Symphyse. Der Anulus fibrosus ist Faserknorpel.
+18. Bänder vs. Sehnen. Bänder: Knochen–Knochen (passiv). Sehnen: Muskel–Knochen (Teil des aktiven Apparats). Am Muskel:
+Muskelbauch + Sehnen, nicht Bänder.
+Teil I – Selbsttest mit Lösungen
+Fragen
+1. Welche Organe zählen nach den Unterlagen zu den oberen, welche zu den unteren Atemwegen?
+2. Beschreiben Sie, was Zwerchfell und Zwischenrippenmuskeln bei der Inspiration tun.
+3. Was ist Surfactant, wo wird er gebildet und welche Funktion hat er?
+4. Ordnen Sie zu: Atemzugvolumen, Residualvolumen, Vitalkapazität – ungefähre Werte. Welche Größe kann das Spirometer nicht
+messen?
+5. Was versteht man unter Hyperkapnie und Hypoxie?
+6. Wie reagiert die Atmung auf eine metabolische Azidose und warum?
+7. Nennen Sie die Trias der Bronchialobstruktion beim Asthma und zwei nicht-allergische Auslöser.
+8. Warum treten Asthmaanfälle gehäuft nachts auf? (drei Gründe)
+9. Welche Medikamentengruppen erweitern die Bronchien? Nennen Sie je ein Beispiel.
+10. Woran erkennen Sie in einem Befund eine COPD, und welche Folgeerkrankungen drohen?
+11. Was ist ein Cor pulmonale?
+12. Ordnen Sie die Nasennebenhöhlenentzündungen ihrem Ort zu: frontalis, maxillaris, ethmoidalis, sphenoidalis.
+13. Wie lange dauert die Standardtherapie der Tuberkulose und womit wird behandelt?
+14. Welche Knochenverbindungen gehören zu den Haften? Nennen Sie je ein Beispiel.
+15. Beschreiben Sie den Ablauf der Skelettmuskelkontraktion in fünf Schritten.
+16. Nennen Sie drei Unterschiede zwischen Arthrose und rheumatoider Arthritis.
+17. Was ist der Unterschied zwischen einem Urikostatikum und einem Urikosurikum? Je ein Beispiel.
+18. Welche Wirkstoffe werden bei Osteoporose eingesetzt? (vier Gruppen)
+19. Welche Patientengruppe ist typischerweise vom Morbus Bechterew betroffen, und wie verläuft er?
+20. Übersetzen Sie: Luxation, Distorsion, Ruptur, Kommotion, Fraktur.
+Lösungen
+1. Obere: Nasenhöhle (mit Nasennebenhöhlen), Rachen. Untere: Kehlkopf, Luftröhre, Bronchien, Lunge.
+2. Das Zwerchfell kontrahiert und flacht ab, die äußeren Interkostalmuskeln heben die Rippen → Brustraum größer,
+Druck sinkt, Luft strömt ein (aktiver Vorgang).
+3. Ein Phospholipidgemisch (v. a. Lecithin) aus den Pneumozyten Typ II. Er senkt die Oberflächenspannung und
+verhindert den Kollaps der Alveolen am Ende der Ausatmung.
+4. AZV ca. 0,5 l, RV ca. 1–1,5 l, VC ca. 4,5–5 l. Nicht messbar: Residualvolumen (und damit die Totalkapazität).
+5. Hyperkapnie = erhöhter CO₂-Partialdruck. Hypoxie = erniedrigter O₂-Partialdruck.
+6. Mit Hyperventilation: Mehr CO₂ wird abgeatmet, der pH steigt wieder (respiratorische Kompensation).
+7. Bronchospasmus, Schleimhautödem, Dyskrinie (zäher Schleim). Auslöser z. B. Infekte, Analgetika (ASS), chemisch-
+toxische Reize, Kälte, Anstrengung.
+8. Nachts überwiegt der Parasympathikus (niedrige Sympathikusaktivität), der Cortisolspiegel ist am niedrigsten
+(Mitternacht) und Histamin wirkt stärker bronchokonstriktorisch.
+9. β₂-Sympathomimetika (Salbutamol, Formoterol), Parasympatholytika (Ipratropium, Tiotropium), Methylxanthine
+(Theophyllin).
+10. FEV₁/Tiffeneau erniedrigt, Raucher, Husten mit Auswurf, Atemnot, Rasselgeräusche, Röntgen/EKG oft o. B. Folgen:
+Emphysem, pulmonale Hypertonie, Cor pulmonale, Herzrhythmusstörungen.
+11. Eine Rechtsherzbelastung/-insuffizienz als Reaktion auf eine Drucksteigerung im Lungenkreislauf (akut z. B.
+Lungenembolie, chronisch z. B. COPD/Emphysem).
+12. Frontalis = Stirnhöhle, maxillaris = Kieferhöhle, ethmoidalis = Siebbeinzellen, sphenoidalis = Keilbeinhöhle.
+13. 6 Monate: 2 Monate Isoniazid + Rifampicin + Pyrazinamid + Ethambutol, dann 4 Monate Isoniazid + Rifampicin. Nie
+als Monotherapie.
+14. Bandhaft (Fontanellen, distale Schien-/Wadenbeinverbindung), Knorpelhaft (Symphyse, 1. Rippe–Brustbein, Epiphysenfuge),
+Knochenhaft (Kreuzbein).
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 26 von 27
+
+--- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 27 ---
+15. Motoneuron aktiviert → Acetylcholin bindet an der motorischen Endplatte → Ca²⁺ strömt aus dem
+sarkoplasmatischen Retikulum ins Sarkoplasma → Aktin-Myosin-Komplex bildet sich → Verkürzung unter ATP-
+Verbrauch. (Relaxation: Ca²⁺-Rückpumpen.)
+16. Arthrose: degenerativ, Anlaufschmerz, höheres Alter, Labor (Rheumafaktor, CRP) normal, oft große Gelenke. RA:
+autoimmun-entzündlich, Morgensteifigkeit, symmetrisch kleine Fingergelenke, Rheumafaktor/Anti-CCP und CRP
+erhöht, Allgemeinsymptome.
+17. Urikostatikum hemmt die Harnsäurebildung (Xanthinoxidase): Allopurinol, Febuxostat. Urikosurikum steigert die
+Ausscheidung über die Niere: Benzbromaron, Probenecid.
+18. Calcium + Vitamin D (Basis), Bisphosphonate, SERM (Raloxifen), Parathormon-Analoga (Teriparatid), Denosumab.
+19. Junge Männer (HLA-B27). Entzündung von ISG und Wirbelsäule, Fortschreiten von unten nach oben, Spätfolge
+Versteifung und verstärkte BWS-Kyphose.
+20. Luxation = Verrenkung, Distorsion = Verdrehung/Verstauchung, Ruptur = Riss, Kommotion = Erschütterung, Fraktur =
+Bruch.
+Lernskript Atmung & Bewegungsapparat – erstellt aus den Übungsaufgaben und Lösungsbögen Respirationstrakt und
+Bewegungsapparat (2021, V2 und Zuordnungen) der PharmaAkademie, ergänzt um den IHK-Rahmenlehrplan. Therapiestand der
+Unterlagen ca. 2021, Hinweise auf spätere Änderungen sind mit „Aktuell“ gekennzeichnet.
+Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
+Seite 27 von 27
+
+
+######## DATEI: Begleitmaterial_BewApp1_Langer.pdf (6 Seiten, 2 ohne Text)
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 1 ---
+Knochenformen und Beispiele 
+ 
+Bild/Beschreibung 
+Beispiele 
+ 
+Röhrenknochen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+kurze Knochen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+platte Knochen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+irreguläre Knochen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Sesambeine 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Oberarmknochen (Humerus)
+Elle (Ulna) 
+Speichel (Radius)
+Schienbein (Tibia), 
+Wadenbein (Fibula)
+Finger und Zehnknochen (Phalangen)
+Handwurzelknochen
+Fußwurzelknochen 
+Hier Text eingeben
+Schädelknochen zB Scheitelbein (Os paroetale, Stiernbein (Os frontalis)
+Schulterblatt (Scapula)
+Rippen, Brustbein (Sternum)
+Darmbein (Os ilium)                            -> os bedeutet immer Knochen
+Kiefer (Macilla, Mandibula)
+Wirbel 
+Kniescheibe (Patella)
+Erbsenbein 
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 2 ---
+Gelenkformen, Bewegungsrichtungen/Freiheitsgrade und Beispiele 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schaniergelenk: z.B. Ellbogengel., 
+Kniegelenk, 
+Interphalangealgelenk(Fingergelenke)
+3 Freiheitsgrade
+1 Freiheitsgrade
+2 Freiheitsgrade
+Eigelenk: z.B. Handgelenk  
+2. Freiheitsgrade
+Sattelgelenk: z.B. Daumen-
+wurzelgelenk
+Zapfen/Radgelenk: Bsp: 
+Radionargelenk, Atlas -Axis 
+Plane Gelenke: z.B. Mittelfußgelenk, 
+Schlüsselbein - Brusbein (nicht in der Abbildung)
+Kugelgelenk: z.B. Hüftgel. Schultergel.
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 3 ---
+Fachbegriffe und Beispiele 
+ 
+Bedeutung 
+ 
+ 
+Diaphyse 
+ 
+ 
+ 
+ 
+Epiphyse 
+ 
+ 
+ 
+ 
+Diarthrosen 
+ 
+ 
+ 
+ 
+Synarthrosen 
+ 
+ 
+ 
+ 
+Bandhaften 
+ 
+ 
+ 
+ 
+Knorpelhaften 
+ 
+ 
+ 
+ 
+Knochenhaften 
+ 
+ 
+ 
+ 
+Sarkolemm 
+ 
+ 
+ 
+ 
+Sarkoplasma 
+ 
+ 
+ 
+ 
+Sarkomer 
+ 
+ 
+ 
+ 
+Sarkoplasmatisches  
+Retikulum 
+ 
+ 
+ 
+ 
+Mittelteil von Röhrenknochen
+Ende der Röhrenknochen
+Hohl gelbes weißes Kochenmark = Fettgewebe
+Epiphysenfugen bis Ende des Knochenlängenwachstum ; Spongiosa, rotes Knochenm
+unbeweglische / unechte Gelenke 
+Haften
+Syndesmosen
+z.B. zwischen Wadenbein (Fibula und schienbein (Tibia); Fontanellen
+Synchondrosen
+z.B. Symphyse; zwischen Rippen und Brustbein; Bandscheiben
+Synostosen
+z.B. Schäden, Becken, Kreuzbein
+echte / bewegliche Gelene
+Gelenkflechen mit hyalinem Knorpel, Synovia, Synovialis, Gelenkkapsel
+Zytoplasma der Muskelzellen
+kontraktile Einheit der Myofibrillen
+Zellmembran der Muskelzellen
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 4 ---
+Muskelkontraktion 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 5 ---
+Fachbegriffe für Orte/Richtungen 
+ 
+Bedeutung 
+ 
+Abduktion 
+ 
+ 
+Adduktion 
+ 
+ 
+Innenrotation 
+ 
+ 
+Außenrotation 
+ 
+ 
+Pronation 
+ 
+ 
+Supination 
+ 
+ 
+Extension 
+ 
+ 
+Flexion 
+ 
+ 
+frontal 
+ 
+ 
+okzipital 
+ 
+ 
+ventral 
+ 
+ 
+dorsal 
+ 
+ 
+cervical 
+ 
+ 
+thorakal 
+ 
+ 
+lumbal 
+ 
+ 
+sakral 
+ 
+ 
+proximal 
+ 
+ 
+distal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 6 ---
+ 
+
+
+######## DATEI: Begleitmaterial_BewApp2_Langer.pdf (2 Seiten, 0 ohne Text)
+
+--- Begleitmaterial_BewApp2_Langer.pdf · Seite 1 ---
+ 
+chronische Polyarthritis  
+= Rheumatoide Arthritis 
+Rheumatisches Fieber 
+= Streptokokkenrheuma 
+Reaktive Arthritis 
+Lyme-Arthritis 
+ 
+Ursache 
+ 
+ 
+autoimmun 
+ 
+ 
+autoimmun  
+nach HNO-Streptokokken 
+ 
+autoimmun 
+nach UGS/GIS-Infekten 
+ 
+Infektion mit Borrelien 
+ 
+Was passiert? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+chronische abakterielle Synovialitis, 
+Pannus + Enzyme zerstören langsam das 
+Gelenk 
+ 
+meist symmetrisch 
+erst kleine, dann große Gelenke 
+ 
+ 
+ 
+nach 2-3 Wochen 
+Antikörper-Kreuzreaktivität 
+abakterielle Synovialitis 
+ 
+mehrere große Gelenke 
+ 
+zusätzlich (Endo-)Karditis, 
+seltener Enzephalitis u.a. 
+ 
+ 
+nach 1-4 Wochen 
+ 
+asymmetrisch, ein oder wenige große 
+Gelenke, evtl. Wirbelgelenke 
+(ein Typ der Spondylarthitis) 
+ 
+zusätzlich abakterielle Urethritis, 
+Konjunktivitis 
+ 
+ein Typ der 
+Infektiösen Arthritis 
+ 
+ein oder wenige große 
+Gelenke 
+ 
+oder auch Fingergelenke 
+ 
+Nachweis 
+ 
+ 
+ 
+Rheumafaktoren! (Anti-CCP-Antikörper) 
++ CRP (C-reaktives Protein; unspezifisch) 
+ 
+ 
+Symptomkomplex, Antikörper 
+BSG, CRP (unspezifisch) 
+ 
+ 
+keine Rheumafaktoren 
+Symptome, Nachweis des Infekts? 
+ 
+keine Rheumafaktoren 
+Nachweis der Erreger 
+ 
+Verlauf 
+Symptome 
+ 
+ 
+ 
+ 
+chronisch 
+Allgemeinsymptome, Ruheschmerz, 
+Morgensteifigkeit, Belastungsschmerz 
+Rheumaknoten 
+ 
+akut 
+Fieber 
+wandernde Gelenkschmerzen 
+ 
+ 
+akut /evtl. chronisch 
+ 
+s. Borrelliose 
+ 
+Behandlung 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+NSAR (z.B. Diclofenac) 
+evtl. Glukokortikoide  
+Kryotherapie u.a. 
+ 
+Basistherapeutika: 
+Immunsuppressiva (z.B. Methotrexat), 
+Immunmodulatoren (z.B. TNF-Blocker), 
+Antiphlogistika (z.B. Sulfasalazin) 
+evtl. auch Chloroquin, Goldpräparate,  
+D-Penicillamin 
+ 
+Antibiotika gegen noch lebende 
+Bakterien  
+ 
+NSAR (z.B. ASS) 
+evtl. Glukokortikoide  
+ 
+ 
+Antibiotika gegen noch lebende 
+Bakterien  
+ 
+NSAR (z.B. Diclofenac) 
+evtl. Glukokortikoide 
+ 
+falls chronisch:  
+Immunsuppressiva (z.B. Methotrexat), 
+Antiphlogistika (z.B. Sulfasalazin) 
+ 
+Antibiotika gegen die 
+Borreliose 
+ 
+
+--- Begleitmaterial_BewApp2_Langer.pdf · Seite 2 ---
+ 
+Spondylitis ankylosans 
+= Morbus Bechterew 
+Psoriasis-Arthritis 
+Systemischer Lupus 
+erythematodes (SLE) 
+Arthritis urica 
+= Gicht 
+Arthrose 
+ 
+Ursache 
+ 
+ 
+autoimmun? genetisch? 
+ 
+ 
+autoimmun  
+mit Psoriasis 
+ 
+autoimmun 
+ 
+Hyperurikämie durch Störung  
+im Purin-Stoffwechsel/Nieren/… 
+ 
+Arthritis, Fehlbelastung, 
+endokrine Erkrankung, … 
+ 
+Was passiert? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ein Typ der 
+Spondarthritis 
+= Spondylarthritis 
+ 
+aufwärtssteigende Entzündung 
+der Wirbelgelenke, 
+dann Zerstörung der Gelenke, 
+Verschmelzen, Versteifen der 
+Wirbelsäule, Hyperkyphose 
+ 
+ 
+ein Typ der 
+Spondarthritis 
+= Spondylarthritis 
+ 
+oft asymmetrisch 
+betrifft versch. Gelenke 
+evtl. auch Wirbelsäule 
+ 
+ein Typ der 
+extraartikulären 
+Rheumaformen 
+ 
+ein Typ der 
+Kollagenosen 
+ 
+Frauen häufiger 
+ 
+Ausfall von Harnsäurekristallen 
+(Urate) im Gelenkinnerraum 
+ 
+Entzündung versch. Gelenke 
+oft Großzehengrundgelenk,  
+auch Fingerendgelenke (im 
+Unterschied zu rheum. Arthritis) 
+ 
+zusätzlich: Nierensteine, 
+Nierenschäden 
+ 
+Degeneration des 
+Gelenkknorpels, 
+Knochenabrieb, 
+Deformation 
+ 
+ 
+Cox- Hüfte 
+Gon- Knie 
+Spondyl- Wirbelgelenke 
+ 
+Nachweis 
+ 
+ 
+keine Rheumafaktoren 
+Symptome 
+ 
+ 
+Psoriasis 
+ 
+Antikörper gegen 
+versch. Zellbestandteile 
+ 
+Hyperurikämie 
+ 
+Bildgebung, Symptome 
+(Randzacken) 
+ 
+Verlauf 
+Symptome 
+ 
+ 
+ 
+ 
+ 
+chronisch 
+Rückenschmerzen 
+Bewegungseinschränkungen 
+ 
+Männer häufiger 
+ 
+chronisch 
+ 
+ 
+chronisch 
+Allgemeinsymptome 
+versch. Symptome 
+mögl. (auch Gelenke!) 
+Schmetterlingserythem 
+ 
+1. symptomlos, 2. akuter Anfall 
+mit Schmerzen und Fieber, 
+3. symptomlose Pause,  
+4. chronische Gicht: Schmerzen, 
+Gelenkdeformationen 
+ 
+ 
+Anlauf-/Belastungs-/ 
+Dauerschmerz 
+Bewegungseinschränkung 
+ 
+Behandlung 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Physiotherapie 
+NSAR (z.B. Diclofenac) 
+Immunmodulatoren (Biologika) 
+(z.B. TNF-Blocker), 
+Antiphlogistika  
+(z.B. Sulfasalazin) 
+ 
+ 
+NSAR (z.B. Diclofenac) 
+Immunsuppressiva  
+(z.B. Methotrexat), 
+Immunmodulatoren  
+(z.B. TNFa-Blocker), 
+Antiphlogistika  
+(z.B. Sulfasalazin) 
+ 
+NSAR 
+Chloroquin 
+evtl. Glukokortikoide 
+Immunsuppressiva  
+ 
+ 
+Nahrungsumstellung, kein Alkohol 
+Urikostatika (z.B. Allopurinol), 
+Urikosurika (Benzbromaron, 
+Probenecid), Urikolytika 
+NSAR (z.B. Coxibe; kein ASS) 
+evtl. Glukokortikoide 
+akut: Colchicin 
+ 
+NSAR (z.B. Coxibe) 
+Paracetamol 
+evtl. Glukokortikoide 
+ 
+Physiotherapie 
+Hyaluronsäure 
+Gelenkersatz 
+ 

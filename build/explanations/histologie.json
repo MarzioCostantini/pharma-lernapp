@@ -1,0 +1,82 @@
+{
+ "0|1": {
+  "text": "Glatte Muskulatur hat wenige Mitochondrien, einen zentralen Zellkern pro Zelle und kontrahiert langsam, aber stark.",
+  "source": "Skript: Histologie.pdf, S. 63-65"
+ },
+ "0|2": {
+  "text": "Glatte Muskulatur hat wenig sarkoplasmatisches Retikulum als Ca²⁺-Speicher und muss daher Ca²⁺ für die Kontraktion von außen (aus dem Blut) aufnehmen.",
+  "source": "Skript: Histologie.pdf, S. 65"
+ },
+ "0|3": {
+  "text": "Viele Mitochondrien, 1 bis 3 Kerne, Gap Junctions (Glanzstreifen), Querstreifung und verzweigte Zellen sind typisch für die Herzmuskulatur.",
+  "source": "Skript: Histologie.pdf, S. 61"
+ },
+ "0|4": {
+  "text": "Skelettmuskelfasern haben viele randständige Zellkerne und, je nach Energiebedarf, zahlreiche Mitochondrien. Glanzstreifen gehören zum Herzmuskel, wenig ATPase zur glatten Muskulatur.",
+  "source": "Skript: Histologie.pdf, S. 54, 57, 61, 65"
+ },
+ "0|5": {
+  "text": "Weiße Fettzellen enthalten einen großen Fetttropfen, der Plasma und Kern an den Rand drängt, und sind von retikulären Fasern umflochten.",
+  "source": "Skript: Histologie.pdf, S. 37-38"
+ },
+ "0|6": {
+  "text": "I = glatt (wenige Mitochondrien, ein Kern, graduierte Antwort), II = Herzmuskel (nicht tetanisierbar, Alles-oder-Nichts), III = Skelettmuskel (viele Kerne, tetanisierbar).",
+  "source": "Skript: Histologie.pdf, S. 54, 61, 63-65 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|7": {
+  "text": "Makrophagen wandern aus dem Blut ein und sind mobile Bindegewebszellen. Fibroblasten und Fibrozyten sind ortsfest; Erythrozyten und Spermatozyten sind keine Bindegewebszellen.",
+  "source": "Skript: Histologie.pdf, S. 29"
+ },
+ "0|8": {
+  "text": "Knochen besteht aus Kollagen, Calciumsalzen sowie Osteoblasten und Osteoklasten. Keratin ist das Strukturprotein der Epidermis.",
+  "source": "Skript: Histologie.pdf, S. 49"
+ },
+ "0|9": {
+  "text": "Schilddrüse und Nebennieren sind rein endokrin. Speicheldrüsen und Talgdrüsen sind exokrin, das Pankreas hat endokrinen und exokrinen Anteil.",
+  "source": "Skript: Histologie.pdf, S. 15 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|10": {
+  "text": "Im Gelenk liegt hyaliner Knorpel, der druckfest und elastisch ist. Er ist gefäßfrei und regeneriert schlecht, seine Chondrozyten liegen in kleinen Gruppen, nicht sehr dicht.",
+  "source": "Skript: Histologie.pdf, S. 42-43 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|11": {
+  "text": "Hyaliner Knorpel überzieht Gelenkflächen und wirkt matt-glasig (milchig bis bläulich). Bandscheiben und Menisken bestehen aus Faserknorpel, die Ohrmuschel aus elastischem Knorpel.",
+  "source": "Skript: Histologie.pdf, S. 43, 45-46"
+ },
+ "0|12": {
+  "text": "Bei glatter Muskulatur fördert der Ca²⁺-Export aus der Zelle die Relaxation, und die Kontraktionsstärke hängt von der zytosolischen Ca²⁺-Konzentration ab. Die Innervation erfolgt vegetativ, nicht durch Motoneurone, und das Zwerchfell ist quergestreift.",
+  "source": "Skript: Histologie.pdf, S. 54, 64-65"
+ },
+ "0|13": {
+  "text": "Fixe Bindegewebszellen sind ortsansässig und bilden Interzellularsubstanz: Fibroblasten und Fibrozyten. Mastzellen und Makrophagen sind mobile Zellen.",
+  "source": "Skript: Histologie.pdf, S. 29, 33"
+ },
+ "0|14": {
+  "text": "Gliazellen (z. B. Astrozyten, Oligodendrozyten) stützen und versorgen die Neurone. Neurone haben nur ein Axon, Dendriten nehmen Signale auf, und Nervengewebe verarbeitet elektrische Signale.",
+  "source": "Skript: Histologie.pdf, S. 67, 76"
+ },
+ "0|15": {
+  "text": "Adipozytenverbände (Fettgewebe) sind eine Sonderform des Bindegewebes. Fibrozyten sind Zellen des Bindegewebes, Osteozyten des Knochens, und Gewebsmakrophagen sind mobile Zellen.",
+  "source": "Skript: Histologie.pdf, S. 29, 37"
+ },
+ "1|1": {
+  "text": "Sekretorische Zellen brauchen viel ER, Nervenzellen Mikrofilamente (Neurofibrillen), quergestreifter Muskel Mitochondrien und viele Zellkerne, Oberflächenepithel der Haut Melanosomen (Pigmentschutz).",
+  "source": "Skript: Histologie.pdf, S. 57-59, 71 (ergänzt durch Lehrbuchwissen)"
+ },
+ "1|2": {
+  "text": "Zwischenwirbelscheiben = Stützgewebe (Faserknorpel), Alveolen = Epithel, Nierenkapsel = straffes Bindegewebe, Sarkomere = Muskelgewebe, fehlende Zentriolen (reife, teilungsunfähige Neurone) = Nervengewebe.",
+  "source": "Skript: Histologie.pdf, S. 35, 46, 59, 67 (ergänzt durch Lehrbuchwissen)"
+ },
+ "1|3": {
+  "text": "Endothel = einschichtiges Plattenepithel, Speiseröhre = unverhorntes mehrschichtiges Plattenepithel, Oberhaut = verhorntes mehrschichtiges Plattenepithel, Nierenkanälchen = kubisches Epithel, Luftröhre = mehrreihiges Flimmerepithel.",
+  "source": "Skript: Histologie.pdf, S. 9, 11 (ergänzt durch Lehrbuchwissen)"
+ },
+ "1|4": {
+  "text": "Retina und Riechepithel enthalten Nervenzellen, die Iris glatte Muskulatur, die Cornea ein Oberflächenepithel und das Zwerchfell quergestreifte Muskulatur.",
+  "source": "Skript: Histologie.pdf, S. 5, 54, 63 (ergänzt durch Lehrbuchwissen)"
+ },
+ "1|5": {
+  "text": "Fibroblasten bilden straffes Bindegewebe, Adipozyten Fettgewebe, Chondroblasten Knorpel, Osteoklasten Knochen und Neurone Nervengewebe.",
+  "source": "Skript: Histologie.pdf, S. 29, 37, 42, 49, 67"
+ }
+}

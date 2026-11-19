@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useContent } from '../lib/store'
 import { db } from '../lib/db'
+import { scheduleSync } from '../lib/sync'
 import { parseQuestions, parseSolutions, pdfLines, toQuestions } from '../lib/importParser'
 import type { Question } from '../lib/types'
 
@@ -54,6 +55,7 @@ export default function ImportPage() {
       await db.files.put({ id: `${preview.catalogId}-q`, name: qf.name, blob: qf, t: Date.now() })
       await db.files.put({ id: `${preview.catalogId}-l`, name: lf.name, blob: lf, t: Date.now() })
     })
+    scheduleSync(300)
     setSaved(true)
   }
 

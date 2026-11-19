@@ -1,0 +1,482 @@
+{
+ "0|1": {
+  "text": "Bundesoberbehörden für Arzneimittelsicherheit sind BfArM, PEI und BVL. Die EMA ist eine EU-Agentur in Amsterdam und die FDA die US-amerikanische Behörde; beide sind keine deutschen Bundesoberbehörden.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|2": {
+  "text": "Das BfArM wehrt Gesundheitsgefahren ab (Pharmakovigilanz, Risikoerfassung) und überwacht den Betäubungsmittel- und Grundstoffverkehr (Bundesopiumstelle). Impfstoffe gehören zum PEI, Tierarzneimittel zum BVL, Medizinprodukte werden nicht entwickelt, sondern nur überwacht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|3": {
+  "text": "Das BVL ist für die Zulassung von Tierarzneimitteln zuständig und wirkt an EU-Zulassungsverfahren mit. Es ist eine eigenständige Bundesoberbehörde, nicht Teil des BfArM, und Nebenwirkungsmeldungen laufen nicht über das BfArM.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|4": {
+  "text": "Antibiotika-beschichtete Katheter sind Medizinprodukte (physikalische Hauptwirkung), Diätetika zur enteralen Ernährung sind Lebensmittel für besondere medizinische Zwecke. Nikotinpflaster, Infusionslösungen und Impfstoffe sind Arzneimittel nach AMG.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|5": {
+  "text": "Stoffe nach § 3 AMG sind chemische Elemente und Verbindungen, Pflanzen, Tiere, Mikroorganismen (Pilze, Viren), Körperbestandteile und auch radioaktive Substanzen. Ampullenglas ist nur ein Behältnis und kein Stoff zur Arzneimittelherstellung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|6": {
+  "text": "Ein Hämoglobin-Präparat aus menschlichen Erythrozyten ist ein aus Blut gewonnenes Produkt und damit eine Blutzubereitung nach AMG. Es ist weder Serum, Impfstoff noch Allergen oder Testantigen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|7": {
+  "text": "Qualität nach § 4 AMG ist die Beschaffenheit hinsichtlich Identität, Gehalt, Reinheit sowie chemischer, physikalischer und biologischer Eigenschaften. Der Geschmack gehört nicht dazu.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|8": {
+  "text": "Neben der Wirksamkeit müssen pharmazeutische Qualität und Unbedenklichkeit nachgewiesen werden (positives Nutzen-Risiko-Verhältnis). Wirtschaftlichkeit ist kein Zulassungskriterium, der Wirkmechanismus wird nicht zwingend verlangt, Reinheit ist Teil der Qualität.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|9": {
+  "text": "Ein aus Humangewebe/Blut gewonnenes Gerinnungsfaktor-Konzentrat wird für den europäischen Markt zentral zugelassen: Antrag bei der EMA, Zulassungsentscheidung durch die EU-Kommission. Nationale Behörden und die US-FDA sind dafür nicht zuständig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|10": {
+  "text": "Das zentrale Verfahren gilt im Europäischen Wirtschaftsraum (EU plus Island, Liechtenstein, Norwegen). Die Schweiz gehört weder zur EU noch zum EWR und hat ein eigenes Zulassungssystem (Swissmedic).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|11": {
+  "text": "Monoklonale Antikörper zur Therapie von Autoimmunerkrankungen sind obligat zentral zuzulassen (biotechnologisch hergestellt, Autoimmunerkrankung). Die Zulassung erfolgt daher bei der EMA mit Geltung im gesamten EWR.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|12": {
+  "text": "Für jedes neue Arzneimittel muss der Zulassungsunterlage ein pädiatrisches Prüfkonzept (PIP) beigefügt sein, das vom Pädiatrieausschuss (PDCO) der EMA geprüft wird. Die übrigen Aussagen (reine Gewichtsanpassung, GIP, nationale Ausnahmen) sind falsch.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|13": {
+  "text": "Die PUMA ist ausschließlich für Arzneimittel mit pädiatrischer Indikation gedacht und muss keine nicht-pädiatrische Altersgruppe umfassen (b falsch). Der Nutzen muss sich auf die Kinder selbst beziehen, nicht auf Dritte (d falsch).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|14": {
+  "text": "Sollen mehrere, aber nicht alle EU-Staaten abgedeckt werden, nutzt man das dezentralisierte Verfahren (parallele Zulassung mit einem Referenzmitgliedstaat). Das zentralisierte Verfahren gilt für den gesamten EWR, das nationale nur für ein Land.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|15": {
+  "text": "Tuberkulin-Teste sind immunologische Diagnostika/Testantigene und fallen in den Zuständigkeitsbereich des Paul-Ehrlich-Instituts (Sera, Impfstoffe, Allergene, Testantigene, Blutprodukte).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|16": {
+  "text": "Eine halb befüllte Infusionslösung ist ein anderes Fertigarzneimittel als das zugelassene Produkt und benötigt eine eigene Zulassung. Auch auftragsbezogene Sonderanfertigungen dürfen ohne Zulassung nicht in Verkehr gebracht werden; Menge oder andere Packungsgrößen ändern daran nichts.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|17": {
+  "text": "Die Behörde darf die Zulassung nur versagen, wenn die gesetzlichen Gründe des § 25 AMG vorliegen, etwa unvollständige oder unrichtige Unterlagen oder ein ungünstiges Nutzen-Risiko-Verhältnis. Kosten oder Darreichungsformenzahl sind keine Versagungsgründe.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|18": {
+  "text": "Nach der Tierimpfstoff-Verordnung gehören Sera, Impfstoffe, Immunmodulatoren und Antigene wie Tuberkuline zu den immunologischen Tierarzneimitteln. Allergene werden dort nicht aufgeführt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|19": {
+  "text": "Gentechnisch hergestellte Arzneimittel wie rekombinanter Faktor VIII müssen zentral zugelassen werden. Die Zulassung erfolgt über die EMA (Entscheidung der EU-Kommission).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|20": {
+  "text": "Eine Indikationserweiterung erfordert zuerst klinische Prüfungen mit Prüfplan zur neuen Indikation. Erfahrungsberichte oder Gutachten einzelner Ärzte reichen als Wirksamkeitsnachweis nicht; danach wird die Zulassung erweitert (Änderungsantrag).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|21": {
+  "text": "Vor der Zulassung darf nur auf den Stand des Zulassungsverfahrens hingewiesen werden. Wirksamkeitsaussagen, Erfahrungen Dritter, Kostenerstattung oder Musterabgabe für nicht zugelassene Indikationen sind unzulässig (Werbung für nicht zugelassene Anwendung).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|22": {
+  "text": "Beim Reimport muss die Packung deutsch beschriftet und die Gebrauchsinformation deutsch sein; bei europaweit zugelassenem Original ist keine neue Zulassung nötig, sonst ein vereinfachtes Verfahren. Eine deutschsprachige Beschriftung der Durchdrückpackung wird nicht verlangt, daher ist b die nicht dazugehörige Anforderung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|23": {
+  "text": "Bioäquivalenz heißt, dass die Plasmaspiegelverläufe und Wirkortkonzentrationen gleichartig (nicht andersartig) sind. Aussage e ist daher falsch. Die Marktschutzfristen 8 Jahre bis Antrag und 10 Jahre bis Markteinführung stimmen (§ 24b AMG).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|24": {
+  "text": "Das SPC verlängert den Schutz nach der Zulassung um bis zu 5 Jahre, insgesamt maximal 15 Jahre ab Zulassung. Es ist ein Patentzusatz und hat mit der Einsicht in Zulassungsunterlagen nichts zu tun.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|25": {
+  "text": "Ein Patent ist ein hoheitlich erteiltes gewerbliches Schutzrecht und wird beim DPMA in München angemeldet. Es setzt gewerbliche Verwertbarkeit voraus (c falsch), läuft 20 Jahre (d falsch) und Zwangslizenzen bestehen nicht pauschal für WHO-Arzneimittel (b falsch).",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|26": {
+  "text": "Das CE-Zeichen bestätigt die Konformität mit den grundlegenden Anforderungen: Sicherheit bei bestimmungsgemäßem Gebrauch und nachgewiesene Leistungsfähigkeit. Es garantiert weder Preis, Rohstoffherkunft noch Fehlerfreiheit.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|27": {
+  "text": "Sonderanfertigungen auf Verordnung für einen Patienten und Prüfprodukte für klinische Prüfungen tragen kein CE-Kennzeichen. Alle anderen Medizinprodukte benötigen es unabhängig von Einsatzort oder Katalog.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|28": {
+  "text": "Medizinprodukte dienen der Erkennung, Überwachung, Behandlung von Krankheiten und der Veränderung anatomischer Strukturen. Ihre Hauptwirkung ist nicht pharmakologisch, immunologisch oder metabolisch, daher gehören Kontrazeption und pharmakologische Behandlung nicht dazu.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|29": {
+  "text": "Der Implantatpass muss u. a. den Namen des Patienten und des implantierenden Arztes enthalten. Material, Verwendbarkeitsdatum und Krankenkasse gehören nicht zu den geforderten Angaben.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|30": {
+  "text": "Zusätzlich muss der Patient Informationen zu Kontrolluntersuchungen und zu gebotenen Verhaltensweisen nach der Implantation erhalten. Verbindlich festgelegte Nachsorgetermine oder Reinigungsmaßnahmen sind nicht gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|31": {
+  "text": "Medizinprodukteberater darf, wer eine Schulung/Sachkenntnis durch den Hersteller nachweist oder eine geeignete Ausbildung hat; das erfüllt der Krankenpfleger mit Herstellerschulung. Pharmareferenten und PTA haben dadurch allein keine Qualifikation.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|32": {
+  "text": "Das Arzneibuch enthält Regeln zu Bezeichnung, Qualität, Prüfung, Lagerung, Abgabe und Kennzeichnung von Arzneimitteln, aber keine Preisregelungen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|33": {
+  "text": "Eine Herstellungserlaubnis braucht, wer Arzneimittel gewerbsmäßig zur Abgabe an andere herstellt; auch Gesundheitsämter für Impfstoffe. Apotheken im üblichen Betrieb sind ausgenommen, ebenso Krankenhausapotheken und der Großhandel beim Abpacken nur mit eigener Erlaubnis.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|34": {
+  "text": "Die Herstellungserlaubnis kann erteilt werden: Leiter der Herstellung und Leiter der Kontrolle müssen verschiedene Personen sein, Verwandtschaft ist unerheblich; Kontrollleiter und Informationsbeauftragter dürfen in Personalunion sein, dem Vertriebsleiter ist keine besondere Qualifikation vorgeschrieben.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|35": {
+  "text": "Ein regelmäßiger Audit-Bericht an das BfArM ist keine AMWHV-Forderung; Aufsicht erfolgt durch Landesbehörden. Geeignete Räume, Personal, Qualitätsmanagement und Reinigbarkeit werden dagegen gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|36": {
+  "text": "Die gültige Betriebsverordnung für pharmazeutische Betriebe ist die AMWHV (Arzneimittel- und Wirkstoffherstellungsverordnung). PharmBetrV ist die frühere Verordnung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|37": {
+  "text": "GMP regelt u. a. Personal, Räume, Ausrüstung, Dokumentation und Verfahrensbeschreibungen. Kosten und ethische Unbedenklichkeit sind nicht Gegenstand der GMP.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|38": {
+  "text": "Die sachkundige Person braucht ein Studium der Pharmazie, Chemie, Biologie, Human- oder Veterinärmedizin bzw. Approbation und muss ihre Aufgaben ständig erfüllen können. Betriebszugehörigkeit oder Managementqualifikation sind nicht gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|39": {
+  "text": "Personal, Dokumentation und Lagerung sind durch AMG, AMWHV und GMP geregelt. DIN-Normen sind keine arzneimittelrechtlichen Vorschriften; das Arzneibuch regelt Qualität, nicht Personal.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|40": {
+  "text": "Die Chargenbezeichnung ermöglicht die Zuordnung des Herstellungszeitraums und die eindeutige Identifikation der Rückstellmuster. Rückrufe beziehen sich auf Chargen, nicht auf einzelne Blister.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|41": {
+  "text": "Eine Charge ist die in einem einheitlichen Herstellungsvorgang und in einem bestimmten Zeitraum hergestellte Menge. Mindestgröße oder eigene Zulassung werden nicht verlangt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|42": {
+  "text": "Rückstellmuster werden vom Hersteller aufbewahrt, um bei Beanstandungen die Charge über die Haltbarkeit hinaus kontrollieren zu können. Mit Ärztemustern haben sie nichts zu tun.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|43": {
+  "text": "Bei einer Manipulation des Verwendbarkeitsdatums muss der pharmazeutische Unternehmer die zuständige Behörde informieren. Die Manipulation liegt außerhalb seines Verantwortungsbereichs, ein Rückruf oder die Information der breiten Öffentlichkeit sind nicht erforderlich.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|44": {
+  "text": "Das PEI führt die staatliche Chargenprüfung durch, die Qualität, Wirksamkeit und Unbedenklichkeit belegt, und muss die Charge innerhalb von zwei Monaten freigeben. Es handelt sich um Prüfung/Freigabe, nicht um eine Zulassung; Kosten trägt der Hersteller.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|45": {
+  "text": "Die Charge muss freigegeben sein (behördlich zugelassen) und Qualität, Wirksamkeit und Unbedenklichkeit aufweisen. Die Apotheke prüft das nicht, und die Freigabe obliegt nicht dem Hersteller allein.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|46": {
+  "text": "Häufigkeitsangaben: sehr häufig >10 %, häufig 1-10 %, gelegentlich 0,1-1 %, selten 0,01-0,1 %, sehr selten <0,01 %. 0,4 % liegt im Bereich gelegentlich.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|47": {
+  "text": "Häufigkeitsangaben: häufig = 1 bis 10 %. 8 % fallen daher in die Kategorie häufig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|48": {
+  "text": "Der Stufenplan regelt Zusammenarbeit der Behörden und Beteiligten, Informationswege und -mittel, Maßnahmen und die Beteiligung des Patientenbeauftragten. Die Zusammenarbeit der Ärzte verschiedener Fachgebiete und Vergütungsvorschriften gehören nicht dazu.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|49": {
+  "text": "Gefahrenstufe II wird bei begründetem Verdacht auf gesundheitliche Risiken eingeleitet. Stufe I genügt für Hinweise auf mögliche Risiken, Mängel oder Nebenwirkungen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|50": {
+  "text": "Meldepflichtig sind schwerwiegende Ereignisse wie lebensbedrohliche Zustände und Tod. Ausbleibende Wirkung oder Klinikentlassung sind keine Meldeanlässe, einfache unerwünschte Wirkungen nur im Rahmen der Spontanmeldung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|51": {
+  "text": "Meldungen zu unerwünschten Wirkungen gehen an die jeweils zuständigen Bundesoberbehörden BfArM, PEI und BVL. Das Statistische Bundesamt und das Gesundheitsministerium nehmen solche Meldungen nicht entgegen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|52": {
+  "text": "Rote-Hand-Briefe informieren Ärzte und Apotheker über neue, wichtige Arzneimittelrisiken, Chargenrückrufe und Maßnahmen zur Vermeidung von Patientengefährdung. Lieferengpässe, Zulassungsmeldungen oder bekannte Nebenwirkungen sind kein Anlass.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|53": {
+  "text": "Bei neuen schwerwiegenden Nebenwirkungen und behördlich angeordneter Indikationseinschränkung werden Ärzte über einen Rote-Hand-Brief informiert, der unmittelbar und dringend ist.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|54": {
+  "text": "Der Pharmaberater muss Mitteilungen über Nebenwirkungen schriftlich festhalten und dem Auftraggeber (Unternehmen) unverzüglich, in der Praxis innerhalb von 24 Stunden, mitteilen. Das Unternehmen meldet an die Behörde.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|55": {
+  "text": "Ein Rückruf per Radio erfolgt bei Qualitätsmängeln oder Verunreinigungen, die Patienten gefährden können. Falsche Packungsgröße, fehlende Zulassung oder Unbedenklichkeit lösen keinen solchen Aufruf aus.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|56": {
+  "text": "Für Meldungen an die Bundesoberbehörde genügen pseudonymisierte Patientenangaben, Name des Meldenden, Symptome und Arzneimittelbezeichnung. Klarnamen und Anschrift des Patienten werden nicht übermittelt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|57": {
+  "text": "Ein schwerer, dauerhafter Hörverlust bei bestimmungsgemäßer Einnahme begründet den Verdacht, dass das Arzneimittel bedenklich sein könnte (§ 5 AMG). Fehlanwendung oder Qualitätsmängel liegen nicht vor.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|58": {
+  "text": "AWB/NIS sind keine klinische Prüfung nach § 4 Abs. 23 AMG und werden nur angezeigt (Bundesoberbehörde, KBV, GKV-Spitzenverband), nicht genehmigt. Sie folgen keinem Prüfplan mit festgelegter Behandlung, sondern beobachten die normale Anwendung zugelassener Arzneimittel.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|59": {
+  "text": "Klinische Prüfung ist jede Untersuchung am Menschen zur Erforschung klinischer oder pharmakologischer Wirkungen und von Resorption, Verteilung, Stoffwechsel und Ausscheidung. Toxikologie wird präklinisch geprüft, UAW werden nicht entwickelt und epidemiologische Methoden sind Beobachtung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|60": {
+  "text": "Ethikkommissionen werden nach Landesrecht gebildet, auch ihre Finanzierung ist Landessache. Die Aussage, die Finanzierung werde durch Bundesrecht bestimmt, ist falsch.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|61": {
+  "text": "Der Prüfplan enthält u. a. Prüfer, Studiendesign und Methodik. Ergebnisse liegen erst nach der Studie vor, die Einwilligung erfolgt schriftlich und das Honorar gehört nicht in den Prüfplan.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|62": {
+  "text": "Die Teilnahme erfordert die schriftliche, widerrufbare Einwilligung, und die Studie läuft nach Prüfplan mit Prüfarzt. Die Probandenversicherung ist gesetzlich verpflichtend und gilt auch in Phase II.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|63": {
+  "text": "Die Deklaration von Helsinki des Weltärztebundes enthält die ethischen Grundsätze für biomedizinische Forschung am Menschen und ist bei klinischen Prüfungen zu beachten.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|64": {
+  "text": "Aus den Angaben ergeben sich Zulassungsart, Rezeptpflicht und Anwendungsdauer (Akuttherapie). Auf Langzeittherapie lässt sich daraus nicht schließen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|65": {
+  "text": "Das Präparat trägt Angaben eines Fertigarzneimittels mit Zulassungs-/Registriernummer, und die Kennzeichnung weist auf ein homöopathisches Arzneimittel hin. Rezeptpflicht, Dauertherapie oder Nahrungsergänzungsmittel ergeben sich nicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|66": {
+  "text": "Die Gebrauchsinformation enthält Gegenanzeigen, Wechselwirkungen, Dosierung und Hinweise. Daten zu klinischen Prüfungen und Bioverfügbarkeit stehen in der Fachinformation, Intoxikationsmaßnahmen nicht verpflichtend.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|67": {
+  "text": "Die Fachinformation enthält zusätzlich u. a. weitere Darreichungsformen/Packungsgrößen und pharmakokinetische Daten wie Bioverfügbarkeit. Wechselwirkungen, Dosierung und Gegenanzeigen stehen auch in der Gebrauchsinformation, pharmako-ökonomische Angaben nicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|68": {
+  "text": "Das T-Rezept darf nur ein sachkundiger Arzt ausstellen, der die Einhaltung der Sicherheitsbestimmungen (Schwangerschaftsverhütungsprogramm) bestätigt. Eine spezielle GKV-Erlaubnis ist nicht nötig, Indikationen sind nicht auf Onkologie/Dermatologie beschränkt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|69": {
+  "text": "Ein Privatrezept ist gültig, auch wenn die Packungszahl fehlt (es gilt dann eine Packung). Patientendaten, Arzneimittel, Stärke, Darreichungsform und Menge sind erforderlich.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|70": {
+  "text": "Bei Aut-idem-Austausch ohne Rabattvertrag müssen Wirkstärke, Packungsgröße, Darreichungsform und Indikation übereinstimmen. Hersteller, Chargennummer oder Kassenzugehörigkeit sind kein Kriterium.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|71": {
+  "text": "N1 deckt eine Akuttherapie bis zu 10 Tage bzw. die Therapieeinstellung ab. Die Zahl der Einheiten darf um 20 % abweichen; N1 hat nicht pauschal 10 Tabletten und ist nicht für Notfall oder Dauertherapie vorgesehen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|72": {
+  "text": "Außerhalb der Apotheke dürfen nur freiverkäufliche, also nicht apothekenpflichtige Arzneimittel verkauft werden; bei Tees geschieht dies z. B. mit Standardzulassung. Besondere Lagerung oder Informationen sind nicht gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|73": {
+  "text": "Die PZN ist ein bundeseinheitlicher Identifikationsschlüssel für Arzneimittel, der gebührenpflichtig von der IFA vergeben wird. Er wird nicht vom BfArM vergeben und nicht nur als Strichcode, sondern auch im Klartext aufgedruckt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|74": {
+  "text": "Betäubungsmittel unterscheidet man in nicht verkehrsfähige, verkehrsfähige aber nicht verschreibungsfähige und verkehrsfähige verschreibungsfähige (Anlagen I-III BtMG) sowie ausgenommene Zubereitungen. Andere Einteilungen sind nicht Gegenstand des BtMG.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|75": {
+  "text": "Betäubungsmittel dürfen ärztlich, zahnärztlich und tierärztlich verordnet werden, nicht nur von besonders geschulten Ärzten. Auch gegen Abhängigkeit (Substitution) ist die Anwendung erlaubt, wenn begründet.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|76": {
+  "text": "Für Fentanyl-Systemlösungen gelten AMG, BtMG, HWG und MPG (Pumpe). Das Infektionsschutzgesetz regelt meldepflichtige Krankheiten und ist hier nicht einschlägig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|77": {
+  "text": "Verpflichtend sind die Dokumentation der Musterabgabe und die Mitarbeit im Stufenplanverfahren (Meldung von Nebenwirkungen). Besuchsdokumentation, Verbesserung der Fachinformation und Studienabgabe sind nicht verlangt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|78": {
+  "text": "Auf Anforderung muss der Pharmaberater die aktuelle, gültige Fachinformation vorlegen (§ 76 AMG). Alte Fassungen, Rote Liste oder mündliche Angaben ersetzen sie nicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|79": {
+  "text": "Pro Kalenderjahr dürfen höchstens zwei Muster je Fertigarzneimittel abgegeben werden: eines im August, eines im Dezember. Das nächste Muster ist daher erst im Januar des Folgejahres möglich.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|80": {
+  "text": "Die Abgabe von Muster an einen Heilpraktiker verstößt gegen § 47 (Muster nur an Ärzte, Zahnärzte, Tierärzte; Vertriebsweg) und § 8 AMG (verfallene Arzneimittel, Täuschungsschutz). Die übrigen Normen sind nicht betroffen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|81": {
+  "text": "Für Insulin-Systemlösungen gelten AMG, HWG und MPG (Pen, Messgerät). BtMG und Infektionsschutzgesetz sind nicht einschlägig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|82": {
+  "text": "Wer Ärzte fachlich über Medizinprodukte berät, braucht die Qualifikation als Medizinprodukteberater (§ 83 MPDG). Der Pharmaberater darf nicht ohne diese Qualifikation fachlich zu Medizinprodukten informieren.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|83": {
+  "text": "Qualifikation als Pharmaberater ist für die Information über Arzneimittel (Heparin-Fertigspritze, Indikation von Betablockern) erforderlich. PCA-Pumpe und Hüftprothese sind Medizinprodukte, Lieferfähigkeit ist reine Logistik.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|84": {
+  "text": "Ein nicht zugelassener Einsatz ist Off-Label-Use und erfolgt auf alleinige Verantwortung des Arztes. Der Pharmaberater darf dazu nicht werben oder Empfehlungen geben.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|85": {
+  "text": "Muster dienen nach AMG dem Zweck, den Arzt über den Gegenstand des Arzneimittels zu informieren. Erprobung, Verträglichkeitsprüfung oder Kostensenkung sind keine zulässigen Zwecke.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|86": {
+  "text": "Muster müssen schriftlich angefordert werden und es dürfen höchstens zwei Muster der kleinsten Packung je Arzt und Jahr abgegeben werden. Die Abgabe wird mit Datum dokumentiert, die Fachinformation (nicht Gebrauchsinformation) muss beigefügt werden.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|87": {
+  "text": "Für den Vertriebsleiter sieht das AMG keine definierte Sachkenntnis vor, anders als für Herstellungs- und Kontrollleiter, Informationsbeauftragten und Pharmaberater.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|88": {
+  "text": "Pflichten nach § 76 AMG: Fachinformation auf Verlangen vorlegen und Musterabgabe schriftlich nachweisen. Nebenwirkungsmeldungen erfolgen an das Unternehmen, nicht an die Behörde; die Musterzahl ist Höchstgrenze und keine Pflicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|89": {
+  "text": "Laut Lösungsbogen trägt der pharmazeutische Unternehmer die Beweislast. Hintergrund ist die Gefährdungshaftung nach § 84 AMG mit Ursachenvermutung zugunsten des Geschädigten; Arzt und Behörde sind nicht beweispflichtig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|90": {
+  "text": "Laut Lösungsbogen haftet der pharmazeutische Unternehmer nach der Gefährdungshaftung des § 84 AMG, die verschuldensunabhängig ist. Die Produzentenhaftung ist eine andere, verschuldensabhängige Anspruchsgrundlage.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|91": {
+  "text": "Off-Label-Use zulasten der GKV ist möglich bei schwerwiegender, lebensbedrohlicher Erkrankung, fehlender therapeutischer Alternative und begründeter Aussicht auf Behandlungserfolg. Kosten und G-BA-Zustimmung sind keine Voraussetzungen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|92": {
+  "text": "§ 84a AMG gibt dem Geschädigten einen Auskunftsanspruch gegen den pharmazeutischen Unternehmer über bekannte Wirkungen, Nebenwirkungen und Wechselwirkungen. § 84 regelt die Haftung, nicht die Auskunft.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|93": {
+  "text": "Werbung für andere Arzneimittel in der Packungsbeilage ist unzulässig; Gebrauchsinformation darf nach § 11 AMG keine Werbung enthalten. Alle anderen Aussagen setzen Zulässigkeit voraus und sind daher falsch.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|94": {
+  "text": "Nach HWG darf nicht mit einem sicheren Therapieerfolg geworben werden, und für verschreibungspflichtige Arzneimittel ist Publikumswerbung verboten, daher keine Produktnamen. Informationen für Patienten sind zulässig, Pflichttexte werden bei Werbung gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|95": {
+  "text": "Ein Werbespot mit dem Pflichthinweis auf Risiken und Nebenwirkungen bezieht sich auf ein Arzneimittel, das einen Arzneistoff enthält und nicht verschreibungspflichtig ist. Publikumswerbung für rezeptpflichtige Mittel ist verboten.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|96": {
+  "text": "Vor der Zulassung darf ein Arzneimittel nicht beworben werden (§ 3a HWG). Auch Ausstellung oder Hinweis auf das neue Produkt wäre unzulässige Werbung.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|97": {
+  "text": "Verantwortlich für die HWG-konforme Werbung ist der Informationsbeauftragte des pharmazeutischen Unternehmers, der der Behörde bekannt ist (§ 74a AMG). Die Agentur oder Autor sind nicht der gesetzlich Verantwortliche.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|98": {
+  "text": "Für das Angebot der Online-Apotheke in der Broschüre müssen Name und Adresse der Apotheke angegeben werden, und ein Hinweis, dass im Markt keine Beratung stattfindet, ist erforderlich. Pflichttext oder Hinweis auf Freiverkäuflichkeit sind nicht gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|99": {
+  "text": "Gewinnspiele für Fachkreise sind nur zulässig, wenn kein wirtschaftliches Interesse an Verschreibung oder Abgabe des Arzneimittels geweckt wird (Verbot von Zuwendungen, § 7 HWG). Verknüpfung mit Mustern oder Außendienstbesuchen ist unzulässig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|100": {
+  "text": "Die Werbung im Fernsehen ist nur für nicht verschreibungspflichtige Mittel erlaubt; Dragéequalität ist ein Werbeslogan ohne objektive Aussage, und Arzneimittel werden nach GMP hergestellt. Apothekenpflicht oder Qualitätsmerkmal ergeben sich daraus nicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|101": {
+  "text": "Laut Lösungsbogen untersagt das HWG bei der Zitierung von Studien in der Werbung die Schätzung des voraussichtlichen Nutzens und die Darstellung der pharmakodynamischen Ergebnisse. Exakte Übernahme von Tabellen, Autorennamen und Veröffentlichungsdatum sind dagegen zulässig, sie sollen sogar angegeben werden.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|102": {
+  "text": "Irreführend sind Nebenwirkungsfreiheit, falsche Zusammensetzung, nicht vorhandene Wirksamkeit und die Zusicherung sicheren Erfolgs. Angaben über Erfolge des Herstellers sind nicht per se irreführend.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|103": {
+  "text": "Vergleichende Werbung ist im HWG und im Gesetz gegen unlauteren Wettbewerb (UWG) geregelt, das EG-Vorgaben umsetzt. Weder AMG noch PatG regeln sie, das Gesetz gegen Irreführung gibt es so nicht.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|104": {
+  "text": "§ 8 AMG verbietet Arzneimittel, die in der Qualität nicht unerheblich gemindert sind oder mit irreführender Aufmachung in Verkehr gebracht werden. IUPAC-Name, Herstellungsdatum oder UVP sind nicht gefordert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|105": {
+  "text": "Vergleichende Werbung muss objektiv nachprüfbar, wahr und nicht irreführend sein und darf Wettbewerber nicht herabsetzen. Eine namentliche Nennung ist nicht vorgeschrieben.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|106": {
+  "text": "Bei Einladung zu Fortbildung ist die Klinikleitung/der Dienstherr zu informieren, und die Bewirtung muss sich im angemessenen Rahmen halten. Pauschale für Hotel oder Kosten für private Zeit sind unzulässige Vorteile.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|107": {
+  "text": "Die Musterbegrenzung (zwei Muster pro Arzt und Jahr je Fertigarzneimittel) gilt je pharmazeutischem Unternehmer. Wird das Präparat über mehrere rechtlich getrennte Vertriebsfirmen vertrieben, kann jede Firma Muster abgeben; die anderen Varianten (Rotation, Quartals-Inventur, Bündelung, mehrere Referenten) umgehen die Beschränkung des § 47 AMG nur zum Schein.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|108": {
+  "text": "Der Vertriebsweg verschreibungspflichtiger Arzneimittel führt über pharmazeutischen Großhandel, andere Unternehmen und Apotheken (§ 47 AMG). Heilpraktiker, Zahnärzte und Gesundheitsämter werden nicht direkt beliefert.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|109": {
+  "text": "Spenden müssen transparent an Institutionen erfolgen: Überweisung auf ein Drittmittelkonto der Klinik oder Sachspende. Bargeld oder Überweisung auf Privatkonten wären Vorteilsgewährung; Geldspenden sind nicht generell verboten.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|110": {
+  "text": "Der FSA-Kodex gilt für die Mitgliedsunternehmen (über 50), und der FSA kann auch gegen Nichtmitglieder zivilgerichtlich vorgehen, da Verstöße gegen UWG/HWG wettbewerbsrechtlich verfolgbar sind. Fachkreise und Patientenorganisationen sind nicht Adressaten.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "0|111": {
+  "text": "Ohne Zustimmung des Arztes werden Zuwendungen aggregiert veröffentlicht; es gibt weder eine Rücküberweisung von 50 % (d) noch eine anonymisierte Einzelveröffentlichung mit Fachrichtung und Wohnort (e). Die Zustimmung ist wegen des Datenschutzes nötig.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|1": {
+  "text": "1 Dezentralisiertes Verfahren, 3 Zentralisiertes Verfahren, 4 Zulassung bei der EMA und 5 Gegenseitiges Anerkennungsverfahren betreffen mehrere Staaten, also internationale Verfahren. 2 Zulassung beim BfArM ist ein nationales Verfahren.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|2": {
+  "text": "Humanarzneimittel werden vom BfArM, Sera und Impfstoffe vom PEI und Tierarzneimittel vom BVL zugelassen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|3": {
+  "text": "Ablauf der zentralen Zulassung: Einreichung bei der EMA, Prüfung durch nationale Experten, Auswertung durch die Mitgliedsstaaten, Bewertung durch den CHMP und formelle Erteilung durch die EU-Kommission.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|4": {
+  "text": "Der Leiter der Qualitätskontrolle genehmigt Spezifikationen und wertet Chargenprotokolle aus. Der Leiter der Herstellung sorgt für ordnungsgemäße Lagerung und für die Prüfung und Unterschrift der Herstellungsprotokolle.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|5": {
+  "text": "Die Reihenfolge laut Lösungsbogen lautet: Screening, analytische Prüfung, pharmakologisch-toxikologische Prüfung, positive Nutzen-Risiko-Bewertung und klinische Phasen I bis III.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|6": {
+  "text": "Fertilitätsstörungen und LD50 werden präklinisch (pharmakologisch-toxikologisch) geprüft. Wirksamkeit, wirksame Dosis und pharmako-ökonomischer Nutzen werden in klinischen Prüfungen belegt.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|7": {
+  "text": "Kanzerogenität, LD50 und Fertilitätsstörungen werden präklinisch (Tierversuche, Toxikologie) nachgewiesen. Die therapeutische Wirksamkeit wird in klinischen Phasen I bis III nachgewiesen.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|8": {
+  "text": "OTC-Arzneimittel (apothekenpflichtig) stehen sichtbar, aber nicht zugänglich im Regal, verschreibungspflichtige Arzneimittel in Schubladen und freiverkäufliche Arzneimittel frei zugänglich im Verkaufsraum.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ },
+ "1|9": {
+  "text": "Rot ist das Kassenrezept (GKV), blau das Privatrezept, grün die Empfehlung für nicht verschreibungspflichtige Arzneimittel, gelb das Betäubungsmittelrezept und weiß das T-Rezept.",
+  "source": "Skript: Skript Arzneimittelrecht.docx / Pharmarecht-Kapitel I–III (AMG, HWG, MPDG)"
+ }
+}

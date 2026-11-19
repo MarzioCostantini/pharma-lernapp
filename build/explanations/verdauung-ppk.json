@@ -1,0 +1,154 @@
+{
+ "0|1": {
+  "text": "Die Refluxösophagitis beruht auf einem undichten Ösophagus-Sphinkter (nicht Pylorus), man sieht endoskopisch Schleimhautläsionen, und Protonenpumpenhemmer sind das Mittel der Wahl. Cholinergika würden die Säuresekretion fördern.",
+  "source": "Skript: Verdauung.pdf, S. 21, 74"
+ },
+ "0|2": {
+  "text": "Ulkusursachen sind Helicobacter pylori, Stress und die Dauereinnahme von NSAR wie ASS oder Diclofenac. Paracetamol ist kein NSAR im Sinne der Ulkusgefahr und schädigt die Magenschleimhaut nicht relevant.",
+  "source": "Skript: Verdauung.pdf, S. 75 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|3": {
+  "text": "Belegzellen bilden Salzsäure und Intrinsic-Faktor. Bei Atrophie sinkt die Säureproduktion (Subazidität) und es fehlt Intrinsic-Faktor, daher Vitamin-B12-Mangel mit perniziöser Anämie.",
+  "source": "Skript: Verdauung.pdf, S. 20, 21"
+ },
+ "0|4": {
+  "text": "Protonenpumpenhemmer blockieren die H⁺/K⁺-ATPase, H2-Blocker die Histaminrezeptoren der Belegzellen; beide senken die Säureproduktion. Antazida neutralisieren nur vorhandene Säure, Parasympathomimetika würden die Sekretion steigern.",
+  "source": "Skript: Verdauung.pdf, S. 76"
+ },
+ "0|5": {
+  "text": "Die Eradikation von Helicobacter pylori erfolgt mit einem Protonenpumpenhemmer und zwei verschiedenen Antibiotika (z.B. Amoxicillin und Clarithromycin).",
+  "source": "Skript: Verdauung.pdf, S. 76"
+ },
+ "0|6": {
+  "text": "Typische Komplikationen des Ulcus duodeni sind Blutung, Perforation und Stenose; eine maligne Entartung kommt im Duodenum praktisch nicht vor (anders als beim Magenulkus).",
+  "source": "Skript: Verdauung.pdf, S. 75 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|7": {
+  "text": "Gallensteine verlegen bevorzugt den Ductus cysticus und die Papilla duodeni major (Engstellen), was zu Koliken, Stau und Ikterus bzw. Pankreatitis führen kann.",
+  "source": "Skript: Verdauung.pdf, S. 92, 96 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|8": {
+  "text": "Gallensteine können die Gallenwege verschließen und zum Ikterus (Bilirubinanstieg) führen; Cholangitis ist die Entzündung der Gallengänge. Falsch: Cholelithiasis ist das Steinleiden, Choleretika fördern die Gallenproduktion (Cholekinetika die Gallenblasenkontraktion).",
+  "source": "Skript: Verdauung.pdf, S. 92, 93"
+ },
+ "0|9": {
+  "text": "Bei Leberinsuffizienz staut sich Bilirubin (Ikterus), und weniger Gerinnungsfaktoren führen zu erhöhter Blutungsneigung. Albumin ist erniedrigt, Transaminasen sind bei Leberzellschaden erhöht, und Hepatitis B kann sehr wohl chronisch werden.",
+  "source": "Skript: Verdauung.pdf, S. 88, 89, 91"
+ },
+ "0|10": {
+  "text": "Hepatitis A verläuft meist akut und führt nicht zur Zirrhose, daher ist sie keine mögliche Ursache. Zirrhose führt zu portaler Hypertonie, Ösophagusvarizen, Gerinnungsstörung und Aszites durch Eiweißmangel.",
+  "source": "Skript: Verdauung.pdf, S. 89, 90, 91"
+ },
+ "0|11": {
+  "text": "Typische Zeichen der Leberzirrhose sind Spider naevi und Caput medusae infolge der portalen Hypertonie. Exophthalmus, Farbsehstörungen und Haarausfall gehören nicht dazu.",
+  "source": "Skript: Verdauung.pdf, S. 91"
+ },
+ "0|12": {
+  "text": "Chylomikronen entstehen in den Enterozyten der Dünndarmschleimhaut, VLDL verteilen Triglyceride. Falsch: LDL bringt Cholesterin zu den Geweben, HDL transportiert es zur Leber zurück, und das Gesamtcholesterin soll unter ca. 200 mg/dl liegen.",
+  "source": "Skript: Verdauung.pdf, S. 54, 56, 98"
+ },
+ "0|13": {
+  "text": "Lipidsenker sind Statine (HMG-CoA-Reduktase-Hemmer) und der Gallensäurebinder Colestyramin. Furosemid und Triamteren sind Diuretika, H2-Antihistaminika Ulkusmittel.",
+  "source": "Skript: Verdauung.pdf, S. 100"
+ },
+ "0|14": {
+  "text": "Zum metabolischen Syndrom zählen Adipositas, Hypertonie, Hyperlipoproteinämie und Typ-2-Diabetes (Insulinresistenz). Elektrolytstörungen und Hypoinsulinämie gehören nicht dazu.",
+  "source": "Skript: Verdauung.pdf, S. 97"
+ },
+ "0|15": {
+  "text": "Eine ballaststoffreiche Ernährung beugt der Obstipation vor, ballaststoffarme Kost fördert sie; die Aussage ist deshalb falsch. Obstipation ist erschwerte oder seltene Entleerung, Quellstoffe und osmotische Laxantien helfen, Laxantienmissbrauch kann zu Elektrolytverlusten führen.",
+  "source": "Skript: Verdauung.pdf, S. 79, 80 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|16": {
+  "text": "Akute Diarrhöe wird häufig durch Mikroorganismen und auch durch Nahrungsmittelallergien ausgelöst. Auch Vergiftungen und Arzneimittel sind mögliche Ursachen, und akute Durchfälle dauern meist nur Tage.",
+  "source": "Skript: Verdauung.pdf, S. 79 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|17": {
+  "text": "Reisediarrhöen werden oft durch E. coli verursacht, und die Substitution von Wasser und Elektrolyten ist die wichtigste Maßnahme. Falsch: Diarrhöe ist die häufige Entleerung flüssigen Stuhls, und Laxantien verringern die Wasserrückresorption.",
+  "source": "Skript: Verdauung.pdf, S. 79, 80 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|18": {
+  "text": "Beim Hungerödem sinkt durch Eiweißmangel (Hypoproteinämie) der kolloidosmotische Druck, und Wasser tritt ins Gewebe aus. Therapie ist die Eiweißzufuhr. Diuretika, Hyperproteinämie und Vorkommen in Westeuropa sind falsch.",
+  "source": "Skript: Verdauung.pdf, S. 91 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|19": {
+  "text": "Morbus Crohn ist eine chronisch entzündliche Darmerkrankung (vermutlich autoimmun, ohne Helicobacter), die den gesamten Verdauungstrakt befallen kann und u.a. mit Glukokortikoiden behandelt wird.",
+  "source": "Skript: Verdauung.pdf, S. 84, 85"
+ },
+ "0|20": {
+  "text": "Colitis ulcerosa wird mit Entzündungshemmern (Antiphlogistika wie Mesalazin, Glukokortikoide) und Immunsuppressiva behandelt.",
+  "source": "Skript: Verdauung.pdf, S. 85"
+ },
+ "0|21": {
+  "text": "Divertikulitis ist die Entzündung von Darmausstülpungen (Divertikeln) und äußert sich typisch mit Schmerzen im linken Unterbauch (Sigma). Betroffen ist v.a. der Dickdarm, und die Divertikulose geht der Entzündung voraus.",
+  "source": "Skript: Verdauung.pdf, S. 82, 83 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|22": {
+  "text": "Divertikel entstehen vor allem im Dickdarm, am häufigsten im Sigma (Colon sigmoideum).",
+  "source": "Skript: Verdauung.pdf, S. 82"
+ },
+ "0|23": {
+  "text": "Beim Typ-1-Diabetes zerstört eine Autoimmunreaktion die Beta-Zellen, es herrscht absoluter Insulinmangel; Polyurie ist ein Leitsymptom. Er betrifft eher Jüngere, ist nicht die häufigste Form und wird mit Insulin behandelt.",
+  "source": "Skript: Verdauung.pdf, S. 103, 105"
+ },
+ "0|24": {
+  "text": "Acarbose ist ein Alpha-Glucosidasehemmer: Sie hemmt die Spaltung von Di- und Oligosacchariden im Darm und verzögert so die Glucoseresorption.",
+  "source": "Skript: Verdauung.pdf, S. 110"
+ },
+ "0|25": {
+  "text": "Typ-2-Diabetes wird u.a. mit Alpha-Glucosidasehemmern und Sulfonylharnstoffen behandelt. Anionenaustauscherharze sind Lipidsenker, Urikosurika Gichtmittel, Glukokortikoide erhöhen den Blutzucker.",
+  "source": "Skript: Verdauung.pdf, S. 100, 110"
+ },
+ "0|26": {
+  "text": "Insulin wird zusätzlich gegeben, wenn orale Antidiabetika nicht mehr ausreichen, und Tierinsuline können Allergien auslösen (antigen). Insulin hemmt die Lipolyse und fördert den K⁺-Einstrom in die Zellen.",
+  "source": "Skript: Verdauung.pdf, S. 107, 109"
+ },
+ "0|27": {
+  "text": "Bei absolutem Insulinmangel fehlt die Glucose in den Zellen, daher steigen Protein- und Fettabbau (Proteolyse) und die Bildung von Ketonkörpern aus Fettsäuren.",
+  "source": "Skript: Verdauung.pdf, S. 103"
+ },
+ "0|28": {
+  "text": "Durst und Polyurie deuten auf Diabetes; bestätigen lässt er sich durch Harn-, Nüchternblutzucker-, Glukosetoleranztest und HbA1c. Leberwerte (Transaminasen) zeigen Leberschäden, nicht Diabetes.",
+  "source": "Skript: Verdauung.pdf, S. 88, 103"
+ },
+ "0|29": {
+  "text": "Insulinmangel führt langfristig zu Neuropathien (Nervenschäden) und durch den Glucosemangel in den Zellen zu Müdigkeit und Muskelschwäche. Verringerte Lipolyse, Anurie und Blutdruckabfall passen nicht (eher Polyurie).",
+  "source": "Skript: Verdauung.pdf, S. 103, 111"
+ },
+ "0|30": {
+  "text": "Beim Diabetes besteht Insulinmangel durch Unterfunktion der Beta-Zellen, und die Hyperglykämie führt zur Glukosurie. Typisch sind Azidose und Acetongeruch, kein Alkoholgeruch, keine Alkalose.",
+  "source": "Skript: Verdauung.pdf, S. 103, 105"
+ },
+ "0|31": {
+  "text": "Insulin ist ein Peptid und wird im Verdauungstrakt von Proteasen zerstört, kann also nur parenteral gegeben werden. Die anderen Aussagen sind richtig.",
+  "source": "Skript: Verdauung.pdf, S. 105, 107, 109, 110"
+ },
+ "0|32": {
+  "text": "Bei Typ-2-Diabetes werden Metformin (Biguanid) und Sulfonylharnstoffe wie Glibenclamid eingesetzt. Beta-2-Mimetika (Asthma), Prednisolon und Statine senken den Blutzucker nicht.",
+  "source": "Skript: Verdauung.pdf, S. 109, 110"
+ },
+ "0|33": {
+  "text": "Typische Spätfolgen des Diabetes sind Mikroangiopathien wie Retinopathie und Nephropathie.",
+  "source": "Skript: Verdauung.pdf, S. 111"
+ },
+ "1|1": {
+  "text": "Glossitis = Zungenentzündung, Stomatitis = Mundschleimhautentzündung, Gastritis = Magenschleimhautentzündung, Appendizitis = Wurmfortsatzentzündung, Oesophagitis = Speiseröhrenentzündung (Endung -itis = Entzündung).",
+  "source": "Skript: Verdauung.pdf, S. 60, 75"
+ },
+ "1|2": {
+  "text": "Protonenpumpenhemmer hemmen die H⁺/K⁺-ATPase, Antazida neutralisieren Säure, H2-Antagonisten blockieren Histaminrezeptoren, Prokinetika fördern die Peristaltik.",
+  "source": "Skript: Verdauung.pdf, S. 76"
+ },
+ "1|3": {
+  "text": "Diarrhöe → Loperamid (Motilitätshemmer), Obstipation → Anthrachinone (hydragoge Laxantien), Magenschleimhautdefekt → Sucralfat (Schleimhautprotektivum), Helicobacter → Antibiotika plus PPI (Omeprazol), exokrine Pankreasinsuffizienz → Enzymersatz.",
+  "source": "Skript: Verdauung.pdf, S. 76, 80, 96"
+ },
+ "1|4": {
+  "text": "Cimetidin = H2-Rezeptorantagonist, Pirenzepin = Parasympatholytikum, Omeprazol = Protonenpumpenhemmer, Aluminiumhydroxid = Antazidum, Metoclopramid = Prokinetikum (D2-Antagonist, auch Antiemetikum).",
+  "source": "Skript: Verdauung.pdf, S. 68, 76"
+ },
+ "1|5": {
+  "text": "Verstärkte Sekretion von Wasser und Elektrolyten ins Darmlumen führt zu Diarrhöe, nicht zu Obstipation (Aussage 1 falsch). Die Begründung stimmt: Die Absorptionsleistung nachfolgender Abschnitte wird überfordert (Aussage 2 richtig).",
+  "source": "Skript: Verdauung.pdf, S. 59, 79 (ergänzt durch Lehrbuchwissen)"
+ }
+}

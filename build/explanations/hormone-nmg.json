@@ -1,0 +1,122 @@
+{
+ "0|1": {
+  "text": "Ausschließlich endokrin sind Drüsen, die nur nach innen ins Blut abgeben: Schilddrüse und Nebennieren. Das Pankreas hat zusätzlich einen großen exokrinen Anteil (ca. 98 %), die Prostata ist exokrin, und die Niere ist vor allem Ausscheidungsorgan.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 1 und 10"
+ },
+ "0|2": {
+  "text": "Lipophile Hormone (Steroid- und Schilddrüsenhormone) sind schlecht wasserlöslich und werden im Blut an Plasmaproteine gebunden transportiert. Hormone werden von endokrinen Drüsen gebildet, wirken langsamer, aber länger als nervale Reize, und zu den Hormonklassen zählen nicht Zellhormone oder Pheromone.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 1, 2 und 4"
+ },
+ "0|3": {
+  "text": "ACTH ist ein glandotropes Hormon, da es eine nachgeschaltete Drüse, die Nebennierenrinde, stimuliert; es ist ein Peptidhormon und die Abkürzung steht für adrenocorticotropes Hormon. Es ist kein Steroidhormon und wirkt nicht auf das Nebennierenmark oder die Oxytocinbildung.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 3, 6.3 und 8.1"
+ },
+ "0|4": {
+  "text": "ACTH (Corticotropin) aus dem Hypophysenvorderlappen stimuliert die Nebennierenrinde zur Cortisolfreisetzung. Es besteht aus Aminosäuren und ist daher ein Proteo-/Peptidhormon; Steroidhormone sind die Produkte der Nebennierenrinde, nicht ACTH.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 2, 6.3 und 8.1"
+ },
+ "0|5": {
+  "text": "TRH aus dem Hypothalamus wirkt direkt auf den Hypophysenvorderlappen und löst dort die TSH-Freisetzung aus. Erst TSH stimuliert die Schilddrüse zur Bildung und Abgabe von T3/T4.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 7.1"
+ },
+ "0|6": {
+  "text": "Zum Hypophysenvorderlappen gehören STH, TSH, ACTH, FSH, LH, MSH und Prolaktin. Adiuretin (ADH) und Oxytocin stammen aus dem Hinterlappen; nur Antwort b enthält ausschließlich Vorderlappenhormone.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 6.2 und 6.3"
+ },
+ "0|7": {
+  "text": "Calcitonin senkt den Calciumspiegel im Plasma, sein Gegenspieler Parathormon erhöht ihn. ADH wirkt in der Niere (Wasserretention), Oxytocin an Uterus und Milchejektion, Prolaktin fördert die Milchbildung, und der Stoffwechsel wird durch Schilddrüsenhormone gesteigert, nicht durch Gestagene.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 6.2 und 7.3"
+ },
+ "0|8": {
+  "text": "Hydrophile Hormone binden an Membranrezeptoren, lipophile (Steroid-, Schilddrüsenhormone) an intrazelluläre Rezeptoren; Rezeptoren können also membranständig oder intrazellulär sein. Viele Membranrezeptoren bilden nach Aktivierung Second Messenger. Rezeptoren sind spezifisch und ihre Zahl ist regulierbar.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 4"
+ },
+ "0|9": {
+  "text": "Second Messenger sind intrazelluläre Botenstoffe, die erst nach Bindung des First Messengers (Hormon oder Transmitter) am Rezeptor entstehen. Wichtige Beispiele sind cAMP, IP3, DAG und cGMP.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 4.2"
+ },
+ "0|10": {
+  "text": "Nicht membranständig sind Rezeptoren für lipophile Hormone: Steroidhormone und Schilddrüsenhormone treten durch die Zellmembran und binden an intrazelluläre/Kernrezeptoren. Angiotensin-II-, Insulin- und adrenerge Rezeptoren liegen in der Membran.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 4.1"
+ },
+ "0|11": {
+  "text": "Das endokrine Pankreas bildet Insulin (β-Zellen) und Glukagon (α-Zellen). Glykogen ist ein Speicherkohlenhydrat, Pepsin ein Magenenzym und Gastrin ein Hormon des Magens.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 10.1"
+ },
+ "0|12": {
+  "text": "Das Pankreas ist zu ca. 2 % endokrin (Langerhans-Inseln, Hormone ins Blut für den Glucosestoffwechsel) und zu ca. 98 % exokrin (Verdauungsenzyme im Pankreassaft). Die Zuordnungen in den anderen Aussagen sind vertauscht.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 10"
+ },
+ "0|13": {
+  "text": "Insulin aus den β-Zellen senkt den Blutzucker, indem es die Aufnahme von Glucose in Muskel- und Fettzellen und deren Speicherung als Glykogen fördert. Glukoneogenese und Blutzuckeranstieg sind Effekte der Gegenspieler Glukagon und Cortisol.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 10.1"
+ },
+ "0|14": {
+  "text": "Insulin wirkt anabol: Es fördert Wachstum und Proteinbiosynthese. Es hemmt dagegen Fett- und Glykogenabbau und steigert (nicht hemmt) die Glucoseaufnahme in Muskel- und Fettzellen.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 10.1 (regenerative Wirkung)"
+ },
+ "0|15": {
+  "text": "Östrogene erniedrigen die Viskosität des Zervixschleims (dünnflüssig, spermiendurchgängig um die Ovulation). Die Sekretionsphase wird durch Gestagene bewirkt; Östrogene wirken proliferativ und anabol und bilden weibliche, nicht männliche Merkmale.",
+  "source": "Internet: DocCheck Flexikon – Östrogen (https://flexikon.doccheck.com/de/Östrogen)"
+ },
+ "0|16": {
+  "text": "Cortisol entsteht in der Nebennierenrinde aus Cholesterin und ist ein Glucocorticoid, also ein Steroidhormon.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 8.1"
+ },
+ "0|17": {
+  "text": "Cortisol steigert Herztätigkeit und Gefäßtonus (Verstärkung der Katecholaminwirkung), hemmt die Glucoseaufnahme (Blutzuckeranstieg) und hat mineralocorticoide Nebenwirkung mit Wasserretention. Die Magensaftsekretion wird nicht gehemmt; Glucocorticoide begünstigen eher Magenulzera.",
+  "source": "Internet: DocCheck Flexikon – Cortisol (https://flexikon.doccheck.com/de/Cortisol)"
+ },
+ "0|18": {
+  "text": "Die Niere bildet Renin (ins Blut, nicht ins Tubulussystem), Erythropoetin und Calcitriol. Renin und das Peptidhormon Erythropoetin sind hydrophil; Erythropoetin wirkt auf das rote Knochenmark. Renin spaltet Angiotensinogen, nicht Angiotensin, und das RAAS ist nicht kurzfristig, sondern mittel- bis langfristig wirksam.",
+  "source": "Internet: DocCheck Flexikon – Niere (https://flexikon.doccheck.com/de/Niere)"
+ },
+ "0|19": {
+  "text": "Histamin erweitert die Gefäße (Vasodilatation, besonders Arteriolen) und erhöht die Kapillardurchlässigkeit; die Aussage, es kontrahiere Arteriolen, ist daher falsch. Die übrigen Aussagen stimmen: Entzündungsmediator, Mastzellen, Soforttypallergie.",
+  "source": "Internet: DocCheck Flexikon – Histamin (https://flexikon.doccheck.com/de/Histamin)"
+ },
+ "0|20": {
+  "text": "Schilddrüsenhormone steigern den Stoffwechsel und erhöhen den Grundumsatz. T3 stammt aus der Schilddrüse, ist ein Tyrosin-Derivat, erhöht die Herztätigkeit und ist stärker wirksam als T4.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 7.2"
+ },
+ "0|21": {
+  "text": "Prostaglandine (Eicosanoide) sensibilisieren Nozizeptoren, erzeugen Fieber, erweitern Bronchien und fördern die Nierendurchblutung. Im Magen schützen sie die Schleimhaut und hemmen die Säureproduktion; eine Stimulation der Magensäure gehört nicht zu ihren Wirkungen.",
+  "source": "Internet: DocCheck Flexikon – Prostaglandin (https://flexikon.doccheck.com/de/Prostaglandin)"
+ },
+ "1|1": {
+  "text": "Das glandotrope Hormon (b) wirkt auf eine nachgeschaltete Drüse, das effektorische Hormon (c) direkt am Zielgewebe, und das Releasing-Hormon (a) aus dem Hypothalamus steuert die Hypophyse. Die Zuordnung folgt der Hierarchie Hypothalamus, Hypophyse, Zielorgan.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 3 und 6"
+ },
+ "1|2": {
+  "text": "STH und MSH wirken direkt am Gewebe (effektorisch, HVL), ADH ist effektorisch und kommt aus dem HHL. TSH und ACTH stimulieren Schilddrüse bzw. Nebennierenrinde und sind glandotrope HVL-Hormone.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 3 und 6"
+ },
+ "1|3": {
+  "text": "STH, Prolaktin und Insulin sind Peptidhormone, T4 ist ein Aminosäurederivat (Tyrosin), Aldosteron als Nebennierenrindenhormon ein Steroidhormon.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 2"
+ },
+ "1|4": {
+  "text": "TSH ist ein Proteo-/Peptidhormon, Adrenalin ein Tyrosin-Derivat und damit Aminosäurederivat, Prostaglandine entstehen aus Arachidonsäure (Fettsäurederivate).",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 2"
+ },
+ "1|5": {
+  "text": "STH bildet die Hypophyse, T4 die Schilddrüse, Insulin das Pankreas und Aldosteron die Nebennierenrinde.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 6 bis 10"
+ },
+ "1|6": {
+  "text": "GnRH stimuliert die Freisetzung von FSH/LH; ACTH kontrolliert die Cortisolfreisetzung; LH löst den Eisprung aus und fördert die Gelbkörperbildung; Vasopressin (ADH) steuert den Wasserhaushalt; Cortisol sichert die Energieversorgung (Blutzuckeranstieg).",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 6, 8 und 9"
+ },
+ "1|7": {
+  "text": "Insulin senkt, Glukagon erhöht den Blutzucker; Progesteron reguliert den Menstruationszyklus, Testosteron bewirkt die Ausbildung männlicher Geschlechtsorgane, Adrenalin vermittelt die Stressreaktion.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitte 8.2, 9 und 10"
+ },
+ "1|8": {
+  "text": "Der Zyklus beginnt mit der Menstruation (Abfall von Progesteron), es folgt die östrogengesteuerte Proliferationsphase, dann die Ovulation, die Sekretionsphase (Gelbkörper, Progesteron) und zuletzt die Ischämiephase vor der nächsten Blutung.",
+  "source": "Skript: Hormone Skript Video.docx, Abschnitt 9 (ergänzt durch Lehrbuchwissen)"
+ },
+ "1|9": {
+  "text": "Phospholipase setzt Arachidonsäure aus Membranphospholipiden frei; Cyclooxygenasen bilden daraus Prostaglandine und Thromboxan, die Lipoxygenase die Leukotriene.",
+  "source": "Internet: DocCheck Flexikon – Prostaglandin (https://flexikon.doccheck.com/de/Prostaglandin)"
+ }
+}

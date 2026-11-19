@@ -1,0 +1,170 @@
+{
+ "0|1": {
+  "text": "Pharmazeutisch sind Entwicklung, Herstellung, galenische Entwicklung und Rezeptur. Die klinische Untersuchung nach Einnahme (Prüfung am Menschen) ist Aufgabe der klinischen Pharmakologie/Medizin und keine pharmazeutische Tätigkeit im engeren Sinn.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 9"
+ },
+ "0|2": {
+  "text": "Die Galenik befasst sich mit Herstellung, Auswahl der Hilfsstoffe, Freisetzung und Stabilität der Arzneiform. Die Ausscheidung eines Wirkstoffs (Elimination) gehört zur Pharmakokinetik, nicht zur Galenik.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 12"
+ },
+ "0|3": {
+  "text": "Die pharmazeutische Phase umfasst Applikation, Zerfall und Auflösung der Arzneiform. Resorption, Metabolisierung und Plasmaeiweißbindung gehören zur pharmakokinetischen Phase.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 23"
+ },
+ "0|4": {
+  "text": "Pulver, Granulat, Tabletten, Dragees und Kapseln sind alle feste Arzneiformen. Sie unterscheiden sich in Applikationsort, Überzug und Hilfsstoffen.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|5": {
+  "text": "Tabletten müssen auf Masse- und Gehaltsgleichförmigkeit, Bruchfestigkeit und Zerfallszeit geprüft werden. Sterilität wird nur für parenterale, Augen- und ähnliche Zubereitungen verlangt, nicht für orale Tabletten.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|6": {
+  "text": "Bindemittel halten die Tablette zusammen und Gegensprengmittel verhindern den schnellen Zerfall (z.B. Lutschtablette). Beide steuern damit Zerfall und Wirkstofffreisetzung und beeinflussen die Wirkung; Aromastoffe etc. nicht.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 13"
+ },
+ "0|7": {
+  "text": "Tabletten enthalten Füll-, Binde-, Spreng- und Gleitmittel. Konservierungsmittel werden in Tabletten nicht verwendet, da sie trocken und nicht wasserhaltig sind.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 13"
+ },
+ "0|8": {
+  "text": "Dragees sind Tabletten mit Zuckerüberzug und speziell geformtem Kern, gut schluckbar und farblich unterscheidbar. Für Retardierung eignen sie sich nicht besonders; dafür gibt es Matrix-, Mantel- oder Membrantabletten.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|9": {
+  "text": "Bei Matrixtabletten ist der Arzneistoff in ein polymeres Gerüst (Strukturgerüst) eingebettet, aus dem er verzögert freigesetzt wird.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|10": {
+  "text": "Das Liniment (Einreibung) ist im Arzneibuch (DAB/Ph. Eur.) nicht als eigene Arzneiform beschrieben. Gel, Salbe, Paste und Creme sind aufgeführt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "0|11": {
+  "text": "In Emulsionen liegen nicht entmischte, sondern fein verteilte (dispergierte) nicht mischbare Flüssigkeiten vor; die Aussage 'entmischte Form' ist daher falsch. Die übrigen Aussagen sind korrekt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "0|12": {
+  "text": "Mit Polymerfilm überzogene Dragees sind magensaftresistent und setzen den Wirkstoff erst im Darm frei. Kakaobutter-Zäpfchen schmelzen bei Körpertemperatur, Suppositorien sind nicht für kutane Anwendung, TTS eignen sich für lipophile Stoffe, und sterile Lösungen sind pyrogenfrei.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|13": {
+  "text": "Parenteralia wie Injektionslösungen und Implantate (sterile Depotformen) müssen steril sein. Kapseln, Vaginaltabletten und magensaftresistente Tabletten brauchen dies nicht.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 16"
+ },
+ "0|14": {
+  "text": "Retardierung gelingt mit Matrixtabletten und Kapseln mit Granulaten unterschiedlicher Freisetzung. Suppositorien, Infusionslösungen und Säfte sind dafür nicht geeignet.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|15": {
+  "text": "Retardpräparate eignen sich für Wirkstoffe mit kurzer Verweildauer im Körper, weil sie den Wirkstoff gleichmäßig über längere Zeit freisetzen. Pellets sind eine typische Retardform, ein zu rasches Anfluten wird vermieden.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|16": {
+  "text": "Schicht- und Manteltabletten enthalten mehrere Wirkstoffe räumlich getrennt, daher eignen sie sich für miteinander inkompatible Wirkstoffe.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|17": {
+  "text": "Tabletten sind unkompliziert anzuwenden und der Plasmaspiegel lässt sich genauer steuern. Suppositorien sprechen bei Koma-Patienten und durch teilweise Umgehung des First-Pass-Effekts eher für die rektale Gabe.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 16"
+ },
+ "0|18": {
+  "text": "Magensaftresistente Tabletten schützen die Magenschleimhaut vor reizenden Wirkstoffen und bewirken die Freisetzung und Resorption erst im Darm. Säurestabile Wirkstoffe benötigen keinen Magensaftschutz.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "0|19": {
+  "text": "In Weichgelatinekapseln lassen sich lipophile Wirkstoffe gelöst oder suspendiert in Öl füllen. Wasser oder Ethanol-Wasser-Gemische würden die Gelatinehülle auflösen bzw. erweichen.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "0|20": {
+  "text": "Gegen Oxidation helfen Kühlung, Stickstoffbegasung, Reduktionsmittel/Antioxidantien und Lichtschutz (Braunglas). Das Absenken des pH-Werts ist kein genereller Oxidationsschutz.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 20"
+ },
+ "0|21": {
+  "text": "Exogene Pyrogene (Zellwandbestandteile gramnegativer Bakterien) sind sehr hitzestabil, werden bei Dampfsterilisation nicht zerstört (erst durch trockene Hitze bei ca. 200 °C) und können durch Ultrafiltration abgetrennt werden. Dass sie sich durch Dampfsterilisation entfernen lassen, ist falsch.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 18"
+ },
+ "0|22": {
+  "text": "TTS setzen den Wirkstoff meist über eine Matrix passiv frei; die Dosis ergibt sich aus der Pflastergröße. Sie dürfen nicht auf verletzte Haut oder Schleimhäute geklebt werden.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 19"
+ },
+ "0|23": {
+  "text": "Matrixtabletten setzen den Wirkstoff verzögert frei, so dass Plasmaspiegelschwankungen kleiner sind, seltener eingenommen werden muss und die Compliance steigt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|24": {
+  "text": "Depotpräparate halten den Blutspiegel über lange Zeit im therapeutischen Bereich und verbessern dadurch die Compliance. Sie sind nicht grundsätzlich besser dosierbar oder verträglich.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|25": {
+  "text": "Ein Plasmaexpander dient dem Auffüllen des Blutvolumens und muss auch bei niedrigen Temperaturen flüssig bleiben. Er soll isoton (nicht hypotonisch) sein; die Nierenausscheidung ist nicht ausgeschlossen.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 18"
+ },
+ "0|26": {
+  "text": "Konservierung ist bei Mehrdosenbehältnissen wie Augentropfen nötig, weil nach Öffnen Keime eingetragen werden. Hochkonzentrierte Salzlösungen und Ethanolhaltiges sind selbst konservierend, Parenteralia in Einzeldosis werden steril abgefüllt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 18"
+ },
+ "0|27": {
+  "text": "Augentropfen im Mehrdosenbehältnis müssen steril, isoton und isohydrisch sein und Konservierungsmittel enthalten. Antioxidantien sind nicht grundsätzlich erforderlich.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 18"
+ },
+ "0|28": {
+  "text": "Suppositorien können lokal und systemisch wirken und können auch flüssige Wirkstoffe enthalten. Sie sind nicht besonders haltbar, können oxidationsempfindlich sein und schmelzen in der Regel bei Körpertemperatur.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "0|29": {
+  "text": "Lebendimpfstoffe sind temperaturempfindlich und müssen in lückenloser Kühlkette transportiert und gelagert werden; die übrigen Arzneimittel nicht.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 9"
+ },
+ "0|30": {
+  "text": "Physikalische Veränderungen betreffen Kristallstruktur, Homogenität, Konsistenz und Löslichkeit. Eine Änderung der Molekularstruktur ist eine chemische Veränderung (z.B. Hydrolyse, Oxidation).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 20"
+ },
+ "0|31": {
+  "text": "Brausetabletten müssen vor Feuchtigkeit geschützt werden; optimal ist ein Aluminiumröhrchen mit Silikagel (Trockenmittel) im Deckel.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 14"
+ },
+ "0|32": {
+  "text": "Bei akuter Toxizität wird einmalig verabreicht und die LD50 bestimmt; bei chronischen Prüfungen wird das no-effect-level ermittelt. Toxizitätsprüfungen erfolgen präklinisch am Tier, nicht in Phase II.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 31"
+ },
+ "0|33": {
+  "text": "Chronische Toxizitätsprüfungen umfassen Teratogenität, Kanzerogenität, peri-/postnatale und Fertilitätsstudien. Die ED50 ist ein Wirksamkeitsmaß und kein Toxizitätstest.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 30"
+ },
+ "1|1": {
+  "text": "Kapsel → b (zweifarbige Hartkapsel), Tablette → e (weiße Tablette mit Bruchrille), Matrixtablette → d (Tablette mit Gitterstruktur), Guttae (Tropfen) → c, Dragee → a (überzogene ovale Tabletten).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ },
+ "1|2": {
+  "text": "Cremes vom Typ Öl-in-Wasser: Die hydrophile Phase (Wasser) ist außen, Wasser ist Dispersionsmittel und das Öl ist die dispergierte innere Phase. Alle drei Aussagen passen daher zu O/W.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "1|3": {
+  "text": "Suspension = Aufschwemmung feinster Teilchen, Suppositorium = Wirkstoff in Hartfett, Creme = O/W-Emulsion, Tinktur = alkoholischer Drogenauszug, Salbe = streichfähig mit wenig Wasser.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 17"
+ },
+ "1|4": {
+  "text": "Toxizitätsprüfung und präklinische Untersuchung erfolgen am Tiermodell, Phase IV und Anwendungsbeobachtung nach der Zulassung, Untersuchungen an begrenztem Patientenkollektiv in Kliniken vor der Zulassung (Phase I–III).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 35"
+ },
+ "1|5": {
+  "text": "Humanpharmakokinetik → Phase I, erste kontrollierte Wirksamkeitsprüfung → Phase II, Vergleich mit anderen Arzneimitteln → Phase III, Teratogenität/Mutagenität → präklinisch, Anwendungsbeobachtung → Phase IV.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 35"
+ },
+ "1|6": {
+  "text": "Zerbeißkapseln → bukkal/sublingual, Ovula → intravaginal, Implantate → subkutan, Aerosole → pulmonal, Augentropfen → konjunktival.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 19"
+ },
+ "1|7": {
+  "text": "Intramuskulär → Nadel in der Muskelschicht (A), epikutan → Auftragen auf die Hautoberfläche (E), subkutan → unter der Haut (B), intravenös → im Blutgefäß (C), intradermal → flach in der Haut (D).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 43"
+ },
+ "1|8": {
+  "text": "Alle genannten Gruppen sind Hilfsstoffe: Lösungsmittel, Farbstoffe, Binde-, Spreng- und Gleitmittel, Geschmackskorrigentien, Füllstoffe, Trägersubstanzen, Treibmittel und Stabilisatoren. Daher sind alle Aussagen richtig.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 13"
+ },
+ "1|9": {
+  "text": "Retardformen werden verzögert resorbiert, weil sie im Magen-Darm-Trakt langsamer zerfallen oder sich langsamer auflösen. Beide Aussagen und der kausale Zusammenhang sind richtig.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, S. 15"
+ }
+}

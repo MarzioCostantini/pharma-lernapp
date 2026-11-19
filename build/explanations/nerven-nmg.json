@@ -1,0 +1,122 @@
+{
+ "0|1": {
+  "text": "Der Thalamus ist die wichtigste Umschaltstation für sensible Bahnen und gehört zum Zwischenhirn (Diencephalon), zusammen mit Hypothalamus, Epithalamus und Subthalamus.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text) – Zwischenhirn"
+ },
+ "0|2": {
+  "text": "Die Epiphyse bildet gemeinsam mit den Habenulae den Epithalamus und gehört damit zum Zwischenhirn (Diencephalon). Sie produziert Melatonin.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|3": {
+  "text": "Von innen nach außen liegt zuerst die Pia mater direkt auf dem Gehirn, darüber die Arachnoidea (Spinnwebenhaut) und außen die derbe Dura mater.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|4": {
+  "text": "Die Blut-Hirn-Schranke ist gerade für hydrophile (wasserlösliche) Stoffe kaum durchlässig, weil Tight Junctions zwischen den Endothelzellen die Diffusion verhindern. Lipophile Stoffe passieren leichter, Glucose wird über Carrier aktiv herangeschafft. Aussage d ist daher die falsche.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|5": {
+  "text": "Die Pyramidenbahn (Tractus corticospinalis) leitet die Befehle der Großhirnrinde zu den Motoneuronen des Rückenmarks und steuert damit die Willkürmotorik, v.a. feine Bewegungen.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|6": {
+  "text": "Im limbischen System erfolgt die emotionale, affektive Bewertung des Schmerzes (z.B. „schrecklich“). Lokalisation und Intensität („Bein“, „stärker“) werden dagegen im Cortex bzw. Thalamus verarbeitet.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|7": {
+  "text": "Mikroglia sind die Fresszellen (Makrophagen) des ZNS und damit die Abwehrzellen. Astrozyten ernähren und stützen, Oligodendrozyten bilden Myelin im ZNS, Schwann-Zellen im PNS.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|8": {
+  "text": "Der Mensch hat vier Hirnventrikel: zwei Seitenventrikel im Großhirn sowie den dritten und vierten Ventrikel, die mit Liquor gefüllt sind.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|9": {
+  "text": "Das Aktionspotential beginnt mit schnellem Na⁺-Einstrom (Depolarisation) und wird durch verzögerten K⁺-Ausstrom beendet (Repolarisation).",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|10": {
+  "text": "Hyperpolarisation macht das Membranpotential negativer. Das bewirken positive Ladungen, die die Zelle verlassen (K⁺-Ausstrom), oder negative, die einströmen (Cl⁻-Einstrom).",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|11": {
+  "text": "Glutamat ist der wichtigste erregende Transmitter des ZNS, nicht ein hemmender. Aussage c ist deshalb falsch; GABA (und Glycin) wirken hemmend.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|12": {
+  "text": "Chemische Synapsen können das Signal modulieren, z.B. durch Wahl des Transmitters (erregend/hemmend), Menge und Rezeptoren. Sie sind langsamer als elektrische Synapsen, dafür flexibel.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|13": {
+  "text": "Glycin und GABA sind die klassischen hemmenden Transmitter des ZNS. Acetylcholin und Glutamat wirken erregend, Cholinesterase ist ein Enzym und kein Transmitter.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|14": {
+  "text": "Der Nervus ischiadicus ist ein peripherer Spinalnerv (aus dem Plexus sacralis) für das Bein. Vagus, Trigeminus, Facialis und Hypoglossus sind Hirnnerven.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|15": {
+  "text": "Cervical (lat. cervix = Hals) bezeichnet die Halsnerven C1–C8; Lenden-, Kreuzbein- und Steißbeinnerven heißen lumbal, sacral bzw. coccygeal.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|16": {
+  "text": "Der Vagus (X. Hirnnerv) ist der Hauptnerv des Parasympathikus und enthält sowohl afferente (sensible) als auch efferente Fasern. Er entspringt dem Hirnstamm, Transmitter ist Acetylcholin.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|17": {
+  "text": "Zum PNS gehören Nervenfasern außerhalb von Gehirn und Rückenmark sowie Ganglien: die postganglionären sympathischen Fasern und die Zellkörper sensibler Neurone (Spinalganglien). Motorische Zellkörper und die Pyramidenbahn liegen im ZNS.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|18": {
+  "text": "Sympathikushemmung senkt die Herzfrequenz, und der Sympathikus aktiviert die Schweißdrüsen (cholinerg vermittelt). An der motorischen Endplatte wirkt Acetylcholin, nicht Dopamin; markhaltige Fasern leiten schneller; Parasympathikusreizung macht Miosis.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|19": {
+  "text": "Der Parasympathikus fördert Verdauung und Entleerung: Darmdurchblutung und -motilität steigen, die Blase kontrahiert (Detrusor). Herzfrequenz, Atemfrequenz und Muskeldurchblutung werden dagegen vom Sympathikus gesteigert bzw. vom Parasympathikus gesenkt.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|20": {
+  "text": "β₂-Rezeptoren vermitteln Gefäßerweiterung und Bronchodilatation. α₁ bewirkt Vasokonstriktion, β₁ steigert Herzkraft (positiv inotrop); Bronchien werden nicht über α₁ erweitert.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|21": {
+  "text": "Informationen aufnehmen heißt Afferenz: Sinnesorgane und afferente Nerven melden zum ZNS. Efferente bzw. motorische Nerven leiten Befehle vom ZNS zum Erfolgsorgan und gehören zur Ausgabe.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "0|22": {
+  "text": "Beim Achillessehnenreflex (Muskeleigenreflex) ist nur eine Synapse zwischen afferentem und efferentem Neuron geschaltet, er ist monosynaptisch. Die übrigen genannten Reflexe verlaufen über mehrere Neurone.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|1": {
+  "text": "Zuordnung der Gehirnabschnitte am Medianschnitt: Telencephalon = Großhirn, Cerebellum = Kleinhirn, Pons = Brücke, Mesencephalon = Mittelhirn, Medulla oblongata = verlängertes Mark; die Buchstaben ergeben sich aus der Abbildung.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|2": {
+  "text": "Telencephalon: größter Hirnteil; limbisches System: Sitz der Emotionen; Medulla oblongata: lebenswichtige Reflexe (Atmung, Kreislauf, Schlucken); Cerebellum: Koordination und Gleichgewicht; Diencephalon: enthält u.a. den Hypothalamus.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|3": {
+  "text": "Der Verlauf: Ruhepotenzial, Reiz, Überschreiten des Schwellenpotenzials, Depolarisation (Na⁺-Einstrom), Repolarisation (K⁺-Ausstrom). Die Zuordnung der Positionen folgt dem Kurvenverlauf in der Abbildung.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|4": {
+  "text": "Präganglionäre Fasern führen vom ZNS zum Ganglion, postganglionäre vom Ganglion zum Organ. Motorische Fasern ziehen ohne Umschaltung zum Skelettmuskel. Sympathische Ganglien liegen nahe dem Rückenmark (Grenzstrang), parasympathische nahe am Zielorgan.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|5": {
+  "text": "Bronchokonstriktion läuft parasympathisch: Axon, präsynaptische Membran (ACh-Freisetzung), synaptischer Spalt, dann muskarinerger M₃-Rezeptor am Bronchialmuskel. α₂ passt nicht.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|6": {
+  "text": "Herzfrequenzsteigerung läuft sympathisch: efferentes Axon, präsynaptische Membran (Noradrenalin), synaptischer Spalt, β₁-Rezeptor am Herzen. β₂ sitzt v.a. in Bronchien und Gefäßen.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|7": {
+  "text": "Gefäßkonstriktion: Axon, präsynaptische Membran (Noradrenalin-Freisetzung), synaptischer Spalt, α₁-Rezeptor der Gefäßmuskulatur. β₁ sitzt am Herzen.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ },
+ "1|8": {
+  "text": "Nozizeptoren sitzen im Gewebe (Schmerzaufnahme), die periphere Schmerzleitung führt zum Rückenmark, die zentrale Schmerzbahn zum Gehirn. Die Buchstaben folgen der Abbildung Gewebe – Rückenmark – Gehirn.",
+  "source": "Allgemeines Lehrbuchwissen (Skript Nervensystem enthält dazu keinen Text)"
+ }
+}

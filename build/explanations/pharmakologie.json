@@ -1,0 +1,162 @@
+{
+ "0|1": {
+  "text": "Pharmakokinetik = was der Organismus mit dem Pharmakon macht (Resorption, Verteilung, Metabolisierung, Ausscheidung) und damit der zeitliche Konzentrationsverlauf. Was das Pharmakon mit dem Organismus macht (Wirkung, Wirkmechanismus), ist Pharmakodynamik.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|2": {
+  "text": "Pharmakodynamik untersucht Wirkungsart, Wirkungsort, Wirkstärke und nutzt Dosis-Wirkungs-Kurven. Der Ausscheidungsmechanismus gehört zur Pharmakokinetik und ist daher die falsche Aussage.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|3": {
+  "text": "Parenteral heißt unter Umgehung des Magen-Darm-Trakts, also auch intramuskulär (b). Bei Haut und Schleimhaut hängt die Resorption u.a. von der Durchblutung ab (e). Hydrophile Stoffe passieren die Haut schlecht, über Jejunum gilt der First-Pass-Effekt weiterhin, und die Lunge resorbiert sehr schnell.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|4": {
+  "text": "Die Resorptionsquote gibt an, welcher Anteil der applizierten Dosis resorbiert wird: resorbierte Menge geteilt durch applizierte Menge.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|5": {
+  "text": "Resorptionsgeschwindigkeit hängt von Arzneiform, Zerfallszeit, Teilchengröße und Applikationsort ab. Der First-Pass-Effekt tritt erst nach der Resorption in der Leber auf und beeinflusst die Bioverfügbarkeit, nicht die Geschwindigkeit der Resorption.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|6": {
+  "text": "Je höher die Affinität eines Arzneistoffs zum Plasmaprotein (v.a. Albumin), desto stärker ist die Bindung. Lipophile Stoffe binden meist stärker als hydrophile; Applikationsart oder Wirkungsmechanismus bestimmen die Bindung nicht.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|7": {
+  "text": "Proteingebundener Wirkstoff ist nicht frei und wirkt nicht, er dient als Depot: Der Wirkungseintritt ist verzögert, die Elimination langsamer (Clearance kleiner, Halbwertszeit länger) und die Kumulationsgefahr erhöht. Die Wirkstärke ändert sich dadurch nicht pauschal, da nur freier Wirkstoff wirkt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|8": {
+  "text": "Das gegenseitige Verdrängen aus der Plasmaproteinbindung verändert den freien Anteil im Blut und ist damit ein Vorgang der Verteilung (Distribution).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|9": {
+  "text": "Biotransformation ist der biochemische Umbau von Pharmaka (c), Phase I umfasst u.a. Oxidation, Reduktion, Hydrolyse, Desaminierung, Decarboxylierung (e). Die Leber ist das Hauptorgan, es gibt zwei Phasen, und auch giftige Metabolite (Giftung) sind möglich.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|10": {
+  "text": "Phase I sind Funktionalisierungsreaktionen: Redoxreaktionen und Hydrolyse. Konjugationen mit Glucuronsäure oder aktivierter Essigsäure (Acetylierung) sind Phase-II-Reaktionen.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|11": {
+  "text": "80 Minuten entsprechen zwei Halbwertszeiten: Nach der ersten sind 50% eliminiert, nach der zweiten bleiben 25%, also sind etwa 75% ausgeschieden.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|12": {
+  "text": "Clearance = Blutvolumen, das pro Zeit von Wirkstoff befreit wird: 1 Liter = 1000 ml in 10 Minuten ergibt 100 ml/Minute.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|13": {
+  "text": "Bioverfügbarkeit beschreibt Geschwindigkeit und Ausmaß, mit denen der Wirkstoff nach Gabe am Wirkort verfügbar wird; man bestimmt sie über Plasmaspiegel (AUC). Bei i.v.-Gabe beträgt sie per Definition 100%, oral nie mehr als i.v.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|14": {
+  "text": "Bioäquivalenz: Arzneimittel mit gleicher Wirkstoffmenge haben nahezu gleiche Bioverfügbarkeit (nur geringe Abweichung, laut Skript unter 20%). Es geht um denselben Wirkstoff, nicht um verschiedene Wirkstoffe.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|15": {
+  "text": "Eine flache DWK bedeutet, dass über einen großen Dosisbereich die Wirkung langsam steigt (großes Dosisspektrum); sie beginnt bei der Schwellendosis. Sie zeigt Dosis gegen Wirkung, nicht den Zeitverlauf; bei ED50 ist sie am steilsten, im Sättigungsbereich flach.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|16": {
+  "text": "Falsch sind b und d: Ein therapeutischer Index nahe 1 bedeutet eine kleine therapeutische Breite, und eine niedrige Schwellendosis bedeutet hohe Potenz. Richtig sind niedrige ED50 = wirksamer, Index = LD5/ED95 und teilweise überlappende Kurven.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|17": {
+  "text": "Die sigmoide DWK ist um die ED50 am steilsten und läuft an den Enden (niedrige Dosen, vor allem aber im Sättigungsbereich) flach aus; von den genannten Werten ist sie bei ED95 am flachsten.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|18": {
+  "text": "Die Rezeptordichte ist nicht konstant: Bei dauerhaft hohem Ligandenangebot sinkt sie (Down-Regulation), bei geringem steigt sie (Up-Regulation). Die anderen Aussagen sind korrekt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|19": {
+  "text": "Starke Dauerstimulation führt zur Desensibilisierung (b), und ein Rezeptortyp hat oft mehrere Subtypen (d). Lipophile Wirkstoffe haben oft intrazelluläre Rezeptoren, Abnahme der Rezeptorzahl heißt Down-Regulation, und nicht-kompetitive Blockade ist meist nicht verdrängbar.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|20": {
+  "text": "Körpereigene Stoffe sind nicht nur Agonisten, es gibt auch körpereigene Antagonisten bzw. Hemmstoffe. Die anderen Aussagen zu Agonisten (Affinität plus intrinsic activity) und Antagonisten sind richtig.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|21": {
+  "text": "Verändert ein Pharmakon die Rezeptorstruktur (z.B. an anderer Bindungsstelle), kann der Agonist nicht mehr richtig binden oder wirken: nicht-kompetitiver Antagonismus.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|22": {
+  "text": "Funktioneller Antagonismus: Hemmende und erregende Rezeptoren derselben Zelle werden gleichzeitig aktiviert, die Effekte heben sich auf. Physiologischer Antagonismus wirkt dagegen über verschiedene Systeme/Organe.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|23": {
+  "text": "Verdrängt der Antagonist den Agonisten vom gleichen Bindungsort, konkurrieren beide um den Rezeptor: kompetitiver Antagonismus.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|24": {
+  "text": "Ein kompetitiver Antagonist konkurriert um die Bindungsstelle; mit mehr Agonist lässt er sich überwinden. Die DWK des Agonisten verschiebt sich daher nach rechts, die maximale Wirkung bleibt erreichbar.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|25": {
+  "text": "Der nicht-kompetitive Antagonist ist durch Agonisten nicht verdrängbar und senkt die Zahl funktionsfähiger Rezeptoren; dadurch sinkt die maximal mögliche Wirkung des Agonisten.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|26": {
+  "text": "Bindet das Pharmakon an den Rezeptor und löst dabei die Wirkung aus, handelt es sich um Agonismus (Affinität plus intrinsische Aktivität).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|27": {
+  "text": "Die therapeutische Breite misst die Arzneimittelsicherheit und wird durch Vergleich der Dosis-Wirkungs- mit der Dosis-Letalitäts-Kurve beurteilt. Je größer sie ist, desto unkritischer die Dosierung; sie ist nicht ED50/LD50 definiert und erlaubt keine exakte Abschätzung.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|28": {
+  "text": "Wechselwirkungen entstehen z.B. durch verminderten Abbau bei Enzymhemmung (a) und durch Wirkungsaddition (b). Enzyminduktion beschleunigt dagegen den Abbau.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|29": {
+  "text": "Die Herxheimer-Reaktion tritt nach Beginn einer wirksamen Antibiotikatherapie durch Zerfall der Erreger und Freisetzung von Toxinen auf: eine Folge der Hauptwirkung und damit eine sekundäre Nebenwirkung, weder allergisch noch Idiosynkrasie.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|30": {
+  "text": "Pharmakognosie ist die Drogenkunde: Erkennung, Bewertung und Untersuchung von Arzneipflanzen und anderen Naturstoffdrogen.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|31": {
+  "text": "Zirkadiane Rhythmen sind die wichtigen Tagesrhythmen (a), und Toxizität bei Nagern schwankt mit der Tageszeit (d). Zirkadiane Rhythmen sind nur schwer veränderbar, Fieber unterliegt Rhythmen, und Cortisol ist morgens am höchsten.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "0|32": {
+  "text": "Pharmakovigilanz umfasst Überwachung, Analyse und Abwehr von Arzneimittelrisiken, Information und rationale Therapie. Sie bezieht sich auf zugelassene Arzneimittel; Vorbeugung vor der Zulassung gehört nicht dazu.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|1": {
+  "text": "Zuordnung nach dem Schema der Pharmakokinetik nach oraler Gabe (LADME): Verteilung, Biotransformation, Speicherung und Ausscheidung folgen den im Lösungsbogen genannten Schemabuchstaben; b ist die Verteilung nach dem First-Pass-Effekt.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|2": {
+  "text": "Pharmakokinetik: Kumulation (1) und AUC (2). Pharmakodynamik: Dosiswirkungsbeziehung (3), Rezeptorbindungsaffinität (4) und Tachyphylaxie (5, Wirkungsabnahme durch Rezeptorreaktion).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|3": {
+  "text": "Pharmakokinetik: Plasmaeiweißbindung (1), Bioäquivalenz (4) und Steady-state (5). Pharmakodynamik: Toxizität (2) und Potenzierung (3, Wirkungsverstärkung).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|4": {
+  "text": "Resorption bei intrakutan, intramuskulär und intraperitoneal (Aufnahme ins Blut). Keine Resorption bei intravenös (direkt im Blut) und intrathekal (direkt in den Liquor).",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|5": {
+  "text": "Konjugation (1) macht Stoffe hydrophil; Enzyminduktion (2) beschleunigt den Abbau; Prodrug (3) wird erst im Körper aktiviert; Enzyminhibition (4) hemmt den Abbau; Cytochrom P-450 (5) ist der Monooxygenase-Komplex.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|6": {
+  "text": "Tödliche Dosis = letale Dosis; kleinste wirksame Dosis = Schwellendosis; Startdosis = Initialdosis; Dosis zur Spiegelerhaltung = Erhaltungsdosis; Zeitraum zwischen zwei Gaben = Dosierungsintervall.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|7": {
+  "text": "Eine Tablette hat 0,5 mg. Minimale Einzeldosis = 1 Tablette = 0,5 mg; maximale Einzeldosis = 3 Tabletten = 1,5 mg; Tagesmaximaldosis = 3 x 3 Tabletten = 9 Tabletten = 4,5 mg.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ },
+ "1|8": {
+  "text": "Affinität = Bindungsfreudigkeit an den Rezeptor; intrinsische Aktivität = Fähigkeit, durch Bindung eine Zellantwort auszulösen; Synergist = verstärkt die Wirkung; Antagonist = vermindert die Wirkung; Ligand = Substanz, die mit dem Rezeptor einen Komplex bildet.",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf"
+ }
+}

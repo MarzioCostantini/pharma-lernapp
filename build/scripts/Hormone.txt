@@ -1,0 +1,316 @@
+
+
+######## DATEI: Hormone Skript Video.docx
+Lernskript Endokrinologie und Hormone
+1. Endokrinologie: Grundbegriffe
+Die Endokrinologie ist die Lehre der nach innen gerichteten Drüsen. Gemeint sind Drüsen, die ihre Botenstoffe nicht über einen Ausführungsgang nach außen abgeben, sondern direkt in das Blut oder in Körperflüssigkeiten. Daher wird die Endokrinologie auch als Hormonlehre bezeichnet.
+Fachbegriff: endokrin „Endokrin“ bedeutet: nach innen abgebend. Eine endokrine Drüse gibt Hormone ins Blut ab. Das Gegenteil ist „exokrin“: Abgabe über einen Ausführungsgang, z. B. Verdauungsenzyme in den Darm.
+
+Ein Hormon ist ein Botenstoff. Es wird über Blut und Körperflüssigkeiten transportiert und beeinflusst Gewebe und Zellen. Hormone wirken im Vergleich zu Neurotransmittern meist langsamer, dafür aber länger und systemischer, also im ganzen Körper oder in größeren Körperbereichen.
+Vergleich: Hormon vs. Neurotransmitter Neurotransmitter wirken meist sehr schnell und lokal an Nervenzellen. Hormone werden über Blut/Körperflüssigkeiten verteilt und haben oft eine langsamere, dafür länger anhaltende Wirkung.
+
+2. Hormonklassen
+Hormone lassen sich nach ihrer chemischen Struktur in mehrere Klassen einteilen. Diese Einteilung ist wichtig, weil davon abhängt, wie Hormone transportiert werden, ob sie durch Zellmembranen gelangen und welche Rezeptoren sie nutzen.
+Hormonklasse
+Vorkommen / Bildungsorte laut Präsentation
+Einfache Erklärung
+Peptid-/Proteohormone
+Hypothalamus; Hypophyse; Pankreas; Magen-Darm-Trakt; Gewebshormone/Zytokine
+Aus Aminosäuren aufgebaute Hormone. Viele sind wasserlöslich und binden an Membranrezeptoren.
+Aminosäure-Derivate
+Schilddrüse; Nebennierenmark; Mastzellen (Histamin)
+Aus einzelnen Aminosäuren abgeleitete Botenstoffe. Dazu zählen z. B. Schilddrüsenhormone und Katecholamine.
+Steroidhormone
+Abkömmlinge von Cholesterin; Nebennierenrinde; Gonaden
+Fettlösliche Hormone. Sie können Zellmembranen passieren und wirken oft über Kern-/intrazelluläre Rezeptoren.
+Fettsäure-Derivate
+Aus Arachidonsäure entstehen Eicosanoide: Prostaglandine, Thromboxane, Leukotriene
+Lokale Gewebshormone aus Fettsäuren; wichtig z. B. bei Entzündung, Schmerz, Blutgerinnung und Bronchien.
+
+Fachbegriffe kurz erklärt Peptid = kurze Aminosäurekette. Protein = größere Aminosäurekette. Steroid = fettlöslicher Stoff mit Cholesterin-Grundstruktur. Arachidonsäure = Fettsäure in Zellmembranen. Eicosanoide = kurz wirkende Signalstoffe aus Arachidonsäure.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Hormondrüsen und Hormonachsen
+Viele Hormondrüsen sind hierarchisch organisiert. Das bedeutet: Ein übergeordnetes Zentrum steuert eine darunterliegende Drüse, diese steuert wiederum eine weitere Drüse oder direkt ein Zielgewebe.
+In den Screenshots wird besonders die Achse ZNS/Hypothalamus → Hypophyse → Schilddrüse, Nebennierenrinde oder Gonaden dargestellt. Die Hypophyse kann außerdem direkt Gewebe beeinflussen.
+Fachbegriff: glandotrope Hormone Glandotrope Hormone stimulieren nachgeschaltete Hormondrüsen. Beispiel: TSH stimuliert die Schilddrüse, ACTH stimuliert die Nebennierenrinde, FSH/LH stimulieren die Gonaden.
+
+Fachbegriff: effektorische Hormone Effektorische Hormone wirken direkt auf Zielgewebe, ohne zuerst eine andere Hormondrüse zu aktivieren. Beispiel: ADH wirkt an der Niere, Oxytocin am Uterus.
+
+Zusätzlich wurden Pankreas, Leber und Magen-Darm-Trakt als Organe genannt, die Hormone direkt auf Gewebe wirken lassen können. Die Stimulation von Geweben und Zellen erfolgt über die Bindung von Hormonen an Rezeptoren.
+Fachbegriff: Rezeptor Ein Rezeptor ist eine Bindungsstelle für ein Hormon oder einen anderen Botenstoff. Man kann ihn sich wie ein Schloss vorstellen: Nur passende Schlüssel, also passende Hormone/Liganden, lösen eine Zellantwort aus.
+
+
+
+
+
+
+
+
+
+
+
+4. Hormonrezeptoren und Eigenschaften
+4.1 Hydrophile und lipophile Hormone
+Hormone unterscheiden sich danach, ob sie wasserliebend (hydrophil) oder fettliebend (lipophil) sind. Diese Eigenschaft bestimmt, ob sie durch die Zellmembran gelangen können.
+
+
+Hydrophile Hormone
+Fast alle Hormone sind hydrophil, außer Steroidhormone und Schilddrüsenhormone.
+Hydrophile Hormone können nicht durch die Zellmembran treten.
+Sie binden deshalb an Membranrezeptoren an der Zelloberfläche.
+Fachbegriff: hydrophil Hydrophil bedeutet „wasserliebend“. Solche Stoffe lösen sich gut in wässrigen Flüssigkeiten, kommen aber schlecht durch die fettige Zellmembran.
+
+Lipophile Hormone
+Lipophile Hormone sind vor allem Steroidhormone und Schilddrüsenhormone.
+Sie können die Zellmembran passieren.
+Sie binden an Kernrezeptoren oder andere intrazelluläre Rezeptoren.
+Fachbegriff: lipophil Lipophil bedeutet „fettliebend“. Solche Stoffe können die fettartige Zellmembran leichter passieren.
+
+4.2 Membranrezeptoren und Second Messenger
+Viele Membranrezeptoren bewirken nach Bindung eines Liganden oder Hormons, also des first messengers, die Bildung eines second messengers innerhalb der Zelle.
+First messenger: der erste Botenstoff außerhalb der Zelle, z. B. ein Hormon.
+Second messenger: ein zweiter Botenstoff innerhalb der Zelle, der das Signal weiterleitet.
+Wichtige Beispiele: cAMP, IP3, DAG und cGMP.
+Eine wichtige Gruppe sind G-Protein-gekoppelte Rezeptoren, abgekürzt GPCRs.
+Fachbegriff: Ligand Ein Ligand ist ein Stoff, der an einen Rezeptor bindet. Bei Hormonen ist das Hormon selbst häufig der Ligand.
+
+Fachbegriff: GPCR GPCR bedeutet G-Protein-gekoppelter Rezeptor. Das sind Membranrezeptoren, die nach Aktivierung ein G-Protein einschalten und dadurch Signalketten in der Zelle auslösen.
+
+
+
+
+5. Hormonelle Regelkreise
+Die Ausschüttung von Hormonen wird begrenzt, indem Hormone und/oder ihre Wirkungen im Körper hemmend auf die weitere Freisetzung wirken. Das nennt man negative Rückkopplung.
+Beispiel aus der Präsentation: Hypothalamus → Hypophyse → Schilddrüse. Die Schilddrüse bildet Hormone und diese Hormone bzw. ihre Effekte hemmen wiederum Hypophyse und Hypothalamus. Dadurch wird verhindert, dass zu viel Hormon ausgeschüttet wird.
+
+Fachbegriff: negative Rückkopplung Ein Regelkreis bremst sich selbst: Wenn genug Hormonwirkung vorhanden ist, wird die weitere Hormonfreisetzung gehemmt. Das schützt vor Überproduktion.
+
+6. Hypothalamus und Hypophyse
+6.1 Hypothalamus
+Der Hypothalamus ist ein zentrales Steuerzentrum im Diencephalon, also im Zwischenhirn. Er verbindet das Nervensystem mit dem Hormonsystem und steuert die Hypophyse.
+Fachbegriff: Diencephalon Diencephalon bedeutet Zwischenhirn. Es ist ein Gehirnbereich, zu dem unter anderem der Hypothalamus gehört.
+
+Der Hypothalamus stimuliert oder inhibiert den Hypophysenvorderlappen, abgekürzt HVL. Der HVL heißt auch Adenohypophyse.
+Releasing-Hormone (RH) = Liberine: fördern die Freisetzung von Hormonen aus dem HVL.
+Beispiel: Thyreotropin-Releasing-Hormon = Thyreoliberin = TRH.
+Inhibiting-Hormone (IH) = Statine: hemmen die Freisetzung von Hormonen aus dem HVL.
+Beispiel aus den Notizen: T-IH → Thyreostatin.
+Fachbegriff: Adenohypophyse Adenohypophyse ist der drüsige Vorderlappen der Hypophyse. Er produziert und gibt verschiedene Steuerhormone ins Blut ab.
+
+6.2 Hypophysenhinterlappen
+Der Hypothalamus sezerniert Hormone in den Hypophysenhinterlappen, abgekürzt HHL. Der HHL heißt auch Neurohypophyse. Von dort gelangen die Hormone ins Blut und wirken direkt im Zielgewebe.
+ADH = Adiuretin = Vasopressin: Wirkung in der Niere → Wasserretention.
+Oxytocin: wird auch als „Liebeshormon“ bezeichnet; Wirkung unter anderem Uteruskontraktion.
+Fachbegriff: Wasserretention Wasserretention bedeutet Zurückhalten von Wasser im Körper. ADH sorgt dafür, dass die Niere weniger Wasser ausscheidet.
+
+Fachbegriff: Uteruskontraktion Uterus = Gebärmutter. Kontraktion = Zusammenziehen. Oxytocin kann also das Zusammenziehen der Gebärmutter auslösen.
+
+6.3 Hypophyse im Überblick
+Die Hypophyse besteht funktionell aus zwei wichtigen Anteilen:
+HHL: enthält/sekretiert ADH und Oxytocin.
+HVL: wird durch Hormone des Hypothalamus stimuliert oder inhibiert und bildet mehrere eigene Hormone.
+Im HVL genannte Hormone:
+Somatotropin = Wachstumshormon = GH.
+Gonadotropine: FSH und LH.
+Thyreotropin = TSH, stimuliert die Schilddrüse.
+Corticotropin = ACTH, stimuliert die Nebennierenrinde.
+Melanozyten-stimulierendes Hormon = MSH.
+Prolaktin = Prl.
+Fachbegriff: Gonadotropine Gonadotropine sind Hormone, die auf die Gonaden wirken. Gonaden sind die Keimdrüsen: Hoden und Eierstöcke.
+
+7. Schilddrüse und Calcium-Regulation
+7.1 Anatomie und Hormonbildung
+Die Schilddrüse ist zweilappig und liegt unterhalb des Schildknorpels. Ihre Hauptzellen sind Thyreozyten. Diese bilden jodhaltige Hormone.
+T3 = Triiodthyronin.
+T4 = Tetraiodthyronin = Thyroxin.
+Fachbegriff: Thyreozyten Thyreozyten sind die hormonbildenden Zellen der Schilddrüse. Sie produzieren die Schilddrüsenhormone T3 und T4.
+
+Die Stimulation der Schilddrüse verläuft: Hypothalamus gibt TRH ab → Hypophysenvorderlappen gibt TSH ab → Schilddrüse bildet T3 und T4.
+7.2 Wirkung der Schilddrüsenhormone
+Schilddrüsenhormone wirken stoffwechselsteigernd. In den Notizen werden folgende Wirkungen genannt:
+Fettmobilisierung.
+Erhöhter Glucosestoffwechsel.
+Blutzuckererhöhung.
+Erhöhte Herztätigkeit, unter anderem durch Zunahme von β1-Rezeptoren.
+Fazit: Erhöhung des Grundumsatzes.
+Beteiligung an der Thermoregulation.
+Fachbegriff: Grundumsatz Der Grundumsatz ist die Energiemenge, die der Körper in Ruhe für lebenswichtige Funktionen verbraucht. Schilddrüsenhormone erhöhen diesen Verbrauch.
+
+Fachbegriff: Thermoregulation Thermoregulation bedeutet Regulation der Körpertemperatur. Ein höherer Stoffwechsel kann mehr Wärme erzeugen.
+
+7.3 Calcitonin und Parathormon
+Ein zusätzliches Hormon der Schilddrüse ist Calcitonin. Calcitonin ist ein Peptidhormon zur Regulation des Calciumspiegels und senkt den Calciumspiegel.
+Der Gegenspieler wird in der Nebenschilddrüse gebildet: Parathormon. Parathormon ist ebenfalls ein Peptidhormon und erhöht den Calciumspiegel.
+
+8. Nebennieren
+Die Nebennieren sind zwei Organe, die jeweils auf den Nieren aufliegen. Sie werden unterteilt in Nebennierenrinde, abgekürzt NNR, und Nebennierenmark, abgekürzt NNM.
+8.1 Nebennierenrinde (NNR, Cortex)
+Die Nebennierenrinde, auch Cortex genannt, besitzt drei Bereiche zur Bildung von Steroidhormonen. Genannt werden Mineralocorticoide, Glucocorticoide und Androgene.
+Mineralocorticoide
+Wichtiges Beispiel: Aldosteron.
+Wirkung: Na+- und H2O-Retention im spätdistalen Tubulus der Niere und im Colon.
+Die Freisetzung wird hauptsächlich durch Angiotensin II stimuliert, also über das RAAS.
+Fachbegriff: Colon Colon bedeutet Dickdarm. Der Dickdarm entzieht dem Darminhalt Wasser und Salze und formt den Stuhl. Aldosteron kann dort ebenfalls Natrium- und Wasseraufnahme beeinflussen.
+
+Fachbegriff: RAAS RAAS bedeutet Renin-Angiotensin-Aldosteron-System. Es ist ein Regelkreis für Blutdruck, Blutvolumen sowie Natrium- und Wasserhaushalt. Angiotensin II stimuliert die Aldosteronfreisetzung.
+
+Glucocorticoide
+Wichtiges Beispiel: Cortisol.
+Wirkung auf den Glucosestoffwechsel und generell auf den Katabolismus.
+Erhöht: Lipolyse, Proteolyse, Glykogenolyse und Gluconeogenese.
+Gesamteffekt: blutzuckererhöhend.
+Die Freisetzung wird durch ACTH aus dem HVL stimuliert.
+Fachbegriffe: katabol, Lipolyse, Proteolyse, Glykogenolyse, Gluconeogenese Katabol = abbauend. Lipolyse = Fettabbau. Proteolyse = Eiweißabbau. Glykogenolyse = Abbau von gespeicherten Kohlenhydraten. Gluconeogenese = Neubildung von Glucose, vor allem in der Leber.
+
+Androgene
+Wichtiges Beispiel: Testosteron.
+Allgemeine Wirkorte/Wirkungen: Talgdrüsen, Haarfollikel, Muskelwachstum usw.
+8.2 Nebennierenmark (NNM)
+Im Nebennierenmark stimulieren sympathische Neurone die Freisetzung von Adrenalin. Adrenalin wirkt schnell auf Herz, Gefäße, Lunge und Energiefreisetzung, zum Beispiel Glucose aus der Leber. Allgemein verweist die Präsentation hier auf den Sympathikus.
+Fachbegriff: Sympathikus Der Sympathikus ist der aktivierende Teil des vegetativen Nervensystems. Er bereitet den Körper auf Stress, Leistung und „Kampf oder Flucht“ vor.
+
+9. Gonaden
+Gonaden sind die Keimdrüsen. Beim Mann sind das die Testikel/Hoden, bei der Frau die Ovarien/Eierstöcke.
+Testikel/Hoden: bilden Androgene, vor allem Testosteron.
+Ovarien/Eierstöcke: bilden Gestagene, vor allem Progesteron, vor allem aus dem Gelbkörper.
+Ovarien/Eierstöcke: bilden Östrogene, vor allem Östradiol, vor allem aus dem Follikel.
+Hinweis aus der Präsentation: LH eventuell im Zusammenhang mit Menstruationszyklus und Phasen benennen.
+Fachbegriffe: Gelbkörper und Follikel Der Follikel ist eine Struktur im Eierstock, in der eine Eizelle heranreift und Östrogene gebildet werden. Der Gelbkörper entsteht nach dem Eisprung und bildet vor allem Progesteron.
+
+10. Pankreas und Blutzuckerregulation
+Das Pankreas ist die Bauchspeicheldrüse. Es ist zu etwa 2 % endokrin und zu etwa 98 % exokrin. Der endokrine Anteil liegt in den Langerhans-Inseln.
+Fachbegriff: Pankreas Pankreas bedeutet Bauchspeicheldrüse. Exokrin produziert sie Verdauungssaft; endokrin produziert sie Hormone wie Insulin und Glucagon.
+
+
+10.1 Langerhans-Inseln
+Alpha-Zellen (α): bilden Glucagon. Glucagon erhöht den Blutzucker.
+Beta-Zellen (β): bilden Insulin. Insulin senkt den Blutzucker.
+Insulinfreisetzung erfolgt bei erhöhter Blutglucose, in den Notizen etwa > 5,5 mM.
+Insulin wirkt besonders auf Fettzellen und Skelettmuskelzellen; diese Wirkung ist insulinabhängig.
+Allgemein wirkt Insulin regenerativ und erhöht die K+-Aufnahme in die Zelle.
+Fachbegriff: Langerhans-Inseln Langerhans-Inseln sind kleine Zellgruppen im Pankreas, die Hormone direkt ins Blut abgeben. Sie regulieren vor allem den Blutzucker.
+
+Fachbegriff: K+ K+ ist Kalium, ein wichtiges positiv geladenes Ion. Insulin fördert die Aufnahme von Kalium in Zellen.
+
+10.2 Inkretine
+Inkretine sind Hormone, die die Insulinwirkung beziehungsweise Insulinfreisetzung verstärken können. Ein Beispiel ist GLP-1.
+Fachbegriff: GLP-1 GLP-1 ist ein Inkretin-Hormon aus dem Darm. Es verstärkt glucoseabhängig die Insulinfreisetzung und ist pharmakologisch bei Diabetes und Gewichtsregulation wichtig.
+
+11. Kompakt-Glossar
+Begriff
+Einfache Erklärung
+HVL
+Hypophysenvorderlappen; Adenohypophyse; bildet viele Steuerhormone.
+HHL
+Hypophysenhinterlappen; Neurohypophyse; gibt ADH und Oxytocin ab.
+NNR
+Nebennierenrinde; bildet Steroidhormone wie Aldosteron, Cortisol und Androgene.
+NNM
+Nebennierenmark; setzt Adrenalin frei.
+TRH
+Thyreotropin-Releasing-Hormon; stimuliert im HVL die TSH-Freisetzung.
+TSH
+Thyreoidea-stimulierendes Hormon; stimuliert die Schilddrüse.
+ACTH
+Adrenocorticotropes Hormon; stimuliert die Nebennierenrinde.
+FSH
+Follikel-stimulierendes Hormon; wirkt auf Gonaden.
+LH
+Luteinisierendes Hormon; wirkt auf Gonaden und ist wichtig im Zyklus.
+GH
+Growth hormone; Wachstumshormon/Somatotropin.
+MSH
+Melanozyten-stimulierendes Hormon.
+Prl
+Prolaktin.
+ADH
+Adiuretin/Vasopressin; fördert Wasserretention in der Niere.
+Oxytocin
+Hormon u. a. für Uteruskontraktionen und soziale Bindung.
+T3/T4
+Schilddrüsenhormone Triiodthyronin und Thyroxin.
+Calcitonin
+Peptidhormon der Schilddrüse; senkt Calciumspiegel.
+Parathormon
+Peptidhormon der Nebenschilddrüse; erhöht Calciumspiegel.
+Aldosteron
+Mineralocorticoid; fördert Natrium- und Wasserretention.
+Cortisol
+Glucocorticoid; erhöht Blutzucker und wirkt katabol.
+Adrenalin
+Stresshormon aus dem Nebennierenmark; schnelle Sympathikus-Wirkung.
+Insulin
+Pankreashormon aus Beta-Zellen; senkt Blutzucker.
+Glucagon
+Pankreashormon aus Alpha-Zellen; erhöht Blutzucker.
+Incretine
+Darmhormone, die die Insulinwirkung/Freisetzung verstärken; Beispiel GLP-1.
+12. Lernzusammenfassung und Prüfungsfragen
+12.1 Wichtigste Kernaussagen
+Hormone sind Botenstoffe, die über Blut/Körperflüssigkeiten transportiert werden und Gewebe/Zellen beeinflussen.
+Endokrine Drüsen geben Hormone nach innen ab; exokrine Drüsen geben Stoffe über Ausführungsgänge ab.
+Viele Hormonachsen sind hierarchisch organisiert: Hypothalamus → Hypophyse → nachgeschaltete Drüse → Zielgewebe.
+Glandotrope Hormone steuern andere Hormondrüsen; effektorische Hormone wirken direkt auf Zielgewebe.
+Hydrophile Hormone nutzen Membranrezeptoren und oft second messenger; lipophile Hormone passieren Zellmembranen und wirken intrazellulär oder am Zellkern.
+Negative Rückkopplung verhindert überschießende Hormonfreisetzung.
+Schilddrüsenhormone erhöhen den Stoffwechsel und Grundumsatz.
+Nebennierenrinde bildet Steroidhormone; Nebennierenmark setzt Adrenalin frei.
+Pankreas reguliert mit Insulin und Glucagon den Blutzucker.
+12.2 Prüfungsfragen zum Üben
+Was bedeutet endokrin und wie unterscheidet es sich von exokrin?
+Was ist ein Hormon und wie unterscheidet sich die Hormonwirkung typischerweise von Neurotransmittern?
+Welche vier Hormonklassen wurden genannt?
+Warum können hydrophile Hormone nicht direkt durch die Zellmembran?
+Was ist ein second messenger? Nenne Beispiele.
+Was bedeutet glandotrop? Nenne drei Beispiele.
+Erkläre den Regelkreis Hypothalamus-Hypophyse-Schilddrüse.
+Welche Hormone gehören zum HHL?
+Welche Hormone werden im HVL genannt?
+Welche Wirkungen haben Schilddrüsenhormone?
+Was machen Calcitonin und Parathormon?
+Welche drei Hormongruppen bildet die Nebennierenrinde?
+Wie werden Mineralocorticoide und Glucocorticoide stimuliert?
+Welche Wirkung hat das Nebennierenmark?
+Welche Hormone bilden Hoden und Ovarien?
+Wie regulieren Insulin und Glucagon den Blutzucker?
+
+
+######## DATEI: Steuer-Regelsystem.pdf (1 Seiten, 1 ohne Text)
+
+--- Steuer-Regelsystem.pdf · Seite 1 ---
+ 
+
+
+######## DATEI: Nebennierenrinden Hormonsynthese.pdf (1 Seiten, 1 ohne Text)
+
+--- Nebennierenrinden Hormonsynthese.pdf · Seite 1 ---
+ 
+
+
+######## DATEI: Cushing.pdf (1 Seiten, 1 ohne Text)
+
+--- Cushing.pdf · Seite 1 ---
+ 

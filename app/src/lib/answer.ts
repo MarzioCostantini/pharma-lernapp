@@ -1,5 +1,6 @@
 import { db } from './db'
 import { emptyProgress, schedule } from './srs'
+import { scheduleSync } from './sync'
 
 export async function recordAnswer(qid: string, ok: boolean, given: string[], mode: string) {
   const now = Date.now()
@@ -8,4 +9,5 @@ export async function recordAnswer(qid: string, ok: boolean, given: string[], mo
     await db.progress.put(schedule(cur, ok, now))
     await db.answers.add({ qid, t: now, ok, given, mode })
   })
+  scheduleSync()
 }

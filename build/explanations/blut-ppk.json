@@ -1,0 +1,122 @@
+{
+ "0|1": {
+  "text": "Normwert Hb bei Frauen ca. 12–16 g/dl (7,5–10 mmol/l); 8 mmol/l (14 g/dl) liegt in der Norm, die anderen Werte sind zu niedrig oder unphysiologisch hoch.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Hämoglobin Referenzbereich"
+ },
+ "0|2": {
+  "text": "Anämie ist eine Verminderung der Hämoglobinkonzentration unter die Norm und damit eine Veränderung des roten Blutbildes. Hämatokrit sinkt, die Herzfrequenz steigt kompensatorisch.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Anämie"
+ },
+ "0|3": {
+  "text": "Bei der hämolytischen Anämie werden Erythrozyten vorzeitig abgebaut. Die anderen Formen beruhen auf Mangel (Eisen, B₁₂), Knochenmarkversagen oder EPO-Mangel.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Hämolytische Anämie"
+ },
+ "0|4": {
+  "text": "Renale Anämie (EPO-Mangel, normozytär) und Eisenmangelanämie (mikrozytär) zeigen keine vergrößerten Erythrozyten. B₁₂- und Folsäuremangel führen zu Makrozytose.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Anämie, Einteilung nach MCV"
+ },
+ "0|5": {
+  "text": "Makrozytäre (megaloblastäre) Anämien entstehen durch gestörte DNA-Synthese bei Folsäure- oder Vitamin-B₁₂-Mangel.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Megaloblastäre Anämie"
+ },
+ "0|6": {
+  "text": "Verringerte Hb-Konzentration mit vergrößerten Erythrozyten (hohes MCV) bei sonst normalem Blutbild passt zur makrozytären Anämie, nicht zur mikrozytären Eisenmangelanämie.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Makrozytäre Anämie"
+ },
+ "0|7": {
+  "text": "Die perniziöse Anämie beruht auf Cobalamin-Mangel, meist durch fehlenden Intrinsic Factor der Magenschleimhaut (Autoimmungastritis). Die Erythropoese ist gestört, die Anämie makrozytär; Therapie meist parenteral (Injektion), da die Resorption gestört ist.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Perniziöse Anämie"
+ },
+ "0|8": {
+  "text": "Chronische Niereninsuffizienz führt zu EPO-Mangel (renale Anämie); ein gestörter Vitamin-B₁₂-Stoffwechsel verursacht eine megaloblastäre Anämie. Hypotonie, Hyperkaliämie und Polyurie sind keine Ursachen.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Anämie, Ursachen"
+ },
+ "0|9": {
+  "text": "Thrombozytopenie bedeutet eine verminderte Thrombozytenzahl (< 150 000/µl) mit erhöhter Blutungsneigung.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Thrombozytopenie"
+ },
+ "0|10": {
+  "text": "Hämorrhagische Diathese bezeichnet eine krankhaft erhöhte Blutungsneigung, etwa durch Thrombozyten-, Gerinnungs- oder Gefäßstörungen.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Hämorrhagische Diathese"
+ },
+ "0|11": {
+  "text": "Virchow-Trias: Strömungsverlangsamung, Gefäßwandschäden und erhöhte Gerinnbarkeit (Hämatokrit, orale Kontrazeptiva) fördern Thrombosen. EPO-Mangel führt zu Anämie, nicht zu Thrombenbildung.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Virchow-Trias"
+ },
+ "0|12": {
+  "text": "Die primäre Hämostase bildet einen weißen Plättchenthrombus; aktivierte Thrombozyten aggregieren. Thrombin spaltet Fibrinogen zu Fibrin. Heparin aktiviert Antithrombin III, und ASS hemmt die COX und ist kein Vitamin-K-Antagonist.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Hämostase"
+ },
+ "0|13": {
+  "text": "ASS hemmt irreversibel die Cyclooxygenase der Thrombozyten (kein Thromboxan A₂) und wirkt als Thrombozytenaggregationshemmer.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Acetylsalicylsäure"
+ },
+ "0|14": {
+  "text": "Heparin ist ein körpereigenes Glykosaminoglykan der Mastzellen und wird technisch aus Schweinedarmmukosa/Schweinemastzellen gewonnen. Es wird nicht oral resorbiert, wirkt nicht blutdrucksenkend und birgt wie Cumarine Blutungsgefahr.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Heparin"
+ },
+ "0|15": {
+  "text": "Heparin verstärkt Antithrombin III, das Thrombin und Faktor Xa hemmt; so wird die Umwandlung von Prothrombin zu Thrombin verhindert. Die Synthese der Faktoren in der Leber hemmen Cumarine.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Heparin"
+ },
+ "0|16": {
+  "text": "Streptokinase aktiviert Plasminogen zu Plasmin und löst so Fibrin auf (Fibrinolytikum).",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Streptokinase"
+ },
+ "0|17": {
+  "text": "Phenprocoumon ist ein Vitamin-K-Antagonist und hemmt die Synthese der Faktoren II, VII, IX und X in der Leber.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Phenprocoumon"
+ },
+ "0|18": {
+  "text": "Vitamin K wird für die Bildung der Gerinnungsfaktoren gebraucht und fördert die Gerinnung; es ist Antidot der Cumarine. ASS, Heparin, Hirudin und Cumarine hemmen die Thrombose.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Vitamin K"
+ },
+ "0|19": {
+  "text": "Thrombozytenaggregationshemmer sind ASS (COX-Hemmung) und ADP-Rezeptor-Hemmer wie Clopidogrel. Fibrinolytika lösen Gerinnsel, Bivalirudin hemmt Thrombin, Statine senken Lipide.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Akutes Koronarsyndrom, Thrombozytenaggregationshemmer"
+ },
+ "0|20": {
+  "text": "Bewegung und Kompressionsstrümpfe fördern den venösen Rückfluss und beugen Thrombosen vor. Streptokinase ist ein Fibrinolytikum zur Therapie, Vitamin K fördert die Gerinnung, Diuretika sind keine Prophylaxe.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Thromboseprophylaxe"
+ },
+ "0|21": {
+  "text": "Die Phlebothrombose betrifft tiefe Venen und ist wegen der Lungenembolie gefährlicher; die Thrombophlebitis betrifft oberflächliche Venen. Strömungsverlangsamung ist bei beiden eine Ursache, Frauen sind häufiger betroffen.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Phlebothrombose, Thrombophlebitis"
+ },
+ "0|22": {
+  "text": "Eine Sepsis wird überwiegend durch Bakterien ausgelöst (Streuung aus einem Herd, z. B. Urogenitaltrakt), nicht häufiger durch Viren. Typisch sind hohes Fieber und Schüttelfrost; Frühdiagnose verbessert die Prognose.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Sepsis"
+ },
+ "0|23": {
+  "text": "Ein durch großen Flüssigkeits- oder Blutverlust vermindertes Blutvolumen kennzeichnet den hypovolämischen Schock.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Schock"
+ },
+ "0|24": {
+  "text": "Ödeme entstehen u. a. bei verminderter Plasmaproteinkonzentration (Leberzirrhose, Albuminmangel) und Rückstau bei Herzinsuffizienz. Hyperproteinämie wäre eher gegenteilig, Hyperglykämie ist keine direkte Ursache.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Ödem"
+ },
+ "0|25": {
+  "text": "Morbus Hodgkin ist ein bösartiges Lymphom des lymphatischen Gewebes; typisch sind mehrkernige Hodgkin-/Sternberg-Reed-Riesenzellen. Es ist keine Knochen-, Epithel- oder Fettgewebserkrankung.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Hodgkin-Lymphom"
+ },
+ "0|26": {
+  "text": "Hyperlipoproteinämie begünstigt Arteriosklerose. VLDL transportieren endogene Triglyceride von der Leber. LDL bringen Cholesterin zu den Geweben, HDL transportieren es zur Leber zurück; Gesamtcholesterin soll unter 200 mg/dl liegen.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Lipoproteine"
+ },
+ "1|1": {
+  "text": "Heparine aktivieren Antithrombin, Hirudine hemmen Thrombin direkt, COX-Hemmer (ASS) blockieren den Arachidonsäure-Umbau, ADP-Hemmstoffe blockieren den P2Y12-Rezeptor der Thrombozyten, Xabane (Rivaroxaban) hemmen Faktor Xa.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Antikoagulanzien"
+ },
+ "1|2": {
+  "text": "Ticlopidin → Thrombozytenaggregationshemmung; Heparin und Vitamin-K-Antagonisten → Antikoagulation; Plasmin und Urokinase → Fibrinolyse/Thrombolyse.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Antithrombotika"
+ },
+ "1|3": {
+  "text": "Leukopenie = verminderte Leukozyten, Leukozytose = erhöhte Leukozyten, Leukotaxie = gerichtete Wanderung, Leukose = bösartige Vermehrung, Leukopoese = Bildung weißer Blutkörperchen.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Leukozyten, Fachbegriffe"
+ },
+ "1|4": {
+  "text": "Erhöhte BSG → Entzündung; erhöhtes HbA1c → Diabetes mellitus; erniedrigter Hämatokrit → Anämie; fehlender Faktor VIII → Hämophilie A; Mangel an Protein C/S → erhöhte Thromboseneigung.",
+  "source": "Internet: de.wikipedia.org / DocCheck Flexikon – Blutparameter"
+ }
+}

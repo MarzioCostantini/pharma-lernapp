@@ -1,0 +1,163 @@
+{
+ "0|1": {
+  "text": "Die Hämodialyse ersetzt die Nierenfunktion; das Blut wird extrakorporal an einer semipermeablen Membran entlang geleitet. Indiziert ist sie bei terminaler Niereninsuffizienz oder akuter lebensbedrohlicher Hyperkaliämie, nicht schon bei GFR unter 60 ml/min. Blutzellen und große Moleküle passieren die Membran nicht.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|2": {
+  "text": "Harnwegsinfektionen sind meist bakteriell (v.a. E. coli) und meist aufsteigend. Zystitis ist die Blasenentzündung, Ureteritis die Harnleiter-, Urethritis die Harnröhrenentzündung.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|3": {
+  "text": "Die akute Pyelonephritis ist eine bakterielle Nierenbeckenentzündung mit Bakteriurie und Leukozyturie; behandelt wird mit Antibiotika. Nephrotisches Syndrom, allergische Genese und Schrumpfniere gehören nicht dazu.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|4": {
+  "text": "Die chronische Pyelonephritis entsteht meist durch aufsteigende bakterielle Infekte und kann zur Schrumpfniere führen. Sie ist keine Virusinfektion, verläuft ohne hohes Fieber und ohne starke Proteinurie (das ist glomerulär).",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|5": {
+  "text": "Beim akuten Nierenversagen fällt die Ausscheidung aus (Oligo-/Anurie): Wasser wird retiniert (Lungenödem) und harnpflichtige Substanzen häufen sich an (Urämie). Hyperkaliämie statt Hypokaliämie; massive Proteinurie ist nephrotisch.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|6": {
+  "text": "Bei terminaler Niereninsuffizienz sinkt die GFR, Kreatinin steigt im Serum und Kalium wird nicht mehr ausgeschieden (Hyperkaliämie). Harnstoff-Clearance sinkt, Polyurie ist nicht typisch.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|7": {
+  "text": "Bei GFR unter 20 ml/min ist die Säureausscheidung gestört, es entsteht eine metabolische Azidose; die Kreatinin-Clearance ist erniedrigt, Anämie statt Erythrozytose, Hyperkaliämie statt Hypokaliämie. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab: Üblicherweise tritt bei chronischer Niereninsuffizienz wegen Wasserretention eher Hyponatriämie als Hypernatriämie auf.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)",
+  "conflict": true
+ },
+ "0|8": {
+  "text": "Bei chronischer Niereninsuffizienz sinkt die Kaliumausscheidung (Hyperkaliämie) und die Niere kann Vitamin D nicht mehr aktivieren (renale Osteopathie). Typisch sind Hypertonie und renale Anämie (Erythropoetinmangel), nicht Hypotonie oder Polyglobulie.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|9": {
+  "text": "Typisch sind ein erhöhtes Serum-Kreatinin (verminderte GFR) und eine renale Anämie durch Erythropoetinmangel. Kalium ist erhöht, die Kreatinin-Clearance erniedrigt, und die Hypertonie ist sekundär (renal).",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|10": {
+  "text": "Bei chronischer Niereninsuffizienz sammeln sich harnpflichtige Stoffe an (Urämie) und Kalium steigt (Hyperkaliämie). Hyperglykämie und Hypotonie gehören nicht zu den typischen Folgen (eher Hypertonie).",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|11": {
+  "text": "Typisch bei Niereninsuffizienz sind erhöhte Kreatininwerte und Ödeme durch Wasserretention. Büffelnacken gehört zum Cushing-Syndrom, Polyurie wäre allenfalls im Frühstadium zu erwarten.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|12": {
+  "text": "Die akute Glomerulonephritis ist eine Immunkomplexnephritis, meist nach Streptokokken-Infekt (Post-Streptokokken-, nicht Staphylokokken-Nephritis), und wird antibiotisch behandelt. Sie heilt meist aus und führt selten zur terminalen Niereninsuffizienz; sie ist keine typische Ersterkrankung.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|13": {
+  "text": "Albuminurie und Hämaturie ohne Bakterien mit Hypoproteinämie weisen auf eine glomeruläre Schädigung hin, also Glomerulonephritis. Bei Pyelonephritis oder Blasenentzündung wären Bakterien und Leukozyten nachweisbar.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|14": {
+  "text": "Streptokokkenangina kann lokal einen Tonsillarabszess verursachen und als Folgeerkrankung eine akute Glomerulonephritis (Immunkomplexe) auslösen. Rheumatische Erkrankungen betreffen eher Herzklappen/Endokard, nicht Perikarditis oder rheumatoide Arthritis.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|15": {
+  "text": "Starke Proteinurie mit Hämaturie, Hypoalbuminämie ohne Bakteriurie und Leukozyturie spricht für eine glomeruläre Erkrankung, hier chronische Glomerulonephritis; bei Pyelonephritis wären Bakterien und Leukozyten im Urin.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|16": {
+  "text": "Beim nephrotischen Syndrom gehen durch geschädigte Glomeruli viel Protein verloren (Proteinurie), das Plasma-Eiweiß sinkt und es entstehen Ödeme, z.B. Lidödeme. Hyperproteinämie wäre das Gegenteil; Hämaturie ist nephritisch.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|17": {
+  "text": "Geschwollene Beine und Lider mit Hämaturie, Proteinurie und erniedrigtem Gesamteiweiß sprechen für ein nephrotisches Syndrom mit Eiweißmangel (onkotische Ödeme). Die Kreatinin-Clearance ist noch normal, eine Herz- oder Lymphursache passt nicht zu den Harnbefunden.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|18": {
+  "text": "Kaliumsparende Diuretika wirken am distalen Tubulus/Sammelrohr (Aldosteronantagonisten bzw. Na⁺-Kanalblocker) und hemmen die tubuläre Kaliumsekretion. Sie verstärken die K⁺-Ausscheidung nicht, hemmen nicht die Filtration und werden meist oral gegeben.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|19": {
+  "text": "Saluretika steigern die Ausscheidung von Salz und Wasser; Carboanhydrasehemmer (Acetazolamid) werden heute nur noch gegen Glaukom eingesetzt. Furosemid ist ein starkes Schleifendiuretikum, Thiazide kombiniert man mit kaliumsparenden Mitteln, und Mannit ist ein Osmodiuretikum.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|20": {
+  "text": "Saluretika bzw. Salidiuretika steigern die Wasserausscheidung, und Torasemid ist ein Schleifendiuretikum. Kaliumsparer verursachen Hyperkaliämie, nicht Hypokaliämie; Aldosteronantagonisten führen zu Natriumverlust; Diuretika senken den Blutdruck.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|21": {
+  "text": "Schleifendiuretika hemmen den Na⁺/K⁺/2Cl⁻-Cotransport und führen zu Hypokaliämie und Hyponatriämie. Durch Flüssigkeitsverlust steigen Hämatokrit und Thrombosegefahr (nicht Senkung), der Blutdruck sinkt.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|22": {
+  "text": "Thiazide hemmen den Na⁺/Cl⁻-Cotransport: Folgen sind Hyponatriämie, Hypokaliämie und Exsikkose mit Hämatokritanstieg. Calcium wird dagegen retiniert (Hyperkalzämie), und Hyperkaliämie tritt nicht auf.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|23": {
+  "text": "Falsch sind a und c: Bei tiefer Beinvenenthrombose sind Diuretika wegen steigenden Hämatokrits und Thrombosegefahr nicht indiziert, und Triamteren plus Aldosteronantagonist sind beide kaliumsparend und würden zur Hyperkaliämie führen. Schleifendiuretika dagegen steigern die K⁺-Ausscheidung und wirken auch bei eingeschränkter Nierenfunktion.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|24": {
+  "text": "Aldosteronantagonisten (Spironolacton) verdrängen Aldosteron vom Rezeptor und sparen Kalium, daher Hyperkaliämie; sie können auch den Harnsäurespiegel erhöhen. Hypokaliämie ist die Wirkung anderer Diuretika.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|25": {
+  "text": "Thiazide sind mild wirksam und werden gern mit ACE-Hemmern und Sartanen kombiniert. Kaliumsparer oder Aldosteronantagonisten zusammen mit ACE-Hemmern bergen Hyperkaliämierisiko.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "0|26": {
+  "text": "Insulin verschiebt Kalium nach intrazellulär, und beim Conn-Syndrom (Aldosteronüberschuss) wird Kalium vermehrt ausgeschieden: Beides führt zur Hypokaliämie. Der Normalwert liegt bei etwa 3,5-5 mmol/l, die Erregbarkeit sinkt durch Hyperpolarisation, und Laxantien verstärken eher den Kaliumverlust.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|27": {
+  "text": "Laktatazidose ist eine Störung des Säure-Basen-Haushalts mit arteriellem pH unter 7,36. Sie entsteht durch Gewebehypoxie mit verstärkter anaerober Glykolyse, nicht aerober; daher sind b und e falsch.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|28": {
+  "text": "Generalisierte Ödeme sind Ausdruck einer Hyperhydratation. Diabetes insipidus, Nebennierenrinden-Überfunktion (Aldosteron: Wasserretention), vermehrtes ADH und Durchfall/Erbrechen führen zu Dehydratation bzw. umgekehrten Zuständen.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|29": {
+  "text": "Kryptorchismus ist ein nicht deszendierter Hoden (u.a. in der Bauchhöhle), und Erektionsstörungen können psychisch bedingt sein. Orchitis ist Hodenentzündung, Phimose führt nicht zu Hodenatrophie, das Prostataadenom ist gutartig.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|30": {
+  "text": "Corpus-luteum-Insuffizienz bedeutet Gestagenmangel und kann zu Fehlgeburten führen; Prolaktinüberschuss löst Galaktorrhoe aus. Myome wachsen durch Östrogen, Hypermenorrhoe ist eine verstärkte Blutung, das Scheidenmilieu ist sauer.",
+  "source": "Skript: Urogenitalsystem, Sexualhormone komplett BB.pdf, S. 3"
+ },
+ "0|31": {
+  "text": "Ovarialinsuffizienz kann die Fertilität stören, und wiederholte Adnexitiden schädigen die Eileiter (Eileiterschwangerschaft, Sterilität). Amenorrhoe heißt ausbleibende Blutung, Myome sind gutartig, Osteoporose entsteht durch Östrogenmangel.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "0|32": {
+  "text": "Die Minipille enthält nur ein niedrig dosiertes Gestagen, muss pünktlich und täglich ohne Pause genommen werden und erhöht die Viskosität des Zervixsekrets. Sie verhindert den Eisprung nicht sicher und ist kein Androgenpräparat.",
+  "source": "Skript: Urogenitalsystem, Sexualhormone komplett BB.pdf, S. 3"
+ },
+ "0|33": {
+  "text": "Kombinationspräparate enthalten Östrogen plus Gestagen, ein Intrauterinsystem gibt Gestagen aus einem T-förmigen Kunststoffträger ab. Die Minipille ist ein reines Gestagenpräparat, und die Mikropille definiert sich über den niedrigen Östrogenanteil (unter 50 µg).",
+  "source": "Skript: Urogenitalsystem, Sexualhormone komplett BB.pdf, S. 2-3"
+ },
+ "0|34": {
+  "text": "Falsch ist b: Infertilität wird bereits nach einem Jahr erfolglosen Versuchs angenommen, nicht erst nach fünf Jahren. Die anderen Aussagen sind korrekt (Hodenhochstand, Refertilisierung nach Vasektomie, ähnliche Ursachenverteilung bei Mann und Frau).",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "1|1": {
+  "text": "Zystitis = Blasenentzündung, Urethritis = Harnröhre, Ureteritis = Harnleiter, Pyelonephritis = Nierenbecken, Prostatitis = Vorsteherdrüse.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "1|2": {
+  "text": "Furosemid hemmt den Na⁺/K⁺/2Cl⁻-Cotransport in der Henle-Schleife, Triamteren und Spironolacton wirken im spätdistalen Tubulus/Sammelrohr, Hydrochlorothiazid im frühdistalen Tubulus, Mannit osmotisch im proximalen Tubulus. Die Buchstaben ergeben sich aus der Abbildung.",
+  "source": "Skript: Urogenitalsystem, Diuretika Tab.kurz.pdf, S. 1"
+ },
+ "1|3": {
+  "text": "Diarrhöe führt zu Bicarbonatverlust und starker Laktatanstieg zu H⁺-Last: metabolische Azidose. Erbrechen verliert Magensäure: metabolische Alkalose. Hyperventilation (CO₂ sinkt): respiratorische Alkalose; Hypoventilation: respiratorische Azidose.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "1|4": {
+  "text": "Morphin dämpft das Atemzentrum, ebenso zentraler Atemantrieb mangelhaft: respiratorische Azidose. Lungenfibrose führt über Hypoxie zu Hyperventilation (respiratorische Alkalose), Bulimie durch Erbrechen zu metabolischer Alkalose, Ketoazidose zu metabolischer Azidose.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "1|5": {
+  "text": "Salpingitis = Eileiterentzündung, Epididymitis = Nebenhoden, Urethritis = Harnröhre, Orchitis = Hoden, Kolpitis = Scheide.",
+  "source": "Lehrbuchwissen Physiologie/Pathophysiologie (Skript deckt das Thema nicht ab)"
+ },
+ "1|6": {
+  "text": "Tokolytika erschlaffen den Uterus, Mutterkornalkaloide lösen Uteruskontraktionen aus, Testosteron steigert die Eiweißsynthese (anabol), Androgenrezeptor-Antagonisten (Flutamid, Bicalutamid) hemmen das Prostata-Karzinom, SERM (Tamoxifen) hemmen Mammakarzinome.",
+  "source": "Skript: Urogenitalsystem, Sexualhormone komplett BB.pdf, S. 1-3"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "0|1": {
+  "text": "Die Irismuskeln werden antagonistisch gesteuert: M. sphincter pupillae über den Parasympathikus, M. dilatator pupillae über den Sympathikus. Der Ziliarmuskel stellt durch Änderung der Linsenwölbung die Akkommodation (Nah/Fern) ein. Stäbchen dienen dem Hell-Dunkel-Sehen, Farben sehen die Zapfen.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|2": {
+  "text": "Die Hornhaut hat im lichtbrechenden Apparat die größte Brechkraft bzw. stärkste Krümmung. Die Bindehaut kleidet die Lidinnenseite aus und schlägt auf den vorderen Teil der Lederhaut um. Der Augapfel hat drei Augenhäute (nicht fünf), vier gerade und zwei schräge äußere Augenmuskeln, und der Glaskörper ist gefäßlos.",
+  "source": "Internet: de.wikipedia.org – Auge (https://de.wikipedia.org/wiki/Auge)"
+ },
+ "0|3": {
+  "text": "Beim Blick in die Ferne ist der Ziliarmuskel entspannt, die Zonulafasern sind gespannt und die Linse ist abgeflacht. Kontraktion des Ziliarmuskels und entspannte Zonulafasern gehören dagegen zur Nahakkommodation (gewölbte Linse).",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|4": {
+  "text": "Der Sehfarbstoff Rhodopsin besteht aus Opsin und Retinal, einem Derivat von Vitamin A. Ohne Vitamin A kann der Sehfarbstoff daher nicht gebildet werden.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|5": {
+  "text": "Iris ist der Fachbegriff für die Regenbogenhaut. Zur Orientierung: Netzhaut = Retina, Lederhaut = Sklera, Hornhaut = Kornea, Bindehaut = Konjunktiva.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|6": {
+  "text": "Adaptation ist die Anpassung an Hell und Dunkel (nicht an Nah und Fern); sie erfolgt über Pupillenverengung bzw. -erweiterung durch die Irismuskeln. Bei Dunkelheit wird der M. dilatator pupillae vom Sympathikus aktiviert, die Pupille wird weit (Mydriasis). Die Pupille ist eine Öffnung der Iris, nicht der Cornea.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|7": {
+  "text": "Nahakkommodation erfordert einen angespannten Ziliarmuskel (gewölbte Linse), deshalb ist Nahsehen, etwa bei Bildschirmarbeit, anstrengend. Der Ziliarmuskel wird parasympathisch gesteuert. Bei Nahobjekten verlaufen die Strahlen divergent, die Brechkraft muss höher sein.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|8": {
+  "text": "Bei Fernakkommodation ist der Ziliarmuskel entspannt, die Zonulafasern sind gespannt und die Linse ist abgeflacht. Bei Dunkelheit kommt es zur Mydriasis durch den sympathisch gesteuerten M. dilatator pupillae, dessen Fasern dann angespannt sind; Miosis ist die enge Pupille bei Helligkeit.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|9": {
+  "text": "Zum Innenohr gehören die Cochlea mit dem Corti-Organ und der Vorhoftreppe (Scala vestibuli) sowie Vorhof und Bogengänge. Paukenhöhle, Ohrtrompete und Gehörknöchelchen (Steigbügel) zählen zum Mittelohr.",
+  "source": "Internet: de.wikipedia.org – Ohr (https://de.wikipedia.org/wiki/Ohr)"
+ },
+ "0|10": {
+  "text": "Frequenz und Wellenlänge sind umgekehrt proportional (Schallgeschwindigkeit = Frequenz mal Wellenlänge). Die Schmerzgrenze liegt bei etwa 120 bis 130 dB. Hörbar sind etwa 20 Hz bis 20 kHz; höhere Frequenz bedeutet höhere Tonhöhe, und die Lautstärke hängt von der Amplitude ab.",
+  "source": "Internet: de.wikipedia.org – Schall (https://de.wikipedia.org/wiki/Schall)"
+ },
+ "0|11": {
+  "text": "Die Gehörknöchelchen in der Paukenhöhle leiten den Schall weiter und verstärken ihn. Das Corti-Organ in der Cochlea leitet seine Signale über den N. cochlearis als Teil des achten Hirnnervs (N. vestibulocochlearis) weiter. Das Innenohr liegt im Felsenbein, die Paukentreppe gehört zur Cochlea, und der Steigbügel sitzt am ovalen Fenster.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|12": {
+  "text": "Das Gleichgewichtsorgan (Bogengänge, Vorhof) liegt im Innenohr, nicht in der Medulla oblongata; seine Signale laufen über den N. vestibularis zum Hirnstamm und Kleinhirn. Die Aussagen zu Ampullen, Endolymphe und gallertartiger Membran sind richtig.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|13": {
+  "text": "Der Riechnerv ist der Nervus olfactorius (I), der von der Riechschleimhaut zum Bulbus olfactorius zieht. Der N. opticus ist der Sehnerv, der N. vestibulocochlearis der Hör- und Gleichgewichtsnerv.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|14": {
+  "text": "Riechen ist die olfaktorische Wahrnehmung, und die Riechinformation wird auch zum limbischen System und Hypothalamus weitergeleitet (emotionale Wirkung von Gerüchen). Riechzellen nehmen nur chemische Reize wahr, die Riechschleimhaut liegt im oberen Nasenraum, und der Mensch kann sehr viele Gerüche unterscheiden.",
+  "source": "Internet: de.wikipedia.org – Geruchssinn (https://de.wikipedia.org/wiki/Geruchssinn)"
+ },
+ "0|15": {
+  "text": "Primäre Sinneszellen wandeln Reize in elektrische Signale für das ZNS um, und die Reizerfassung der Haut heißt Oberflächensensibilität. Die Retina hat Stäbchen und Zapfen (keine Haarzellen), die Stäbchen sind lichtempfindlicher als die Zapfen, und die Ohrtrompete verbindet das Mittelohr (nicht das Innenohr) mit dem Rachen.",
+  "source": "Internet: de.wikipedia.org – Sinnesorgan (https://de.wikipedia.org/wiki/Sinnesorgan)"
+ },
+ "0|16": {
+  "text": "Auf der Zunge liegen neben Geschmackssinneszellen auch Tast- und Schmerzsensoren, und der adäquate Reiz für das Hören sind Luftschwingungen bestimmter Frequenz und Intensität. Es gibt fünf Geschmacksqualitäten einschließlich süß, Nozizeptoren reagieren auf Schmerzreize und Merkelzellen auf Druck.",
+  "source": "Internet: de.wikipedia.org – Sinnesorgan (https://de.wikipedia.org/wiki/Sinnesorgan)"
+ },
+ "0|17": {
+  "text": "Die Tiefensensibilität erfasst im Bewegungsapparat Muskelspannung und Gelenkstellung. Die Oberflächensensibilität der Haut umfasst Mechano-, Thermo- und Schmerzrezeptoren. Hörsinneszellen sind Haarzellen im Corti-Organ; Vater-Pacini-Körperchen sind Vibrationsrezeptoren der Subcutis.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "0|18": {
+  "text": "Afferente (sensible) Nerven sowie Hirnnerven wie N. opticus und N. glossopharyngeus leiten Informationen zum Gehirn hin. Motorische bzw. efferente Nerven leiten dagegen Befehle vom ZNS zur Peripherie weg.",
+  "source": "Internet: de.wikipedia.org – Nervensystem (https://de.wikipedia.org/wiki/Nervensystem)"
+ },
+ "1|1": {
+  "text": "Kornea = Hornhaut, Konjunktiva = Bindehaut, Retina = Netzhaut, Choroidea = Aderhaut, Macula lutea = gelber Fleck, Ort des schärfsten Sehens.",
+  "source": "Skript: Video Sinnesorgane Skript.docx"
+ },
+ "1|2": {
+  "text": "Die Ohrtrompete (Eustachische Röhre) verbindet die Paukenhöhle mit dem Rachen. Das Trommelfell trennt Außen- und Mittelohr. Die Kette der Gehörknöchelchen verläuft von Hammer (am Trommelfell) über den Amboss zum Steigbügel am ovalen Fenster; die Buchstaben folgen der Beschriftung der Abbildung.",
+  "source": "Internet: de.wikipedia.org – Ohr (https://de.wikipedia.org/wiki/Ohr)"
+ }
+}

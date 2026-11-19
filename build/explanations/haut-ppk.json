@@ -1,0 +1,82 @@
+{
+ "0|1": {
+  "text": "Primäreffloreszenzen entstehen unmittelbar aus dem Krankheitsprozess auf gesunder Haut, z. B. Blase (Bulla) und Mitesser (Komedo). Erosion, Schuppe und Nekrose sind sekundär, also Folgen oder spätere Stadien.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 33"
+ },
+ "0|2": {
+  "text": "Sekundäreffloreszenzen entwickeln sich aus Primäreffloreszenzen oder durch äußere Schädigung: Kruste und Rhagade (Einriss). Quaddel, Papel und Fleck sind Primäreffloreszenzen.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 33"
+ },
+ "0|3": {
+  "text": "Dekubitus ist das Druckgeschwür („Wundliegen“), das vor allem bettlägerige Patienten betrifft. Die anderen Optionen beschreiben Komedonen, Ohrenschmalz, Subkutis bzw. Schwangerschaftsstreifen.",
+  "source": "Skript: Haut_V2.pdf, S. 37"
+ },
+ "0|4": {
+  "text": "Gefragt sind die falschen Aussagen: Neurodermitis (atopisches Ekzem) ist ein endogenes, kein exogenes Ekzem. Sie bessert sich meist mit zunehmendem Alter und nimmt nach der Menopause nicht typischerweise zu. Atopie, Beginn in der Kindheit und nächtlicher Juckreiz sind typisch.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 35"
+ },
+ "0|5": {
+  "text": "Dermatomykosen sind Pilzerkrankungen (Tinea, Soor/Candidose). Karbunkel (mehrere Furunkel) sind bakterielle Pyodermien, Warzen sind virusbedingt.",
+  "source": "Skript: Haut_V2.pdf, S. 35"
+ },
+ "0|6": {
+  "text": "Candida albicans ist ein Hefepilz (Sprosspilz), kein Dermatophyt, Schimmelpilz, Virus oder Bakterium. Er verursacht Candidose, z. B. Mundsoor.",
+  "source": "Skript: Haut_V2.pdf, S. 35"
+ },
+ "0|7": {
+  "text": "Glucocorticoide und Immunsuppressiva dämpfen die Immunabwehr und begünstigen so die Vermehrung von Candida (Soor). Diuretika, Alpha- und Beta-Blocker haben diesen Effekt nicht.",
+  "source": "Skript: Haut_V2.pdf, S. 35"
+ },
+ "0|8": {
+  "text": "Gefragt ist die falsche Aussage: Psoriasis vulgaris ist bei Kleinkindern selten. Sie ist eine häufige (3-5 %), multifaktorielle Autoimmun-Dermatose, teils mit Gelenkbeteiligung (Psoriasis-Arthritis).",
+  "source": "Skript: Haut_V2.pdf, S. 35, 36"
+ },
+ "0|9": {
+  "text": "Falsch sind c und e: Das nummuläre Ekzem ist nicht die Neurodermitis (diese heißt atopisches Ekzem), und infektiöse Warzen entstehen durch Viren (HPV), nicht durch Pilze. Pyodermien, Akne und Blasen bei Verbrennung 2. Grades stimmen.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 35"
+ },
+ "0|10": {
+  "text": "Falsch ist d: Paronychie ist die Entzündung des Nagelbetts/Nagelwalls, die Entzündung der Talgdrüsen-Haarfollikel-Einheit heißt Akne bzw. Follikulitis. Die übrigen Aussagen sind korrekt.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 35"
+ },
+ "0|11": {
+  "text": "Akne entsteht unter Beteiligung von Propionibakterien, und humane Papillomviren verursachen Warzen. Falsch: Erythem, Papeln und Bläschen sind beim Ekzem Primäreffloreszenzen, Pyodermien machen meist Staphylokokken/Streptokokken, und das Kontaktekzem ist ein eigenes Ekzem (allergisch Typ IV), keine Psoriasis.",
+  "source": "Skript: Haut_V2.pdf, S. 32, 35"
+ },
+ "0|12": {
+  "text": "Borreliose ist eine bakterielle, durch Zecken übertragene Erkrankung. Frühsymptom ist das Erythema migrans, später können z. B. Arthritis auftreten. Therapie sind Antibiotika, nicht Interferon, und Mücken sind nicht der Überträger.",
+  "source": "Skript: Haut_V2.pdf, S. 37"
+ },
+ "0|13": {
+  "text": "Pusteln sind das Leitsymptom bakterieller Hautentzündungen (Pyodermie). Unter Cortison, das die lokale Abwehr dämpft, hat sich das Ekzem bakteriell infiziert und verschlechtert.",
+  "source": "Skript: Haut_V2.pdf, S. 35"
+ },
+ "0|14": {
+  "text": "Eine Phlegmone ist eine sich flächenhaft ausbreitende, infiltrierende eitrige Entzündung in tieferen Hautschichten oder darunter. Sie ist keine Höhle wie der Abszess.",
+  "source": "Skript: Haut_V2.pdf, S. 36"
+ },
+ "0|15": {
+  "text": "Herpes zoster (Gürtelrose) ist eine Viruserkrankung: Varizella-Zoster-Viren persistieren in Spinalganglien, und die Erkrankung ist oft mit heftigen brennenden Schmerzen verbunden. Sie ist weder bakteriell noch eine Pilzerkrankung und heilt nicht immer rasch von selbst ab.",
+  "source": "Skript: Haut_V2.pdf, S. 35, 36"
+ },
+ "0|16": {
+  "text": "Scharf begrenzte, gerötete und schuppende Herde an den Streckseiten zusammen mit Tüpfelnägeln sind typisch für Psoriasis vulgaris (Schuppenflechte).",
+  "source": "Skript: Haut_V2.pdf, S. 35, 36"
+ },
+ "0|17": {
+  "text": "Gefragt ist die falsche Aussage: Lupus erythematodes ist eine Autoimmunerkrankung mit Autoantikörpern, schmetterlingsförmigem Gesichtserythem und möglicher Organbeteiligung, betrifft aber überwiegend Frauen, nicht häufiger Männer.",
+  "source": "Skript: Haut_V2.pdf, S. 35"
+ },
+ "0|18": {
+  "text": "Stress, genetische Faktoren, Zytostatika und hormonelle Schwankungen fördern Haarausfall (Effluvium/Alopezie). Seltenes Haarewaschen löst ihn nicht aus.",
+  "source": "Skript: Haut_V2.pdf, S. 37"
+ },
+ "0|19": {
+  "text": "Falsch ist a: In entzündeten Hautgebieten ist die Barriere gestört, die Resorption also erhöht, nicht erniedrigt. Die übrigen Aussagen (Hornschicht als Depot, Harnstoff und amphiphile Zubereitungen verbessern Resorption, Altersabhängigkeit) stimmen.",
+  "source": "Skript: Haut_V2.pdf, S. 36"
+ },
+ "0|20": {
+  "text": "Bei entzündlichen Hauterkrankungen kommen Antibiotika, Antipruriginosa, Antimykotika und Glucocorticoide in Betracht. Paracetamol ist ein Schmerz-/Fiebermittel ohne antientzündlichen Effekt und wird in der Dermatologie hier eher nicht gewählt.",
+  "source": "Skript: Haut_V2.pdf, S. 36"
+ }
+}

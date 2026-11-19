@@ -2,6 +2,7 @@ import { useState } from 'react'
 import clsx from 'clsx'
 import { useContent } from '../lib/store'
 import { db } from '../lib/db'
+import { scheduleSync } from '../lib/sync'
 import { OriginalImage, SolutionSheet } from '../components/Original'
 import { Empty } from '../components/ui'
 import type { Question } from '../lib/types'
@@ -45,8 +46,9 @@ function ReviewItem({ q }: { q: Question }) {
 
   const confirm = async () => {
     await db.reviews.put({ qid: q.id, confirmed: true, solution: needsKey ? parsed : undefined, t: Date.now() })
+    scheduleSync(300)
   }
-  const undo = async () => db.reviews.delete(q.id)
+  const undo = async () => { await db.reviews.delete(q.id); scheduleSync(300) }
 
   return (
     <div className={clsx('card space-y-4 p-5', r?.confirmed && 'opacity-70')}>

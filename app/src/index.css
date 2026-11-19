@@ -2,112 +2,84 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Light theme only (design system: ui-ux-pro-max "pharma / healthcare": calm teal, Figtree, high contrast). */
 :root {
-  --bg: 246 247 249;
+  --bg: 244 247 249;
   --surface: 255 255 255;
-  --subtle: 240 242 245;
-  --line: 225 229 235;
-  --ink: 24 31 42;
-  --muted: 102 112 128;
-  --accent: 47 93 138;
-  --accent-soft: 229 237 246;
-  --good: 31 122 90;
-  --good-soft: 225 243 236;
-  --bad: 180 58 58;
-  --bad-soft: 250 232 232;
-  --warn: 160 108 20;
-  --warn-soft: 251 241 220;
+  --subtle: 236 241 245;
+  --line: 217 225 232;
+  --ink: 15 32 45;
+  --muted: 84 99 115;
+  --accent: 14 116 144;       /* teal 700 – 5.4:1 on white */
+  --accent-soft: 224 242 247;
+  --good: 22 163 74;          /* strong green */
+  --good-ink: 21 128 61;
+  --good-soft: 220 252 231;
+  --bad: 220 38 38;           /* strong red */
+  --bad-ink: 185 28 28;
+  --bad-soft: 254 226 226;
+  --warn: 180 83 9;
+  --warn-soft: 254 243 199;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --bg: 15 18 24;
-    --surface: 23 27 35;
-    --subtle: 31 36 46;
-    --line: 45 52 64;
-    --ink: 232 236 242;
-    --muted: 148 158 174;
-    --accent: 125 170 215;
-    --accent-soft: 33 48 66;
-    --good: 98 196 155;
-    --good-soft: 22 50 40;
-    --bad: 235 120 120;
-    --bad-soft: 62 30 32;
-    --warn: 226 178 92;
-    --warn-soft: 58 46 22;
-    color-scheme: dark;
-  }
-}
-:root[data-theme='dark'] {
-  --bg: 15 18 24;
-  --surface: 23 27 35;
-  --subtle: 31 36 46;
-  --line: 45 52 64;
-  --ink: 232 236 242;
-  --muted: 148 158 174;
-  --accent: 125 170 215;
-  --accent-soft: 33 48 66;
-  --good: 98 196 155;
-  --good-soft: 22 50 40;
-  --bad: 235 120 120;
-  --bad-soft: 62 30 32;
-  --warn: 226 178 92;
-  --warn-soft: 58 46 22;
-  color-scheme: dark;
-}
-
-html, body, #root { min-height: 100%; }
-html { font-size: 100%; }
+html { font-size: 100%; overflow-x: clip; }
+html, body, #root { min-height: 100%; max-width: 100%; }
 body {
   @apply bg-bg text-ink font-sans antialiased;
   line-height: 1.5;
-  font-optical-sizing: auto;
+  overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
-  /* ease light/dark switches instead of an abrupt brightness jump */
-  transition: background-color 200ms ease, color 200ms ease;
+  -webkit-text-size-adjust: 100%;
 }
-/* size-specific tracking: tighten large text, keep body neutral */
 h1 { letter-spacing: -0.022em; line-height: 1.15; }
 h2 { letter-spacing: -0.012em; line-height: 1.3; }
+/* long German compound words must wrap instead of widening the page */
+p, h1, h2, h3, li, span, button, label { overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
 
-/* translucent chrome: content scrolls underneath, no hard divider */
+:focus-visible { outline: 3px solid rgb(var(--accent) / 0.55); outline-offset: 2px; }
+
 .chrome {
-  background: rgb(var(--bg) / 0.72);
+  background: rgb(255 255 255 / 0.82);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
 }
-.chrome-top { box-shadow: 0 1px 0 rgb(var(--line) / 0.6); }
-.chrome-bottom { box-shadow: 0 -1px 0 rgb(var(--line) / 0.6); }
+.chrome-top { box-shadow: 0 1px 0 rgb(var(--line)); }
+.chrome-bottom { box-shadow: 0 -1px 0 rgb(var(--line)); }
 @media (prefers-reduced-transparency: reduce) {
-  .chrome { background: rgb(var(--bg)); backdrop-filter: none; -webkit-backdrop-filter: none; }
-}
-@media (prefers-contrast: more) {
-  .card { border-color: rgb(var(--muted)); }
+  .chrome { background: rgb(var(--surface)); backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
 
-/* progress segments move on the compositor only */
 .bar-seg { transition: transform 300ms var(--ease-out); }
 
 @layer components {
-  .card { @apply bg-surface border border-line rounded-2xl; }
-  .press { transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease; }
+  .card { @apply rounded-2xl border border-line bg-surface; box-shadow: 0 1px 2px rgb(15 32 45 / 0.05); }
+  .press { cursor: pointer; transition: transform 160ms var(--ease-out), background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease; }
   .press:active { transform: scale(0.97); transition-duration: 100ms; }
-  .btn { @apply press inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl px-4 py-2.5 text-sm font-semibold select-none disabled:opacity-40 disabled:pointer-events-none; }
-  .btn-primary { @apply btn bg-accent text-white dark:text-bg hover:brightness-110; }
+  .btn { @apply press inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-center text-[15px] font-semibold select-none disabled:cursor-default disabled:opacity-40 disabled:pointer-events-none; }
+  .btn-primary { @apply btn bg-accent text-white hover:brightness-110; }
   .btn-ghost { @apply btn bg-subtle text-ink hover:bg-line; }
   .btn-outline { @apply btn border border-line bg-surface hover:bg-subtle; }
-  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
   .label { @apply text-xs font-semibold uppercase tracking-wide text-muted; }
 }
 
-/* feedback panel: arrives fast (system responding), no movement for reduced motion */
+/* bottom sheet: slides up from the bottom edge, fast */
+.sheet { transition: transform 260ms var(--ease-drawer); }
+@starting-style { .sheet { transform: translateY(100%); } }
+.scrim { transition: opacity 200ms ease; }
+@starting-style { .scrim { opacity: 0; } }
+
 .fade-in { transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
-@starting-style { .fade-in { opacity: 0; transform: translateY(4px) scale(0.99); } }
+@starting-style { .fade-in { opacity: 0; transform: translateY(4px); } }
 
 @media (prefers-reduced-motion: reduce) {
   .press:active { transform: none; }
+  .sheet { transition: opacity 150ms ease; }
+  @starting-style { .sheet { transform: none; opacity: 0; } }
   .fade-in { transition: opacity 150ms ease; }
   @starting-style { .fade-in { opacity: 0; transform: none; } }
   .bar-seg { transition: none; }

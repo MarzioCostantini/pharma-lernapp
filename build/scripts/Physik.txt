@@ -1,0 +1,3327 @@
+
+
+######## DATEI: Skript Physik.pdf (53 Seiten, 0 ohne Text)
+
+--- Skript Physik.pdf · Seite 1 ---
+ 
+ 
+1
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Einleitende Informationen und Hinweise 
+ 
+ 
+ 
+Grundlagen der Physik 
+Der § 3 der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Pharmareferent /Geprüfte Pharmareferentin nennt für den 
+Fortbildungsgang folgende 4 Qualifikationsbereiche: 
+ 
+1. Naturwissenschaftliche und medizinische Grundlagen 
+2. Pharmakologie, Pharmakotherapie und Krankheitsbilder 
+3. Arzneimittelrecht, Gesundheitsmanagement und –ökonomie 
+4. Kommunikation, Pharmamarkt, Pharmamarketing 
+ 
+Die Qualifikationsbereiche 1 bis 3 werden durch die IHK schriftlich in Papier- oder elektronischer Form geprüft. 
+Für den Qualifikationsbereich 4 erfolgt die Prüfung bei der IHK mündlich im Rahmen eines Fachgesprächs. 
+Den ausführlichen Ablauf und weitere Details zu den Prüfungen entnehmen Sie bitte der oben genannten Verordnung  unter 
+https://www.bmbf.de/upload_filestore/upload/fvo_pdf/17_11_30_Pharmareferent.pdf  
+Die Inhalte des vorliegenden Skripts sind Gegenstand des farblich hervorgehobenen Qualifikationsbereiches. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 2 ---
+ 
+ 
+2
+ 
+Zur Bearbeitung Ihres Skripts: 
+ 
+ 
+ 
+Hier steht die Thematik… 
+ 
+eine fett gedruckte Überschrift leitet die Thematik des folgenden  Lernabschnittes ein. Im 
+ Inhaltsverzeichnis Ihres Skripts finden Sie diese Überschriften wieder. 
+ 
+ 
+Der Rahmenplan der DIHK nennt auf der Grundlage der Verordnung über die Prüfung zum 
+anerkannten Abschluss Geprüfter Pharmareferent / Geprüfte Pharmareferentin für die einzelnen 
+Lerninhalte die entsprechenden Lernziele in Form der so genannten Anwendungstaxonomien. In 
+Anlehnung hieran nennt das Skript diese Lernziele ebenfalls einleitend zu Beginn eines Kapitels: 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Anwendungstaxonomien des Rahmenplanes der DIHK beschreiben handlungsorientiert, wie 
+und in welchem Umfang die Qualifikationselemente in die Tätigkeiten des Geprüften 
+Pharmareferenten/der Geprüften Pharmareferentin eingehen. Sie sind auf das Ziel hin formuliert, 
+also den Abschluss Geprüfter Pharmareferent/Geprüfte Pharmareferentin. Dabei werden drei 
+Ebenen unterschieden: 
+ 
+♦ WISSEN 
+ 
+beschreibt den Erwerb von Kenntnissen (Daten, Fakten,  
+ 
+ 
+ 
+Sachverhalte), die notwendig sind, um Zusammenhänge zu  
+ 
+ 
+ 
+verstehen. 
+♦ VERSTEHEN  
+beschreibt das Erkennen und Verinnerlichen von  
+ 
+ 
+ 
+Zusammenhängen, um komplexe Aufgabenstellungen und  
+ 
+ 
+ 
+Problemfälle einer Lösung zuführen zu können. 
+♦ ANWENDEN  
+beschreibt die aus dem Verstehen der Zusammenhänge  
+ 
+ 
+ 
+resultierende Fähigkeit zu sach- und fachgerechtem Handeln. 
+ 
+Die Zuordnung der Anwendungstaxonomie sieht wie folgt aus: 
+♦ WISSEN 
+ 
+kennen, überblicken 
+♦ VERSTEHEN  
+ableiten, analysieren, auswerten, begründen, beurteilen,  
+ 
+ 
+ 
+bewerten, einordnen, einsehen, … 
+♦ ANWENDEN  
+abstimmen, anleiten, aufbereiten, ausüben, auswählen, 
+ 
+ 
+ 
+beachten, bearbeiten, beherrschen, berechnen,  
+ 
+ 
+ 
+berücksichtigen, darstellen, definieren, durchführen,  
+ 
+ 
+ 
+einleiten, einsetzen, einweisen, entwerfen, entwickeln,  
+ 
+ 
+ 
+erarbeiten, ergreifen, … 
+ 
+Indem Sie sich die Lernziele und die Bedeutung der Begriffe aus der Anwendungstaxonomie 
+bewusst machen, erfassen Sie die Tiefe und den Umfang, mit dem die nachfolgenden Inhalte des 
+jeweiligen Kapitels zu bearbeiten sind. 
+ 
+ 
+ 
+ 
+ 
+ 
+erläutern 
+Lernziele 1. Kapitel: 
+ 
+Text 
+
+--- Skript Physik.pdf · Seite 3 ---
+ 
+ 
+3
+Was ist Physik?  
+ 
+Nennen Sie wichtige Teilgebiete der 
+Physik!  
+Der gelb umrandete Text zu Beginn eines Kapitels (rechts) 
+beinhaltet Übungsfragen zum jeweiligen Themenabschnitt, 
+die Sie nach der Bearbeitung zur Überprüfung Ihres 
+Verständnisses beantworten können. 
+ 
+Die Antworten entnehmen Sie dem Text! 
+ 
+ 
+ 
+ 
+Ein rot umrandetes Kästchen verweist auf thematisch 
+ 
+bedeutsame Schlagworte, deren Bedeutung Ihnen nach 
+ 
+der Bearbeitung des Textes geläufig sein sollte. Sie sollten 
+ 
+in der Lage sein, die Frage: „Was bedeutet das Schlagwort  
+xyz?“ beantworten zu können. Bei der Erklärung solcher Schlagworte handelt es sich meistens um 
+kurze Definitionen. 
+ 
+Für das Gesamtverständnis wichtige Worte oder Wortgruppen können fett-schwarz hinterlegt sein. 
+Sie können natürlich selbst weitere für Sie als wichtig erscheinende Textpassagen individuell 
+kennzeichnen, z.B. indem Sie den Text mit einem Marker farblich hinterlegen. 
+ 
+Außerdem finden Sie in Ihren Skripts manchmal markierte Internetlinks. Diesen geht  der folgende 
+Hinweis voraus: 
+ 
+ 
+ 
+ 
+ 
+z. B.: http://www.google.de  
+ 
+ 
+ 
+ 
+ 
+ 
+Am Ende eines jeden Kapitels fasst Ihr Skript nochmals wichtige Lerninhalte in Bezug auf die 
+eingangs genannten Lernziele in einem Textkasten zusammen.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Beispiel 
+ 
+Ergänzende Informationen oder Bildmaterial finden Sie auf den Internetseiten des 
+folgenden Links: 
+Zusammenfassung 1. Kapitel 
+
+--- Skript Physik.pdf · Seite 4 ---
+ 
+ 
+4
+Bitte beachten Sie: 
+ 
+Dieses vorliegende Skript ist zur Nutzung im Rahmen des Fortbildungsganges zum Geprüften 
+Pharmareferenten bei der Pharmaakademie geeignet. 
+ 
+Quellenangaben wie Literaturhinweise und Links befinden sich zusammengefasst auf der(n) letzten 
+Seite(n) dieses Unterrichtsmittels. 
+ 
+Die Pharmaakademie ist nach besten Kräften bemüht, in diesem Skript nur Zutreffendes und 
+aktuelle Informationen anzubieten. Eine Garantie für die Vollständigkeit oder Richtigkeit dieser 
+Informationen können wir jedoch nicht übernehmen. 
+ 
+ 
+ 
+Das vorliegende Skript der Pharmaakademie enthält Links zu Webseiten. Die 
+ 
+Pharmaakademie ist für die Datenschutz-Policies oder den Inhalt dieser Webseiten nicht 
+ 
+verantwortlich. Deren Nutzung erfolgt somit auf eigenes Risiko des Nutzers. 
+ 
+Bei der Ansprache von Personen, Berufs- oder Amtsbezeichnungen wurde meistens nur das 
+männliche Substantiv im Text verwendet, um einen besseren Lesefluss zu ermöglichen. 
+Selbstverständlich sind in den entsprechenden Fällen im Sinne der Gleichberechtigung auch alle 
+weiblichen Personen, Berufs- oder Amtsbezeichnungen gemeint. Gleiches gilt im Einzelfall auch 
+umgekehrt. 
+Für Ihr Verständnis danken wir Ihnen. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 5 ---
+ 
+ 
+5
+Inhalt 
+Kapitel 1 Grundlagen und Basisgrößen ....................................................................................................................................... 6 
+Was ist Physik............................................................................................................................................................................................... 7 
+Skalare und Vektoren ............................................................................................................................................................................... 8 
+SI-Einheitensystem .................................................................................................................................................................................... 9 
+Länge ........................................................................................................................................................................................................... 11 
+Lichtstärke.................................................................................................................................................................................................. 12 
+Masse ........................................................................................................................................................................................................... 13 
+Stoffmenge ................................................................................................................................................................................................ 14 
+Stromstärke ............................................................................................................................................................................................... 15 
+Temperatur und Aggregatzustände ............................................................................................................................................... 16 
+Zeit ................................................................................................................................................................................................................ 19 
+ 
+Kapitel 2 Abgeleitete physikalische Größen .......................................................................................................................... 21 
+Fläche und Volumen .............................................................................................................................................................................. 22 
+Geschwindigkeit und Beschleunigung .......................................................................................................................................... 23 
+Kraft .............................................................................................................................................................................................................. 25 
+Energie und Arbeit ................................................................................................................................................................................. 26 
+Mechanische Leistung .......................................................................................................................................................................... 27 
+Druck ............................................................................................................................................................................................................ 28 
+Dichte und Konzentration ................................................................................................................................................................... 29 
+Elektrischer Widerstand und Spannung ........................................................................................................................................ 31 
+Elektrische Energie und Leistung ..................................................................................................................................................... 33 
+ 
+Kapitel 3 Medizinisch relevante Teilgebiete der Physik .................................................................................................. 37 
+Akustik - Schall ......................................................................................................................................................................................... 38 
+Optik - Licht ............................................................................................................................................................................................... 41 
+Ionenstrom ................................................................................................................................................................................................ 47 
+Röntgenstrahlung / Radioaktive Strahlung .................................................................................................................................. 48 
+Zusammenfassung zur bildgebenden Diagnostik .................................................................................................................... 51 
+Literaturverzeichnis:............................................................................................................................................................................... 53 
+Linkverzeichnis: ....................................................................................................................................................................................... 53 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 6 ---
+ 
+ 
+6
+ 
+Physik 
+ 
+Der Rahmenplan formuliert für die Thematik dieses Skripts folgende Zielsetzung: 
+„Es sollen Grundkenntnisse, die zum Verständnis der anderen Lernbereiche erforderlich sind, 
+vermittelt werden. Physikalische Grundlagen sind insoweit zu vermitteln, wie sie für das Verständnis 
+biologischer, pharmazeutischer und pharmakologischer Prozesse erforderlich sind.“ 
+Anmerkung: Das vorliegende Skript „Grundlagen der Physik“ vermittelt auch Lerninhalte, wie sie für 
+das grundlegende Verständnis der Funktionsweise des Auges und des Ohres im Seminar 
+„Sinnessystem“ erforderlich sind.  
+ 
+Kapitel 1 Grundlagen und Basisgrößen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+kennen 
+ 
+ 
+ 
+Lernziele 1. Kapitel:  
+ 
+1. Kapitel: Grundlagen und Basisgrößen 
+ 
+Im ersten Kapitel werden zunächst grundlegende Überlegungen und 
+Begrifflichkeiten der Physik vermittelt. Es sollte klar werden, was eine 
+physikalische Größe ist und wodurch sie prinzipiell gekennzeichnet ist, 
+nämlich durch Maßzahl und Einheit.  
+Sie werden das internationale Einheitensystem mit den 7 Grundgrößen 
+kennen lernen und sollten die wichtigsten Präfixe kennen, die bei der 
+Angabe von Einheiten Verwendung finden (z. B. Milli, Mikro, Nano) 
+Danach werden die Definitionen der 7 Grund- oder Basisgrößen erläutert, 
+von denen sich die weiteren physikalischen Größen ableiten. 
+
+--- Skript Physik.pdf · Seite 7 ---
+ 
+ 
+7
+Was ist Physik?  
+ 
+Nennen Sie wichtige Teilgebiete der 
+Physik!  
+ 
+Was sind physikalische Größen?  
+ 
+Unterscheiden Sie die Begriffe Skalar 
+und Vektor!  
+ 
+Wodurch ist jede physikalische Größe 
+gekennzeichnet?  
+Was ist Physik 
+ 
+ 
+ 
+ 
+Die Grundfrage der Physik hat sich seit ihrer Entstehung nur 
+wenig gewandelt: Nach welchen Gesetzen bewegt sich die 
+Welt? 
+Sie sollten Physik folgendermaßen definieren: 
+ 
+Physik: 
+Die Physik beschäftigt sich damit, die Vorgänge in der 
+unbelebten Natur zu erfassen, zu beschreiben, zu ordnen 
+und letztlich zu verstehen (Sie untersucht Zustände und 
+Zustandsänderungen unbelebter Körper). 
+ 
+„Messen heißt Vergleichen“ und um der Definition der Physik gerecht werden zu können, wurden 
+die so genannten physikalischen Größen definiert, mit denen die festgestellten Zustände oder 
+Veränderungen verglichen werden können. So wurde es möglich, Dinge bzw. Vorgänge, also 
+komplexe Abläufe in der Natur standardisiert zu erfassen und zu beschreiben. 
+ 
+Die Wissenschaftler, die Physiker, kennen eine ganze Reihe von Teilgebieten der Physik. Einige 
+Teilgebiete wollen wir uns merken. 
+Teilgebiete der Physik: 
+• 
+Mechanik (mit der Dynamik, Statik und Elastizität) 
+• 
+Optik (die Lehre vom Licht) 
+• 
+Akustik (die Lehre vom Schall) 
+• 
+Wärmelehre 
+• 
+Elektrizitätslehre (die Lehre vom Strom) 
+• 
+Magnetismus 
+• 
+Atomphysik (Kernspaltung, Kernfusion, Quantenphysik) 
+ 
+Arbeitsmethoden der Physik: 
+Als wesentliche Arbeitsmethoden aller Teilgebiete der Physik haben sich das Messen und Rechnen 
+bewährt. 
+Und das was gemessen, berechnet, verglichen und ausgewertet wird, nennt man physikalische 
+Größe. 
+ 
+Beachten Sie unbedingt, dass zu jeder physikalischen Größe immer eine Maßzahl und die 
+entsprechende Maßeinheit gehören! 
+ 
+Die physikalischen Größen können in so genannte skalare Größen und Vektoren unterschieden 
+werden. Versuchen Sie, sich auch dafür eine kurze Definition zu merken. 
+ 
+ 
+ 
+Schlagworte: Physik, Teilgebiete, Messen, Skalare und 
+Vektoren 
+
+--- Skript Physik.pdf · Seite 8 ---
+ 
+ 
+8
+Skalare und Vektoren 
+ 
+Skalar / Vektor: 
+Ist zur genauen Beschreibung insbesondere eine Richtungsangabe notwendig, so nennt man 
+solche physikalischen Größen Vektoren. 
+Physikalische Größen, die zur genauen Beschreibung keine Richtungsangabe benötigen, werden 
+Skalare genannt. 
+ 
+Ordnen wir einige physikalische Größen den Begriffen Skalar und Vektor zu: 
+ 
+ 
+Skalar:  
+ 
+ 
+ 
+Vektor: 
+ 
+Länge  
+ 
+ 
+ 
+Kraft 
+Masse  
+ 
+ 
+ 
+Geschwindigkeit 
+Zeit 
+ 
+ 
+ 
+ 
+Beschleunigung 
+Stromstärke 
+ 
+ 
+ 
+elektrische Feldstärke 
+Temperatur 
+ 
+ 
+ 
+magnetische Feldstärke 
+Stoffmenge 
+ 
+ 
+ 
+ 
+ 
+Lichtstärke 
+ 
+ 
+ 
+ 
+ 
+Fläche  
+ 
+ 
+ 
+ 
+Volumen 
+Druck 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 9 ---
+ 
+ 
+9
+Welche Basis- oder Grundgrößen der 
+Physik kennen Sie?  
+ 
+Was bedeuten die Vorsilben Mega, 
+Giga, Mikro und Nano?  
+ 
+Warum wurde überhaupt international 
+ein Einheitensystem vereinbart?  
+SI-Einheitensystem 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+http://de.wikipedia.org/wiki/Internationales_Einheitensystem 
+ 
+Zum Entsetzen der NASA verglühte im September 1999 die amerikanische Raumsonde Mars Climate 
+Orbiter in der Marsatmosphäre. Sie war vom vorgesehenen Kurs abgewichen. Als Ursache stellte sich 
+die unterschiedliche Anwendung von Messsystemen durch die Ingenieure der NASA heraus: 
+ein Teil des Teams rechnete in angloamerikanischen, der andere Teil in solchen Einheiten, wie sie 
+auch bei uns üblich sind… (metrisches System mit der Basiseinheit Meter). 
+ 
+Obwohl die auf dem metrischen System basierenden SI-Größen und -Einheiten in den meisten 
+Industrieländern gesetzlich vorgeschrieben sind, ist dennoch die Verwendung des 
+angloamerikanischen Maßsystems noch weit verbreitet (z.B. inch = Zoll, foot = Fuß, yard = Schritt).  
+ 
+Système International d’Unités: 
+Bei der 9. Generalkonferenz für Maß und Gewicht im Jahr 1948 wurde ein Einheitensystem angeregt 
+und auf der 11. Generalkonferenz 1960 beschlossen, das Système International d’Unités (= SI). 
+Das SI normiert international die Maßeinheiten in der Physik. Nach dem Gesetz über die Einheiten im 
+Messwesen (vom 2.7.1969) gilt das SI ab dem 1.1.1978 verbindlich in Deutschland. Ältere 
+Maßeinheiten dürfen nur noch ergänzend oder aushilfsweise verwendet werden. (Das Internationale 
+Einheitensystem (SI). Deutsche Übersetzung der BIPM-Broschüre „Le Système international 
+d’unités/The International System of Units (8e édition, 2006)“. In: PTB-Mitteilungen. Band 117, Nr. 2, 
+2007 (https://www.ptb.de/cms/fileadmin/internet/Themenrundgaenge/ImWeltweitenNetzDerMetrologie/si.pdf). 
+ 
+Im SI kennen wir 7 physikalische Basisgrößen (Grundgrößen), von denen sich die anderen Größen 
+der Physik ableiten. Die Maßeinheiten dieser physikalischen Grundgrößen werden SI-Einheiten 
+genannt. Alle Basisgrößen sind eindeutig definiert. 
+ 
+Basisgrößen, die im SI verwendet werden, sowie Basiseinheiten und Abkürzungen 
+ 
+Basisgröße  
+ 
+ 
+Zeichen  
+Basiseinheit  
+Einheiten- 
+ 
+ 
+ 
+ 
+der Größe 
+ 
+ 
+   
+zeichen     
+Länge   
+ 
+ 
+l, x, r, etc.  
+Meter 
+ 
+ 
+m 
+Masse   
+ 
+ 
+m  
+ 
+Kilogramm 
+ 
+kg 
+Zeit, Dauer  
+ 
+ 
+t  
+ 
+Sekunde 
+ 
+s 
+Stromstärke 
+  
+ 
+I, i 
+ 
+Ampere  
+ 
+A 
+Thermodynamische  
+ 
+ 
+Temperatur 
+ 
+ 
+T 
+ 
+Kelvin  
+ 
+K 
+Stoffmenge  
+ 
+ 
+n  
+ 
+Mol 
+ 
+ 
+mol 
+Lichtstärke  
+ 
+ 
+Iv  
+ 
+Candela  
+ 
+cd 
+ 
+ 
+ 
+Seit Mai 2019 werden alle SI-Einheiten über Naturkonstanten definiert 
+(https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9-EN.pdf). Die geplante Neudefinition der 
+sieben SI-Basiseinheiten betrifft im Wesentlichen die Einheiten Kilogramm, Mol, Ampere und Kelvin. 
+ 
+ 
+Mitunter sind die Basiseinheiten für die Darstellung der Maßzahlen zu groß oder zu klein. Um die 
+Zahlen übersichtlicher werden zu lassen, verwendet man so genannte Präfixe (= Vorsilben) vor den 
+Maßzahlen. Dies gilt selbstverständlich nicht nur für die 7 Grundgrößen der Physik, sondern auch für 
+alle davon abgeleiteten Größen und deren Maßzahlen. 
+Schlagworte: Grundgrößen, SI-Einheiten, wichtige 
+Präfixe 
+Ergänzende Informationen oder Bildmaterial finden Sie 
+auf den Internetseiten des folgenden Links: 
+
+--- Skript Physik.pdf · Seite 10 ---
+ 
+ 
+10 
+ 
+ 
+Präfixe zum Gebrauch vor den Maßeinheiten physikalischer Größen: 
+ 
+ 
+Faktor 
+Präfix   Symbol 
+ 
+ 
+1021 
+zetta 
+Z 
+ 
+1018 
+exa 
+E 
+ 
+1015 
+peta 
+P 
+ 
+1012 
+tera 
+T 
+ 
+109 
+giga 
+G 
+ 
+106 
+mega 
+M 
+ 
+103 
+kilo 
+k 
+ 
+102 
+hecto 
+h 
+ 
+101 
+deca 
+da 
+ 
+10-1 
+deci 
+d 
+ 
+10-2 
+centi 
+c 
+ 
+10-3 
+milli 
+m 
+ 
+10-6 
+micro 
+µ 
+ 
+10-9 
+nano 
+n 
+ 
+10-12 
+pico 
+p 
+ 
+10-15 
+femto 
+f 
+ 
+10-18 
+atto 
+a 
+ 
+10-21 
+zepto 
+z 
+ 
+Lernen Sie die rot markierten Präfixe und deren Bedeutung! 
+ 
+Erläuterung: 
+Die Darstellung sehr großer oder sehr kleiner Zahlen durch sogenannte Zehnerpotenzen (also 
+Faktoren von 10) wird in der Wissenschaft der übersichtlichen und kurzen Schreibweise wegen sehr 
+häufig verwendet. Die Hochzahl kennzeichnet bei Zahlen größer als 1 die Anzahl der Nullen, bei 
+Zahlen kleiner als 1 die Zahl der Nachkommastellen. 
+Beispiele: 
+101 = 10 = 10 
+102 = 10 x 10 = 100 
+103 = 10 x 10 x 10 = 1000 
+104 = 10 x 10 x 10 x 10 = 10.000 
+Die negative Hochzahl bezeichnet den Kehrwert, also einen Wert kleiner als 1: 
+ 
+10-1 = 1/10 = 0,1 
+10-2 = 1/10 x 1/10 = 1/100 = 0,01 
+10-3 = 1/10 x 1/10 x 1/10 = 1/1000 = 0,001 
+10-4 = 1/10 x 1/10 x 1/10 x 1/10 = 1/10.000 = 0,0001 
+ 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 11 ---
+ 
+ 
+11 
+Wie definiert man die Länge von einem 
+Meter?  
+ 
+Wo befindet sich das historische 
+Urmeter?  
+Länge 
+ 
+ 
+ 
+ 
+ 
+ 
+Länge: 
+Das Urmeter von 1889, ein Barren aus einer Platin-Iridium-
+Legierung, wird im Bureau international des poids et mesures, BIPM, in Sèvres bei Paris aufbewahrt. 
+ 
+ 
+Kopie Nr. 27 des Urmeters von 1889 für die Vereinigten Staaten 
+ 
+Moderne Definition: (seit 1983) 
+Das Meter ist die Länge der Strecke, die Licht im Vakuum während der Dauer von 1/ 299 792 458 
+Sekunden durchläuft. 
+ 
+Sie können die Zahl auch runden: 1/300 000 000 Sekunde… 
+Damit gibt man die Lichtgeschwindigkeit mit ca. 
+300 000 km/s = 300 000 000m/s an. Und die Frage war ja, was ist 
+ein Meter…? 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Meter, Urmeter 
+
+--- Skript Physik.pdf · Seite 12 ---
+ 
+ 
+12 
+Lichtstärke 
+ 
+ 
+ 
+ 
+ 
+Lichtstärke Iv:  
+Da Licht sich innerhalb eines Winkels oder gegebenenfalls kugelrund ausbreitet (Kugelstrahler), wird 
+die Lichtstärke mit der Einheit Candela (cd) durch den Lichtstrom pro Raumwinkel angegeben. Der 
+Wert beschreibt somit die Stärke des Lichts in einer bestimmten Richtung. Damit wird die 
+Richtungsabhängigkeit des ausgestrahlten Lichtstroms charakterisiert.  
+Diese Definition wurde bisher in den Prüfungen nicht abgefragt! Der Index v am I steht für visuell. 
+ 
+Quelle Abbildung: https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/licht/haeufige-fragen-thema-
+licht#Begriffe 
+ 
+ 
+Sie müssen aber unbedingt die Einheit der Lichtstärke kennen. Das ist das Candela (cd). 
+Man kann sich die Einheit der Lichtstärke leicht merken, da sich diese Einheit vom lateinischen Wort 
+für Kerze oder Licht ableitet, ebenso wie das englische Wort für Kerze „Candle“. 
+ 
+ 
+Beleuchtungsstärke: 
+ist das Maß des auf eine Fläche auffallenden Lichtstromes.  
+Wenn ein Lichtstrom von 1 lm (Lumen) gleichmäßig auf eine Fläche von 1 m2 trifft, dann ist die 
+Beleuchtungsstärke 1 lx (Lux) 
+ (Diese Definition wurde ebenfalls bisher nicht abgefragt!) 
+ 
+ 
+ 
+Schlagworte: Candela 
+
+--- Skript Physik.pdf · Seite 13 ---
+ 
+ 
+13 
+Definieren Sie den Begriff Masse!  
+ 
+Beschreiben Sie den Zusammenhang 
+zwischen Masse und Gewicht!  
+Masse 
+ 
+ 
+ 
+ 
+ 
+Masse: 
+ist die Menge an Materie, die ein Körper enthält, und ein 
+Maß für die Trägheit des Körpers, 
+d. h. seines Widerstandes gegen eine Bewegungsänderung.  
+Basiseinheit: kg 
+ 
+ 
+Die bis Mai 2019 geltende Definition der Einheit kg beruhte auf dem Urkilogramm, einem Zylinder 
+aus einer Platin-Iridium-Legierung, der beim Internationalen Büro für Maß und Gewicht (BIPM) in 
+Sèvres bei Paris aufbewahrt wird. Das Kilogramm ist heute auf Basis der Definitionen von Meter und 
+Sekunde durch den zahlenmäßig festgelegten Wert des Planckschen Wirkungsquantums h mit dem 
+Wert 2ϖ definiert. 
+ 
+Das Gewicht ist praktisch eine durch Wägung bestimmte Masse. 
+Das Gewicht ist im Unterschied zur Masse von der vorhandenen Gravitationskraft (Schwerkraft) 
+abhängig! Trägheitsmasse und Gravitationsmasse sind demzufolge auf der Erde identisch.  
+ 
+Gewicht: 
+Das Gewicht ist die Kurzform für den Begriff „Gewichtskraft“. 
+Das Gewicht entspricht praktisch der Gravitationskraft, mit der ein Körper angezogen wird. Im 
+allgemeinen Sprachgebrauch verwendet man den Begriff „Gewicht" synonym zum Begriff Masse, 
+aber Vorsicht!! nicht bei den IHK-Prüfungen.  
+Das Gewicht eines Körpers kann entweder durch ein vergleichendes Verfahren, wie z. B. mit einer 
+Balkenwaage, oder durch direktes Messen der Gravitationskraft, im einfachsten Fall mit einer Feder, 
+bestimmt werden. Die Auslenkung einer Federwaage hängt von der vor Ort herrschenden 
+Gravitationskraft ab. Eine Federwaage zeigt daher an Orten mit unterschiedlicher Gravitationskraft 
+auch unterschiedliche Gewichte für die gleiche Masse (Materiemenge) an. Sehr deutlich ist der 
+Unterschied, wenn man die Anziehungskraft der Erde mit der unseres Mondes vergleicht. Ein Körper 
+mit der Masse 1 Kilogramm hat auf der Erde die Gewichtskraft von 9,80665 Newton, auf dem Mond 
+aber nur von 1,569064 Newton (also nur knapp ein Sechstel).  
+ 
+Da es bei der physikalischen Größe „Gewicht“ darum geht, mit welcher Kraft eine Masse angezogen 
+wird (hier durch die Anziehungskraft der Erde), ist die Einheit für die Gewichtskraft das Newton. 
+Diese Einheit für die Kraft wird Ihnen später wieder begegnen. 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Kilogramm, Masse, Gewicht, Gewichtskraft, 
+Gravitationskraft 
+
+--- Skript Physik.pdf · Seite 14 ---
+ 
+ 
+14 
+Wie definiert man die Stoff- oder 
+Substanzmenge?  
+ 
+Was ist ein Mol?  
+ 
+Nennen Sie die Loschmidt-Zahl!  
+Stoffmenge 
+ 
+ 
+ 
+ 
+ 
+Für die Beschreibung dieser Basisgröße der Physik sollten Sie 
+sich den Begriff „Stoffmenge“ durch den Kopf gehen lassen… 
+ 
+Es geht also um die vorhandene Menge (Anzahl von Teilchen) 
+eines Stoffes! 
+ 
+Die Stoffmenge wird insbesondere bei atomaren und molekularen Angaben verwendet. So weiß 
+jeder, dass man die Anzahl an Autos auf der Straße 
+oder die Anzahl von Brötchen im Korb niemals in der Einheit der Stoffmenge angeben würde… 
+ 
+Doch nehmen wir uns also gedanklich 602 214 067 000 000 000 000 000 Atome z. B. des 
+Kohlenstoffs, etwa 602 Trilliarden Atome, dann läge ein Mol Kohlenstoff „auf unserer Hand“. 
+Diese gewaltig große Anzahl von einem Stoff ist also ein Mol des Stoffes. 
+ 
+Die große Anzahl der Teilchen eines Stoffes (Atome oder Moleküle) wird zur Vereinfachung in dieser 
+Form ausgedrückt: 
+ 
+NA = 6,02214067 × 1023 mol-1 
+ 
+Diese Zahl heißt nach ihren wissenschaftlichen Beschreibern: Avogadro-Konstante bzw. 
+Loschmidt-Zahl. Beide kamen zu der Erkenntnis, dass in gleichen Volumina zweier 
+unterschiedlicher Gase immer die gleiche Zahl an Teilchen vorkommt.  
+ 
+In einem Mol einer Stoffportion befinden sich also immer rund 
+6,022 x 1023 Atome/Teilchen. 
+ 
+Beachten Sie, dass für die Angabe in Mol nur die Teilchenanzahl maßgebend ist, nicht die Masse der 
+Atome oder Moleküle, die ja je nach Position der Elemente im Periodensystem (Skript „Grundlagen 
+der Chemie“) und Zusammensetzung der Moleküle unterschiedlich ist! 
+ 
+Für die Praxis lässt sich dabei folgende Feststellung machen. Sie werden im Skript „Grundlagen der 
+Chemie“ lernen, dass z. B. ein Kohlenstoffatom üblicherweise die Atommasse 12u und ein 
+Sauerstoffatom üblicherweise die Atommasse 16u besitzen (u ist die Einheit der Atommasse). Wenn 
+Sie nun von beiden Atomen 6,022 x 1023 Atome hätten und diese jeweils wiegen würden, dann 
+würde die Waage bei Kohlenstoff 12g anzeigen und bei 1Mol Sauerstoff 16g. Sehen Sie den 
+Zusammenhang zwischen der Stoffmenge 1Mol und den Atommassen? Es ist tatsächlich so: 1Mol 
+Sauerstoff ist schwerer als 1Mol Kohlenstoff, doch die Anzahl der vorhandenen Atome in beiden Mol 
+ist gleich, nämlich 6,022 x 1023 Stück! 
+Das Molekulargewicht von einem Molekül Glukose (C6H12O6) beträgt 180u. Hätten Sie 1Mol Glukose, 
+also 6,022 x 1023 Glukosemoleküle, so würden diese eine Masse von 180g besitzen. 
+ 
+ 
+Schlagworte: Mol, Avogadro-Zahl (Loschmidt-Zahl) 
+
+--- Skript Physik.pdf · Seite 15 ---
+ 
+ 
+15 
+Definieren Sie die Stromstärke! 
+ 
+In welcher Einheit wird sie angegeben?  
+ 
+Stellen Sie das Ohm-Gesetz nach der 
+Stromstärke um!  
+ 
+Welche Stromstärke ergibt sich bei 
+220V und 10Ohm?  
+ 
+Wie kann man die Stromstärke messen?  
+Stromstärke 
+ 
+ 
+ 
+ 
+ 
+Eine weitere Basisgröße der Physik ist die Stromstärke I mit 
+der Maßeinheit Ampere. 
+ 
+Ein Ampere entspricht einem Fluss von einer bestimmten 
+elektrischen Ladung von 1 Coulomb (C) pro Sekunde durch 
+einen bestimmten Leiterquerschnitt (dunkelblaue Scheibe in 
+der Abbildung).  
+ 
+ 
+blaue Kreise = Elektronen in einem Leiter; ein Ampere entspricht einem Coulomb (≈6,242 · 1018 
+Elementarladungen), das in einer Sekunde durch den Leiterquerschnitt fließt. Wo fließen die 
+negativ geladenen Elektronen hin? Zu einem positiv geladenen Pol, denn: gegensätzlich geladene 
+Teilchen ziehen sich an! 
+ 
+Die Menge der Elektronen, die in einer Sekunde durch den Leiterquerschnitt fließt, hängt von den 
+Eigenschaften des Leitermaterials, seinem Widerstand, und von der Spannung ab. Unter der 
+Spannung U versteht man eine physikalische Größe, die beschreibt, wie viel Energie benötigt wird, 
+um eine elektrische Ladung zu bewegen. Die elektrische Spannung ist eine Voraussetzung dafür, 
+dass Strom fließen kann. Die Stärke der Spannung wird mit der Einheit Volt (V) angegeben. Der 
+elektrische Widerstand R ist in der Elektrizität eine Angabe dafür, welche elektrische Spannung 
+notwendig ist, um eine bestimmte elektrische Stromstärke durch einen Leiter fließen zu lassen. Wie 
+groß der elektrische Widerstand ist, wird mit Ohm (Ω) angegeben.  
+ 
+Das Ohm-Gesetz ist ein Naturgesetz. Es lautet: 
+ 
+R = U / I 
+ 
+Das bedeutet, dass der Widerstand R sich als Quotient von elektrischer 
+Spannung U und der elektrischen Stromstärke I berechnen lässt. 
+ 
+Wir stellen dieses Gesetz nach I um: 
+ 
+I = U / R 
+ 
+Also, die Stromstärke ist der Quotient aus der Spannung und dem Widerstand. 
+Daraus folgt: Sind die anliegende Spannung und der Widerstand zahlenmäßig gleich groß, so 
+beträgt die Stromstärke immer 1 Ampere! 
+ 
+ 
+Schlagworte: Ampere, Amperemeter, Ohm-Gesetz, 
+Widerstand, Spannung 
+= 1 Ampere 
+
+--- Skript Physik.pdf · Seite 16 ---
+ 
+ 
+16 
+Wie wird die Temperatur definiert?  
+ 
+Was ist der absolute Nullpunkt und 
+warum sagt man „absolut“?  
+ 
+Was sind die Aggregatzustände?  
+Temperatur und Aggregatzustände 
+ 
+ 
+ 
+ 
+ 
+Für die Temperatur T als physikalische Größe wurden schon 
+eine ganze Reihe unterschiedlicher Maßeinheiten verwendet. 
+Es ist bei uns üblich, die Temperatur in Grad Celsius (°C), also 
+mit Hilfe der Celsiusskala, anzugeben. Amerikaner benutzen 
+auch heute noch die Angabe in Grad Fahrenheit (°F) 
+(Umrechung: T in °F = T in °C x 1,8 + 32).  
+ 
+Als Basisgröße der Physik ist für die thermodynamische oder absolute Temperatur nur noch die 
+Angabe in Kelvin verbindlich. Es wird bei der Kelvinskala heute nicht mehr von Grad gesprochen 
+(obwohl sie natürlich graduiert ist).  
+ 
+Dabei entspricht eine Temperatur von 0°C umgerechnet ca. 273K. Der Zahlenwert eines 
+Temperaturunterschieds in den beiden Einheiten Kelvin und Grad Celsius ist gleich. Beispiele: 
+4°C = 277K (4+ 273), 37°C = 310K (37 + 273) 
+ 
+Erfinder der Kelvin-Temperaturskala war William Thomson, später Lord Kelvin. 
+ 
+Bei der Messung der Temperatur wird festgestellt, wie warm (oder kalt) ein Körper oder Stoff 
+ist. Die Wärme entsteht durch die Intensität der Reibung der Teilchen (Atome, Moleküle) des Stoffes. 
+Reiben sich die Teilchen sehr intensiv aneinander  hohe Temperatur. Ist deren Reibung 
+aneinander gering  niedrige Temperatur. 
+ 
+Würden sich die Atome oder Moleküle eines Stoffes gar nicht mehr bewegen, wäre der denkbar 
+kälteste Zustand erreicht – der absolute Nullpunkt! 
+ 
+Hierbei handelt es sich um einen berechneten Temperaturpunkt. Faktisch wäre es so, dass beim 
+ 
+absoluten Nullpunkt keinerlei Bewegung von Atomen und Molekülen vorkäme. Die so genannte 
+ 
+Brown-Molekularbewegung wäre zum völligen Erliegen gekommen. Ohne Bewegung gibt es aber 
+ 
+auch keine Reibung und ohne Reibung keine Wärme. Wenn man sich die Hände reibt, bemerkt man 
+ 
+auf ganz einfache Weise das Entstehen der Wärme. 
+ 
+Der absolute Nullpunkt ist mit 0 Kelvin (0 K, -273,15°C) angegeben. 
+ 
+Es gibt demzufolge keine Minus-Temperaturen auf der Kelvin-Skala. Die Temperaturmessung 
+beginnt bei 0 Kelvin!  
+ 
+ 
+Das Kelvin (K) war als der 273,15te Teil der thermodynamischen Temperatur des Tripelpunktes des 
+ 
+Wassers definiert. Dabei bedeutet Tripelpunkt von Wasser,  dass man bei bestimmten 
+ 
+Umgebungsbedingungen alle drei Aggregatzustände gleichzeitig beobachten kann. Das wäre für 
+ 
+Wasser bei 0,01°C und 6mbar der Fall. Seit 2019 wird das Kelvin über die sogenannte Boltzmann-
+ 
+Konstante k definiert. 
+ 
+ 
+Aggregatzustände: 
+Temperatur- und druckabhängig verändern die Stoffe ihre physikalischen Zustände. Man nennt 
+diese die Aggregatzustände. Es gibt klassisch drei Aggregatzustände: 
+ 
+Fest 
+ 
+ 
+Flüssig  
+ 
+    Gasförmig 
+ 
+Wie sich die Aggregatzustände ändern können, sehen wir in der folgenden Abbildung: 
+ 
+ 
+ 
+Schlagworte: Kelvin, Celsiusskala, absoluter Nullpunkt, 
+Grad Fahrenheit, Aggregatzustände, 
+Umwandlungspunkte 
+
+--- Skript Physik.pdf · Seite 17 ---
+ 
+ 
+17 
+Die Aggregatzustände: 
+ 
+Teilchenmodelle von kristallinem Feststoff, Flüssigkeit und Gas 
+ 
+ 
+ 
+Quelle Abbildung: Kaneiderdaniel, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=8669998;  
+ 
+Schauen wir uns an, wie die Teilchen eines beliebigen Stoffes in den einzelnen Aggregatzuständen 
+aneinander gelagert sind. Wirkt von außen ein hoher Druck, werden die Teilchen stärker 
+zusammengedrückt. Welcher Aggregatzustand liegt vor? 
+Antwort: 
+der feste Aggregatzustand. 
+ 
+Verringern wir nun den Druck von außen auf unseren Stoff. Wie wird sich der Aggregatzustand 
+verändern? 
+Antwort: 
+er könnte sich zunächst in den flüssigen und bei noch geringerem  
+ 
+ 
+Druck in den gasförmigen Zustand wandeln. 
+ 
+Betrachten wir die Umwandlungen der Aggregatzustände nun in Abhängigkeit von einer sich 
+verändernden Temperatur. Wird es kälter, bewegen sich die Teilchen weniger und rücken dichter 
+zusammen.  Welcher Aggregatzustand liegt vor? 
+Antwort: 
+der feste Aggregatzustand 
+ 
+Welcher Aggregatzustand liegt vor, wenn wir dem Stoff Wärme zuführen und sich die einzelnen 
+Teilchen stärker bewegen? 
+ 
+Antwort: 
+dann kann der flüssige oder sogar der gasförmige Aggregatzustand vorliegen. 
+ 
+Im letzten Fall wären die einzelnen Teilchen des Stoffes so „aufgeheizt“, dass sie sogar das System 
+verlassen könnten. Gasförmige Stoffe nennt man deshalb auch „flüchtig“. 
+ 
+Bleibt noch zu sagen, wie sich die Umwandlungspunkte der einzelnen Aggregatzustände nennen. 
+Lernen Sie diese gut! 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 18 ---
+ 
+ 
+18 
+Es ändert sich der Aggregatzustand von: 
+ 
+• 
+fest zu flüssig: 
+ 
+ 
+ 
+beim Schmelzpunkt 
+• 
+flüssig zu fest: 
+ 
+ 
+ 
+beim Erstarrungspunkt 
+• 
+flüssig zu gasförmig: 
+ 
+ 
+beim Siedepunkt  
+• 
+gasförmig zu flüssig: 
+ 
+ 
+beim Kondensationspunkt 
+• 
+fest zu gasförmig: 
+ 
+ 
+beim Sublimationspunkt 
+• 
+gasförmig zu fest: 
+ 
+ 
+beim Resublimationspunkt 
+ 
+Überlegen Sie, wie man durch die Anwendung von Druck und Temperatur die Aggregatzustände im 
+Alltag beeinflusst: 
+ 
+• 
+Sauerstoffflasche 
+• 
+Gasfeuerzeug 
+• 
+Dosieraerosol beim Asthmapatienten 
+• 
+Dampfkochtopf 
+• 
+Autoklav zum Sterilisieren von Operationsinstrumenten 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 19 ---
+ 
+ 
+19 
+Was ist eine Sekunde?  
+ 
+Wie viele Minuten hat ein Tag?  
+Zeit 
+ 
+ 
+ 
+ 
+ 
+Auch die Zeit ist eine physikalische Basisgröße, für die es eine Maßeinheit zu definieren gilt. Die 
+Einheit der Zeit ist die Sekunde! 
+Um eine von Messfehlern möglichst freie Maßeinheit, also die Sekunde, zu definieren, haben sich die 
+Wissenschaftler des Cäsiums und seines ausgestrahlten Lichtes bedient. 
+ 
+Sekunde: 
+Das Metall Cäsium ist brennbar und erzeugt dabei eine himmelblaue Flamme, von der sich der 
+Name Cäsium (caesius (lat.) = himmelblau) ableitet. 
+Wenn das Licht von 133Cs periodisch 9 192 631 770 Schwingungen vollführt hat, ist eine Sekunde 
+vergangen. 
+ 
+Diese Zahl müssen Sie sich nicht für die Prüfungen merken. Sagen Sie: 
+Es wurde eine bestimmte Anzahl von Schwingungen des Lichtes von Cäsium definiert. Sind 
+diese Schwingungen vollführt, ist genau eine Sekunde vergangen. 
+ 
+Die genaue Messung der Sekunde (Zeit) erfolgt mittels so genannter Atomuhren, in denen Cäsium 
+Verwendung findet. 
+ 
+ 
+ 
+Ausgehend von der Sekunde können durch Vorsilben kleinere Einheiten gebildet werden, siehe Liste 
+der Vorsilben (= Präfixe) für Maßeinheiten. 
+Von der Sekunde sind die gesetzlichen, nicht zum SI gehörenden Einheiten Minute, Stunde und Tag 
+abgeleitet. Es gilt: 
+• 
+1 Minute = 60 Sekunden 
+• 
+1 Stunde = 60 Minuten = 3600 Sekunden 
+• 
+1 Tag = 24 Stunden = 1440 Minuten = 86400 Sekunden 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Sekunde 
+Caesium-Atomuhr „CS 4“ der Physikalisch-Technischen Bundesanstalt 
+in Braunschweig (Museum) 
+Quelle Abbildung: Brunswyk - Eigenes Werk (Brunswyk), CC BY-SA 3.0 de, 
+https://commons.wikimedia.org/w/index.php?curid=25359647 
+
+--- Skript Physik.pdf · Seite 20 ---
+ 
+ 
+20 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 1. Kapitel: 
+ 
+Sie können nun eine kurze und einfache Definition der Wissenschaft „Physik“ sowie einige 
+Teilgebiete dieser Lehre nennen, wie z. B. die Akustik, Optik, Wärmelehre, Elektrizitätslehre oder 
+Atomphysik. 
+Sie wissen, dass die grundlegenden Arbeitsmethoden eines Physikers Messen und Rechnen (und 
+Vergleichen) heißen und haben verstanden, dass die gemessenen, berechneten und 
+verglichenen Zustände und Zustandsänderungen physikalische Größen genannt werden. 
+Ihnen sind die 7 Grundgrößen des internationalen Einheitensystems (SI) bekannt, sie können 
+diese aufzählen und die Einheiten der Basisgrößen nennen. Mit Ausnahme der Lichtstärke 
+können Sie auch erläutern, wie die Einheiten der physikalischen Grundgrößen definiert sind, z. B. 
+was ist ein Meter oder was ist eine Sekunde? 
+ 
+
+--- Skript Physik.pdf · Seite 21 ---
+ 
+ 
+21 
+Kapitel 2 Abgeleitete physikalische Größen 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lernziele 2. Kapitel: 
+ 
+2. Kapitel 
+„Abgeleitete / zusammengesetzte Größen / Einheiten“ 
+ 
+Im zweiten Kapitel werden wichtige abgeleitete physikalische Größen 
+genannt und mit einem gewissen Praxisbezug erläutert bzw. definiert. Sie 
+lernen die entsprechenden Maßeinheiten dieser physikalischen Größen 
+kennen. 
+Im Zusammenhang mit der Dichte nimmt die so genannte Anomalie des 
+Wassers einen besonderen Raum ein. 
+Sie werden auch Anwendungsbeispiele des elektrischen Stroms in der 
+Medizin kennen lernen und sollten die entsprechenden Fachbegriffe 
+anschließend beherrschen, 
+z. B. Elektrokardiogramm, Elektroenzephalogramm. 
+ 
+Dabei wird auch die Elektrophorese vorgestellt, deren grundlegendes 
+Funktionsprinzip Sie erläutert bekommen. Auch die Normwerte der 
+prozentualen Verteilung von Bluteiweißen wird in diesem 
+Zusammenhang genannt werden, da diese Angaben auch für andere 
+Seminare von Bedeutung sind. So werden Ihnen die 
+Gamma-Globuline als Immunglobuline (= Antikörper) im Seminar 
+„Allgemeine Pathologie“ vorgestellt. 
+ 
+ 
+unterscheiden 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+kennen 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 22 ---
+ 
+ 
+22 
+Definieren Sie die Begriffe „Fläche und 
+Volumen“!  
+ 
+Welche Längenabmessungen hat ein 
+Mikroliter?  
+Fläche und Volumen 
+ 
+ 
+ 
+ 
+ 
+Nach den Basisgrößen der Physik sollen nun abgeleitete 
+Größen besprochen werden. Beginnen wir mit abgeleiteten 
+Größen, die auf die Basisgröße der Länge mit ihrer Maßeinheit 
+Meter zurück zu führen sind: 
+ 
+Von der Länge (physikalische Grundgröße mit der Einheit Meter) lässt sich zunächst die Größe der 
+Fläche und danach die des Volumens ableiten. 
+ 
+Fläche = Länge x Länge  [m2] 
+ 
+Volumen = Länge x Länge x Länge  [m3] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Daraus wird deutlich, dass es sich bei beiden physikalischen Größen um abgeleitete Größen handelt. 
+ 
+Beachten Sie, dass das Volumen auch in Litern angegeben werden kann. 
+Dabei entspricht ein Kubikdezimeter einem Liter! 
+ 
+1 Liter = 10cm x 10cm x 10cm = 1000 cm3 
+ 
+1 Liter =   1dm x   1dm x  1dm =      1 dm3 
+ 
+Überlegen Sie! 
+Welches Längenmaß muss ein Mikroliter haben? Die Angaben in Mikroliter sind in der Medizin oft 
+üblich. Kann man einen Mikroliter Blut z. B. mit bloßem Auge sehen? 
+ 
+Antwort: 
+Man kann einen Mikroliter tatsächlich mit dem bloßen Auge sehen. 
+Mikro bedeutet, dass es sich um den millionsten Teil von 1 handelt (10-6). Der Mikroliter ist also der 
+millionste Teil von einem Liter. Der tausendste Teil vom Liter ist der Kubikzentimeter (siehe oben). 
+Und der tausendste Teil vom Kubikzentimeter ist ein Mikroliter. 
+ 
+1 cm3 = 10mm x 10mm x 10mm = 1000mm3 
+ 
+Der Mikroliter als tausendster Teil des Kubikzentimeters ist also ein Kubikmillimeter: 
+ 
+1 mm3 = 1mm x 1mm x 1mm = 1µl 
+ 
+ 
+Schlagworte: Fläche, Volumen, Liter, Mikroliter, 
+Kubikzentimeter, Kubikdezimeter, Kubikmeter 
+ 
+ 
+    A 
+ 
+      V 
+
+--- Skript Physik.pdf · Seite 23 ---
+ 
+ 
+23 
+Was versteht man unter 
+Beschleunigung und Geschwindigkeit?  
+ 
+Wie groß ist die Fallbeschleunigung auf 
+der Erde?  
+ 
+Geschwindigkeit und Beschleunigung 
+ 
+ 
+ 
+ 
+ 
+Auch die Geschwindigkeit ist eine abgeleitete Größe in der 
+Physik: 
+ 
+Geschwindigkeit v: 
+Der Quotient aus der Länge und der Zeit ist die Geschwindigkeit.  
+Länge : Zeit  [m/s] 
+ 
+Sie gibt uns an, wie viel Zeit wir für das Zurücklegen einer bestimmten Wegstrecke durchschnittlich 
+benötigen. 
+ 
+Jeder kennt die Geschwindigkeitsangabe beim Kraftfahrzeug. Hier wird allerdings nicht die Einheit 
+[m/s] benutzt, sondern es wurde umgerechnet in [km/h] 
+ 
+Stellen wir uns eine Geschwindigkeit von 32,4km/h vor. Welche Angabe müssten wir mit den 
+Einheiten des SI machen? 
+ 
+Antwort: 
+32,4km/h = 32400m/h = 32400m/3600s = 9m/s 
+ 
+ 
+Beschleunigung a: 
+Die Beschleunigung ist eine weitere wichtige abgeleitete Größe: 
+ 
+Beschleunigung = Änderung der Geschwindigkeit pro Zeit [m/s2] 
+ 
+Beschleunigung:  
+ist die allgemeine physikalische Größe, mit der sich z. B. die Geschwindigkeit  
+eines Körpers in einer bestimmten Zeiteinheit ändert. Die Geschwindigkeit ist als ein Vektor 
+definiert, d. h. sie hat einen bestimmten Betrag (der Geschwindigkeit) und eine Richtung. Ein Körper 
+wird also beschleunigt, wenn sich sein Geschwindigkeitsbetrag oder seine Bewegungsrichtung oder 
+beides ändert. Ein Körper, den man frei herabfallen lässt, wird nach unten beschleunigt (lineare 
+Beschleunigung). Auch ein Körper, den man an einer Schnur befestigt und mit konstanter Drehzahl 
+um seinen Kopf kreisen lässt, wird gleichmäßig beschleunigt. Das Tempo bleibt zwar gleich, aber die 
+Richtung ändert sich kontinuierlich. Die Beschleunigung wirkt entlang der Schnur in Richtung auf 
+die Hand, die die Schnur festhält. 
+ 
+Wenn sich die Geschwindigkeit eines Körpers verringert (er also gebremst wird), spricht man von 
+negativer Beschleunigung. 
+ 
+Ein Körper beschleunigt nur dann, wenn eine Kraft auf ihn wirkt.   
+ 
+Das gilt aber auch für die Beschleunigung, die ein Körper im freien Fall erfährt. 
+Die Kraft, die hierbei auf ihn einwirkt, ist die Erdanziehungskraft (Gravitationskraft). 
+ 
+Fallbeschleunigung: 
+Da sich die Erdanziehungskraft auf alle Körper gleichermaßen auswirkt, gilt auch für alle Körper im 
+freien Fall zur Erde die gleiche Fallbeschleunigung. 
+Im Unterschied zur variablen Beschleunigung, die mit a angegeben wird, gibt man die 
+Fallbeschleunigung mit g an. 
+Für den freien Fall zur Erde gilt eine gerundete Beschleunigung von 
+g = 9,81 m/s2. 
+ 
+Schlagworte: Geschwindigkeit, Beschleunigung, 
+Fallbeschleunigung 
+
+--- Skript Physik.pdf · Seite 24 ---
+ 
+ 
+24 
+ 
+Überlegen Sie: 
+Wenn die Gravitationskraft auf unserem Mond nur ein Sechstel so groß ist, wie die Gravitationskraft 
+auf der Erde, wie groß wird dann die Fallbeschleunigung ungefähr auf unserem Mond sein? 
+ 
+Antwort: ein Sechstel von 9,81 m/s2 
+ 
+Sie haben sicher schon bemerkt, dass wir Beschleunigung oder Abbremsung spüren können. Diese 
+Größen werden nämlich unter anderem mit unserem Gleichgewichtsorgan im Innenohr erfasst, zum 
+einen die lineare Beschleunigung in der Horizontalen und der Vertikalen in Utriculus und Sacculus, 
+zum anderen die Drehbeschleunigung in den drei Ebenen des Raumes, die wir in unseren 
+Bogengängen messen. 
+ 
+ 
+Quelle Abbildung: Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). 
+DOI:10.15347/wjm/2014.010. ISSN 2002-4436. - Eigenes Werk, CC BY 3.0, 
+https://commons.wikimedia.org/w/index.php?curid=29025011 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 25 ---
+ 
+ 
+25 
+Definieren Sie den Begriff „Kraft“!  
+ 
+Was heißt Gravitation?  
+ 
+Was ist die Zentrifugalkraft?  
+ 
+Wie lautet die Einheit der Kraft?  
+ 
+Woran erkennt man das Wirken von 
+Kräften?  
+Kraft 
+ 
+ 
+ 
+ 
+ 
+ 
+Mit der Kraft F kommen wir zu einer weiteren abgeleiteten 
+Größe in der Physik. 
+Sie definiert sich folgendermaßen: 
+ 
+Kraft: 
+ist das Produkt aus Masse und Beschleunigung. 
+ 
+F = Masse x Beschleunigung   Die Einheit der Kraft lautet Newton [N] 
+ 
+Das Wirken von Kräften kann man an drei Ereignissen erkennen: 
+• 
+Verformung von Körpern 
+• 
+Geschwindigkeitsänderung von Körpern 
+• 
+Richtungsänderung von Körpern 
+ 
+Um sich diese drei Auswirkungen von Kraft leicht merken zu können, müssen Sie sich nur vorstellen, 
+was passiert, wenn zwei Autos aufeinander prallen… 
+ 
+…sie verformen sich, sie ändern sicherlich ihre Geschwindigkeit und landen wahrscheinlich beide im 
+Straßengraben (Richtungsänderung). 
+ 
+ 
+Gravitation:   
+Die Gravitation ist die Schwerkraft. Sie verursacht, dass Gegenstände zu Boden fallen und sie hält 
+auch die Erde auf ihrer Bahn um die Sonne. Physikalische Objekte, die eine Masse besitzen, ziehen 
+sich gegenseitig an. Gravitation ist proportional zur Masse, d. h., je höher die Masse des 
+Himmelskörpers ist, umso stärker wird seine Gravitationskraft. Die Gravitation hatte auch eine 
+wesentliche Bedeutung beim Unterschied zwischen Masse und Gewicht. Das Gewicht ist von der 
+Gravitation abhängig. Wie unterschied sich doch die Schwerkraft auf der Erde von der des Mondes? 
+Antwort: die Schwerkraft auf der Erde ist etwa 6mal so groß wie die auf unserem Mond. 
+ 
+Betrachten wir einmal das Verhältnis zwischen unserer Erde und unserem Mond. Wie jeder weiß, 
+umkreist der Mond die Erde täglich einmal. Wirkt auf diesen Mond eigentlich eine Kraft?  
+Selbstverständlich wirkt auf den Mond eine Kraft. Es ist dies einerseits die Anziehungskraft der Erde 
+und es sind dies andere Kräfte, die von anderen Himmelskörpern ausgehen. Alle diese Kräfte sorgen 
+dafür, dass unser Mond ständig seine Richtung ändert. Schließlich fliegt er ja nicht geradlinig durch 
+das Weltall. Wir bezeichnen seine permanente Richtungsänderung als Umlaufbahn. 
+Ähnlich ist das bei Erde und Sonne. Die Erde benötigt für eine Umkreisung der Sonne ein Jahr. Sie ist 
+ständigen Krafteinwirkungen aus dem Weltall ausgesetzt. Die stärkste aber geht von unserer Sonne 
+aus. Die Sonne selbst wird als Fixstern bezeichnet, um die sich alle anderen Planeten bewegen. 
+ 
+Die Kraft, die uns von der Sonne wegtreibt, heißt Zentrifugalkraft. Eigentlich ist es im allgemeinen 
+Sinne die Kraft, die einen Körper bei Rotation (z. B. in der Kurve) vom Zentrum wegtreibt (Fliehkraft). 
+Die Zentrifugalkraft kennt jeder auch aus eigenem Erleben. Erinnern Sie sich an eine schnelle Fahrt 
+durch eine Kurve. Sie mussten der Zentrifugalkraft entgegen wirken, um nicht aus der Kurve 
+getragen zu werden. 
+ 
+Die Kraft, mit der die Erde von der Sonne angezogen wird, ist die so genannte Zentripetalkraft. 
+ 
+So lange beide Kräfte im konstanten Verhältnis bleiben, werden wir weiterhin wie gewohnt unsere 
+Bahnen um die Sonne ziehen. 
+ 
+Schlagworte: Kraft, Wirkung von Kräften,  
+Anziehungskraft der Erde und des Mondes, Newton 
+
+--- Skript Physik.pdf · Seite 26 ---
+ 
+ 
+26 
+Definieren Sie die Begriffe Energie und 
+Arbeit in der Mechanik!  
+ 
+Wie lauten Einheiten der Energie?  
+ 
+Was versteht man im physikalischen 
+Sinne unter Arbeit?  
+ 
+Energie und Arbeit 
+ 
+ 
+ 
+ 
+ 
+Im physikalischen Sinne sind die Einheiten für die  
+abgeleiteten Größen der Energie und der Arbeit  gleich. 
+ 
+Energie E ist die Fähigkeit, Arbeit zu verrichten: 
+Bewegt man einen Körper gegen eine Kraft (Masse x 
+ 
+Beschleunigung) über eine Strecke, so muss Energie aufgewendet werden und es wird Arbeit 
+ 
+verrichtet. 
+ 
+Die Maßeinheit ist Joule (J). 
+ 
+Joule ist die SI-Einheit für Energie, Arbeit und Wärmemenge. Sie leitet sich vom Namen des 
+ 
+englischen Physiker James Prescott Joule (1818-1889) ab. 
+ 
+ 
+Ein Joule entspricht 0,239 Kalorien. Wenn es auch keine SI-Einheit ist, so  sollte Ihnen bewusst 
+ 
+sein, dass die alte und im täglichen Leben durchaus noch  Anwendung findende Maßeinheit der 
+ 
+Energie die Kalorie ist. So fragt man sich  mitunter: „Wie viele Kalorien hat denn das entsprechende 
+ 
+Nahrungsmittel?“ oder „Wieviele Kalorien habe ich beim Jogging verbraucht?“ 
+ 
+ 
+Beispiele für ein Joule sind:  
+1. 
+Die mechanische Energie, die man braucht, um eine Tafel Schokolade (100   
+        Gramm) einen Meter zu heben.  
+2. 
+Die kinetische Energie (Bewegungsenergie), die ein 10 Gramm schwerer Körper bei einer 
+Geschwindigkeit von 50 Kilometer pro Stunde besitzt.  
+3. 
+Die Energie, die eine 50-Watt-Glühbirne in einer fünfzigstel Sekunde  
+verbraucht. 
+(Diese Beispiele müssen Sie sich natürlich nicht merken.) 
+ 
+Je nachdem, welche Art von Energie beschrieben wird, kann ein Joule durch verschiedene andere 
+physikalische Einheiten ausgedrückt werden:  
+ 
+ 
+ 
+1. Mechanische Energie: 1 J = 1 Nm (Newton mal Meter sprich Newtonmeter)  
+ 
+2. Kinetische Energie: 1 J = 1 kgm2s-2  
+3. Elektrische Energie: 1 J = 1 VAs (Volt mal Amperesekunde) = 1 Ws              
+                                                                                  (Wattsekunde). 
+ 
+Eine Kilowattstunde sind 3 600 000 Joule. Man muss 1 Joule nur mit 1000 (für Kilo) und der Anzahl 
+an Sekunden einer Stunde (3600) multiplizieren! 
+ 
+ 
+ 
+ 
+Schlagworte: Joule oder Wattsekunde oder 
+Newtonmeter, Kalorie 
+
+--- Skript Physik.pdf · Seite 27 ---
+ 
+ 
+27 
+Wie definiert man in der Mechanik die 
+Leistung?  
+ 
+Nennen Sie Einheiten der Leistung!  
+ 
+Wie werden PS und Kilowatt 
+umgerechnet?  
+Mechanische Leistung 
+ 
+ 
+ 
+ 
+ 
+Auch die Leistung P (von: power) ist eine abgeleitete Größe in 
+der Physik. In ihr findet sich ein Bezug zwischen Arbeit (Energie) 
+und der Zeit. 
+ 
+Watt (Leistungseinheit): 
+ist die SI-Einheit für die Leistung,  Symbol W. 
+Eine Leistung von 1 Watt wurde vollbracht, wenn in einer Sekunde die Energie (Arbeit) von 1Joule 
+ 
+aufgewandt (verrichtet) wurde (= aufgewandte Energie pro Zeit). 
+ 
+ 
+1 Watt = 1 Joule / 1 Sekunde. 
+ 
+Das Watt ist nach dem schottischen Erfinder James Watt benannt worden.  
+Eine ältere Maßeinheit für die Leistung ist die Pferdestärke (PS).  
+ 
+Pferdestärke: 
+Die Pferdestärke ist die traditionelle Einheit der Leistung, die üblicherweise mit PS abgekürzt wird 
+und heutzutage durch Watt (W) bzw. Kilowatt (kW) ersetzt worden ist. Nach dem Internationalen 
+Einheitensystem entspricht die Pferdestärke ungefähr 746 Watt. 
+ 
+1 kW = 1000W = 1,36 PS  und  1 PS = 0,75 kW 
+ 
+Dementsprechend verfügt ein Kraftfahrzeug mit 115kW über wie viel PS? 
+ 
+Antwort: Es verfügt über 115kW x 1,36 = 156 PS 
+ 
+Man leistet eine Pferdestärke, wenn man einen Körper der Masse 75 kg in einer Sekunde um einen 
+Meter hochhebt. 
+ 
+ 
+Quelle Abbildung: Sgbeer, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=17512696 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Watt, PS (Pferdestärke) 
+
+--- Skript Physik.pdf · Seite 28 ---
+ 
+ 
+28 
+Definieren Sie den Begriff „Druck“!  
+ 
+Nennen Sie Einheiten des Drucks?  
+ 
+Wo kommt der Begriff „Druck“  in der 
+Medizin vor?  
+ 
+Wie hoch ist normaler Luftdruck?  
+ 
+Nimmt der Luftdruck in zunehmender 
+Höhe zu oder ab?  
+Druck 
+ 
+ 
+ 
+ 
+ 
+Druck: 
+Der Quotient aus der Kraft, die auf eine Fläche wirkt ist der 
+Druck. Die Maßeinheit des Drucks ist das Pascal P. 
+ 
+Druck = Kraft / Fläche  [P = N/m2] 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Im Zusammenhang mit der Definition für Druck sollen einige Anwendungen angesprochen werden. 
+ 
+Luftdruck: 
+der Luftdruck (= Druck, den die Luft ausübt) ist die meteorologische Bezeichnung für das Gewicht, 
+das eine Luftsäule auf eine Unterlage, z. B. die Erdoberfläche, ausübt. Der Luftdruck wird in 
+Hektopascal (hPa) angegeben. Der Normaldruck in unseren Breiten beträgt in Meereshöhe circa 1 
+013 hPa. Der Luftdruck nimmt mit steigender Höhe ab und halbiert sich nach einer Faustregel 
+ungefähr jeweils nach 5 000 Metern. Der Luftdruck wird in Wetterkarten mit Isobaren, also den 
+Linien gleichen Luftdrucks, angegeben.  
+ 
+Blutdruck: 
+Der Blutdruck ist der Druck, den das Blut auf die Gefäßwände ausübt. In der Medizin erfolgen 
+insbesondere die Blutdruckangaben in mmHg und nicht in Pascal. Das ist historisch bedingt. Dabei 
+steht Hg für das Symbol des Elements Quecksilber – Hydrargyrum. 
+Dabei entspricht 1 mmHg etwa 1 Torr, einer anderen eher historischen und nur in der Medizin 
+angewendeten Druckeinheit für den Druck, den Körperflüssigkeiten ausüben. 
+1 Torr entspricht ca. 133 Pa. 
+ 
+ 
+Reifeninnendruck 
+Diese Angabe kann z.B. auch in N/cm2 erfolgen. Jedoch finden sich viele Angaben an Tankstellen 
+noch in bar: 
+1 bar = 105 Pa 
+1 mbar = 1 hPa = 100 Pa 
+ 
+ 
+ 
+ 
+Schlagworte: Druck, Pascal, mmHg, atm, bar, Torr 
+Wie verändert sich der Druck bei breiter 
+werdenden Absätzen (Fläche) und konstanter 
+Körpermasse? 
+ 
+Antwort: 
+Er wird kleiner, und es gibt keine Dellen im 
+Parkett!! 
+ 
+
+--- Skript Physik.pdf · Seite 29 ---
+ 
+ 
+29 
+Definieren Sie den Begriff „Dichte“ und 
+den Begriff „Konzentration“!  
+ 
+Nennen Sie mögliche Maßeinheiten der 
+Dichte oder Konzentration!  
+ 
+Was versteht man unter Anomalie des 
+Wassers?  
+ 
+Was ist der Tripelpunkt von Wasser?  
+Dichte und Konzentration 
+ 
+ 
+ 
+ 
+ 
+Dichte ρ (Rho): 
+Das Wort meint, wie dicht liegen die Teilchen des Stoffes 
+beieinander?... ,wie dicht sind sie zueinander gelagert? 
+Definiert wird die Dichte als das Verhältnis aus Masse und 
+Volumen. Man könnte auch sagen, der Quotient aus der 
+Masse und dem Volumen ist die Dichte. 
+Je mehr Masseteilchen in einem Volumen vorkommen, umso 
+höher ist die Dichte des jeweiligen Körpers.  
+ 
+Dichte = Masse / Volumen [kg/m3 oder kg/l] 
+ 
+Ein zur Dichte ähnlicher Begriff ist der der Konzentration. So ist insbesondere bei Flüssigkeiten und 
+den darin befindlichen Teilchen die Rede von deren Konzentration und nicht von der Dichte. 
+ 
+Konzentration: 
+Bei Lösungen spricht man statt von der Dichte eher von der Konzentration des im Lösungsmittel 
+gelösten Stoffes. 
+Das Verhältnis der Masse oder Stoffmenge eines gelösten Stoffes zur Gesamtmenge der 
+Lösung (Volumen) ist die Konzentration. Das meint: 
+Wurde viel Stoff im Lösungsmittel gelöst, so liegt eine hoch konzentrierte Lösung vor. Die Angabe 
+der gelösten Stoffmenge kann dabei in Masse pro Volumen oder auch in Stoffmenge pro Volumen 
+erfolgen. So wären denkbare Einheiten der Konzentration folgende: 
+ 
+kg/l oder g/l oder mg/l oder µg/l  (alles Massenkonzentrationen) 
+ 
+mol/l oder mol/dl oder mmol/l oder µmol/l (alles Stoffmengenkonzentrationen) 
+ 
+Allen Konzentrationen ist der Bezug auf das Volumen gemeinsam.  
+ 
+ 
+Beim Thema der Dichte soll nun die Rede auf physikalische Besonderheiten 
+des Wassers kommen. Was ist am Verhalten von Wasser anormal? 
+ 
+Besonderheiten bei Wasser / Anomalie des Wassers: 
+Bei Normaldruck (760 Millimeter Quecksilbersäule oder ehemals 760 Torr = 1013 hPa) liegt der 
+Gefrierpunkt des Wassers bei 0°C und der Siedepunkt bei 100°C. Je heißer Wasser wird, umso mehr 
+dehnt es sich aus und wird bei 100 °C sogar gasförmig. Kühlen wir es ab, so zieht es sich zusammen 
+und wird wieder flüssig.  
+Eigentlich nimmt bei Stoffen durch Abkühlung die Dichte zu und im festen Zustand wird dann die 
+höchste Dichte erreicht. Nicht bei Wasser: Wasser erreicht seine größte Dichte bei einer Temperatur 
+von 4°C (277 K), also nicht in festem, bzw. gefrorenem Zustand! Und weil es sich dann beim weiteren 
+Abkühlen wieder ausdehnt, spricht man von der Anomalie des Wassers!   
+ 
+Das bedeutet, Eis ist „leichter“ als flüssiges Wasser und schwimmt deshalb auf diesem. 
+Der Grund für die Anomalie des Wassers liegt in der Verkettung der Wassermoleküle über 
+Wasserstoffbrückenbindungen (Skript „Grundlagen der Chemie“). Durch sie benötigt die Struktur im 
+festen Zustand mehr Raum als bei beweglichen Molekülen.  
+ 
+ 
+ 
+Schlagworte: Dichte, Konzentration, Anomalie des 
+Wassers, Tripelpunkt von Wasser 
+
+--- Skript Physik.pdf · Seite 30 ---
+ 
+ 
+30 
+Welche Folgen hat die Anomalie des Wassers? 
+ 
+1. Beispiel 
+Ein Stoff mit höherer Dichte ist in gleichem Volumen logischerweise schwerer als der gleiche Stoff 
+mit niedrigerer Dichte. Das bedeutet, dass das Wasser bei einer Temperatur von 4°C am schwersten 
+ist. In einem Teich wird man also 4°C warmes Wasser am Boden finden, während das leichtere 
+Wasser in den darüber gelegenen Schichten vorkommen wird. Das Eis, welches bei 0°C entsteht, ist 
+leichter als das 4°C warme Wasser und schwimmt somit oben. Ein Teich gefriert also von oben nach 
+unten zu. Für die darin lebenden Fische ergibt sich somit eine reelle Chance zum Überleben. 
+ 
+ 
+ 
+Quelle Abbildung: Klaus-Dieter Keller, details from KnowItSome, Tango! Desktop Project, Julo, Spax89 - Eigenes Werk, details 
+from Greentree.svg, Weather-clear.svg, Znak_A-32.svg, Meuble_héraldique_Tanche.svg, CC BY-SA 3.0, 
+https://commons.wikimedia.org/w/index.php?curid=19067002 
+ 
+2. Beispiel 
+Alljährlich ergibt sich das Problem neuer Schlaglöcher auf unseren Straßen. Dazu kommt es, weil das 
+Regenwasser in die kleinsten Straßenritzen kriechen kann, sich aber im Winter bei starker Abkühlung 
+zunächst zusammenzieht und unter 4°C wieder mehr ausdehnt. So sprengt es kleinere und größere 
+Straßenbestandteile aus dem Belag und verursacht jedes Jahr auf‘s Neue den entsprechenden Ärger 
+und die Kosten. 
+ 
+3. Beispiel 
+Das gleiche Prinzip wie bei den Straßenlöchern tritt jedes Jahr im Gebirge auf. Auch hier sprengt das 
+gefrierende und sich ausdehnende Wasser Gesteinsmengen ab und führt so alljährlich zur so 
+genannten Erosion.  
+ 
+ 
+Der Tripelpunkt von Wasser: 
+Tripelpunkt bedeutet, dass sich an diesem Punkt  
+die drei Aggregatzustände (fest, flüssig, gasförmig) des Stoffes miteinander im Gleichgewicht 
+befinden, also alle drei nebeneinander vorkommen.  
+Der Tripelpunkt für Wasser befindet sich bei 0,01°C und 6mbar. Ein Druck von 6mbar entspricht 
+faktisch einem Vakuum. 
+ 
+Aus dem Tripelpunkt von Wasser wurde seinerzeit der absolute Nullpunkt berechnet. 
+Tripelpunkte werden auch zum Kalibrieren von Thermometern genutzt. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 31 ---
+ 
+ 
+31 
+Wie heißt die Kraft, die den elektrischen 
+Strom fließen lässt?  
+ 
+Nennen Sie das Ohm-Gesetz!  
+ 
+Stellen Sie das Ohm-Gesetz nach 
+Spannung und Stromstärke um!  
+ 
+Wovon hängt der Widerstand eines 
+elektrischen Leiters ab?  
+ 
+Steigt der Widerstand eines 
+metallischen Leiters mit Zunahme der 
+Temperatur oder nicht?  
+Elektrischer Widerstand und Spannung 
+ 
+ 
+ 
+ 
+ 
+Im Kapitel 1 haben wir schon den Begriff der Grundgröße 
+Stromstärke I mit der Basiseinheit Ampere erklärt und dazu 
+auch den abgeleiteten Begriff der elektrischen Ladung Q mit 
+der Einheit Coulomb [C]. 
+ 
+Wir erinnern uns, ein Coulomb ist definiert als die elektrische 
+Ladung, die innerhalb einer Sekunde durch den Querschnitt 
+eines Drahts transportiert wird, in dem ein elektrischer Strom 
+der Stärke von einem Ampere fließt: 1 C = 1 A x 1 s. 
+ 
+Dabei kann es sich einerseits um Elektronen (negativ geladen) 
+oder andererseits um Ionen (negativ oder positiv geladen) handeln. Fließen Elektronen in ein und 
+dieselbe Richtung, wie beim Strom aus einer Batterie, spricht man von Gleichstrom. Ändert sich ihre 
+Fließrichtung rhythmisch, handelt es sich um Wechselstrom, wie beim Strom aus einer Steckdose. 
+Hier wechselt die Fließrichtung 50 Mal / Sekunde. Diese Frequenz des Wechselstromes gibt man mit 
+50Hz (= 50 Hertz) an. 
+ 
+Bleiben wir beim Fließen von Elektronen. Damit der Elektronenstrom fließen kann, benötigen wir 
+einen elektrischen Leiter (s.u.), z. B. einen Draht. Des Weiteren muss eine „Kraft“ existieren, die die 
+Elektronen sozusagen „antreibt“. Diese Kraft ist die elektrische Spannung U mit der Einheit Volt [V] 
+zwischen den unterschiedlich geladenen Elektroden. Die Elektronen werden gemäß ihrer negativen 
+Ladung immer zur positiv geladenen Elektrode, die man auch Anode nennt, fließen.  
+ 
+Elektrischer Widerstand: 
+ist die Eigenschaft eines bestimmten Körpers oder eines Materials, einen elektrischen Stromfluss zu 
+behindern. Die Größe des Widerstands in einem elektrischen Stromkreis bestimmt, wie viel Strom 
+bei einer bestimmten an einen Stromkreis angelegten Spannung gemäß dem Ohm-Gesetz (R = U / I) 
+fließen kann. Die Einheit des elektrischen Widerstands ist das Ohm (Ω). Es ist definiert als der 
+Widerstand, der bei einer angelegten Spannung von einem Volt die Stromstärke auf ein 
+Ampere begrenzt. Das einheitliche Formelzeichen für den elektrischen Widerstand ist R. Das 
+Formelzeichen R kommt von dem englischen Wort "resistance". 
+ 
+Ohm-Gesetz: 
+ 
+R = U / I 
+ 
+ 
+Elektrischer Leiter: 
+ist ein Medium, das eine hohe Dichte frei beweglicher Ladungsträger (wie Elektronen, Ionen) und 
+daher eine gute elektrische Leitfähigkeit sowie einen möglichst geringen elektrischen Widerstand 
+besitzt. Gute elektrische Leiter sind Silber, Kupfer und Aluminium.  
+Bei einen solchen Metalldraht ist der elektrische Widerstand umgekehrt proportional zum 
+Querschnitt des elektrischen Leiters und proportional zu dessen Länge. Das bedeutet, je größer 
+der Leitungsquerschnitt ist, umso geringer ist der elektrische Widerstand. Dagegen erhöht sich der 
+Widerstand bei wachsender Länge des elektrischen Leiters.  
+ 
+ 
+ 
+Schlagworte: Strom, Ohm-Gesetz, Volt, Gleichstrom, 
+Wechselstrom 
+
+--- Skript Physik.pdf · Seite 32 ---
+ 
+ 
+32 
+Des Weiteren ist der elektrische Widerstand vom Material und von der Temperatur abhängig. So 
+gibt es zahlreiche Metalle, die den Strom besonders gut bei niedrigen Temperaturen leiten und bei 
+höheren Temperaturen den Widerstand erhöhen. Diese Stoffe heißen Kaltleiter. 
+Das Gegenteil davon sind so genannte Heißleiter. Bei ihnen, meist Mischungen bestimmter 
+Metalloxide, verringert sich der Widerstand mit zunehmender Temperatur. 
+ 
+Metalle, bei denen durch starke Temperatursenkung der Widerstand gegen Null geht, heißen 
+Supraleiter, die z. B. in Magnetresonanztomographen oder als Teilchenbeschleuniger eingesetzt 
+werden. Es entstehen mit relativ geringem Energieaufwand enorm starke Magnetfelder, so lange die 
+Magneten stark gekühlt werden. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 33 ---
+ 
+ 
+33 
+Welche Einheit hat die elektrische 
+Energie?  
+ 
+Definieren Sie die elektrische Leistung 
+und nennen Sie Maßeinheiten!  
+ 
+Wo findet Strom in der Medizin 
+Anwendung?  
+ 
+Beschreiben Sie Sinn und Zweck der 
+Elektrophorese! 
+Elektrische Energie und Leistung 
+ 
+ 
+ 
+ 
+ 
+Das Messen von Strömen hat auch in der Medizin seine 
+Bedeutung. Dabei handelt es sich bei den folgenden Termini 
+aber nicht um die Aufzeichnung von Elektronenströmen 
+sondern von Ionenströmen! 
+ 
+Merken Sie sich die Kurzantworten der folgenden 
+Begrifflichkeiten: 
+ 
+Elektrokardiogramm (EKG): Verfahren zur Darstellung der 
+Herzströme 
+Elektroenzephalogramm (EEG): Verfahren zur Darstellung der Hirnströme 
+Elektromyogramm (EMG): Verfahren zur Darstellung von Muskelströmen 
+Elektronystagmogramm: Registrierung schneller Augenbewegungen 
+Elektroolfaktogramm: Ableitung der elektrischen Potenziale des Riechepithels 
+ 
+Ein elektrischer Stromkreis:  
+ist ein System von Leitern, das einen geschlossenen Weg darstellt. Betrachten wir einen 
+geschlossenen und einen unterbrochenen einfachen Stromkreis. 
+ 
+Quelle Abbildung: Saure - Eigenes Werk, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=39146392 
+ 
+Sie erkennen oben eine Spannungsquelle (z.B. Batterie oder Haushaltsstrom) und unten einen 
+Verbraucher, z.B. eine Glühbirne, sowie einen Schalter links, mit dem der Stromkreis unterbrochen 
+werden kann. Die Stärke des fließenden Stromes wird durch ein Amperemeter gemessen. Die 
+Spannung könnte parallel zum Verbraucher (Glühbirne) mittels Voltmeter gemessen werden 
+können. 
+Die gebräuchlichsten Strommessgeräte sind das Amperemeter für die Stromstärke und das 
+Voltmeter für die Spannung der Elektrizität. 
+ 
+Elektrische Leistung (P): 
+Sie ist das Produkt aus der elektrischen Spannung und der elektrischen Stromstärke: 
+ 
+Elektrische Leistung (P) = Spannung (U) x Stromstärke (I) [VA = Watt] 
+ 
+Die Maßeinheit der elektrischen Leistung ist Watt. 
+ 
+Elektrische Energie (Arbeit): 
+Das Produkt aus der elektrischen Leistung (P) und der Zeit (s) ergibt die elektrische Energie. Ihre 
+Maßeinheit ist Wattsekunde. 
+ 
+Schlagworte: Joule, VA = Watt, Elektrokardiogramm, 
+Elektroenzephalogramm, Elektrophorese 
+
+--- Skript Physik.pdf · Seite 34 ---
+ 
+ 
+34 
+Die elektrische Energie entsteht durch das Vorhandensein elektrischer Kräfte. Mit der in unsere 
+Haushalte gelieferten elektrischen Energie können unsere elektrischen Geräte Arbeit verrichten. 
+Auch in der Elektrizitätslehre wären die Energie und die Arbeit in Joule anzugeben. Üblich ist aber 
+die Angabe in Wattsekunde bzw. in Kilowattstunden (s.o.). 
+ 
+ 
+Natürlich findet Strom in der Medizin heutzutage auf vielfältige Art und Weise Anwendung. So ist 
+er als Energiequelle für verschiedene Röntgenapparate oder Ultraschallgeräte nicht mehr 
+wegzudenken. Im OP läuft wohl kein Gerät ohne elektrischen Strom, ob es nun das Beatmungsgerät 
+oder das elektrische Messer des Chirurgen ist. 
+Erwähnt seien auch der Reizstrom und die Iontophorese in der physikalischen Therapie und die 
+Elektrophorese, auf die wir nun noch etwas eingehen möchten. 
+ 
+Elektrophorese: 
+Dies bezeichnet die Wanderung bzw. Trennung elektrisch geladener Teilchen durch einen als 
+Trägermaterial dienenden Stoff in einem elektrischen Feld. 
+ 
+Die Wanderungsgeschwindigkeit ist dabei proportional der Feldstärke und der Ionenladung. Das 
+heißt, je höher die elektrische Feldstärke (Spannung) und die Ladung der einzelnen Ionen sind, 
+umso höher ist die Wanderungsgeschwindigkeit. Andererseits ist zur Wanderungsgeschwindigkeit 
+umgekehrt proportional zum Teilchenradius (Molekulargewicht bzw. Molekülmasse) und zur 
+Viskosität des Trägermediums. Also, je größer (schwerer) die Teilchen und je zäher der Trägerstoff ist, 
+umso geringer wird die Wanderungsgeschwindigkeit.  
+ 
+Durch die unterschiedlich starke Ionenladung und den Teilchenradius bewegen sich die einzelnen 
+Stoffe (Moleküle) unterschiedlich schnell durch das Trägermaterial und erreichen eine Auftrennung 
+entsprechend ihrer elektrophoretischen Mobilität. Damit eignet sich die Elektrophorese sehr gut zur 
+Trennung von Stoffgemischen (insbesondere Molekülgemischen). Als Trägermaterial können 
+Flüssigkeiten, Gele (Gelelektrophorese) oder sogar Feststoffe zum Einsatz kommen. Zitat Ende 
+ 
+Besondere Bedeutung hat die Auftrennung der Bluteiweiße mittels Elektrophorese. Im gesunden 
+Blut kommen folgende verschiedene Eiweißfraktionen vor: 
+ 
+Albumine: 
+ 
+61% 
+α1-Globuline: 
+  
+   4% 
+α2-Globuline: 
+  
+   9% 
+β-Globuline: 
+ 
+11% 
+χ-Globuline: 
+ 
+15% 
+ 
+Lässt man das Blut mit den darin gelösten und ionisierten Eiweißen in einem Gleichspannungsfeld 
+wandern, so „marschieren“ die negativen Teilchen alle zur Anode. Da sie unterschiedlich stark 
+negativ geladen und unterschiedlich groß bzw. schwer sind, trennen sie sich nach einiger Zeit auf. 
+Das Ergebnis kann eingefärbt und die Eiweißfraktionen photometrisch qualitativ und quantitativ 
+ausgewertet werden.  
+ 
+ 
+
+--- Skript Physik.pdf · Seite 35 ---
+ 
+ 
+35 
+ 
+ 
+Quelle Abbildung: Furfur: Serum protein electrophoresis normal and paraprotein.svg, CC BY-SA 4.0, 
+https://commons.wikimedia.org/w/index.php?curid=60255046 
+ 
+Von links nach rechts sehen Sie in der Abbildung die prozentuale Häufigkeit der Albumine und 
+Globuline, wie sie auf der vorherigen Seite genannt sind. 
+Auch die unterschiedliche Teilchengröße bzw. –schwere lässt sich aus der Auflistung der vorherigen 
+Seite ablesen. Das „Rennen“ der elektrophoretischen Aufspaltung im Gleichspannungsfeld haben 
+die Albumine gewonnen. Sie wandern quasi am weitesten, denn sie sind die leichtesten 
+Plasmaeiweiße. Die schwerste Fraktion sind die Gamma-Globuline, die man auch Immunglobuline 
+oder Antikörper nennt. 
+Für Ihre Prüfung sollten Sie sich die normale Kurve des Links mit den Zuordnungen der 
+Eiweißfraktionen sehr gut merken! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 36 ---
+ 
+ 
+36 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Zusammenfassung 2. Kapitel: 
+ 
+Nach diesem Kapitel sollten Sie die abgeleiteten physikalischen Größen mit ihrer jeweiligen 
+Einheit nennen können und auch wissen, wie sich diese Größen definieren, z. B. wie sind der 
+Druck definiert, die Kraft, die Masse, die Beschleunigung usw. 
+Bei der Beschleunigung wissen Sie nun auch, dass diese auch negativ sein kann und Sie können 
+die Unterschiede zwischen Masse und Gewicht mit eigenen Worten darlegen. 
+Sie können sagen, woran man das Wirken von Kräften erkennt und können dies an einem 
+einfachen Beispiel auch belegen (z. B. Karambolage von 2 Autos). 
+Sie wissen, dass man die Leistung nicht nur in Watt, sondern immer noch gerne in PS angibt und 
+kennen beim Druck neben der aus dem SI abgeleiteten Einheit Pascal vor allem auch die 
+medizinisch relevante Einheit mmHg. 
+Die physikalische Größe der Dichte und bei Flüssigkeiten die der Konzentration können Sie auch 
+mit Ihren Worten definieren, und Sie wissen, was man unter der Anomalie des Wassers versteht – 
+nämlich, dass es bei 4°C = 277 K seine größte Dichte hat und sich bei weiterer Abkühlung wieder 
+ausdehnt. Davon können Sie auch das eine oder andere Naturphänomen (z. B. Fische überleben 
+im gefrorenen See, Erosion der Gebirge usw.) ableiten. Dass es keinen kälteren Temperaturpunkt 
+als den absoluten Nullpunkt bei 0 Kelvin gibt, ist Ihnen klar. Dort würde keinerlei 
+Molekularbewegung existieren. Der Zusammenhang:  
+keine Bewegung = keine Reibung und keine Reibung = keine Wärme ist Ihnen verständlich. 
+Sie können den physikalischen Begriff „Strom“ definieren und wissen, dass entweder Ionen oder 
+Elektronen strömen (= fließen). Für die Begriffe Gleichstrom und Wechselstrom haben Sie jeweils 
+ein einfaches Beispiel aus dem Alltagsgeschehen parat. 
+Sie wissen, wovon der elektrische Widerstand (Ohm-Gesetz) eines elektrischen Leiters abhängt 
+und können typische Anwendungsbereiche des elektrischen Stromes in der Medizin nennen. 
+Insbesondere sind Sie in der Lage, das Funktionsprinzip der Elektrophorese mit eigenen Worten 
+zu schildern. Für die elektrophoretische Aufspaltung der Bluteiweiße könnten Sie die Normwerte 
+in Prozent nennen. Dabei ist klar, dass die quantitativ größte Eiweißfraktion die Albumine sind, 
+die aber einzeln für sich gesehen das kleinste Molekulargewicht besitzen und deshalb am 
+weitesten im Gleichspannungsfeld der Elektrophorese wandern. 
+ 
+
+--- Skript Physik.pdf · Seite 37 ---
+ 
+ 
+37 
+Kapitel 3 Medizinisch relevante Teilgebiete der Physik 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Lernziele 3. Kapitel: 
+ 
+3. Kapitel 
+„Optik, Akustik, Ionenstrom, Strahlung / Radioaktivität / 
+Atomphysik“ 
+ 
+Das dritte Kapitel befasst sich mit einigen konkreten Anwendungen der 
+Physik. Das Hören des Menschen wird durch Schallwellen ausgelöst und 
+so erfahren Sie Grundlegendes zum Schall im Abschnitt Akustik. Auch die 
+Funktionsweise des Ultraschallgerätes wird erläutert. 
+Sehen ist nur durch das Vorhandensein sichtbarer Lichtwellen möglich 
+und deshalb werden Ihnen wesentliche Aspekte dazu im Abschnitt der 
+Optik vorgestellt. Um die Funktion des Auges verstehen zu können 
+(späteres Seminar „Sinnessystem“) sind diese Grundlagen erforderlich. 
+Insbesondere solche Begriffe wie Brennweite und Brechkraft werden eine 
+Rolle spielen und wir werden uns anschauen, wie sich diese 
+physikalischen Größen an Sammel- und Zerstreuungslinsen verändern. 
+Dabei wird gleich ein erster Bezug zur möglichen Therapie der Kurz- und 
+Weitsichtigkeit hergestellt. 
+Noch einmal wird der Strom eine Rolle spielen. Diesmal aber geht es aber 
+nicht um den Fluss von Elektronen, sondern um den Ionenstrom, wie er in 
+uns Menschen vorkommt. 
+Einige Hinweise zur Röntgenstrahlung und zu den radioaktiven 
+Strahlungsarten bilden den Abschluss dieses Kapitels. 
+ 
+ 
+ 
+kennen 
+ 
+
+--- Skript Physik.pdf · Seite 38 ---
+ 
+ 
+38 
+Wie heißt die Lehre vom Schall?  
+ 
+In welchem Frequenzbereich arbeitet 
+der menschliche Hörsinn?  
+ 
+Wie funktioniert prinzipiell ein 
+Sonographiegerät?  
+ 
+Definieren Sie die Frequenz und 
+nennen Sie die Maßeinheit! 
+ 
+Unterscheiden Sie die Begriffe Ton und 
+Geräusch!  
+ 
+In welchem „Medium“ gibt es keinen 
+Schall?  
+Akustik - Schall 
+ 
+ 
+ 
+ 
+ 
+Schall:  
+Bei Schall handelt es sich um fortbewegte Schwingungen = 
+Wellen in Gasen, Flüssigkeiten und Festkörpern, die bei 
+Mensch oder Tier über den Gehörsinn 
+Geräuschempfindungen auslösen können. 
+Die Anzahl von Wellen (allgemein von Ereignissen) in einer 
+Zeiteinheit (Sekunde s) wird durch die Größe Frequenz f mit 
+der SI-Einheit Hertz [Hz] beschrieben. Die Frequenz ist daher 
+indirekt proportional zur Wellenlänge: je kürzer die 
+Wellenlänge, desto höher die Frequenz und auch der Ton. 
+Das menschliche Ohr ist in der Lage, Schall mit Frequenzen 
+zwischen 16 Hertz und 20 000 Hertz (20 kHz) 
+wahrzunehmen. Fledermäuse können Frequenzen bis 200 kHz 
+ausstoßen und benutzen diese zur Raumorientierung über Echoortung. 
+Schallwellen sind geringfügige, periodische Luftdruckschwankungen bzw. Schwingungen, die sich 
+in der Luft (oder einem anderen Stoff) ausbreiten. Man spricht auch dann von Schall, wenn sich 
+Druckschwankungen in Flüssigkeiten oder Festkörpern ausbreiten.  
+So hört der Mensch seine eigenen Worte nicht nur über Luft-, sondern auch über die 
+Knochenleitung seiner eigenen Schädelknochen. 
+ 
+Schall mit Frequenzen oberhalb und unterhalb der menschlichen Hörfläche bezeichnet man als 
+Ultraschall bzw. Infraschall. 
+ 
+ 
+Quelle Abbildung: Klaus-Dieter Keller - Eigenes Werk, uses a detail from Oscilloscope Front Panel Numbered.svg, CC BY-SA 3.0, 
+https://commons.wikimedia.org/w/index.php?curid=19055675 
+ 
+Die Abbildung zeigt eine Darstellung der Ausbreitung eines reinen Tons als Sinuswelle. Die Tonhöhe 
+lässt sich akustisch als Frequenz in Hz angeben (X-Achse). Die Y-Achse kennzeichnet die Höhe der 
+Wellen oder die Amplitude, den Schalldruck und ist daher ein Maß für die Lautstärke. Den 
+Schalldruck kann man in Pa angeben, gebräuchlich ist allerdings eine abgeleitete logarithmische 
+Größe, das Dezibel [dB].  
+ 
+ 
+Schlagworte: Welle, Schwingung, Ton, Geräusch, 
+Ultraschall, Infraschall, hörbarer Bereich, Sonographie 
+
+--- Skript Physik.pdf · Seite 39 ---
+ 
+ 
+39 
+Beispiele:  
+ 
+z.B. aus der Musik: Tonhöhe und Frequenzen: Kammerton a‘ 440 Hz = roter Kreis;  
+ 
+ 
+ 
+ 
+Lautstärke: ruhiges Atmen 10 dB; normale Unterhaltung 40 - 50 dB; gut befahrene Straße 80 - 90 dB; 
+Presslufthammer ca. 100 dB; Hörschäden bei kurzfristiger Einwirkung ab 120 dB; Schmerzschwelle 
+134 dB 
+ 
+Da es sich bei Schallwellen um Dichteschwankungen der Materie handelt, ist das Vorhandensein von 
+Materie auch zwingend erforderlich. Im Vakuum ist Schall nicht möglich! 
+Anmerkung: Licht und andere elektromagnetische Wellen sind nicht an Materie gebunden und 
+können sich daher auch im Vakuum ausbreiten. 
+ 
+Ständig wechselnde Frequenzen und Amplituden werden als Geräusch bezeichnet und eher als 
+unangenehm empfunden. Ein Knall ist eine plötzliche, stoßartige Dichteänderung der Luft mit 
+schnellem Abklingen der Amplitude. 
+ 
+Betrachten wir noch die Schallgeschwindigkeiten in unterschiedlichen Medien. 
+Wenn es sich beim Schall, wie schon besprochen, um Dichteschwankungen der Materie handelt, wie 
+wird sich dann wohl die Schallgeschwindigkeit verändern, wenn die Dichte des Mediums zunimmt? 
+ 
+Antwort: je dichter das Medium, umso höher wird die Schallgeschwindigkeit. 
+ 
+Wie verhält sich die Schallgeschwindigkeit bei abnehmender Temperatur? 
+ 
+Antwort: wenn die Temperatur abnimmt, nimmt üblicherweise die Dichte der Materie zu. 
+Demzufolge müsste sich die Schallgeschwindigkeit bei abnehmender Temperatur erhöhen. 
+ 
+Hier einige Zahlen 
+Schallgeschwindigkeit in Luft:  
+  340m/s 
+Schallgeschwindigkeit in Wasser:  
+ 1484m/s 
+Schallgeschwindigkeit in Stahl: 
+ 
+ 5920m/s 
+ 
+
+--- Skript Physik.pdf · Seite 40 ---
+ 
+ 
+40 
+Sonografie 
+Sonografie, umgangssprachlich „Ultraschall“, ist ein bildgebendes Verfahren mit Anwendung von 
+Ultraschall zur Untersuchung von organischem Gewebe in der Medizin. 
+Das Ultraschallbild wird auch Sonogramm genannt. 
+ 
+Über einen Schallkopf werden Schallsignale ausgesandt, die für das menschliche Ohr nicht hörbar 
+sind. Sie liegen z. T. in einem Frequenzbereich von 200kHz. 
+Das unterschiedlich dichte Gewebe, das dem Schall ausgesetzt wird, reflektiert bzw. absorbiert den 
+Schall unterschiedlich stark. Sehr dichte Strukturen reflektieren den Schall besonders gut. 
+Luftgefüllte Räume, wie der Darm, reflektieren den Schall eher schlecht. Mit dem Schallkopf wird das 
+reflektierte Schallereignis wieder aufgefangen und im Computer in unterschiedliche Graustufen 
+umgerechnet. Das Ergebnis wird an einem Bildschirm sichtbar. Die sehr dichten Strukturen 
+erscheinen dabei hell, die weniger dichten erscheinen dunkel. 
+ 
+Ein wesentlicher Vorteil der Sonografie gegenüber dem Röntgen liegt in der Unschädlichkeit der 
+Schallwellen (Schwangerschaftsvorsorge). Die Untersuchung ist schmerzfrei. Im Vergleich zu 
+Röntgen, CT, MRT sind die Anschaffungs- und Betriebskosten überschaubar. 
+ 
+Die Doppler-Sonografie kann Flüssigkeitsströme, vor allem Blut, darstellen und lässt sich z.B. gut bei 
+Stenosen (Verengungen) von Arterien einsetzen. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 41 ---
+ 
+ 
+41 
+Wie heißt die Lehre vom Licht?  
+ 
+In welchem Wellenlängenbereich liegt 
+das für den Menschen sichtbare Licht?  
+ 
+Welches Licht ist kurz- und welches 
+langwelliger als das sichtbare Licht?  
+ 
+Welche Spektralfarben kennen Sie?  
+Optik - Licht 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Lehre vom Licht ist die Optik. 
+Weißes Licht setzt sich aus verschiedenfarbigen Lichtstrahlen 
+(„Regenbogenfarben“) zusammen, die im Prisma sichtbar 
+werden, weil sie sich dort mit unterschiedlichen Winkeln 
+brechen. 
+Licht besteht aus elektromagnetischen Wellen, wobei sich die verschiedenen Farben in ihren 
+Wellenlängen unterscheiden! 
+ 
+Prisma: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Die Wassertropfen in der Luft fungieren wie unzählige kleine Prismen und bei einem günstigen 
+Standpunkt des Betrachters zeigt sich ein Regenbogen mit seinen Spektralfarben. 
+ 
+Regenbogen: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Es werden die uns bekannten Spektralfarben sichtbar. Licht gehört zum elektromagnetischen 
+Spektrum, besteht also aus elektromagnetischen Wellen. Das sichtbare langwellige rote Licht hat 
+eine Wellenlänge von ca. 800nm. Das kurzwellige violette Licht hat eine Wellenlänge von etwa 
+400nm. 
+ 
+800nm  
+- rot 
+ 
+ 
+- orange 
+ 
+ 
+- gelb 
+ 
+ 
+- blau 
+400nm  
+- violett 
+ 
+Schlagworte: Sichtbarer Bereich, ultraviolettes Licht, 
+infrarotes Licht, Spektralfarben, Prisma, Reflexion, 
+Brechung, Linsenarten , Kurz- und Weitsichtigkeit, 
+Brechkraft, Brennweite 
+
+--- Skript Physik.pdf · Seite 42 ---
+ 
+ 
+42 
+Über 800nm beginnt dann der für den Menschen unsichtbare Bereich des langwelligeren 
+infraroten Lichtes. 
+Unterhalb von 400nm liegt der unsichtbare Bereich, der Ultraviolett genannt wird. Er beginnt 
+zunächst mit dem UV-A-Licht und endet nach UV-B bei etwa 100nm mit UV-C. 
+Noch kurzwelliger wäre dann die Röntgenstrahlung und anschließend die Gamma-Strahlung. Am 
+Kurzwelligsten ist aber die kosmische Strahlung. 
+ 
+Wollte man den sichtbaren Bereich des Lichtes nicht durch die Wellenlängen sondern durch die 
+Frequenz der Schwingungen der elektromagnetischen Wellen zum Ausdruck bringen, so wären 
+folgende Angaben möglich: 
+Sichtbares Licht von etwa: 
+800 – 400 THz = 8 – 4 x 102 THz = 8 – 4 x 105 GHz = 8 - 4 x 108 MHz 
+= 8 – 4 x 1011 KHz = 8 – 4 x 1014 Hz 
+ 
+Bei Licht handelt es sich um elektromagnetische Schwingungen, deren Ausbreitung im Raum 
+unabhängig von Materie ist. Somit kann sich das Licht, wie jeder weiß, von der Sonne, über das 
+kosmische Vakuum, bis zur Erde und auch darüber hinaus ausbreiten. Dabei sind diese 
+elektromagnetischen Wellen sehr schnell. 
+ 
+Die Lichtgeschwindigkeit im Vakuum beträgt rund 
+300 000km/s = 300 000 000m/s. 
+ 
+Dennoch braucht das Licht von der Sonne bis zu uns auf der Erde über 8 Minuten.  
+ 
+Zwei weitere Begriffe sind für die Optik ebenfalls wesentlich. Es sind dies die Brechung und die 
+Reflexion. 
+ 
+Brechung: 
+Wenn elektromagnetische Wellen wie das Licht von einem Medium (z. B. Luft) in ein anderes 
+Medium (z. B. Wasser) übertreten, die sich durch unterschiedliche Dichte auszeichnen, ändert sich 
+die Ausbreitungsgeschwindigkeit und damit auch die Ausbreitungsrichtung. Die 
+Richtungsänderung wird als so genannter Brechungsindex angegeben. 
+Tritt das Licht in ein dichteres Medium über, erfolgt die Brechung zum Lot der Ausbreitungsrichtung. 
+ 
+Quelle Abbildung: Klaus-Dieter Keller - Eigenes Werk, CC BY 3.0, 
+https://commons.wikimedia.org/w/index.php?curid=24785365 
+ 
+Reflexion:  
+Von Reflexion (lat. reflectere: zurückbeugen, drehen) spricht man, wenn eine Welle von einer 
+Oberfläche zurückgeworfen wird (Spiegelung).  
+Stellt man die Wellenausbreitung durch Strahlen senkrecht zur Wellenfront dar, so gehorchen diese 
+Strahlen dabei dem Reflexionsgesetz, d. h. der Eintrittswinkel des einfallenden Strahls ist gleich 
+dem Austrittswinkel und die Strahlen liegen in der gleichen Einfallsebene.  
+
+--- Skript Physik.pdf · Seite 43 ---
+ 
+ 
+43 
+Was versteht man unter Brennweite?  
+ 
+Was ist die Dioptrie?  
+ 
+Mit welcher Linse wird ein myoper 
+Patient/hyperoper Patient korrigiert?  
+ 
+In welchem Verhältnis stehen Brechkraft 
+und Brennweite?  
+ 
+Quelle Abbildung: Klaus-Dieter Keller - Eigenes Werk, CC BY 3.0, 
+https://commons.wikimedia.org/w/index.php?curid=24785362 
+ 
+Betrachten wir nun etwas genauer die Thematik der  
+optischen Linsen. 
+ 
+Für uns ist es wichtig, so genannte Sammellinsen und  
+Zerstreuungslinsen zu unterscheiden. 
+ 
+Dabei sind die Sammellinsen einseitig oder beidseitig nach  
+außen gewölbt. Diese Art der Wölbung wird konvex  
+genannt, beidseitig bikonvex. 
+Eine Sammellinse führt den eintretenden Lichtstrahl durch  
+Lichtbrechung immer zum zentralen Strahl, der so genannten optischen Achse (grün), hin. Der 
+Lichtstrahl schneidet demzufolge nach einiger Entfernung die optische Achse. Der Punkt, an dem 
+dies geschieht, ist der Brennpunkt (Fokus). 
+Die Entfernung vom Linsenäquator bis zum Brennpunkt wird Brennweite genannt. Als Längenmaß 
+wird die Brennweite in Meter angegeben. 
+ 
+Brennpunkt und Brennweite an einer 
+Sammellinse: 
+ 
+ 
+ 
+Wie würde sich die Brennweite verändern, wenn die Krümmung der bikonvexen Linse zunähme? 
+ 
+Antwort: Die Brennweite würde abnehmen, da die eintretenden Strahlen stärker gebrochen würden 
+und somit eher der Brennpunkt erreicht wäre. 
+ 
+Brechkraft: 
+In dem Wort verbirgt sich die Kraft des optischen Systems, das Licht zu brechen, also es von seiner 
+Ausbreitungsrichtung abzulenken. 
+Brennweite 
+Brennpunkt 
+
+--- Skript Physik.pdf · Seite 44 ---
+ 
+ 
+44 
+ 
+ 
+ 
+ 
+ 
+Vergleichen wir die Brechkraft exemplarisch an zwei konvexen Linsen: 
+ 
+Bei welcher Linse ist die Brechkraft größer? 
+ 
+A) 
+ 
+ 
+ 
+ 
+f1 
+ 
+ 
+ 
+B) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     f2 
+ 
+ 
+ 
+Antwort: 
+Die Kraft, das Licht zur optischen Achse hin zu brechen, ist natürlich bei der Linse unter B) wesentlich 
+größer. Sie ist scheinbar doppelt so groß, denn der einfallende Lichtstrahl und die optische Achse 
+schneiden sich wesentlich eher als unter A). 
+ 
+Man kann sagen, f2 = ½ f1 
+ 
+Das heißt, die Brennweite f1 ist zwar doppelt so groß wie die Brennweite f2, aber die Brechkraft bei B) 
+ist doppelt so groß im Vergleich zur Brechkraft unter A). 
+ 
+Es lässt sich damit feststellen, dass die Brechkraft umgekehrt proportional zur Brennweite ist. In 
+einer Formel für die Brechkraft stellt sich das so dar: 
+ 
+Brechkraft = 1 / Brennweite 
+ 
+Die Brechkraft wird in Dioptrien [Dpt] angegeben. Wenn die Brennweite f1 im obigen Bild 1m sei 
+und die Brennweite f2 nur 50cm, wie groß ist dann die Brechkraft der Linse unter B)? 
+ 
+Antwort: 
+Brechkraft [Dpt] = 1 / 0,5m = 2Dpt 
+ 
+Durch Sammellinsen wird also die Brechkraft des natürlichen optischen Systems des Patienten 
+gestärkt – sie erhalten Brillengläser mit + Dioptrien. 
+Durch Zerstreuungslinsen wird die Brechkraft des natürlichen optischen Systems des Patienten 
+geschwächt – sie erhalten Brillengläser mit – Dioptrien. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 45 ---
+ 
+ 
+45 
+Die Zerstreuungslinse: 
+ 
+Bei der bikonkaven Linse, so wird eine beidseitig nach innen gewölbte Linse genannt, wird das 
+Licht von der optischen Achse weg gebrochen. 
+Sie heißt deshalb auch Zerstreuungslinse. 
+ 
+Die Sammel- und Zerstreuungslinsen interessieren uns deshalb, weil man damit gewisse 
+Fehlsichtigkeiten korrigieren kann. 
+Insbesondere wollen wir uns mit den kurz- und weitsichtigen Patienten beschäftigen. 
+ 
+Fehlsichtigkeit (= Ametropie): 
+Bei der Fehlsichtigkeit liegt grundsätzlich ein Missverhältnis zwischen der Achsenlänge des Auges 
+und der Brechkraft von Hornhaut und Linse 
+vor. Dieses Missverhältnis wird häufig durch einen zu kurzen oder zu langen Augapfel verursacht 
+(Achsenametropie), seltener auch durch eine zu große oder zu geringe Brechkraft der Linse 
+(Brechungsametropie). Die häufigsten Erkrankungen sind Kurz- und Weitsichtigkeit. Folge dieser 
+möglichen Missverhältnisse ist, dass der Brennpunkt für ein scharfes Abbild nicht auf der Netzhaut, 
+sondern entweder davor oder dahinter liegt. In jedem Fall wird das Bild unscharf. 
+ 
+Kurzsichtigkeit (= Myopie): 
+ 
+Bei der Kurzsichtigkeit ist der Betroffene in der Lage, nahe Gegenstände korrekt abzubilden. Doch 
+will er in die Ferne schauen, sieht er verschwommene Bilder. Der Grund dafür ist, dass beim 
+Fernsehen der Brennpunkt vor der Netzhaut liegt und nicht auf ihr. Das Auge ist zu lang oder die 
+Brechkraft des optischen Systems zu groß. 
+ 
+Durch welche Linse könnte man die Myopie ausgleichen? 
+ 
+Antwort: 
+Da der Brennpunkt vor der Netzhaut liegt, müsste man mit einer zusätzlichen Linse den optischen 
+Apparat des Betroffenen für das Fernsehen „schwächen“. So würde sich der Brennpunkt nach hinten 
+auf die Netzhaut verlagern. Dies wäre durch konkave Linsen, also Zerstreuungslinsen, möglich. Der 
+myope Patient würde Gläser mit – Dioptrien erhalten. 
+ 
+Bikonkave und plan-konkave Linsen: 
+ 
+ 
+ 
+ 
+ 
+Weitsichtigkeit (=Hyperopie): 
+ 
+Bei der Weitsichtigkeit ist der Betroffene in der Lage ferne Gegenstände korrekt abzubilden. Doch 
+will er in die Nähe schauen, sieht er verschwommene Bilder. Der Grund dafür ist, dass beim 
+Nahsehen der Brennpunkt hinter der Netzhaut liegt und nicht auf ihr. So etwas kann sein, wenn die 
+Brechkraft des optischen Systems zu gering ist oder wenn der Augapfel von Geburt an einfach zu 
+kurz ist. 
+
+--- Skript Physik.pdf · Seite 46 ---
+ 
+ 
+46 
+ 
+Insbesondere beim älteren Menschen ist es außerdem möglich, dass sich die Linse, bedingt durch 
+Ablagerungen, für das Nahsehen nicht mehr richtig wölben (entspannen) kann. Dann ist sie 
+sozusagen immer in einer leichten Weitsichtigkeitsstellung. Der Betroffene merkt dies daran, dass er 
+mit zunehmendem Alter Bücher, Zeitschriften oder die Speisekarte im Restaurant nicht mehr richtig 
+lesen kann. Diese Form der Weitsichtigkeit ist die Altersweitsichtigkeit (= Presbyopie), 
+ 
+Durch welche Linse könnte man die Hyperopie/Presbyopie ausgleichen? 
+Antwort: 
+Da der Brennpunkt hinter der Netzhaut liegt, müsste man mit einer zusätzlichen Linse den optischen 
+Apparat des Betroffenen für das Nahsehen stärken. So würde sich der Brennpunkt nach vorn auf die 
+Netzhaut verlagern. Dies wäre durch konvexe Linsen, also Sammellinsen, möglich. Der 
+hyperope/presbyope Patient würde Gläser mit + Dioptrien erhalten. 
+Bikonvexe und plan-konvexe Linsen: 
+ 
+ 
+Das normalsichtige Auge hat insgesamt eine Dioptrienzahl von 65dpt 
+(58,5dpt bei Fernsicht und 68dpt bei Nahsicht). 
+ 
+Als Ergänzung und kleiner Vorgeschmack auf die spätere Lehrdatei „Sinnessystem“ sei hier erwähnt, 
+dass man am Auge natürlich noch mehr Fehlsichtigkeiten kennt als die eben beschriebenen. 
+So gibt es beispielsweise die Hornhautverkrümmung, wodurch auf der Netzhaut eher Ellipsen als 
+Kreise abgebildet werden. Das Krankheitsbild wird Astigmatismus genannt. Auch hierbei kann der 
+Optiker mit einer Brille helfen. 
+Bei manchen Menschen stehen die beiden Augäpfel nicht parallel zu einander. Das nennt man 
+Schielen oder Strabismus. Das Einwärtsschielen ist der Strabismus convergens und das 
+Auswärtsschielen heißt Strabismus divergens. 
+ 
+
+--- Skript Physik.pdf · Seite 47 ---
+ 
+ 
+47 
+Was ist Strom?  
+ 
+Womit kann man die Stromstärke und 
+die Spannung messen?  
+ 
+Wie ist das Anion, wie das Kation 
+geladen?  
+ 
+Nennen Sie einige Anionen und 
+Kationen! 
+ 
+Welche Polarität besitzt die Anode und 
+welche die Kathode? 
+Ionenstrom 
+ 
+ 
+ 
+ 
+ 
+ 
+Wiederholen Sie zunächst noch einmal kurz die Ausführungen 
+zum elektrischen Strom in den Kapiteln 1 und 2. 
+ 
+Strom ist das Fließen geladener Teilchen. 
+Doch Strom fließt nicht nur, in dem sich negativ geladene 
+Elektronen bewegen. Es gibt auch den Ionenstrom. Wenn 
+man im Menschen von Stromfluss spricht oder wenn die Herz- 
+oder Hirnströme aufgezeichnet werden, dann sind das immer 
+Ionenströme. Wenn sich also geladene Teilchen in Form von 
+negativen Anionen oder positiven Kationen bewegen, spricht man auch von Strom. Im 
+Unterschied zum Elektronenstrom ist dafür aber kein elektrischer Leiter erforderlich, sondern ein 
+Milieu oder wässriges Medium. Hierin bewegen sich die positiv geladenen Kationen zum negativen 
+Pol, der Kathode, und die negativ geladenen Anionen zum positiven Pol, der Anode. Wir benötigen 
+außerdem als „treibende Kraft“ einen Konzentrationsgradienten. Weiteres dann im Lehrbrief zum 
+Nervensystem. 
+ 
+Hier einige Vertreter der Kationen und Anionen. 
+Kationen (Beispiele) 
+• 
+H+ Wasserstoffion = Proton 
+• 
+Na+ Natriumion 
+• 
+K+ Kaliumion 
+• 
+Fe2+ Eisen (II)ion 
+• 
+Fe3+ Eisen (III)ion 
+• 
+NH4+ Ammoniumion 
+ 
+Anionen (Beispiele) 
+• 
+OH- Hydroxidion 
+• 
+Cl- Chloridion 
+• 
+HCO3- Hydrogenkarbonation 
+• 
+Br- Bromidion 
+• 
+J-  Jodidion 
+• 
+SO42- Sulfation 
+• 
+NO3- Nitration 
+• 
+PO43- Phosphation 
+• 
+MnO4- Permanganation 
+ 
+ 
+ 
+ 
+ 
+Schlagworte: Strom, Ion, Ionenstrom, Anion, Kation, 
+Anode, Kathode 
+
+--- Skript Physik.pdf · Seite 48 ---
+ 
+ 
+48 
+Welche Arten radioaktiver Strahlung 
+sind Ihnen bekannt?  
+ 
+Was bedeutet radioaktive 
+Halbwertszeit?  
+ 
+Nennen Sie zwei radioaktive Elemente!  
+ 
+Wo findet Radioaktivität in der Medizin 
+Anwendung?  
+Röntgenstrahlung / Radioaktive Strahlung 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Röntgenstrahlung: 
+ist kurzwellige, energiereiche elektromagnetische Strahlung, 
+die Materie durchdringende Wirkung hat.  
+Die Wellenlänge von Röntgenstrahlung ist geringer als die 
+von sichtbarem Licht: Der Bereich reicht von etwa 100 
+Nanometer bis zu 5 Pikometer. Im oberen Bereich grenzt die 
+Röntgenstrahlung an die ultraviolette Strahlung (UV-C) und 
+im unteren Bereich an die Gamma-strahlung. 
+  
+Die 1895 von Wilhelm Conrad Röntgen (1845-1923) durch Zufall entdeckte und nach dem 
+Nobelpreisträger benannte Strahlung war die Voraussetzung für eine der wichtigsten modernen 
+medizinischen Diagnosetechniken. 
+ 
+Sie wird ihm zu Ehren in Deutschland Röntgenstrahlung genannt (im Ausland: X-Ray, wie sie 
+ 
+Röntgen auch selbst nannte). 
+ 
+Röntgenstrahlung ist keine radioaktive Strahlung! Sie entsteht im Unterschied zu den 
+ 
+radioaktiven Strahlungen in der Hülle von Atomen. Radioaktivität dagegen entsteht üblicherweise 
+ 
+bei den Vorgängen des Kernzerfalls! 
+ 
+Allerdings kann auch die Röntgenstrahlung dosisabhängig den Menschen  schädigen. 
+ 
+ 
+Bei der Röntgenstrahlung werden die Bremsstrahlung und die so genannte 
+ 
+„charakteristische Röntgenstrahlung“ unterschieden. 
+ 
+ 
+Zunächst werden die Elektronen von der Kathode (negative Elektrode) aus beschleunigt und treffen 
+ 
+dann auf die Anode (positive Elektrode). Dabei werden die Elektronen stark abgebremst, wodurch 
+ 
+Bremsstrahlung und vor allem sehr viel Wärme entstehen. 
+ 
+Durch das hochenergetische Auftreffen der Elektronen auf die Atomhüllen der Teilchen der Anode 
+ 
+werden aber auch Elektronen aus den Atomhüllen „heraus  geschlagen“. Die frei gewordenen 
+ 
+Positionen werden durch Elektronen kernnaher Schalen aufgefüllt. Bei diesen „Sprüngen“ auf die 
+ 
+andere Schale entsteht die energiereiche „charakteristische Röntgenstrahlung“. Bei der Anode 
+ 
+verwendet man das Metall Molybdän. 
+ 
+ 
+Beim heutigen CT, der Computertomographie, werden sehr schwache Röntgenstrahlen erzeugt 
+und genutzt. Dabei wird die Strahlungsquelle um den liegenden Patienten rundherum bewegt. Am 
+PC werden so dreidimensionale Röntgenbilder fast aller Gewebsstrukturen sichtbar. 
+ 
+ 
+Schlagworte: Röntgenstrahlung, Arten radioaktiver 
+Strahlung, Kernfusion, Kernspaltung, radioaktive 
+Halbwertszeit 
+
+--- Skript Physik.pdf · Seite 49 ---
+ 
+ 
+49 
+Radioaktivität: 
+Radioaktivität ist die Bezeichnung für die Eigenschaft instabiler Atome, ohne äußere Einwirkung und 
+unter Aussenden einer charakteristischen Strahlung zu zerfallen. Dieses Phänomen zeigen Nuklide 
+(= Atomkerne) einer ganzen Reihe chemischer Elemente, die deshalb auch als Radionuklide 
+bezeichnet werden. Allgemein wird die natürliche Radioaktivität von der künstlichen Radioaktivität 
+(= künstlich erzeugt) unterschieden.  
+ 
+Radioaktive Halbwertszeit: 
+Sie ist in der Kernphysik diejenige Zeitspanne, die statistisch gesehen verstreicht, bis die 
+Menge eines bestimmten radioaktiven Nuklids infolge Zerfalls auf die Hälfte gesunken ist. Für 
+jedes Nuklid ist die Halbwertszeit eine Konstante. 
+ 
+ 
+ 
+Halbwertszeiten einiger radioaktiver Nuklide: 
+ 
+ 
+ 
+So beträgt beispielsweise die Halbwertszeit von 14C stattliche 5730 Jahre und die von 238U rund 4,5 
+ 
+Mrd. Jahre! 
+Auch 239Pu (Plutonium) hat eine ganz ansehnliche Halbwertszeit: 24110 Jahre 
+ 
+Die Kenntnis der radioaktiven Halbwertszeiten kann man sich zunutze machen. 
+Findet man z. B. in der Natur einen Gegenstand, bei dem eine gewisse radioaktive Reststrahlung 
+feststellbar ist, lässt sich über die Kenntnis der Halbwertszeit das ungefähre Alter des Gegenstandes 
+berechnen (z. B. bei vulkanischem Gestein, C14-Methode bei organischen Materialien). 
+ 
+Betrachten wir nun die wichtigsten Arten radioaktiver Strahlungen: 
+ 
+A. Alpha-Strahlung: 
+Bei der Alpha-Strahlung handelt es sich um eine meist energiereiche Teilchenstrahlung, die sich aus 
+positiv geladenen Helium-Kernen (He2+), bestehend aus zwei Protonen und zwei Neutronen, 
+zusammensetzt. Sie tritt vor allem beim Zerfall natürlicher Radionuklide auf, wie z. B. beim Radium226 
+zu Radon222: 
+ 
+Beim Zerfall verringert sich die Massenzahl um vier und die Kernladungszahl (= Protonenzahl = 
+Ordnungszahl) um zwei Einheiten. Die Energie von Alphastrahlung ist umso größer, je höher die 
+Energie der freigesetzten Teilchen ist.  
+Die Reichweite von Alphastrahlung ist mit wenigen Zentimetern, je nach durchdrungenem Medium 
+(Luft, Metall etc.), als gering zu bezeichnen. Schon eine 0,1 Millimeter dicke Aluminiumfolie oder ein 
+Blatt Papier sind in der Lage, Alphastrahlung vollständig zurückzuhalten.  
+ 
+B. Beta-Strahlung: 
+ 
+Bei der Beta-Strahlung handelt es sich um eine Teilchenstrahlung, die aus freigesetzten Elektronen 
+ 
+(e-) besteht. Sie entstehen im Atomkern durch die  Umwandlung eines Neutrons in ein Proton und 
+ 
+ein Elektron (e-). 
+ 
+Beim Zerfall bleibt die Massenzahl unverändert, während sich die Kernladungszahl um eine Einheit 
+vergrößert. Die Energie von Betastrahlung hängt von der Energie der freiwerdenden Teilchen ab.  
+Im Gegensatz zur Alphastrahlung ist die Reichweite von Betastrahlung größer. Sie kann bis zu 
+einigen Metern betragen. Betastrahlen können erst durch einige Millimeter dicke Platten aus Blei 
+oder Eisen abgehalten werden. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 50 ---
+ 
+ 
+50 
+ 
+C. Positronen-Strahlung: 
+ 
+Ein Positron e+ ist das Antiteilchen des Elektrons e-, mit dem es bis auf das Vorzeichen der 
+ 
+elektrischen Ladung und des magnetischen Moments in allen Eigenschaften übereinstimmt. 
+ 
+Treffen ein Positron und ein Elektron aufeinander,  löschen sie sich aus (Annihilation), wobei 
+ 
+Gammastrahlen abgegeben werden.  
+ 
+D. Gamma-Strahlung: 
+Bei der Gamma-Strahlung handelt es sich um eine elektromagnetische Strahlung, die aus 
+Photonen oder Gammaquanten besteht und deren Wellenlänge kleiner ist als die der 
+Röntgenstrahlung. 
+ 
+Gammastrahlung entsteht z. B. beim Übergang eines Atomkerns von einem energetisch angeregten 
+Zustand in einen energieärmeren Zustand und tritt häufig als Begleiterscheinung der Alpha- und 
+Betastrahlung auf. Bei der Emission von Gammaquanten bleiben Ordnungszahl und 
+Kernladungszahl unverändert. 
+Die Reichweite der Gamma-Strahlung ist um ein Vielfaches größer als die der Betastrahlung. 
+Gammastrahlen können mehrere Zentimeter dicke Bleiplatten mühelos durchdringen. 
+ 
+ 
+Radioaktivität in der Medizin: 
+Jedem dürfte bekannt sein, dass mittels ionisierender Strahlung Tumorgewebe zerstört werden 
+kann. Es gibt aber auch radioaktive Stoffe, welche zu diagnostischen Zwecken eingesetzt werden. 
+Die Bilddarstellung mit Radiopharmaka ist die Szintigraphie. 
+Nach der Verabreichung spezieller Radionuklide reichern sich diese im zu untersuchenden Organ 
+oder Gewebe an. Die kurzlebigen Radionuklide senden Gamma-Strahlung aus, wenn sie in ihren 
+ruhigeren Grundzustand übergehen. Die Aktivitätsverteilung der aus dem Körper austretenden und 
+außen messbaren Gamma-Strahlung kann als Bild im Szintigramm dargestellt werden. Die 
+Registrierung der Gamma-Strahlung erfolgt entweder durch einen Scanner oder mit einer 
+Gammakamera. 
+ 
+ 
+Die Positronen-Emissions-Tomographie (PET) ist ein wichtiges bildgebendes Verfahren. Hierbei 
+ 
+wird dem Patienten ein Positronen emittierendes Radiopharmakon (meistens 18F-Glukose) 
+ 
+verabreicht. Die Glucose  wird von Geweben mit hohem Energiebedarf wie Tumoren oder Gehirn 
+ 
+vermehrt verstoffwechselt, ist dort also höher konzentriert, was dann bildlich über die emittierten 
+ 
+Gammaquanten dargestellt werden kann. 
+ 
+ 
+Gamma-Strahlung kann auch zur Sterilisation von Einwegmaterial verwendet werden. 
+ 
+
+--- Skript Physik.pdf · Seite 51 ---
+ 
+ 
+51 
+Zusammenfassung zur bildgebenden Diagnostik 
+ 
+Wie bereits beschrieben, wurde die bildgebende Diagnostik mit der Entdeckung und Anwendung 
+von Röntgenstrahlen mittels Kathodenstrahlen in Vakuumröhren eingeleitet. Dabei nutzt man den 
+Umstand, dass unterschiedliche Gewebe die hochenergetischen elektromagnetischen Wellen mit 
+Längen zwischen 0,01 und 10 nm (Nanometer) unterschiedlich stark absorbieren, d.h. verschlucken. 
+So absorbieren Knochen die Röntgenstrahlen besonders stark. 
+ 
+Stärker absorbierende Gewebe und Strukturen erscheinen auf dem Röntgenbild hell („röntgen-
+positiv“), durchlässigere dagegen dunkler, Luft erscheint so schwarz. Um Organe und Strukturen mit 
+geringerer Absorption hervorzuheben, benutzt man in der Röntgendiagnostik häufig Röntgen-
+positive Kontrastmittel. 
+Damit gelingt die Darstellung von Strukturen und Funktionen des Körpers, z.B. Niere (Urografie), 
+Gefäße (Angiografie), Darm (Enterografie). So werden Bariumsulfat-haltige Kontrastmittel 
+(BaSO4) vom Darm nicht resorbiert und dienen der Darstellung des Verdauungstraktes (perorale 
+Gabe, Kontrasteinlauf, endoskopische Verabreichung). Jod-haltige Salze injiziert man intravaskulär 
+(i.v.: intravenös, i.a.: intraarteriell). Sie werden vor allem über die Nieren ausgeschieden und daher 
+zur Darstellung von Blutgefäßen (Angiografie), Nieren und ableitenden Harnwegen (Urografie) 
+benutzt. 
+ 
+In der Computer-Tomografie (CT) wird, wie schon angesprochen, eine bewegliche, häufig 
+kreisende Strahlenquelle (Röntgenstrahlen) mit entgegengesetztem Aufnahmegerät (Detektor) am 
+Körper entlanggeführt und die verschiedenen, unzähligen Einzelaufnahmen und Schnittebenen am 
+Computer räumlich zusammengesetzt. 
+ 
+Hiervon hebt sich die Kernspintomografie ab, auch als magnetische Resonanztomografie (MRT) 
+bezeichnet. Das Verfahren beruht auf der magnetischen Beeinflussung des Eigendrehsinns der 
+Nuklide (Kernteilchen: Protonen, Neutronen). Durch ein Magnetfeld werden zunächst die 
+Drehachsen der Protonen gleichmäßig ausgerichtet. Abhängig von der stofflichen 
+Zusammensetzung verlagern sich bei kurzzeitiger Applikation magnetischer Wechselfelder oder 
+Pulse bestimmter (langwelliger) Radiowellen, eben der Resonanzfrequenz, die Drehachsen-
+Richtungen der Kernteilchen. Dabei entstehen kleine registrierbare Spannungsunterschiede. 
+Besonders Wasserstoff-Atomkerne unterliegen leicht einer Kern-Resonanz, weshalb bei Anwendung 
+am Organismus indirekt die räumliche Verteilung von Wasser in den Geweben und deren 
+unterschiedliche stoffliche Zusammensetzung erfasst werden. Die einwirkenden Größen sind 
+lediglich Magnetfelder und Radiowellen. Bei der Kernspintomografie werden keine 
+gewebsschädigenden Röntgenstrahlen angewandt. Auch ist die räumliche Auflösung gegenüber 
+der Computer-Tomografie (CT) größer. Dafür benötigt sie deutlich mehr Zeit (je nach Anwendung 20 
+– 30 min; CT: einige Minuten). 
+ 
+Ein weiteres bereits aufgeführtes gängiges Verfahren ist die Sonografie, wobei die unterschiedliche 
+Reflexion und Streuung von Ultra-Schallwellen an Gewebsschichten im Frequenzbereich zwischen 1 
+und 40 MHz zur bildlichen Erfassung von Strukturen und Organen genutzt wird („Echomuster“). Von 
+großem Vorteil ist auch hier die Unschädlichkeit der Schallwellen, sodass die Sonografie in der 
+Schwangerschaftsvorsorge einen festen Platz hat. 
+ 
+Eine Variante der Ultraschall-Sonografie ist die Doppler-Sonografie, womit die Schall-Reflexion 
+bewegter Objekte unter Anwendung des Doppler-Effekts gemessen wird. Der Doppler-Effekt 
+bezieht sich ursprünglich auf bewegte Schallquellen, wobei sich nahende Objekte höhere Töne 
+(Frequenzen) aussenden und sich entfernende Objekte tiefe Töne (Frequenzen). Man denke an ein 
+vorbeifahrendes Auto mit Sirene und Blaulicht. Nun kann man dieses Prinzip auch auf die Reflexion 
+von Schallwellen an bewegten Objekten anwenden, z.B. zur Erfassung des Blutstroms in Gefäßen, 
+also des Durchflusses von Blutgefäßen. Die entsprechenden Schallwellen lassen sich durch 
+Farbkodierung bildhaft wiedergeben. 
+ 
+ 
+ 
+
+--- Skript Physik.pdf · Seite 52 ---
+ 
+ 
+52 
+ 
+ 
+ 
+Zusammenfassung 3. Kapitel: 
+ 
+Sie wissen nun, dass es sich beim Schall um Dichteschwankungen der Materie handelt und somit 
+eine Verständigung über Schallwellen nur beim Vorhandensein von Materie möglich ist. Dagegen 
+könnte man sich über elektromagnetische Wellen (Licht) auch im Vakuum verständigen – 
+nämlich durch Zeichengebung. 
+Die Funktionsweise des Sonographiegerätes können Sie mit einigen eigenen Worten 
+beschreiben. 
+Die Schallgeschwindigkeit in Luft und die Lichtgeschwindigkeit sind Ihnen bekannt.  
+Die Spektralfarben können Sie nennen und nach ihrer Wellenlänge sortieren. Dabei wissen Sie, 
+dass das rote Licht das langwellige sichtbare Licht ist und das violette Licht das kurzwellige. Sie 
+können die Begriffe „konvex“ und „konkav“ den Sammel- bzw. Zerstreuungslinsen zuordnen, und 
+Sie können auch ableiten, mit welcher Linse man den myopen und den hyperopen Patienten 
+behandeln kann. 
+Sie wissen, welche Ladung Anionen und Kationen haben, können einige Vertreter beider 
+Ionenarten nennen und wissen auch, wie die entsprechenden Elektroden, also die Anode und die 
+Kathode, geladen sind. 
+Die Röntgenstrahlung als kurzwellige Strahlung, die in der Medizin insbesondere in der 
+Diagnostik Anwendung findet, ist Ihnen bekannt. 
+Sie können die drei Arten radioaktiver Strahlung (α-, β- und γ-Strahlung) erläutern und in diesem 
+Zusammenhang insbesondere Aussagen zu deren Entstehung machen. 
+Sie sind mit den wichtigsten bildgebenden Verfahren der medizinischen Diagnostik vertraut. 
+
+--- Skript Physik.pdf · Seite 53 ---
+ 
+ 
+53 
+ 
+Literaturverzeichnis: 
+ 
+ 
+ 
+ 
+DIHK 
+ 
+ 
+ 
+DIHK - Rahmenplan „Geprüfter Pharmareferent / 
+ 
+ 
+ 
+ 
+ 
+Geprüfte Pharmareferentin“, November 2007 
+ 
+Grehn, J. 
+ 
+ 
+Metzler Physik Sekundarstufe II 
+Krause, J. 
+ 
+ 
+Schroedel Verlag, 3. Auflage, 1998 
+ 
+Putz, R.  
+ 
+ 
+Sobotta, Atlas der Anatomie des Menschen 
+ 
+Pabst, R. 
+ 
+ 
+Urban & Fischer 2002, 21. Auflage 
+ 
+ 
+Reiche, D. 
+ 
+ 
+Roche-Lexikon Medizin 
+ 
+ 
+ 
+ 
+ 
+Urban & Fischer bei Elsevier, 2003, 5. Auflage 
+ 
+ 
+ 
+ 
+ 
+ 
+Linkverzeichnis: 
+ 
+http://de.wikipedia.org/wiki/Internationales_Einheitensystem 
+ 
+https://www.ptb.de/cms/fileadmin/internet/Themenrundgaenge/ImWeltweitenNetzDerMetrologie/si.pdf 
+ 
+https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9-EN.pdf 
+https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/licht/haeufige-fragen-thema-licht#Begriffe 
+ 
+https://commons.wikimedia.org/w/index.php?curid=8669998 
+ 
+https://commons.wikimedia.org/w/index.php?curid=25359647 
+ 
+https://commons.wikimedia.org/w/index.php?curid=29025011 
+ 
+https://commons.wikimedia.org/w/index.php?curid=17512696 
+ 
+https://commons.wikimedia.org/w/index.php?curid=19067002 
+https://commons.wikimedia.org/w/index.php?curid=39146392 
+https://commons.wikimedia.org/w/index.php?curid=60255046 
+ 
+https://commons.wikimedia.org/w/index.php?curid=19055675 
+ 
+https://commons.wikimedia.org/w/index.php?curid=24785365 
+https://commons.wikimedia.org/w/index.php?curid=24785362 
+ 
+ 
+Stand: 
+Sämtliche Links wurden letztmalig im April 2023 auf ihre Funktionalität geprüft. Diese Überprüfung 
+ergab keine Beanstandungen. Sollten Sie trotzdem einmal einen Link nicht öffnen können, so bitten 
+wir Sie, dies bei onlinekurs@pharmaakademie.com bekannt zu geben. Vielen Dank. 
+ 
+Änderungen vorbehalten 
+ 

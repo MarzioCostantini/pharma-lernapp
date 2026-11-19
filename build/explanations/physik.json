@@ -1,0 +1,134 @@
+{
+ "0|1": {
+  "text": "Das Skript nennt sieben SI-Basisgrößen: Länge (m), Masse (kg), Zeit (s), Stromstärke (A), Temperatur (K), Stoffmenge (mol) und Lichtstärke (cd). Sekunde und Candela sind also Basiseinheiten; Newtonmeter, Volt und Watt sind abgeleitete Einheiten.",
+  "source": "Skript: Skript Physik.pdf, S. 9"
+ },
+ "0|2": {
+  "text": "Die SI-Basiseinheit der Zeit ist die Sekunde. Die Stunde ist laut Skript nur eine von der Sekunde abgeleitete, nicht zum SI gehörende Einheit; Meter, Kilogramm, Ampere und Candela sind Basiseinheiten.",
+  "source": "Skript: Skript Physik.pdf, S. 9 und 19"
+ },
+ "0|3": {
+  "text": "Dichte ist Masse pro Volumen. Üblich in der Chemie sind daher Gramm für die Masse und Kubikzentimeter für das Volumen (g/cm³); Liter und Meter allein bzw. Mol sind keine passende Zusammensetzung.",
+  "source": "Skript: Skript Physik.pdf, S. 29"
+ },
+ "0|4": {
+  "text": "Dichte = Masse / Volumen, im SI also kg/m³. Benötigt werden die Basiseinheiten Kilogramm und Meter (Volumen = Länge³); Gramm, Liter und Milliliter sind keine SI-Basiseinheiten.",
+  "source": "Skript: Skript Physik.pdf, S. 29"
+ },
+ "0|5": {
+  "text": "Nicht SI-konform sind Druck in bar (SI-Einheit ist Pascal, 1 bar = 10⁵ Pa) und Volumen in Litern (SI: m³, der Liter nur als Zusatzeinheit). Kilogramm, Sekunde und Ampere sind korrekte SI-Basiseinheiten.",
+  "source": "Skript: Skript Physik.pdf, S. 28 und 22"
+ },
+ "0|6": {
+  "text": "Kraft ist das Produkt aus Masse und Beschleunigung (F = m·a), Einheit Newton. Ein Quotient oder Produkt mit Geschwindigkeit bzw. Gewicht ist nicht die Definition.",
+  "source": "Skript: Skript Physik.pdf, S. 25"
+ },
+ "0|7": {
+  "text": "Der absolute Nullpunkt beträgt 0 K (-273,15 °C). Falsch sind: 37 °C sind etwa 310 K, nicht 273 K; ein Grad Celsius entspricht einem Kelvin-Schritt; hohe Teilchenbewegung bedeutet hohe, nicht niedrige Temperatur; verbindliche Basiseinheit ist Kelvin, nicht °C.",
+  "source": "Skript: Skript Physik.pdf, S. 16"
+ },
+ "0|8": {
+  "text": "Die Schallgeschwindigkeit beträgt in Luft etwa 340 m/s (Wasser ca. 1484 m/s, Stahl ca. 5920 m/s). Die Lichtgeschwindigkeit ist mit ca. 300 000 km/s ganz anders.",
+  "source": "Skript: Skript Physik.pdf, S. 39"
+ },
+ "0|9": {
+  "text": "Die Frequenz gibt die Anzahl der Schwingungen pro Sekunde an. Ihre SI-Einheit ist Hertz, also 1/s.",
+  "source": "Skript: Skript Physik.pdf, S. 38"
+ },
+ "0|10": {
+  "text": "Den Schalldruck gibt man in Pa an, gebräuchlich ist aber die abgeleitete logarithmische Größe Dezibel (dB), die ein Maß für die Lautstärke ist.",
+  "source": "Skript: Skript Physik.pdf, S. 38"
+ },
+ "0|11": {
+  "text": "Die Zeit wird über Cäsium-Atomuhren gemessen, und sie ist eine skalare Größe (keine Richtung nötig). Falsch: SI-Einheit ist die Sekunde, ein Tag hat 1440 Minuten (86400 s), und Länge durch Zeit (nicht Zeit²) ergibt die Geschwindigkeit.",
+  "source": "Skript: Skript Physik.pdf, S. 19, 8 und 23"
+ },
+ "0|12": {
+  "text": "Druck = Kraft / Fläche ist eine abgeleitete (zusammengesetzte) Größe mit der Einheit Pascal (N/m²). Es ist ein Quotient, kein Produkt aus Kraft und Fläche und nicht Fläche durch Kraft.",
+  "source": "Skript: Skript Physik.pdf, S. 28"
+ },
+ "0|13": {
+  "text": "Wasser hat bei 4 °C (277 K) die größte Dichte, und am Tripelpunkt (0,01 °C, 6 mbar) liegen alle drei Aggregatzustände im Gleichgewicht vor. Dichte ist Masse durch Volumen (kg/m³), und mehr Teilchen im Volumen bedeuten höhere Dichte.",
+  "source": "Skript: Skript Physik.pdf, S. 29 und 30"
+ },
+ "0|14": {
+  "text": "Die molare Masse (Molekulargewicht) bezieht die Masse auf die Stoffmenge: z. B. wiegt 1 mol Glukose 180 g, also Einheit g/mol.",
+  "source": "Skript: Skript Physik.pdf, S. 14"
+ },
+ "0|15": {
+  "text": "Die Stoffmenge ist eine SI-Basisgröße und wird in Mol (mol) angegeben (1 mol entspricht ca. 6,022·10²³ Teilchen).",
+  "source": "Skript: Skript Physik.pdf, S. 14 und 9"
+ },
+ "0|16": {
+  "text": "Wasser erreicht seine größte Dichte bei 4 °C, das sind 277 K (4 + 273). Das ist die Anomalie des Wassers.",
+  "source": "Skript: Skript Physik.pdf, S. 29"
+ },
+ "0|17": {
+  "text": "Am absoluten Nullpunkt, 0 K bzw. -273,15 °C, käme die Molekularbewegung zum Erliegen. -273 K gibt es nicht, da die Kelvin-Skala bei 0 beginnt.",
+  "source": "Skript: Skript Physik.pdf, S. 16"
+ },
+ "0|18": {
+  "text": "Die Anomalie des Wassers betrifft die Dichte: Wasser ist bei 4 °C am dichtesten und dehnt sich beim weiteren Abkühlen wieder aus, daher ist Eis leichter als flüssiges Wasser.",
+  "source": "Skript: Skript Physik.pdf, S. 29"
+ },
+ "0|19": {
+  "text": "Radioaktive Strahlung kann das Erbgut schädigen (ionisierende Strahlung zerstört Gewebe) und wird in der Diagnostik, z. B. Szintigraphie, genutzt. Falsch: Es gibt Alpha-, Beta-, Gamma- (und Positronen-)Strahlung, keine Epsilon-Strahlung; sie entsteht beim Zerfall instabiler Atome; lange Halbwertszeit heißt langsames Abklingen.",
+  "source": "Skript: Skript Physik.pdf, S. 49 und 50"
+ },
+ "0|20": {
+  "text": "Radioaktive Isotope dienen der Organdarstellung im Szintigramm. Jod-131 reichert sich in der Schilddrüse an, sendet Beta- und Gammastrahlung aus und kann dort Schilddrüsenkrebs verursachen. UV und Infrarot sind keine radioaktive Strahlung, und lange Halbwertszeit bedeutet langsames Abklingen.",
+  "source": "Skript: Skript Physik.pdf, S. 50 (Szintigraphie); Internet: DocCheck Flexikon – Jod-131 (https://flexikon.doccheck.com/de/Jod-131)"
+ },
+ "0|21": {
+  "text": "Die Wellen haben die gleiche Frequenz, also die gleiche Tonhöhe. Die Amplitude (Höhe der Welle) bestimmt dagegen die Lautstärke; der sichtbare Unterschied betrifft daher die Lautstärke, nicht die Tonhöhe.",
+  "source": "Skript: Skript Physik.pdf, S. 38"
+ },
+ "0|22": {
+  "text": "Elektrische Leistung P = U·I. Also I = P/U = 80 W / 230 V = 0,348 A, das sind 348 mA.",
+  "source": "Skript: Skript Physik.pdf, S. 33"
+ },
+ "0|23": {
+  "text": "Röntgenstrahlen werden von Geweben unterschiedlich stark absorbiert. Röntgenpositive Kontrastmittel absorbieren stark und heben so Organe und Strukturen mit geringer Absorption hervor.",
+  "source": "Skript: Skript Physik.pdf, S. 51"
+ },
+ "0|24": {
+  "text": "Blutdruck ist der Druck des Blutes auf die Gefäßwände (Druck = Kraft / Fläche). Er sinkt, wenn die Kraft des Herzens nachlässt oder das Blutvolumen durch vermehrte Harnausscheidung abnimmt. Engere Gefäße (kleinere Fläche) oder stärkere Herztätigkeit würden ihn erhöhen.",
+  "source": "Skript: Skript Physik.pdf, S. 28"
+ },
+ "0|25": {
+  "text": "Bei Weitsichtigkeit liegt der Brennpunkt hinter der Netzhaut. Man benötigt eine Sammellinse; konvexe Linsen sind Sammellinsen (Gläser mit + Dioptrien). Konkave Linsen sind Zerstreuungslinsen für Kurzsichtige.",
+  "source": "Skript: Skript Physik.pdf, S. 46"
+ },
+ "1|1": {
+  "text": "Lichtstärke → Candela, Stoffmenge → Mol, Stromstärke → Ampere, Masse → Kilogramm, Zeit → Sekunde (SI-Basisgrößen und -einheiten).",
+  "source": "Skript: Skript Physik.pdf, S. 9"
+ },
+ "1|2": {
+  "text": "Gas → flüssig: kondensieren; flüssig → fest: erstarren; fest → gas: sublimieren; flüssig → gas: verdampfen (Siedepunkt); fest → flüssig: schmelzen.",
+  "source": "Skript: Skript Physik.pdf, S. 18"
+ },
+ "1|3": {
+  "text": "Ein Ton ist eine regelmäßige Sinuswelle, ein Geräusch hat ständig wechselnde Frequenzen und Amplituden, ein Knall ist eine plötzliche, stoßartige Dichteänderung mit schnell abklingender Amplitude.",
+  "source": "Skript: Skript Physik.pdf, S. 39"
+ },
+ "1|4": {
+  "text": "Dopplersonographie zeigt Blutfluss und Stenosen von Arterien (Halsschlagader), EKG die Herzströme (Herzinfarkt), Röntgen Knochen (Radiusfraktur), EEG die Hirnströme (Epilepsie), Sonographie weiche Organe wie Gallenblase (Gallensteine).",
+  "source": "Skript: Skript Physik.pdf, S. 40, 33 und 51"
+ },
+ "1|5": {
+  "text": "Elektroneurographie misst die Nervenleitgeschwindigkeit, Elektrokardiographie erfasst die Summe der Herzmuskelaktivität, Elektroenzephalographie die Hirnaktivität (Spannungsschwankungen am Kopf), Elektrookulographie das Ruhepotential der Netzhaut, Elektroolfaktographie die Potenziale des Riechepithels.",
+  "source": "Skript: Skript Physik.pdf, S. 33 (EKG, EEG, Olfaktogramm); Internet: DocCheck Flexikon – Elektroneurografie (https://flexikon.doccheck.com/de/Elektroneurografie) und Elektrookulografie (https://flexikon.doccheck.com/de/Elektrookulografie)"
+ },
+ "1|6": {
+  "text": "Nach dem Ohm-Gesetz ist I = U/R: Sinkt der Widerstand, steigt die Stromstärke, beide sind umgekehrt proportional. Beide Aussagen und ihre Verknüpfung stimmen.",
+  "source": "Skript: Skript Physik.pdf, S. 15"
+ },
+ "1|7": {
+  "text": "Umwandlungspunkte sind laut Skript Schmelz-, Erstarrungs-, Siede-, Kondensations-, Sublimations- und Resublimationspunkt. Nicht dazu gehören Lösungspunkt, Verdampfungspunkt (der Übergang heißt Siedepunkt) und Zersetzungspunkt: also 2, 5 und 8.",
+  "source": "Skript: Skript Physik.pdf, S. 18"
+ },
+ "1|8": {
+  "text": "Schall besteht aus Dichteschwankungen der Materie und braucht daher Materie; im Vakuum ist Schall nicht möglich. Aussage 1 ist falsch, Aussage 2 (im Vakuum keine Materie) richtig.",
+  "source": "Skript: Skript Physik.pdf, S. 39"
+ }
+}

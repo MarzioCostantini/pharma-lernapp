@@ -1,0 +1,102 @@
+{
+ "0|1": {
+  "text": "Entzündungszeichen sind Rötung, Überwärmung, Schwellung (Exsudation), Schmerz und Funktionseinschränkung. Durch Mediatoren erweitern sich die Gefäße (Vasodilatation); eine Konstriktion der Kapillaren gehört nicht dazu.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|2": {
+  "text": "SIRS-Kriterien sind Fieber/Hypothermie, Tachykardie, Tachypnoe und Leukozytose/Leukopenie. Proteinurie gehört nicht dazu.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|3": {
+  "text": "Entzündung ist ein zentraler Teil der unspezifischen Abwehr und dient dazu, Erreger einzugrenzen und zu bekämpfen. Sie kann auch lebensbedrohlich werden (z. B. Sepsis) und tritt nicht nur nach Impfung auf.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|4": {
+  "text": "Agranulozytose bezeichnet das nahezu vollständige Fehlen bzw. die starke Verminderung der Granulozyten im Blut (weißes Blutbild).",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|5": {
+  "text": "Agranulozytose ist häufig eine unerwünschte Arzneimittelwirkung (z. B. Metamizol, Clozapin, Thyreostatika), meist als Typ-II-Reaktion; die anderen Optionen führen nicht typischerweise dazu.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|6": {
+  "text": "An allergischen Reaktionen sind T-Lymphozyten (Sensibilisierung, Typ IV) und basophile Granulozyten bzw. Mastzellen (Histaminfreisetzung, Typ I) direkt beteiligt; Erythrozyten und Thrombozyten nicht.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|7": {
+  "text": "Allergene sind typischerweise Proteine (auch Haptene sind möglich) und besitzen mehrere antigene Determinanten (Epitope). Sie sind nicht ausschließlich körperfremd gemeint und induzieren IgE, nicht IgM.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|8": {
+  "text": "Typ I (Soforttyp, anaphylaktisch) wird durch IgE vermittelt, das an Mastzellen bindet und bei Allergenkontakt deren Degranulation (Histamin) auslöst. IgE ist nicht der kleinste Antikörper.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|9": {
+  "text": "Typ I wird als Soforttyp bzw. anaphylaktischer Typ bezeichnet. Typ II ist zytotoxisch, Typ III Immunkomplextyp, Typ IV Spättyp.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|10": {
+  "text": "Heuschnupfen ist eine IgE-vermittelte Typ-I-Reaktion nach Sensibilisierung mit Juckreiz, Niesen und vermehrter Sekretion. Eine Hypotonie tritt erst bei systemischer Anaphylaxie auf, nicht bei der Rhinitis.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|11": {
+  "text": "Pollenallergie (Typ I) betrifft Schleimhäute der Atemwege und Augen: Rhinitis, Sinusitis, Konjunktivitis, Asthma. Glomerulonephritis, Hämolyse, Psoriasis und Retinitis passen nicht.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|12": {
+  "text": "Typ-I-Reaktionen (Soforttyp) zeigen sich u. a. als allergisches Asthma, Urtikaria, Rhinitis und Anaphylaxie. Vaskulitis ist Typ III, Kontaktekzem Typ IV.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|13": {
+  "text": "Die Typ-III-Reaktion (Arthus-Typ) beruht auf Immunkomplexen aus Antigen und IgG/IgM, die sich an Gefäßwänden ablagern, Komplement aktivieren und Gewebe schädigen.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|14": {
+  "text": "Quincke-Ödem (Angioödem) ist eine Typ-I-Reaktion; zytotoxische Reaktionen sind Typ II. Typ I wird durch IgE vermittelt, Kontaktallergie ist Typ IV, und Immunkomplexe sind keine Immunsuppressiva.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|15": {
+  "text": "Beim anaphylaktischen Schock werden Volumenersatz (Plasmaersatzmittel) gegen den Volumenmangel und Glukokortikoide eingesetzt (neben Adrenalin und Antihistaminika). Diuretika und Sedativa sind nicht indiziert, Beta-2-Sympathomimetika nicht i.v.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|16": {
+  "text": "Bei Autoimmunerkrankungen werden Glukokortikoide mit weiteren Immunsuppressiva kombiniert (nicht mit Stimulanzien), und meist ist wegen der chronischen Natur eine lebenslange Therapie nötig. M. Bechterew ist keine Lebererkrankung, und es werden Autoantikörper gebildet.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|17": {
+  "text": "Morbus Basedow ist eine organspezifische Autoimmunerkrankung der Schilddrüse (TSH-Rezeptor-Antikörper). Zur Behandlung dienen oft Immunmodulatoren. Morbus Cushing ist keine Leberkrankheit, die rheumatoide Arthritis ist systemisch, und es gibt keine Heilung durch Hochdosistherapie.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|18": {
+  "text": "Pyelonephritis ist eine bakterielle Infektion des Nierenbeckens. Diabetes Typ 1, Morbus Crohn, Hashimoto und Multiple Sklerose haben eine Autoimmunpathogenese.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|19": {
+  "text": "Diabetes mellitus Typ 2 beruht auf Insulinresistenz und relativem Insulinmangel, nicht auf Autoimmunität. Psoriasis, Morbus Bechterew, Morbus Addison und rheumatoide Arthritis haben Autoimmunanteile.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|20": {
+  "text": "Lupus erythematodes (Autoantikörper gegen Zellkernbestandteile) und Morbus Basedow (Autoantikörper gegen den TSH-Rezeptor) sind Autoimmunerkrankungen. Angina pectoris, Glaukom und Katarakt nicht.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|21": {
+  "text": "Immunsuppressiv wirken Glukokortikoide (steroidale Antirheumatika) und Zytostatika, die Lymphozytenproliferation bzw. Entzündung hemmen. NSAR sind nicht immunsuppressiv, Wachstumsfaktoren stimulieren.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|22": {
+  "text": "Immundefekte sind angeborene oder erworbene Abwehrschwächen, charakterisiert durch schwere, gehäufte Infektionen und vermehrt Tumoren. Sie betreffen auch das unspezifische System und sind behandelbar (z. B. Immunglobulinsubstitution, Stammzelltransplantation).",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|23": {
+  "text": "Für eine Nierentransplantation wird die Gewebeverträglichkeit über die HLA-Typisierung (MHC) bestimmt, da HLA-Unterschiede die Abstoßung verursachen. Blutgruppe allein genügt nicht.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|1": {
+  "text": "Kontaktdermatitis = Typ IV (T-Zellen, Spättyp), Alveolitis durch Immunkomplexe = Typ III, Lyse von Blutzellen durch Antikörper = Typ II, Sofortreaktion im Magen-Darm-Trakt (IgE, Nahrungsmittelallergie) = Typ I.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "1|2": {
+  "text": "Interferon und monoklonale Antikörper modulieren das Immunsystem (Immunmodulatoren). Glucocorticoide, Cyclosporin A und Azathioprin hemmen die Immunantwort (Immunsuppressiva).",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ }
+}

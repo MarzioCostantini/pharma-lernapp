@@ -1,0 +1,82 @@
+{
+ "0|1": {
+  "text": "Zur unspezifischen (angeborenen) Abwehr gehören Barrieren (Haut, Schleimhaut, Säuren, Enzyme), Phagozyten und das Komplementsystem. T-/B-Lymphozyten und Immunglobuline gehören zur spezifischen Abwehr. Die unspezifische Abwehr unterscheidet nicht zwischen Antigenen; richtig sind a und c.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|2": {
+  "text": "Immunglobuline (Antikörper, von B-Zellen/Plasmazellen gebildet) sind das spezifische humorale System, T-Lymphozyten das spezifische zelluläre System. Phagozyten gehören zur unspezifischen Abwehr, daher sind d/e falsch.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|3": {
+  "text": "Die erlernte (adaptive) Immunantwort unterscheidet zwischen selbst und fremd und bildet Gedächtniszellen (Immungedächtnis). Sie ist spezifisch, nicht nur T-Zellen sind beteiligt (auch B-Zellen), und Autoaggression ist pathologisch.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|4": {
+  "text": "NK-Zellen gehören zur angeborenen Abwehr (Lymphozytenreihe, keine Granulozyten). Sie erkennen virusinfizierte und entartete Zellen (fehlendes MHC-I) und töten sie mit Perforin und Granzym B, was Apoptose auslöst.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|5": {
+  "text": "Das immunologische Gedächtnis zeigt sich darin, dass bei erneutem Kontakt (Reinfekt) Gedächtniszellen sehr schnell viele spezifische Antikörper bilden (Sekundärantwort). Die anderen Aussagen beschreiben Antigene, Zellen oder Immunglobulinklassen allgemein.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|6": {
+  "text": "MHC-Moleküle (beim Menschen HLA) sind Oberflächenmoleküle, die Antigene präsentieren. Es gibt MHC-Klasse I und II (nicht VI/VII); MHC-I findet sich auf fast allen kernhaltigen Zellen, MHC-II nur auf antigenpräsentierenden Zellen, daher sind b und d falsch bzw. unvollständig; richtig sind a und e.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|7": {
+  "text": "Lymphokine (Zytokine von Lymphozyten) werden besonders von T-Lymphozyten, v. a. T-Helferzellen, freigesetzt und koordinieren die Abwehr (z. B. IL-2, Interferon-gamma).",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|8": {
+  "text": "Nach klonaler Vermehrung differenzieren B-Lymphozyten zu Plasmazellen, die spezifische Immunglobuline (Antikörper) bilden und so extrazellulär Erreger und Toxine neutralisieren.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|9": {
+  "text": "IgM und IgG sind die Antikörperklassen, die über ihren Fc-Teil das Komplementsystem (klassischer Weg) am wirksamsten aktivieren. IgA, IgE und IgD tun dies nicht wesentlich.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|10": {
+  "text": "IgA liegt vor allem als sekretorisches IgA auf Schleimhäuten (Darm, Atemwege, Muttermilch) vor und schützt diese Oberflächen.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|11": {
+  "text": "Die Toleranz gegenüber Körpereigenem beruht auf der Selbsterkennung über MHC-Moleküle auf den Körperzellen; Zellen mit selbstreaktiven Rezeptoren werden gegen diese Selbstmarker ausselektiert bzw. inaktiviert.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|12": {
+  "text": "Lebendimpfstoffe enthalten vermehrungsfähige, abgeschwächte (attenuierte) Erreger. Antikörper (Immunglobuline) werden bei der passiven Immunisierung eingesetzt. Toxoid-Impfstoffe enthalten inaktivierte Toxine, nicht aktive Toxine; Humansera dienen v. a. der passiven Immunisierung.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "0|13": {
+  "text": "Allergien sind übersteigerte Immunreaktionen (Typ I–IV) nach Sensibilisierung gegen Fremdstoffe. Sie beruhen auf Antikörpern oder T-Zellen gegen Allergene, nicht auf Autoimmunglobulinen; daher ist d die falsche Aussage.",
+  "source": "Internet: de.wikipedia.org – Überempfindlichkeitsreaktion (https://de.wikipedia.org/wiki/Überempfindlichkeitsreaktion)"
+ },
+ "0|14": {
+  "text": "Autoimmunreaktionen entstehen durch Verlust der Selbsttoleranz und sind eine fehlgeleitete, überschießende Immunantwort (autoreaktive T-Zellen/Autoantikörper), keine verminderte. Eine Sensibilisierung gegen Fremdstoffe ist nicht Voraussetzung; daher sind b und e die falschen Aussagen.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|1": {
+  "text": "Neutrophile, Eosinophile Granulozyten und Monozyten (Makrophagen) gehören zur unspezifischen Abwehr; T-Helferzellen und Plasmazellen (Antikörperbildung) zur spezifischen Abwehr.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|2": {
+  "text": "Mastzellen setzen nach IgE-Bindung Histamin frei, T-Helferzellen schütten Lymphokine aus, neutrophile Granulozyten wandern als erste Zellen schnell ins entzündete Gewebe ein.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|3": {
+  "text": "Interleukin-1 wird von Makrophagen gebildet, Interleukin-2 und Gamma-Interferon von aktivierten T-Helferzellen.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|4": {
+  "text": "IL-1 wirkt stark pyrogen (Fieber), IL-2 stimuliert Vermehrung und Differenzierung von Lymphozyten, Gamma-Interferon aktiviert Makrophagen (Phagozytose) und steigert die MHC-II-Expression.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|5": {
+  "text": "Ablauf: B-Zelle nimmt Antigen auf und präsentiert es auf MHC-II (b), passende T-Helferzelle bindet und wird aktiv (d), B-Zelle setzt IL-1 frei (a), T-Zelle bildet IL-2 (e), IL-2 lässt B-Zellen zu Plasmazellen differenzieren (c).",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ },
+ "1|6": {
+  "text": "Aktive Immunisierung (Impfung) führt zu Antikörper- und Gedächtnisbildung und langer Immunität. Passive Immunisierung mit Seren/Immunglobulinen wirkt sofort, aber nur kurz, da keine Gedächtniszellen entstehen.",
+  "source": "Internet: de.wikipedia.org – Immunsystem (https://de.wikipedia.org/wiki/Immunsystem)"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "0|1": {
+  "text": "Viren sind nur elektronenmikroskopisch sichtbar und lösen Krankheiten aus. Pilze beziehen Energie heterotroph (keine Photosynthese) und sind keine obligaten intrazellulären Parasiten; Bakterien sind Prokaryonten ohne Zellkern.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 5"
+ },
+ "0|2": {
+  "text": "Falsch sind b und d: Bakterien sind Prokaryonten, keine Eukaryonten, und besitzen sehr wohl Ribosomen (70S), die Angriffspunkt vieler Antibiotika sind. Hyphengeflecht der Pilze, Bakteriophagen und Plasmide sind korrekt beschrieben.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 7"
+ },
+ "0|3": {
+  "text": "Manche Bakterien sind fakultativ anaerob und wachsen mit und ohne Sauerstoff; zellwandlose Formen wie Mykoplasmen gibt es. Bakterien haben weder Mitochondrien noch Zellkern, und ihre Zellwand besteht aus Murein, nicht aus Zellulose.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 7"
+ },
+ "0|4": {
+  "text": "Zur Klassifizierung dienen u.a. die Gram-Färbung (Anfärbbarkeit) und der Zellwandaufbau, der das Färbeverhalten bestimmt. Ein Zellkern fehlt allen Bakterien und taugt daher nicht zur Unterscheidung.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 8"
+ },
+ "0|5": {
+  "text": "Bakterien vermehren sich ungeschlechtlich durch Zweiteilung. Endosporen dienen dem Überdauern, nicht der Vermehrung; Konjugation ist Gentransfer, aber keine Vermehrung und nicht dafür notwendig.",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, S. 11"
+ },
+ "0|6": {
+  "text": "Sporen sind extrem widerstandsfähige Überdauerungsformen, die ungünstige Bedingungen überstehen. Sie entstehen innerhalb der Zelle (Endosporen), dienen nicht der Vermehrung und werden nur von wenigen Gattungen (z.B. Clostridien, Bacillus) gebildet.",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, S. 11"
+ },
+ "0|7": {
+  "text": "Lysozym spaltet das Murein (Peptidoglykan) der Zellwand, und die Zellwand schützt vor osmotischer Lyse. Die Phospholipiddoppelschicht ist die Zytoplasmamembran; grampositive Bakterien haben eine dicke Zellwand, gramnegative eine dünne.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 7"
+ },
+ "0|8": {
+  "text": "Die starre Mureinschicht (Peptidoglykan) gibt der Zellwand ihre mechanische Stabilität. Kapsel, Lipopolysaccharide und Membranen sind dafür nicht verantwortlich.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 7"
+ },
+ "0|9": {
+  "text": "Gramnegative Bakterien haben eine dünne, einschichtige Mureinschicht und eine äußere Membran mit Lipopolysacchariden (Endotoxin). Die dicke Mureinschicht ist typisch für grampositive; eine Zytoplasmamembran haben alle Bakterien.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 8"
+ },
+ "0|10": {
+  "text": "Fakultativ anaerobe Bakterien können mit und ohne Sauerstoff Energie gewinnen, sind also auch bei Sauerstoffabwesenheit stoffwechselaktiv (z.B. durch Gärung). Nur-mit-Sauerstoff wäre obligat aerob.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 8"
+ },
+ "0|11": {
+  "text": "Helicobacter pylori ist ein gramnegatives Stäbchen. Clostridien sowie Staphylo-, Strepto- und Enterokokken sind grampositiv.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 12"
+ },
+ "0|12": {
+  "text": "Streptococcus pneumoniae und Clostridium tetani sind grampositiv. Haemophilus influenzae, Neisseria meningitidis und E. coli sind gramnegativ.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 12"
+ },
+ "0|13": {
+  "text": "Obligat anaerobe Bakterien wachsen nur ohne Sauerstoff und werden durch Sauerstoff geschädigt oder getötet. Auf oberflächlichen, sauerstoffreichen Wunden wachsen sie nicht.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 8"
+ },
+ "0|14": {
+  "text": "Pneumokokken sind grampositive Diplokokken (aerotolerant, nicht Hefepilze) und verursachen vor allem Atemwegsinfektionen wie Pneumonie und Otitis, nicht Harnwegsinfekte.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 12"
+ },
+ "0|15": {
+  "text": "Mykoplasmen sind die kleinsten Bakterien und besitzen keine Zellwand. Sie sind keine Viren, haben DNA und keinen Zellkern und vermehren sich durch Teilung.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 7"
+ },
+ "0|16": {
+  "text": "Viren vermehren sich nur in Wirtszellen und durchlaufen dort mehrere Phasen. Die Freisetzung erfolgt durch Zelllyse oder Knospung (budding). Uncoating ist nicht der Beginn (zuerst Anheftung und Eindringen), und der Zusammenbau geschieht in der Wirtszelle.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 16"
+ },
+ "0|17": {
+  "text": "Falsch sind a und d: Retroviren sind RNA-Viren, die mit reverser Transkriptase DNA herstellen und ins Wirtsgenom einbauen. Sie infizieren Eukaryonten (z.B. HIV), nicht Prokaryonten.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 16"
+ },
+ "0|18": {
+  "text": "Bakteriophagen sind Viren, die Bakterien als Wirt befallen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 16"
+ },
+ "0|19": {
+  "text": "Protozoen sind einzellige Eukaryonten (Urtierchen), z.B. Plasmodien. Prokaryonten sind Bakterien, Viren und Prionen sind etwas anderes.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 69"
+ },
+ "0|20": {
+  "text": "Pilze sind Eukaryonten und kommen als Hyphenpilze, Sprosspilze oder dimorph vor. Sie unterscheiden sich von Pflanzen und Tieren, können auch als Normalflora pathogen werden und bilden keine Bakterien-Endosporen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 21"
+ },
+ "0|21": {
+  "text": "Dermatophyten sind Fadenpilze (Hyphenpilze), die Haut, Haare und Nägel befallen. Sie sind keine Sprosspilze, und der Begriff bedeutet nicht stets pathogen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 21"
+ },
+ "0|22": {
+  "text": "Falsch ist c: Arthropoden werden nach ihrem Körperbau und systematischen Merkmalen (Insekten, Spinnentiere) eingeteilt, nicht nach der Fortbewegung. Die übrigen Aussagen sind korrekt.",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, S. 27"
+ },
+ "0|23": {
+  "text": "Würmer sind mehrzellige Parasiten, die viele Organe, am häufigsten den Magen-Darm-Trakt, befallen. Sie werden direkt oder indirekt (Zwischenwirt, Vektor) übertragen, nicht ausschließlich auf einem Weg.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 22"
+ },
+ "0|24": {
+  "text": "Prionen sind fehlgefaltete körpereigene Proteine (Wirtsglykoprotein PrP), keine Nukleinsäure und keine Eukaryonten. Sie lösen keine Immunreaktion aus und sind gegen Desinfektion und Sterilisation sehr resistent.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 22"
+ },
+ "0|25": {
+  "text": "Viren haben keinen eigenen Stoffwechsel und gelten daher nicht als lebendige Organismen. Bakterien, Protozoen und Pilze sind Lebewesen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 5"
+ },
+ "0|26": {
+  "text": "Symbiose ist das Zusammenleben artverschiedener Organismen mit gegenseitigem Nutzen. Eine Schädigung des Wirts gehört nicht dazu.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 30"
+ },
+ "0|27": {
+  "text": "Kommensalismus ist eine Verbindung, bei der nur ein Partner Nutzen hat und der Wirt nicht geschädigt wird. Starke Abhängigkeit und gleichwertiger Nutzen beschreiben die Symbiose.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 30"
+ },
+ "0|28": {
+  "text": "Pathogenität ist die Fähigkeit eines Erregers, Krankheiten hervorzurufen. Toxinbildung ist nur ein Virulenzfaktor, Resistenz etwas anderes.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 25"
+ },
+ "0|29": {
+  "text": "Resistent ist ein Erreger, wenn ein bestimmtes Arzneimittel ihn nicht angreift bzw. nicht abtötet oder hemmt.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 10"
+ },
+ "0|30": {
+  "text": "Resistenz entsteht durch Mutation oder Plasmidübertragung (Resistenzfaktor), und Antibiotikagabe selektiert resistente Bakterien. Niedrige Dosierung fördert Resistenz; Meiose gibt es bei Bakterien nicht.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 10"
+ },
+ "0|31": {
+  "text": "Falsch ist b: Auch Bakterien mutieren, das ist eine wichtige Grundlage der Resistenzentwicklung. Die anderen Aussagen zu Mutationen stimmen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 10"
+ },
+ "0|32": {
+  "text": "Resistenz beruht u.a. auf veränderten Zielstrukturen und auf Effluxpumpen (Multi-Drug-Resistance-Transporter), die das Antibiotikum aus der Zelle schleusen. Die Inaktivierung ist durch Enzyme wie Beta-Laktamasen, nicht durch Inaktivierung von Cephalosporinasen.",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, S. 42"
+ },
+ "0|33": {
+  "text": "Ein tRNA-ähnliches Antibiotikum wird anstelle der echten tRNA eingebaut und führt so zu fehlerhaften Proteinen. Es stört die Translation, nicht Transkription oder DNA.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 40"
+ },
+ "0|34": {
+  "text": "Bakterielle Ribosomen (70S) unterscheiden sich im Aufbau von menschlichen (80S). Darauf beruht die selektive Toxizität ribosomenhemmender Antibiotika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 40"
+ },
+ "0|35": {
+  "text": "Viren können eine Lipidhülle (Envelope) um das Kapsid tragen und besitzen Spike-Proteine zur Anheftung. Sie enthalten DNA oder RNA, das Kapsid besteht aus Proteinuntereinheiten (Kapsomeren), und sie sind nur elektronenmikroskopisch sichtbar.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 15"
+ },
+ "0|36": {
+  "text": "Manche Bakterien bilden eine Gallertkapsel aus hochmolekularen Polysacchariden und/oder Polypeptiden. Sie besteht nicht aus Murein und schützt eher vor Phagozytose.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 8"
+ },
+ "0|37": {
+  "text": "Fimbrien/Pili dienen dem Anheften an Oberflächen; Sexpili (Fertilitätspili) vermitteln die Konjugation, den horizontalen Gentransfer. Zur Fortbewegung dienen Geißeln.",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, S. 11"
+ },
+ "1|1": {
+  "text": "Tuberkulose: Bakterien (1c); Phagen befallen nur Bakterien (2b); Malaria: Protozoen (3d); Rhinitis acuta (Schnupfen): Viren (4a); Exosporen bilden teilweise Pilze (5e).",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 21"
+ },
+ "1|2": {
+  "text": "Kontamination: Verunreinigung von Gegenständen oder Nahrung (1e); Infektion: Eindringen und Vermehrung von Erregern (2a); Epidemie: örtlich und zeitlich begrenzt (3d); Endemie: örtlich begrenzt, zeitlich unbegrenzt (4c); Pandemie: weltweit (5b).",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 24"
+ },
+ "1|3": {
+  "text": "Gram-Färbung unterscheidet Bakterien (1c); ELISA weist Antigene enzymgekoppelt nach (2d); Hemmhoftest prüft die Resistenz (3a); PCR vervielfältigt DNA (4b); RT-PCR schreibt RNA zuerst in DNA um (5e).",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 36"
+ }
+}

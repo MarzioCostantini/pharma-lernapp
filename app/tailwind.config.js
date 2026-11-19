@@ -2,7 +2,6 @@
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   future: { hoverOnlyWhenSupported: true },
-  darkMode: ['class', '[data-theme="dark"]'],
   theme: {
     extend: {
       colors: {
@@ -15,14 +14,16 @@ export default {
         accent: 'rgb(var(--accent) / <alpha-value>)',
         'accent-soft': 'rgb(var(--accent-soft) / <alpha-value>)',
         good: 'rgb(var(--good) / <alpha-value>)',
+        'good-ink': 'rgb(var(--good-ink) / <alpha-value>)',
         'good-soft': 'rgb(var(--good-soft) / <alpha-value>)',
         bad: 'rgb(var(--bad) / <alpha-value>)',
+        'bad-ink': 'rgb(var(--bad-ink) / <alpha-value>)',
         'bad-soft': 'rgb(var(--bad-soft) / <alpha-value>)',
         warn: 'rgb(var(--warn) / <alpha-value>)',
         'warn-soft': 'rgb(var(--warn-soft) / <alpha-value>)',
       },
       fontFamily: {
-        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        sans: ['Figtree', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
       },
       transitionTimingFunction: {
         out: 'cubic-bezier(0.23, 1, 0.32, 1)',

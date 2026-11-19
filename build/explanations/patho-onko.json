@@ -1,0 +1,162 @@
+{
+ "0|1": {
+  "text": "Die Wundheilung beginnt mit der exsudativen Phase (Blutgerinnsel und Fibrin füllen den Wundspalt), es folgt die Proliferations- bzw. resorptive Phase mit Granulationsgewebe und am Ende die reparative Phase mit Narbenbildung.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 19-20"
+ },
+ "0|2": {
+  "text": "Reparative Regeneration ersetzt Zellverluste durch Narbengewebe; sie wird durch das Blutgerinnsel (Thrombus) als provisorischen Wundverschluss eingeleitet. Astrozyten sind Gliazellen des ZNS, das Gewebe wird stärker (nicht geringer) durchblutet, und die Bindegewebsbildung steht nicht am Anfang.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 19-20 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|3": {
+  "text": "Bei Entzündung weiten Mediatoren wie Histamin die kleinen Gefäße (Hyperämie, Rötung, Wärme, Exsudation). Eine Konstriktion der Kapillaren gehört deshalb nicht dazu.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25"
+ },
+ "0|4": {
+  "text": "Lokale Kardinalsymptome sind Rubor, Calor, Tumor, Dolor und Functio laesa. Fieber ist ein allgemeines Entzündungszeichen, kein lokales.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25, 30"
+ },
+ "0|5": {
+  "text": "Tumor (Schwellung) ist eines der fünf Kardinalsymptome der Entzündung (Rubor, Calor, Tumor, Dolor, Functio laesa); die übrigen genannten Begriffe sind Bewegungsstörungen bzw. Atemgeräusche.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25"
+ },
+ "0|6": {
+  "text": "Bei der eitrigen (purulenten) Entzündung wandern massiv Leukozyten ein, die zerfallen und Eiter bilden. Dies ist die typische Form mit Leukozytenmigration.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 27-28"
+ },
+ "0|7": {
+  "text": "Exsudative Formen sind serös, fibrinös, hämorrhagisch und eitrig. Proliferative (Bindegewebsneubildung) und granulomatöse (knötchenförmige Zellansammlungen) Entzündungen sind dagegen nicht durch Flüssigkeitsaustritt geprägt.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 28-29"
+ },
+ "0|8": {
+  "text": "Entzündungs- und Schmerzmediatoren sind Histamin, Bradykinin, Prostaglandine, H⁺-Ionen, Serotonin u. a. Dopamin und Noradrenalin sind Neurotransmitter/Katecholamine und keine Entzündungsmediatoren.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25-26"
+ },
+ "0|9": {
+  "text": "Entzündungen zeigen sich im Blut durch Leukozytose, erhöhtes CRP (Akute-Phase-Protein) und beschleunigte BSG. Eine erniedrigte BSG, Thrombozytose oder erhöhte Transaminasen (Leberzellschaden) sprechen nicht für eine Entzündung der Eierstöcke.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 30-32"
+ },
+ "0|10": {
+  "text": "SIRS-Kriterien sind Temperatur über 38 oder unter 36 °C, Herzfrequenz über 90/min, Tachypnoe und Leukozytenveränderung. Die BSG gehört nicht dazu.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 32"
+ },
+ "0|11": {
+  "text": "Ein Abszess ist eine Eiteransammlung in einer vorher nicht vorhandenen, durch Nekrose und Einschmelzung entstandenen Höhle. Abgrenzung: Empyem (präformierte Höhle) und Phlegmone (flächenhaft).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 27-28"
+ },
+ "0|12": {
+  "text": "Die Phlegmone ist eine diffuse, flächenhaft im Bindegewebe (entlang von Faszien, Sehnenscheiden, Muskeln) fortschreitende eitrige Entzündung ohne Abkapselung.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 28"
+ },
+ "0|13": {
+  "text": "Fieber wird durch Pyrogene ausgelöst: endogene wie Interleukin-1/6 und TNF-α (Zytokine), die über Prostaglandine im Hypothalamus den Sollwert anheben. Corticoide und Acetylsalicylsäure hemmen Entzündung bzw. Prostaglandinsynthese und senken Fieber.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 26, 31 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|14": {
+  "text": "Falsch sind b und e: Das Wärmeregulationszentrum liegt im Hypothalamus, nicht in der Hypophyse. Opioide sind keine Pyrogene. Bakterielle Endotoxine wirken pyrogen und NSAR antipyretisch.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 30-31 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|15": {
+  "text": "Bei Hyperthermie (z. B. schwere Arbeit mit Flüssigkeitsmangel, Wärmestau) steigt die Körpertemperatur über 38 °C, ohne dass der Sollwert im Hypothalamus verstellt wird. Die Zentren liegen im Hypothalamus, nicht in der Medulla oblongata.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 30-31 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|16": {
+  "text": "Hyperplasie ist die Größenzunahme eines Gewebes durch vermehrte Zellzahl; typisches Beispiel ist die benigne Prostatahyperplasie. Zunahme des Zellvolumens ist die Hypertrophie (z. B. Linksherzhypertrophie).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 22"
+ },
+ "0|17": {
+  "text": "Herz- und Skelettmuskel reagieren auf Mehrbelastung mit Hypertrophie, Epithelien, Drüsen (Schilddrüse, Nebennierenrinde, Prostata) und Bindegewebe mit Hyperplasie. Die Skelettmuskulatur kann daher keine Hyperplasie zeigen; die glatte Muskulatur kann es (z. B. Uterus).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 22"
+ },
+ "0|18": {
+  "text": "Mit Hypertrophie (Zellvergrößerung) reagieren Herz- und Skelettmuskel auf Mehrbelastung. Schilddrüse und Nebennierenrinde reagieren mit Hyperplasie; die Uterusmuskulatur wächst in der Schwangerschaft durch beide Vorgänge.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 21-22"
+ },
+ "0|19": {
+  "text": "Dystrophie (Ernährungsstörung) und Nekrose (Gewebstod) sind pathologische Zellveränderungen. Apoptose ist ein physiologischer programmierter Zelltod, Meiose und Hydrolyse sind normale Vorgänge.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 12, 15, 17"
+ },
+ "0|20": {
+  "text": "Metaplasie ist die Umwandlung eines ausgereiften Gewebes in ein anderes, verwandtes (z. B. Barrett-Ösophagus, Plattenepithelmetaplasie der Bronchien bei Rauchern), meist durch chronische Reize.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 11"
+ },
+ "0|21": {
+  "text": "Mutagen bedeutet Veränderung des Erbguts (Mutationen), nicht vorübergehende Gesundheitsschäden. Die übrigen Zuordnungen stimmen: ätzend (Gewebezerstörung), allergen, teratogen (Fruchtschädigung), kanzerogen (krebserzeugend).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 47 (Kanzerogene/Mutationen) (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|22": {
+  "text": "Bei Verlust der Immuntoleranz entstehen Autoantikörper gegen körpereigene Strukturen. Morbus Bechterew ist eine entzündlich-rheumatische Autoimmunerkrankung der Wirbelsäulengelenke. Die rheumatoide Arthritis ist eine Systemerkrankung, und Glucocorticoide werden mit Immunsuppressiva, nicht mit Immunstimulanzien kombiniert.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 39-41 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|23": {
+  "text": "Diabetes Typ 1 (Zerstörung der Beta-Zellen) und Morbus Basedow (Antikörper gegen den TSH-Rezeptor) sind organspezifische Autoimmunerkrankungen. Bei Hashimoto kommt es zur Unterfunktion, und meist ist eine lebenslange Behandlung nötig.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 39-40"
+ },
+ "0|24": {
+  "text": "IgG macht etwa 80 Prozent der Immunglobuline aus und ist der häufigste Antikörper bei nicht-allergischen Immunreaktionen; IgE ist vor allem bei Typ-I-Allergien und Parasiten beteiligt.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 33"
+ },
+ "0|25": {
+  "text": "Ein Promotor (Kokarzinogen) begünstigt den Effekt eines Karzinogens und fördert die Vermehrung bereits veränderter Zellen, ohne selbst die DNA-Veränderung auszulösen. Die Initiation ist Aufgabe des Karzinogens.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 48 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|26": {
+  "text": "Benigne Tumoren wachsen langsam, verdrängend und gut abgrenzbar (Kapsel) ohne Metastasen. Schnelles, infiltrierendes und metastasierendes Wachstum sind Zeichen der Malignität; auch benigne Tumoren sind nicht immer langsam.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 43-44"
+ },
+ "0|27": {
+  "text": "Maligne Tumoren streuen Zellen hämatogen oder lymphogen in entfernte Organe (Metastasen). Sie wachsen meist schnell, sind entdifferenziert, und Grading und Staging sind für Prognose und Therapie wichtig.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 43-47"
+ },
+ "0|28": {
+  "text": "Ein Karzinom ist ein bösartiger Tumor des Epithelgewebes. Maligne Tumoren des Binde-, Stütz- und Muskelgewebes heißen Sarkome.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 44"
+ },
+ "0|29": {
+  "text": "Chondrosarkom ist ein bösartiger Tumor des Knorpelgewebes (Endung -sarkom). Myom, Lipom, Osteom und Fibrom sind gutartig (Endung -om).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 44"
+ },
+ "0|30": {
+  "text": "Maligne hämatoonkologische Erkrankungen sind Leukämien und Lymphome, also Hodgkin- und Non-Hodgkin-Lymphome. Hämolytische Anämie, Leukopenie und hämorrhagische Diathese sind keine Malignome.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 45"
+ },
+ "0|31": {
+  "text": "Solide mesenchymale Tumoren gehen von Binde-, Stütz- und Muskelgewebe aus (Lipom, Osteom, Liposarkom, Myom). Das Adenom ist ein gutartiger Tumor des Drüsenepithels.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 44-45"
+ },
+ "0|32": {
+  "text": "TNM beschreibt die Ausbreitung: T = Größe/Ausdehnung des Primärtumors, N = Befall regionärer Lymphknoten, M = Fernmetastasen. Histologischer Typ und Differenzierungsgrad (Grading) gehören nicht dazu, und M betrifft Fernmetastasen.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 45-47"
+ },
+ "0|33": {
+  "text": "Das Staging bestimmt die Ausdehnung eines malignen Tumors; T beurteilt den Primärtumor. M steht für Fernmetastasen, nicht Nahmetastasen. Die TNM-Klassifikation wird nicht bei allen Tumorarten angewendet (z. B. nicht bei Leukämien).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 45-46 (ergänzt durch Lehrbuchwissen)"
+ },
+ "0|34": {
+  "text": "Zytostatika hemmen oder verzögern die Zellteilung; durch Kombination verschiedener Wirkstoffe (Schemata) wird der Erfolg verbessert. Sie wirken besonders auf proliferierende Zellen, auch gesunde, und sind daher nicht gut verträglich.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 49; Skript: Allg. Patho- und Onkologie.pdf, S. 82"
+ },
+ "0|35": {
+  "text": "Zytostatika schädigen das Knochenmark und führen zu Leukopenie, Thrombopenie, Haarausfall und Übelkeit. Hyperurikämie entsteht durch den Zerfall von Tumorzellen und Purinabbau. Eine Leukozytose ist keine typische Nebenwirkung.",
+  "source": "Skript: Allg. Patho- und Onkologie.pdf, S. 82-83"
+ },
+ "1|1": {
+  "text": "Eine Noxe (a) führt zur Freisetzung von Gewebshormonen und Mediatoren (b), z. B. Histamin und Bradykinin, die die Kardinalsymptome und die Functio laesa (c) bewirken.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25"
+ },
+ "1|2": {
+  "text": "Mastzellen speichern Histamin und setzen es IgE-vermittelt frei. T-Helferzellen schütten Lymphokine (Zytokine) aus. Neutrophile Granulozyten wandern schnell ins Gewebe und beteiligen sich an der Entzündung.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 25-26, 31, 33"
+ },
+ "1|3": {
+  "text": "Progressiv sind Hypertrophie und Hyperplasie (Zunahme von Zellgröße bzw. -zahl). Regressiv sind Atrophie, Degeneration und Nekrose (Abnahme von Funktion, Größe oder Zelltod).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 10, 12, 15, 19, 21-22"
+ },
+ "1|4": {
+  "text": "Ätiologie = Lehre von den Krankheitsursachen, Pathogenese = Entstehung und Verlauf, Disposition = Anfälligkeit, Rezidiv = erneutes Auftreten nach Heilung, Mumifikation = trockene Gangrän ohne Fäulnisbakterien.",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 7-8, 16"
+ },
+ "1|5": {
+  "text": "Vinca-Alkaloide sind Mitosehemmer, Cyclophosphamid ist ein alkylierendes Zytostatikum, Methotrexat ein Antimetabolit (Folsäure-Antagonist), Idarubicin ein Anthrazyklin (zytostatisch wirksames Antibiotikum).",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, S. 49-50"
+ }
+}

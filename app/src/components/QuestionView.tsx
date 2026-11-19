@@ -1,15 +1,15 @@
 import { useEffect, useMemo, useState } from 'react'
 import clsx from 'clsx'
-import { DndContext, PointerSensor, TouchSensor, useDraggable, useDroppable, useSensor, useSensors, type DragEndEvent } from '@dnd-kit/core'
 import type { Question } from '../lib/types'
 import { parsePairs, scoreMC, scoreZuordnung, zuordnungSlots } from '../lib/scoring'
-import { OriginalImage, SolutionSheet } from './Original'
+import { OriginalImage } from './Original'
+import { Sheet } from './Sheet'
 
-export interface AnswerResult { ok: boolean; given: string[] }
+export interface AnswerResult { ok: boolean; given: string[]; detail?: string }
 
 interface Props {
   q: Question
-  reveal: boolean // show evaluation (false in exam mode)
+  reveal: boolean // colour the answers after submitting (false in exam mode)
   onSubmit: (r: AnswerResult) => void
   submitted: boolean
 }
@@ -19,15 +19,12 @@ function Header({ q }: { q: Question }) {
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
         <span className="chip bg-accent-soft text-accent">Frage {q.num}</span>
-        <span>{q.topic}</span>
-        <span aria-hidden>·</span>
-        <span>{q.section}</span>
+        <span className="min-w-0">{q.topic} · {q.section}</span>
       </div>
-      <h2 className="whitespace-pre-line text-lg font-semibold leading-snug md:text-xl">
-        <span className="mr-1.5 text-muted">{q.num}.</span>
-        {q.text}
+      <h2 className="whitespace-pre-line text-lg font-bold leading-snug md:text-xl">
+        <span className="mr-1.5 text-muted">{q.num}.</span>{q.text}
       </h2>
-      {q.hint && <p className="text-sm text-muted">{q.hint}</p>}
+      {q.hint && <p className="text-sm font-medium text-muted">{q.hint}</p>}
       {q.stem && <p className="whitespace-pre-line text-[15px] leading-relaxed">{q.stem}</p>}
       {q.figure && <OriginalImage q={q} defaultOpen label="Abbildung ansehen" />}
     </div>
@@ -41,13 +38,23 @@ export function QuestionView(props: Props) {
 function MC({ q, reveal, onSubmit, submitted }: Props) {
   const [chosen, setChosen] = useState<string[]>([])
   useEffect(() => setChosen([]), [q.id])
-  const multi = (q.k ?? q.solution?.length ?? 1) > 1
-  const res = submitted ? scoreMC(q, chosen) : null
+  // exactly as many answers as the question says ("[Anzahl der korrekten Antworten: k]")
+  const max = q.k ?? q.solution?.length ?? 1
   const sol = new Set(q.solution ?? [])
+  const full = chosen.length >= max
 
   const toggle = (l: string) => {
     if (submitted) return
-    setChosen((c) => (multi ? (c.includes(l) ? c.filter((x) => x !== l) : [...c, l]) : c[0] === l ? [] : [l]))
+    setChosen((c) => {
+      if (c.includes(l)) return c.filter((x) => x !== l)
+      if (max === 1) return [l] // single choice: switching is natural
+      if (c.length >= max) return c // limit reached – deselect one first
+      return [...c, l]
+    })
+  }
+  const submit = () => {
+    const r = scoreMC(q, chosen)
+    onSubmit({ ok: r.ok, given: [...chosen].sort(), detail: r.wrongPicks.length ? `Falsch gewählt: ${r.wrongPicks.join(', ')}` : r.missed.length ? `Nicht gewählt: ${r.missed.join(', ')}` : undefined })
   }
 
   useEffect(() => {
@@ -55,7 +62,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
       if ((e.target as HTMLElement)?.tagName === 'INPUT') return
       const l = e.key.toLowerCase()
       if (!submitted && q.options?.some((o) => o.l === l)) toggle(l)
-      if (e.key === 'Enter' && !submitted && chosen.length) onSubmit({ ok: scoreMC(q, chosen).ok, given: [...chosen].sort() })
+      if (e.key === 'Enter' && !submitted && chosen.length === max) submit()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -64,86 +71,45 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
   return (
     <div className="space-y-5">
       <Header q={q} />
-      <div className="space-y-2.5" role={multi ? 'group' : 'radiogroup'}>
+      <div className="space-y-2.5" role={max > 1 ? 'group' : 'radiogroup'}>
         {q.options?.map((o) => {
           const picked = chosen.includes(o.l)
           const isSol = sol.has(o.l)
-          const state = submitted && reveal ? (isSol ? (picked ? 'hit' : 'missed') : picked ? 'wrong' : 'idle') : picked ? 'picked' : 'idle'
+          const state = submitted && reveal ? (isSol ? (picked ? 'hit' : 'missed') : picked ? 'wrong' : 'dim') : picked ? 'picked' : 'idle'
+          const locked = !submitted && !picked && full && max > 1
           return (
-            <button
-              key={o.l}
-              type="button"
-              onClick={() => toggle(o.l)}
-              aria-pressed={picked}
+            <button key={o.l} type="button" onClick={() => toggle(o.l)} aria-pressed={picked} aria-disabled={locked}
               className={clsx(
-                'press flex w-full items-start gap-3 rounded-xl border px-4 py-3 text-left text-[15px] leading-relaxed md:text-base',
-                state === 'idle' && 'border-line bg-surface hover:border-muted/40',
+                'press flex min-h-[52px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left text-[16px] leading-relaxed',
+                state === 'idle' && 'border-line bg-surface hover:border-accent/40',
                 state === 'picked' && 'border-accent bg-accent-soft',
-                state === 'hit' && 'border-good bg-good-soft',
-                state === 'missed' && 'border-good border-dashed bg-surface',
-                state === 'wrong' && 'border-bad bg-bad-soft',
+                state === 'hit' && 'border-good bg-good text-white',
+                state === 'missed' && 'border-good bg-good-soft text-good-ink',
+                state === 'wrong' && 'border-bad bg-bad text-white',
+                state === 'dim' && 'border-line bg-surface opacity-60',
+                locked && 'opacity-45',
                 submitted && 'cursor-default active:scale-100',
-              )}
-            >
-              <span className={clsx('mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border text-xs font-semibold',
-                picked ? 'border-transparent bg-accent text-white dark:text-bg' : 'border-line text-muted',
-                state === 'hit' && '!bg-good', state === 'wrong' && '!bg-bad')}>
-                {o.l}
+              )}>
+              <span className={clsx('mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 text-sm font-bold',
+                state === 'hit' || state === 'wrong' ? 'border-white/70 bg-white/15 text-white'
+                  : state === 'missed' ? 'border-good text-good-ink'
+                  : picked ? 'border-accent bg-accent text-white' : 'border-line text-muted')}>
+                {state === 'hit' ? '✓' : state === 'wrong' ? '✕' : o.l}
               </span>
-              <span className="flex-1">{o.text || <em className="text-muted">(siehe Abbildung im Original)</em>}</span>
-              {state === 'missed' && <span className="chip bg-good-soft text-good">richtig</span>}
+              <span className="min-w-0 flex-1 font-medium">{o.text || <em className="font-normal opacity-80">(siehe Abbildung im Original)</em>}</span>
+              {state === 'missed' && <span className="chip shrink-0 bg-good text-white">richtig</span>}
             </button>
           )
         })}
       </div>
-      {!submitted ? (
-        <div className="flex items-center justify-between gap-3">
-          <span className="text-xs text-muted">{multi ? 'Mehrere Antworten auswählen' : 'Eine Antwort auswählen'}<span className="hidden md:inline"> · Tasten a–e, Enter</span></span>
-          <button className="btn-primary" disabled={!chosen.length} onClick={() => onSubmit({ ok: scoreMC(q, chosen).ok, given: [...chosen].sort() })}>
-            Antwort prüfen
-          </button>
+      {!submitted && (
+        <div className="space-y-2">
+          <p className="text-center text-sm text-muted" aria-live="polite">
+            {max > 1 ? `${chosen.length} von ${max} Antworten gewählt` : 'Eine Antwort wählen'}
+          </p>
+          <button className="btn-primary w-full py-3.5 text-base" disabled={chosen.length !== max} onClick={submit}>Antwort prüfen</button>
         </div>
-      ) : reveal ? (
-        <Feedback q={q} ok={res!.ok} detail={res!.wrongPicks.length ? `Falsch gewählt: ${res!.wrongPicks.join(', ')}` : res!.missed.length ? `Nicht gewählt: ${res!.missed.join(', ')}` : undefined} />
-      ) : null}
-    </div>
-  )
-}
-
-function Chip({ id, text, used, selected, onTap, disabled }: { id: string; text: string; used: number; selected: boolean; onTap: () => void; disabled: boolean }) {
-  const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({ id, disabled })
-  return (
-    <button
-      ref={setNodeRef}
-      type="button"
-      onClick={onTap}
-      {...listeners}
-      {...attributes}
-      style={transform ? { transform: `translate3d(${transform.x}px, ${transform.y}px, 0) scale(1.02)`, zIndex: 30, transition: 'none' } : undefined}
-      className={clsx('press flex w-full items-start gap-2 rounded-xl border px-3 py-2 text-left text-sm touch-none',
-        selected ? 'border-accent bg-accent-soft' : 'border-line bg-surface hover:border-muted/40', isDragging && 'opacity-90 shadow-xl ring-1 ring-accent/30')}
-    >
-      <span className="font-semibold text-muted">{id})</span>
-      <span className="flex-1">{text || <em className="text-muted">Position {id.toUpperCase()} in der Abbildung</em>}</span>
-      {used > 0 && <span className="chip bg-subtle text-muted">{used}×</span>}
-    </button>
-  )
-}
-
-function Slot({ n, text, value, onTap, state, solLetter }: { n: number; text: string; value?: string; onTap: () => void; state: 'idle' | 'ok' | 'bad'; solLetter?: string }) {
-  const { setNodeRef, isOver } = useDroppable({ id: `slot-${n}` })
-  return (
-    <div ref={setNodeRef} className={clsx('flex items-stretch gap-3 rounded-xl border p-2 pl-3',
-      state === 'ok' ? 'border-good bg-good-soft' : state === 'bad' ? 'border-bad bg-bad-soft' : isOver ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
-      <div className="flex flex-1 items-center gap-2 text-[15px]">
-        <span className="font-semibold text-muted">{n}.</span>
-        <span>{text || <em className="text-muted">Position {n} (siehe Abbildung)</em>}</span>
-      </div>
-      <button type="button" onClick={onTap}
-        className={clsx('press min-w-[3rem] rounded-lg border border-dashed px-3 text-sm font-semibold', value ? 'border-solid border-accent bg-surface text-accent' : 'border-line text-muted')}>
-        {value ?? '–'}
-      </button>
-      {state === 'bad' && solLetter && <span className="self-center pr-1 text-sm font-semibold text-good">→ {solLetter}</span>}
+      )}
     </div>
   )
 }
@@ -151,79 +117,75 @@ function Slot({ n, text, value, onTap, state, solLetter }: { n: number; text: st
 function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
   const slots = useMemo(() => zuordnungSlots(q), [q])
   const [map, setMap] = useState<Map<number, string>>(new Map())
-  const [picked, setPicked] = useState<string | null>(null)
-  useEffect(() => { setMap(new Map()); setPicked(null) }, [q.id])
-  const sensors = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }), useSensor(TouchSensor, { activationConstraint: { delay: 150, tolerance: 6 } }))
+  const [open, setOpen] = useState<number | null>(null)
+  useEffect(() => { setMap(new Map()); setOpen(null) }, [q.id])
   const sol = parsePairs(q.solution)
-  const res = submitted ? scoreZuordnung(q, map) : null
-  const letters = (q.liste2 ?? []).map((x) => x.l.toLowerCase())
-
-  const assign = (n: number, l: string) => setMap((m) => new Map(m).set(n, l))
-  const onDragEnd = (e: DragEndEvent) => {
-    if (submitted || !e.over) return
-    const n = Number(String(e.over.id).replace('slot-', ''))
-    assign(n, String(e.active.id))
-    setPicked(null)
-  }
-  const onSlotTap = (n: number) => {
-    if (submitted) return
-    if (picked) { assign(n, picked); setPicked(null) } else setMap((m) => { const c = new Map(m); c.delete(n); return c })
-  }
+  const opts = (q.liste2 ?? []).map((x) => ({ l: x.l.toLowerCase(), text: x.text }))
   const complete = slots.every((n) => map.has(n))
-  const given = slots.map((n) => `${n}${map.get(n) ?? '?'}`)
+  const textOf = (l?: string) => opts.find((o) => o.l === l)?.text
+
+  const choose = (n: number, l: string) => {
+    setMap((m) => new Map(m).set(n, l))
+    // jump to the next empty item – fewer taps on the phone
+    const next = slots.find((s) => s > n && !map.has(s))
+    setOpen(next ?? null)
+  }
+  const submit = () => {
+    const r = scoreZuordnung(q, map)
+    onSubmit({ ok: r.ok, given: slots.map((n) => `${n}${map.get(n) ?? '?'}`), detail: r.wrongItems.length ? `Falsch zugeordnet: ${r.wrongItems.join(', ')}` : undefined })
+  }
 
   return (
     <div className="space-y-5">
       <Header q={q} />
-      <DndContext sensors={sensors} onDragEnd={onDragEnd}>
-        <div className="grid gap-5 md:grid-cols-2">
-          <div className="space-y-2">
-            <div className="label">Liste 1</div>
-            {slots.map((n) => {
-              const item = q.liste1?.find((x) => x.n === n)
-              const st = submitted && reveal ? (sol.get(n) === map.get(n) ? 'ok' : 'bad') : 'idle'
-              return <Slot key={n} n={n} text={item?.text ?? ''} value={map.get(n)} onTap={() => onSlotTap(n)} state={st} solLetter={sol.get(n)} />
-            })}
-          </div>
-          <div className="space-y-2">
-            <div className="label">Liste 2 {!submitted && <span className="normal-case tracking-normal">· antippen, dann Feld wählen – oder ziehen</span>}</div>
-            {letters.map((l, i) => (
-              <Chip key={l} id={l} text={q.liste2![i].text} used={[...map.values()].filter((v) => v === l).length}
-                selected={picked === l} disabled={submitted} onTap={() => !submitted && setPicked((p) => (p === l ? null : l))} />
-            ))}
-          </div>
-        </div>
-      </DndContext>
-      {!submitted ? (
-        <div className="flex justify-end">
-          <button className="btn-primary" disabled={!complete} onClick={() => onSubmit({ ok: scoreZuordnung(q, map).ok, given })}>Antwort prüfen</button>
-        </div>
-      ) : reveal ? (
-        <Feedback q={q} ok={res!.ok} detail={res!.wrongItems.length ? `Falsch zugeordnet: ${res!.wrongItems.join(', ')}` : undefined} />
-      ) : null}
-    </div>
-  )
-}
-
-function Feedback({ q, ok, detail }: { q: Question; ok: boolean; detail?: string }) {
-  return (
-    <div className={clsx('fade-in space-y-3 rounded-xl border p-4', ok ? 'border-good/40 bg-good-soft' : 'border-bad/40 bg-bad-soft')}>
-      <div className={clsx('text-base font-semibold', ok ? 'text-good' : 'text-bad')}>{ok ? 'Richtig' : 'Falsch'}</div>
-      <div className="text-sm">
-        <span className="text-muted">Lösung laut Lösungsbogen: </span>
-        <span className="font-semibold">{(q.solution ?? []).join(', ')}</span>
+      <div className="space-y-2">
+        <div className="label">Liste 2</div>
+        <ul className="space-y-1 rounded-xl bg-subtle p-3 text-[15px]">
+          {opts.map((o) => <li key={o.l} className="flex gap-2"><span className="font-bold text-muted">{o.l})</span><span className="min-w-0">{o.text || <em className="text-muted">Position {o.l.toUpperCase()} in der Abbildung</em>}</span></li>)}
+        </ul>
       </div>
-      {detail && <div className="text-sm text-muted">{detail}</div>}
-      {q.explanation && (
-        <div className="rounded-lg bg-surface p-3 text-sm">
-          <div className="label mb-1">Zusätzliche Erklärung (nicht Teil des Originals)</div>
-          {q.explanation}
-        </div>
+      <div className="space-y-2">
+        <div className="label">Liste 1 · tippe ein Feld an und wähle die passende Antwort</div>
+        {slots.map((n) => {
+          const item = q.liste1?.find((x) => x.n === n)
+          const v = map.get(n)
+          const st = submitted && reveal ? (sol.get(n) === v ? 'ok' : 'bad') : 'idle'
+          return (
+            <button key={n} type="button" disabled={submitted} onClick={() => setOpen(n)}
+              className={clsx('press flex min-h-[56px] w-full items-center gap-3 rounded-xl border-2 p-3 text-left disabled:cursor-default',
+                st === 'ok' ? 'border-good bg-good text-white' : st === 'bad' ? 'border-bad bg-bad text-white' : v ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
+              <span className="w-6 shrink-0 font-bold opacity-80">{n}.</span>
+              <span className="min-w-0 flex-1 font-medium">{item?.text || <em className="font-normal opacity-80">Position {n} (siehe Abbildung)</em>}</span>
+              <span className={clsx('flex h-9 min-w-[2.5rem] shrink-0 items-center justify-center rounded-lg border-2 px-2 text-sm font-bold',
+                st !== 'idle' ? 'border-white/70 bg-white/15' : v ? 'border-accent bg-white text-accent' : 'border-dashed border-line text-muted')}>
+                {v ?? 'wählen'}
+              </span>
+              {st === 'bad' && <span className="shrink-0 rounded-lg bg-white px-2 py-1 text-sm font-bold text-good-ink">→ {sol.get(n)}</span>}
+            </button>
+          )
+        })}
+      </div>
+      {!submitted && (
+        <button className="btn-primary w-full py-3.5 text-base" disabled={!complete} onClick={submit}>Antwort prüfen</button>
       )}
-      <div className="flex flex-wrap gap-4">
-        {!q.figure && <OriginalImage q={q} />}
-        <SolutionSheet q={q} />
-      </div>
+
+      <Sheet open={open !== null} onClose={() => setOpen(null)} title={open !== null ? `${open}. ${q.liste1?.find((x) => x.n === open)?.text || `Position ${open}`}` : ''}>
+        <div className="space-y-2">
+          {opts.map((o) => (
+            <button key={o.l} type="button" onClick={() => open !== null && choose(open, o.l)}
+              className={clsx('press flex min-h-[52px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left',
+                open !== null && map.get(open) === o.l ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
+              <span className="font-bold text-muted">{o.l})</span>
+              <span className="min-w-0 flex-1 font-medium">{o.text || `Position ${o.l.toUpperCase()} in der Abbildung`}</span>
+            </button>
+          ))}
+          {open !== null && map.has(open) && (
+            <button type="button" className="btn-ghost w-full" onClick={() => { setMap((m) => { const c = new Map(m); c.delete(open); return c }); setOpen(null) }}>Auswahl entfernen</button>
+          )}
+        </div>
+      </Sheet>
+      {/* keep for screen readers which item answers point to */}
+      <span className="sr-only">{[...map.entries()].map(([n, l]) => `${n} ${textOf(l)}`).join(', ')}</span>
     </div>
   )
 }

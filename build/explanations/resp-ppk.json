@@ -1,0 +1,135 @@
+{
+ "0|1": {
+  "text": "Abschwellend wirken lokal Alpha-Sympathomimetika durch Gefäßverengung, nicht Alpha-Sympatholytika; deshalb ist die Aussage falsch. Die übrigen Aussagen stimmen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|2": {
+  "text": "Die atrophische Rhinitis ist oft bakteriell infiziert, und die spezifische Immuntherapie (Hyposensibilisierung) dient der Prophylaxe der Rhinitis allergica. Die akute Rhinitis dauert ca. eine Woche, perennial heißt ganzjährig, und Autoimmunerkrankungen und Kokain verursachen die trockene Rhinitis.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|3": {
+  "text": "Die chronische Bronchitis ist eine obstruktive, keine restriktive Ventilationsstörung; deshalb ist die Aussage falsch. Die anderen Aussagen sind korrekt.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|4": {
+  "text": "Parodontitis und Gingivitis sind nicht das höchste Risiko; entscheidend sind Entzündungen an den Wurzeln der Oberkiefer-Backenzähne und zahnärztliche Eingriffe. Daher ist e die nicht richtige Aussage.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|5": {
+  "text": "Die Entzündung des Kehlkopfs (Larynx) heißt Laryngitis. Otitis betrifft das Ohr, Stomatitis die Mundschleimhaut, Sinusitis die Nasennebenhöhlen, Rhinitis die Nase.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|6": {
+  "text": "Asthmaformen werden unter anderem durch Infekte und chemisch-toxische Reize ausgelöst. Dyssomnie ist eine Schlafstörung, ein Asthma-Auslöser sind Analgetika (nicht Antipyretika) und Kälte (nicht Wärme).",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|7": {
+  "text": "Xylometazolin ist ein Alpha-1-Sympathomimetikum und schwellt die Nasenschleimhaut durch Vasokonstriktion ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|8": {
+  "text": "Beim Asthma ist die Ausatmung obstruktiv erschwert, daher liegt der Tiffeneau-Test (FEV₁/FVC) unter der Norm. Asthma ist keine restriktive Störung, und der Sympathikus wirkt bronchodilatatorisch, also gegen Asthma.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|9": {
+  "text": "Asthmaanfälle treten nachts gehäuft auf, weil der Vagus überwiegt und die bronchokonstriktorische Histaminwirkung nachts stärker ist. Die Sympathikusaktivität ist nachts niedrig, und Cortisol hat sein Minimum um Mitternacht, nicht am frühen Morgen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|10": {
+  "text": "Empfohlen sind inhalative Anticholinergika und Leukotrienantagonisten, außerdem inhalative Glukokortikoide und β₂-Sympathomimetika. Glukokortikoide subkutan und β₂-Sympatholytika (Betablocker, bronchienverengend) sind falsch, H₂-Blocker wirken am Magen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|11": {
+  "text": "Zur Abgrenzung von chronischer Bronchitis und allergischem Asthma fragt man nach Beginn und Häufigkeit des Hustens und nach dem Auftreten in bestimmten Situationen. Sehstörungen, Bauchschmerzen und Mundschleimhautentzündungen sind keine Unterscheidungskriterien.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|12": {
+  "text": "Bronchospasmolytika erweitern die Bronchien über β₂-Sympathomimetika. Alpha-1-Mimetika wirken an Gefäßen, β₁-Mimetika am Herzen, Parasympathomimetika verengen die Bronchien.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|13": {
+  "text": "Ein Glottisödem entsteht durch Medikamente und Allergien. Rhinitis und Pneumonie betreffen Nase und Lunge, nicht den Kehlkopf. Die Diphtherie (Kehlkopfdiphtherie) ist fachlich eine anerkannte Ursache, gilt hier aber laut Schlüssel als falsch. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17",
+  "conflict": true
+ },
+ "0|14": {
+  "text": "Bei Husten, Brustschmerz und Leistungsabfall werden laut Schlüssel EKG (Herz) und Spirometrie (Lungenfunktion) veranlasst. EEG misst Hirnströme, NMR ist hier nicht Standard; ein Blutbild kann klinisch sinnvoll sein, zählt aber laut Schlüssel nicht. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 24",
+  "conflict": true
+ },
+ "0|15": {
+  "text": "Expektorantien und Antitussiva erweitern die Bronchien nicht und gehören daher nicht zu den Bronchospasmolytika. Xanthine, β-Sympathomimetika und Parasympatholytika sind bronchienerweiternd.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|16": {
+  "text": "Bei Mukoviszidose werden in den Atemwegen inhalative Antibiotika gegen Infekte und Mukolytika wie Ambroxol gegen zähen Schleim eingesetzt. β₁-Blocker und Antihistaminika helfen hier nicht, und Beta-Sympatholytika würden die Bronchien verengen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|17": {
+  "text": "FEV₁ unter 70 % zeigt eine Obstruktion, dazu kommen Rauchen, Husten mit Auswurf und Rasselgeräusche: typisch für COPD. Gegen Pneumonie spricht das normale Röntgen, gegen akute Bronchitis die Obstruktion, gegen Asthma der Raucherhusten.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|18": {
+  "text": "Charakteristisch für COPD sind Auswurf, Husten, Verlust des Flimmerepithels und Atemnot. Die Parasympathikusaktivierung gilt laut Schlüssel nicht als Charakteristikum, obwohl der vagale Tonus fachlich erhöht ist. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 24",
+  "conflict": true
+ },
+ "0|19": {
+  "text": "Chronisch obstruktive Atemwegserkrankungen werden mit Schleimlösern behandelt, also Mukolytika und Sekretolytika. Beta-4-Sympathomimetika gibt es nicht, Histaminika würden die Obstruktion verstärken, und Leukotrien-Agonisten sind falsch (Antagonisten wären richtig).",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|20": {
+  "text": "Folgen der COPD sind das Lungenemphysem und Herzrhythmusstörungen. Die Mitralklappe liegt im linken Herzen und ist nicht betroffen, pulmonale Hypertonie (nicht Hypotonie) wäre korrekt; eine sekundäre Trikuspidalinsuffizienz kommt fachlich vor, zählt aber laut Schlüssel nicht. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 24",
+  "conflict": true
+ },
+ "0|21": {
+  "text": "Das Cor pulmonale ist eine Sonderform der Rechtsherzinsuffizienz und häufige Folge einer COPD. Es ist eine Herzerkrankung, keine Lungenerkrankung, betrifft das rechte Herz und reagiert auf Drucksteigerung im Lungenkreislauf, nicht im Aortenbogen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|22": {
+  "text": "Das Cor pulmonale entsteht durch akute oder chronische Drucksteigerung im Lungenkreislauf, etwa bei einem Emphysem. Aortenstenose und Linksherzinsuffizienz sind Ursachen im linken Herzen und per Definition ausgeschlossen; das Cor pulmonale führt zum Rechtsherzversagen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|23": {
+  "text": "Die Lobärpneumonie wird meist von Pneumokokken verursacht und kann durch Pneumokokken-Impfung verhindert werden; sie kann zur Sepsis führen. Der Auswurf ist rostbraun-eitrig, nicht serös, und typisch sind hohes Fieber, nicht Emesis.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 9"
+ },
+ "0|24": {
+  "text": "Expektorantien fördern den Auswurf von Bronchialsekret, Acetylcystein ist ein Beispiel. Sie hemmen den Auswurf nicht, haben nichts mit der Exspiration zu tun, sind bei Reizhusten nicht indiziert, und ASS ist ein Analgetikum.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "0|25": {
+  "text": "Abschwellend wirken Alpha-Sympathomimetika, nicht -lytika (c falsch). H₁-Antihistaminika behandeln die allergische Rhinitis nur symptomatisch, kausal ist Allergenkarenz oder Hyposensibilisierung (d falsch).",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|26": {
+  "text": "Die spezifische Immuntherapie dient der Prophylaxe der Rhinitis allergica, und die trockene Rhinitis tritt bei Autoimmunerkrankungen und chronischem Kokain-Abusus auf. Bakteriell ist eher die atrophische Rhinitis, die akute dauert ca. eine Woche, perennial heißt ganzjährig.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "0|27": {
+  "text": "Eine Zahnwurzelentzündung der oberen Backenzähne breitet sich wegen der Nähe zur Kieferhöhle als Sinusitis maxillaris (dentogen) aus. Gingivitis und Parodontitis sind selbst Zahnfleischerkrankungen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "1|1": {
+  "text": "Kausal sind Allergenkarenz und Hyposensibilisierung, da sie an der Ursache ansetzen. Bronchospasmolyse, Blockade der Mediatorfreisetzung (z. B. Cromoglicinsäure) und antiphlogistische Therapie behandeln nur die Folgen (symptomatisch).",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "1|2": {
+  "text": "Sinusitis frontalis betrifft die Stirnhöhlen, sphenoidalis die Keilbeinhöhlen, maxillaris die Kieferhöhlen und ethmoidalis die Siebbeinzellen.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 17"
+ },
+ "1|3": {
+  "text": "Asthma bedeutet Atemnotanfälle mit erschwerter Ausatmung, Silikose entsteht durch Quarzstaub, Sarkoidose zeigt knotige Veränderungen, chronische Bronchitis exzessive Schleimproduktion, Emphysem Überblähung nach Verlust elastischer Fasern.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "1|4": {
+  "text": "Obstruktiv sind Asthma, chronische Bronchitis und Lungenemphysem (Verengung der Atemwege). Restriktiv sind Pneumonie und Lungenfibrose (verminderte Lungendehnbarkeit bzw. Volumen).",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18"
+ },
+ "1|5": {
+  "text": "Ipratropiumbromid ist ein Parasympatholytikum, Ambroxol laut Schlüssel Mukolytikum (fachlich eher Sekretolytikum), Theophyllin ein Xanthin-Derivat, Salbutamol ein β-Sympathomimetikum, Cromoglicinsäure membranstabilisierend (Mastzellstabilisator). Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, S. 18",
+  "conflict": true
+ }
+}

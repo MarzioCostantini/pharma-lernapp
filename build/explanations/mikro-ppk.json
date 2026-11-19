@@ -1,0 +1,162 @@
+{
+ "0|1": {
+  "text": "Die Inkubationszeit liegt zwischen Ansteckung (Infektion) und dem Auftreten der ersten Symptome.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 27"
+ },
+ "0|2": {
+  "text": "Analgetika sind Schmerzmittel und wirken nicht gegen Erreger. Virustatika, Anthelmintika, Antibiotika und Antimykotika sind Antiinfektiva.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 36"
+ },
+ "0|3": {
+  "text": "Falsch ist d: Beta-Laktam-Antibiotika hemmen die Zellwandsynthese und wirken nur auf wachsende, sich teilende Keime, nicht auf ruhende.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 37"
+ },
+ "0|4": {
+  "text": "Die MHK wird in vitro bestimmt und ist die kleinste Konzentration, die das Wachstum eines bestimmten Erregerstamms hemmt. Sie ist erregerabhängig; niedrige Werte sind günstig.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 37"
+ },
+ "0|5": {
+  "text": "Die MHK gibt die Wirkstärke gegenüber einem Erreger an, und Kreuzresistenz bedeutet Resistenz gegen chemisch verwandte Antibiotika. Resistenzplasmide sind DNA-Ringe in Bakterien, und Immunität betrifft den Wirt.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 26"
+ },
+ "0|6": {
+  "text": "Aminoglykoside und Nitroimidazole (z.B. Metronidazol) wirken antibakteriell. Interferone und Proteasehemmer sind antiviral, Cisplatin ist ein Zytostatikum.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 44"
+ },
+ "0|7": {
+  "text": "Cephalosporine (Beta-Laktame) hemmen die Zellwandsynthese. Makrolide, Tetrazykline und Aminoglykoside hemmen die Proteinsynthese, Chinolone die Gyrase.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 43"
+ },
+ "0|8": {
+  "text": "Aminoglykoside und Oxazolidinone hemmen die bakterielle Proteinbiosynthese am Ribosom. Glykopeptide hemmen die Zellwandsynthese, Cisplatin ist ein Zytostatikum, Nitroimidazole schädigen die DNA.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 40"
+ },
+ "0|9": {
+  "text": "Kanamycin ist ein Aminoglykosid-Antibiotikum (wie Streptomycin, Gentamicin).",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 40"
+ },
+ "0|10": {
+  "text": "Chinolone hemmen die bakterielle DNA-Gyrase (Topoisomerase II), die die DNA verdrillt; die Replikation bricht ab und die Bakterien werden abgetötet.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 40"
+ },
+ "0|11": {
+  "text": "Cephalosporine hemmen als Beta-Laktame die Transpeptidase und damit die Quervernetzung des Mureins, die Zellwandsynthese wird blockiert.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 43"
+ },
+ "0|12": {
+  "text": "Amphotericin B bindet an Ergosterol der Pilzmembran und gehört zu den Polyen-Antimykotika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 42"
+ },
+ "0|13": {
+  "text": "Aciclovir ist ein Virustatikum gegen Herpesviren, vor allem Herpes simplex (Lippenherpes) und Zoster. Gegen Grippe, Hepatitis B, Masern und Gelbfieber wirkt es nicht.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 42"
+ },
+ "0|14": {
+  "text": "Streptokokkenangina kann lokal zum Tonsillarabszess führen und als Zweiterkrankung eine akute Glomerulonephritis auslösen. Rheumatisches Fieber, nicht Meningitis oder Arthritis, sowie Pyelonephritis sind keine typischen Folgen.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 49"
+ },
+ "0|15": {
+  "text": "Die akute Glomerulonephritis ist eine Immunkomplexnephritis als Zweiterkrankung nach Streptokokkeninfekt und wird antibiotisch behandelt. Sie ist typisch (nicht atypisch), post-streptokokkal und heilt meist aus.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 49"
+ },
+ "0|16": {
+  "text": "Die chronische Pyelonephritis entsteht meist durch aufsteigende bakterielle Infektion und kann zur Schrumpfniere führen. Sie ist nicht viral, verläuft ohne hohes Fieber und ohne starke Proteinurie.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 56"
+ },
+ "0|17": {
+  "text": "Bei akuter Pyelonephritis (bakterielle Nierenbeckenentzündung) sind Bakteriurie und Leukozyturie typisch. Therapie sind Antibiotika, nicht Glucocorticoide; sie ist nicht allergisch.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 56"
+ },
+ "0|18": {
+  "text": "Helicobacter pylori besiedelt Magen und Duodenum und verursacht Gastritis und Ulzera.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 12"
+ },
+ "0|19": {
+  "text": "Typisch für Sepsis ist hohes, intermittierendes Fieber, und eine frühe Diagnose verbessert die Prognose. Meist sind Bakterien die Ursache, und der Herd kann auch der Urogenitaltrakt sein; die Immunzellen werden stark stimuliert.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 29"
+ },
+ "0|20": {
+  "text": "Der Tuberkuloseerreger Mycobacterium tuberculosis gehört zu den Mykobakterien.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 53"
+ },
+ "0|21": {
+  "text": "Falsch ist e: Rifampicin wirkt bakterizid. Mykobakterien überleben in Makrophagen, die Tuberkulose wird kombiniert behandelt, Pyrazinamid wirkt intrazellulär, und Lepra wird durch ein Mykobakterium verursacht.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 54"
+ },
+ "0|22": {
+  "text": "Rifampicin und Isoniazid sind Antituberkulotika der ersten Wahl. Die Behandlung ist eine Kombinationstherapie über mehrere Monate; die Tuberkulose kann auch andere Organe befallen und ist weltweit häufig.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 54"
+ },
+ "0|23": {
+  "text": "Initial werden 2 bis 4 Antituberkulotika kombiniert, die Initialphase dauert 2 Monate und wird von einer längeren Anschlusstherapie gefolgt. Erreger sind Mykobakterien, nicht Mykoplasmen, und Cephalosporine sind keine Antituberkulotika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 54"
+ },
+ "0|24": {
+  "text": "Falsch ist b: Borreliose ist eine bakterielle Erkrankung (Borrelien), die durch Zecken übertragen wird, mit Erythema migrans als Frühsymptom.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 14"
+ },
+ "0|25": {
+  "text": "Die Lyme-Arthritis ist eine Spätmanifestation der Lyme-Borreliose, verursacht durch Borrelien.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 14"
+ },
+ "0|26": {
+  "text": "Die aktive Immunisierung (Impfung) ist der beste Schutz gegen Viruserkrankungen. HIV zerstört T-Helferzellen. Viren haben keinen eigenen Stoffwechsel, Aciclovir wirkt nicht gegen Influenza, und AIDS ist die Folge von HIV, nicht umgekehrt.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 16"
+ },
+ "0|27": {
+  "text": "Bei der persistierenden Infektion überlebt die Zelle trotz Virusvermehrung und produziert kontinuierlich Viren. Bei der lytischen Infektion stirbt sie ab.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 16"
+ },
+ "0|28": {
+  "text": "Falsch ist e: Grippe ist eine Virusinfektion, Antibiotika sind gegen Viren unwirksam. Die übrigen Aussagen beschreiben die Grippe richtig.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 61"
+ },
+ "0|29": {
+  "text": "Meningitis kann viral, bakteriell oder durch Pilze (z.B. Candida) verursacht werden, ist nach IfSG meldepflichtig und kann die Rückenmarkshäute einbeziehen. Ein Übergreifen auf das Nervengewebe ist häufig.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 53"
+ },
+ "0|30": {
+  "text": "Falsch ist c: Herpes zoster ist eine Viruserkrankung (Varizella-Zoster-Virus) und wird mit Virustatika, nicht Antibiotika, behandelt.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 61"
+ },
+ "0|31": {
+  "text": "Falsch ist b: Zoster ist eine Reaktivierung des Varizella-Zoster-Virus (HHV-3) aus Nervenganglien und wird nicht über das Blut übertragen. Behandelt wird mit Virustatika und Analgetika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 61"
+ },
+ "0|32": {
+  "text": "Die Abbildung zeigt vermutlich Sprosspilze/Candida, deren Infektion eine Mykose der Schleimhaut hervorruft. Hinweis: Die Abbildung selbst wurde nicht ausgewertet.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 68"
+ },
+ "0|33": {
+  "text": "Falsch ist d: Nystatin ist ein Polyen-Antimykotikum und wirkt gegen Candida albicans. Candidosen werden von Hefepilzen verursacht, Azole wie Clotrimazol sind Antimykotika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 68"
+ },
+ "0|34": {
+  "text": "Tinea bezeichnet auf die Epidermis beschränkte Dermatophytosen, behandelbar mit dem Azol Clotrimazol. Sie betrifft nicht nur die Fußsohle, ist ansteckend, und Monobactame sind Antibiotika, keine Antimykotika.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 67"
+ },
+ "0|35": {
+  "text": "Trypanosomen sind Protozoen und lösen die Schlafkrankheit (afrikanische Trypanosomiasis) aus.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 69"
+ },
+ "0|36": {
+  "text": "Wichtige bakteriologische Methoden sind Anfärbung (Gram) und das Anlegen einer Kultur. Chromatographie, reverse Transkriptase und Liquor-pH dienen nicht der Erregerdiagnostik.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 36"
+ },
+ "1|1": {
+  "text": "Carbapeneme hemmen die Zellwandsynthese (a), Gyrasehemmer die DNA-Verdrillung (b), Rifampicin die RNA-Polymerase (c), Tetrazykline und Fusidinsäure die Proteinsynthese am Ribosom (d). Hinweis: Die Skizze wurde nicht ausgewertet.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 43"
+ },
+ "1|2": {
+  "text": "Lincosamide: Clindamycin; Glykopeptide: Vancomycin; Makrolide: Erythromycin; Aminoglykoside: Streptomycin; Beta-Laktame: Penicillin G.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 43"
+ },
+ "1|3": {
+  "text": "Chloramphenicol hemmt die Proteinbiosynthese, Gyrasehemmer die Nukleinsäureverdrillung, Polymyxine die Permeabilität der Zytoplasmamembran, Glykopeptide die Zellwandsynthese, Azole die Ergosterolsynthese.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 43"
+ },
+ "1|4": {
+  "text": "Keuchhusten (Bordetella) und Scharlach (Streptokokken) sind bakteriell, Toxoplasmose und Malaria durch Protozoen, Masern durch Viren.",
+  "source": "Skript: Skript Mikrobiologie.pdf, S. 50"
+ }
+}
