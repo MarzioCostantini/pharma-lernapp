@@ -13,7 +13,7 @@ export function SourceDot({ origin, source }: { origin: 'skript' | 'claude'; sou
         <span>{origin === 'skript' ? 'Skript' : 'Claude'}</span>
       </button>
       <span role="tooltip"
-        className={clsx('pointer-events-none absolute bottom-full left-0 z-20 mb-2 w-64 rounded-xl bg-ink px-3 py-2 text-xs font-medium leading-snug text-white shadow-lg transition-opacity duration-150',
+        className={clsx('pointer-events-none absolute bottom-full right-0 z-20 mb-2 w-64 max-w-[calc(100vw-48px)] rounded-xl bg-ink px-3 py-2 text-xs font-medium leading-snug text-white shadow-lg transition-opacity duration-150',
           open ? 'opacity-100' : 'opacity-0 group-hover:opacity-100')}>
         <span className="block font-bold">{label}</span>
         {source && <span className="block text-white/80">{source}</span>}

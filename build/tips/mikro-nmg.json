@@ -1,0 +1,282 @@
+{
+ "0|1": {
+  "mnemonic": "Viren sind Winzlinge: nur das Elektronenmikroskop sieht sie.",
+  "explanation": "Viren sind submikroskopisch kleine Partikel, die man nur im Elektronenmikroskop erkennt, und sie können Krankheiten auslösen. Pilze betreiben keine Photosynthese und sind keine obligat intrazellulären Parasiten; Bakterien sind Prokaryonten ohne Zellkern.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 6",
+  "quote": "submikroskopisch kleine Partikel (nur im Elektronenmikroskop erkennbar!)"
+ },
+ "0|2": {
+  "mnemonic": "Pro-karyont = vor dem Kern: Bakterien haben keinen Kern, aber sehr wohl Ribosomen.",
+  "explanation": "Falsch sind b und d: Bakterien sind Prokaryonten, keine Eukaryonten, und sie besitzen sehr wohl Ribosomen (neben Zellwand, Plasmiden und Speicherstoffen). Myzel aus Hyphen, Phagen als Bakterienviren und Plasmide als extrachromosomale DNA sind korrekt.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 8",
+  "quote": "verfügen sie über eine Zellwand, Ribosomen, Mitochondrienäquivalente, Plasmide"
+ },
+ "0|3": {
+  "mnemonic": "Bakterien sind flexibel: mal mit, mal ohne Sauerstoff, und Mycoplasmen sogar ohne Wand.",
+  "explanation": "Es gibt fakultative Anaerobier, die mit und ohne Sauerstoff leben, und zellwandlose Bakterien wie Mycoplasmen und Rickettsien. Bakterien haben keine Mitochondrien und keinen Zellkern, ihre Zellwand besteht aus Murein, nicht aus Zellulose.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 9",
+  "quote": "Mycoplasmen und Rickettsien besitzen keine Zellwand"
+ },
+ "0|4": {
+  "mnemonic": "Gram verrät die Wand: Färbung und Zellwandaufbau gehören zusammen.",
+  "explanation": "Die Gram-Färbung spiegelt den Aufbau der Zellwand wider und ist daher ein zentrales Einteilungsmerkmal. Klassifiziert wird nach Sauerstoff, nicht Kohlendioxid; einen Zellkern haben Bakterien grundsätzlich nicht, und der Energieumsatz ist kein Einteilungskriterium.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 15",
+  "quote": "Diese spezielle Anfärbbarkeit widerspiegelt den Aufbau der Zellwand als wichtiges taxonomisches"
+ },
+ "0|5": {
+  "mnemonic": "Bakterien teilen statt paaren: aus eins mach zwei durch Querteilung.",
+  "explanation": "Bakterien vermehren sich ungeschlechtlich durch Zellteilung (Querteilung). Endosporen sind Dauerformen, keine Vermehrungseinheiten, und Konjugation über Sexpili ist ein Gentransfer, aber keine Vermehrung.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 8",
+  "quote": "die sich ungeschlechtlich mittels Querteilung vermehren"
+ },
+ "0|6": {
+  "mnemonic": "Sporen = Bunker: überdauern Kälte und Hitze, vermehren aber nichts.",
+  "explanation": "Bakteriensporen sind Dauerformen, mit denen bestimmte Bakterien ungünstige Bedingungen wie extreme Kälte und Hitze bis etwa 100 Grad überstehen. Sie entstehen innerhalb der Zelle (Endosporen), dienen nicht der Vermehrung und werden nicht von allen Bakterien gebildet.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 10",
+  "quote": "Bakteriensporen sind sogenannte Dauerformen, um ungünstige Lebensumstände überdauern zu können"
+ },
+ "0|7": {
+  "mnemonic": "Lysozym knackt Murein; die Wand ist der Fahrradmantel gegen den Osmose-Druck.",
+  "explanation": "Die Zellwand dient vor allem dem Schutz gegen osmotische Druckunterschiede. Sie besteht aus Murein, das vom Enzym Lysozym gespalten werden kann. Eine Phospholipiddoppelschicht ist die Zellmembran; gramnegative Bakterien haben eine dünne Wand und grampositive Kokken besitzen eine Zellwand.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 10",
+  "quote": "die bakterielle Zellwand dient vor allem zum Schutz und Ausgleich von Konzentrationsunterschieden"
+ },
+ "0|8": {
+  "mnemonic": "Murein = Mauer (lat. murus): sie gibt dem Bakterium die Festigkeit.",
+  "explanation": "Die Mureinschicht (Peptidoglycan) aus vernetzten Zuckerketten und Peptiden verleiht dem Bakterium Form, Festigkeit und mechanischen Schutz. Kapsel, LPS-Schicht und Membranen tragen nicht wesentlich zur Rigidität bei.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 8",
+  "quote": "Dadurch verleiht sie dem Bakterium Form, Festigkeit und mechanischen Schutz"
+ },
+ "0|9": {
+  "mnemonic": "Gram-negativ: dünne Wand plus Außenmantel voller LPS = Endotoxin.",
+  "explanation": "Gramnegative Bakterien haben nur eine dünne Mureinschicht und darüber eine äußere Membran mit Lipopolysacchariden, die beim Zerfall als Endotoxine wirken. Eine Zytoplasmamembran besitzen sie selbstverständlich.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 8",
+  "quote": "dünner Mureinschicht, dafür einer zusätzlichen äußeren Membran mit vielen Polysacchariden"
+ },
+ "0|10": {
+  "mnemonic": "Fakultativ = freiwillig: Sauerstoff gern, aber nicht zwingend.",
+  "explanation": "Fakultative Anaerobier können auch bei Sauerstoffmangel weiterleben und stoffwechselaktiv bleiben, nutzen aber Sauerstoff, wenn er vorhanden ist. Sie sind weder obligat aerob noch auf Gärung beschränkt.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 12",
+  "quote": "Erreger, die bei O2-Mangel trotzdem weiterleben können, werden als fakultative Anaerobier"
+ },
+ "0|11": {
+  "mnemonic": "Helicobacter ist ein rosa Spiralstäbchen: gram-negativ im Magen.",
+  "explanation": "Helicobacter pylori gehört zu den gramnegativen Bakterien. Clostridien, Staphylokokken, Streptokokken und Enterokokken sind grampositiv.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 14",
+  "quote": "Haemophilus influenza Helicobacter pylori"
+ },
+ "0|12": {
+  "mnemonic": "Pneumokokken und Tetanus-Clostridien bleiben blau: Gram-positiv.",
+  "explanation": "Streptococcus pneumoniae (Diplokokkus) und Clostridium tetani (Sporenbildner) sind grampositiv. Haemophilus influenzae, Neisseria meningitidis und Escherichia coli sind gramnegativ.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 28",
+  "quote": "Clostridium tetani, Sporenbildende gram-positives Stäbchen"
+ },
+ "0|13": {
+  "mnemonic": "Obligat anaerob: Sauerstoff ist für sie Gift.",
+  "explanation": "Obligate Anaerobier wachsen nur unter Ausschluss von Sauerstoff, weil Sauerstoff für sie toxisch ist und sie abtöten kann. Deshalb gedeihen sie nicht in offenen, oberflächlichen Wunden, sondern in tiefen, sauerstoffarmen Geweben.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 16",
+  "quote": "Wachstum nur unter notwendigen Ausschluss von Sauerstoff, weil toxisch"
+ },
+ "0|14": {
+  "mnemonic": "Pneumo = Lunge, blau gefärbt: grampositive Lungenkokken.",
+  "explanation": "Pneumokokken (Streptococcus pneumoniae) sind grampositive Diplokokken und typische Erreger von Atemwegsinfektionen wie der Pneumonie. Sie sind keine Hefen, nicht obligat anaerob und keine typischen Harnwegserreger.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 51",
+  "quote": "Streptococcus pneumoniae; Gram +, Diplokokkus"
+ },
+ "0|15": {
+  "mnemonic": "Myco-Plasma = nackt wie Plasma: Bakterium ohne Zellwand.",
+  "explanation": "Mycoplasmen sind Bakterien ohne Zellwand und lassen sich deshalb nicht nach Gram anfärben. Als Prokaryonten haben sie DNA, aber keinen Zellkern, und sie vermehren sich ungeschlechtlich.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 9",
+  "quote": "Mycoplasmen und Rickettsien besitzen keine Zellwand"
+ },
+ "0|16": {
+  "mnemonic": "Kein Wirt, kein Virus: Vermehrung nur drinnen, Ausgang per Lyse oder Knospe.",
+  "explanation": "Viren vermehren sich in mehreren Phasen ausschließlich in lebenden Wirtszellen, auch der Zusammenbau findet dort statt. Die Freisetzung erfolgt durch Lyse der Zelle oder durch Abschnüren (Budding). Am Anfang steht nicht das Uncoating, sondern Adsorption und Eindringen.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 16",
+  "quote": "Die Vermehrung der Viren läuft in mehreren Phasen in einer lebenden, intakten Wirtszelle ab"
+ },
+ "0|17": {
+  "mnemonic": "Retro = rückwärts: RNA wird zu DNA umgeschrieben, z. B. HIV beim Menschen.",
+  "explanation": "Falsch sind a und d: Retroviren sind RNA-Viren, die ihre RNA mit der reversen Transkriptase in DNA umschreiben und ins Wirtsgenom einbauen. Sie befallen Eukaryonten wie den Menschen (HIV), nicht Prokaryonten.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 16",
+  "quote": "Hierbei handelt es sich um RNA-Viren, die eine besondere Polymerase in die Wirtszelle schleusen"
+ },
+ "0|18": {
+  "mnemonic": "Phage = Fresser: der Virus, der Bakterien frisst.",
+  "explanation": "Bakteriophagen sind Viren, die ausschließlich Bakterien als Wirtszellen befallen. Sie sind keine Bakterien und befallen keine anderen Viren.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 17",
+  "quote": "Dabei handelt es sich um Viren, die ausschließlich Bakterien als Wirtszelle befallen"
+ },
+ "0|19": {
+  "mnemonic": "Proto-zoen = Ur-Tierchen: ein einziges Zellchen mit Kern.",
+  "explanation": "Protozoen sind eukaryontische Einzeller wie die Malaria-Plasmodien. Sie sind keine Prokaryonten, keine Viren, keine Prionen und keine Vielzeller.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 7",
+  "quote": "Bei den Eukaryonten gibt es Einzeller (Protozoen)"
+ },
+ "0|20": {
+  "mnemonic": "Pilze haben echten Kern und zwei Gesichter: Faden oder Hefe-Kugel.",
+  "explanation": "Pilze sind Eukaryonten mit echtem Zellkern und kommen als Hyphenpilze, als Sprosspilze (Hefen) oder dimorph in beiden Formen vor. Sie unterscheiden sich deutlich von Pflanzen, können pathogen sein und vermehren sich nicht über bakterielle Endosporen.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 19",
+  "quote": "Als Eukaryonten besitzen Pilze in ihren Zellen mindestens einen echten Zellkern"
+ },
+ "0|21": {
+  "mnemonic": "DHS: D wie Dermatophyt = Fadenpilz der Haut.",
+  "explanation": "Nach dem DHS-System sind Dermatophyten Fadenpilze, Hefen sind Sprosspilze und S steht für Schimmelpilze. Dermatophyten befallen keratinhaltige Strukturen wie Haut, Haare und Nägel.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 21",
+  "quote": "D = Dermatophyten (Fadenpilze)"
+ },
+ "0|22": {
+  "mnemonic": "Gliederfüßer zählt man an Beinen, nicht an ihrer Fortbewegung.",
+  "explanation": "Falsch ist c: Arthropoden werden nicht nach ihrer Fortbewegung, sondern nach Körperbau wie der Beinzahl eingeteilt, etwa Spinnentiere mit acht und Insekten mit sechs Beinen. Segmentierung, Außenskelett, binäre Nomenklatur und Vektorrolle treffen zu.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 72",
+  "quote": "Die Anzahl der Beine kennzeichnet die Arachniden (Spinnentiere) mit 8 Beinen"
+ },
+ "0|23": {
+  "mnemonic": "Würmer wohnen meist im Darm, wandern aber überall hin.",
+  "explanation": "Würmer sind mehrzellige Parasiten, die sich meist im Darm entwickeln, deren Larven aber auch Leber, Lunge oder ZNS befallen können. Sie werden nicht nur direkt oder nur über Vektoren übertragen, sondern z. B. auch über verunreinigte Nahrung.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 74",
+  "quote": "Larven die Leber, das ZNS, die Lunge und andere Organe"
+ },
+ "0|24": {
+  "mnemonic": "Prion = Protein, das falsch gefaltet ansteckt: körpereigen, ohne Nukleinsäure.",
+  "explanation": "Prionen sind körpereigene (Glyko-)Proteine, vor allem des Gehirns, die in krankhafter Faltung andere Prionen umfalten. Sie enthalten keine Nukleinsäure, sind keine Organismen, lösen kaum Immunreaktion aus und sind besonders resistent gegen Desinfektion und Sterilisation.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 22",
+  "quote": "Proteinaceous Infectious particle) sind Proteine, die besonders im Gehirn vorkommen"
+ },
+ "0|25": {
+  "mnemonic": "Viren leben nur geliehen: ohne Wirt kein Stoffwechsel, kein Leben.",
+  "explanation": "Viren sind keine Lebewesen, sondern infektiöse Partikel ohne eigenen Stoffwechsel und ohne eigenständige Vermehrung. Bakterien, Sporozoen, Flagellaten und Dermatophyten sind dagegen lebende Organismen.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 15",
+  "quote": "Viren sind im Gegensatz zu Bakterien und anderen Mikroorganismen keine Lebewesen"
+ },
+ "0|26": {
+  "mnemonic": "Sym-biose = zusammen leben, beide gewinnen.",
+  "explanation": "Symbiose ist das Zusammenleben artverschiedener Organismen mit gegenseitigem Nutzen, z. B. Mensch und E. coli im Darm. Wird der Wirt geschädigt, ist es Parasitismus; nutzt nur einer ohne Schaden, ist es Kommensalismus.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 30",
+  "quote": "wenn es für beide Lebewesen, z. B. sowohl für einen Makro- als"
+ },
+ "0|27": {
+  "mnemonic": "Kommensale = Tischgenosse: isst mit, schadet aber nicht.",
+  "explanation": "Beim Kommensalismus profitiert nur einer der Partner, z. B. durch Nahrung, während der Wirt nicht geschädigt wird. Eine starke gegenseitige Abhängigkeit oder ein gleichwertiger Nutzen kennzeichnen dagegen die Symbiose.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 30",
+  "quote": "der Kommensale z.B. durch Nahrung profitiert, der Wirt aber nicht geschädigt wird"
+ },
+ "0|28": {
+  "mnemonic": "Patho-gen = Leiden erzeugend: Fähigkeit, krank zu machen.",
+  "explanation": "Pathogenität ist die Fähigkeit eines Erregers, eine Krankheit auszulösen. Toxinbildung ist nur ein möglicher Mechanismus, und das Überleben sensibler Keime unter Therapie heißt Persistenz.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 25",
+  "quote": "die Fähigkeit von Mikroorganismen oder anderen Faktoren, eine Krankheit auszulösen"
+ },
+ "0|29": {
+  "mnemonic": "Resistent = das Mittel prallt ab.",
+  "explanation": "Ein Erreger ist resistent, wenn ein bestimmtes Arzneimittel ihm nichts anhaben kann, also seine Widerstandsfähigkeit gegen dieses Chemotherapeutikum. Die übrigen Optionen beschreiben andere Sachverhalte.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 45",
+  "quote": "Resistenz ist die Widerstandsfähigkeit von Keimen (Bakterien oder Pilze) gegen Chemotherapeutika"
+ },
+ "0|30": {
+  "mnemonic": "Antibiotika sieben aus, Plasmide reichen weiter: Selektion und Transfer.",
+  "explanation": "Antibiotikagabe selektiert resistente Bakterien, und Resistenzgene können über Plasmide auf andere Bakterien übertragen werden. Meiose gibt es bei Bakterien nicht, und Unterdosierung fördert Resistenzen eher, statt sie zu minimieren.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 43",
+  "quote": "unbeabsichtigte Selektion resistenter Zellen durch den Einsatz von Antibiotika"
+ },
+ "0|31": {
+  "mnemonic": "Mutation trifft jeden, auch das kleinste Bakterium.",
+  "explanation": "Falsch ist b: Auch Bakterien mutieren; spontane Mutationen in der bakteriellen DNA sind sogar eine wichtige Quelle für Antibiotikaresistenzen. Die übrigen Aussagen zu Mutationen, Tumoren, Sequenzierung und Röntgenstrahlen stimmen.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 45",
+  "quote": "Eine Resistenz entsteht durch spontane Mutationen innerhalb der bakteriellen DNS"
+ },
+ "0|32": {
+  "mnemonic": "Ziel verändert oder rausgepumpt: so entkommt das Bakterium.",
+  "explanation": "Bakterien werden resistent, indem sie die Zielstruktur des Antibiotikums verändern oder es über Effluxpumpen (Multi-Drug-Resistance-Transporter) aktiv ausschleusen. Bakterien bilden Cephalosporinasen, statt sie zu inaktivieren, und Mitose gibt es bei Bakterien nicht.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 42",
+  "quote": "Ausschleusung des eingedrungenen Antibiotikums aus der Bakterien-Zelle"
+ },
+ "0|33": {
+  "mnemonic": "Falsche tRNA, falsches Protein.",
+  "explanation": "Ein tRNA-ähnliches Antibiotikum wird bei der Translation am Ribosom eingebaut und führt zur Synthese fehlerhafter Proteine. Die Transkription und die DNA bleiben unberührt, und die Proteinbildung stoppt nicht vollständig.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 43",
+  "quote": "hindern so die Translation oder führen zur Synthese von"
+ },
+ "0|34": {
+  "mnemonic": "70S gegen 80S: Antibiotika treffen nur das kleinere Bakterien-Ribosom.",
+  "explanation": "Bakterielle Ribosomen (70S) sind anders aufgebaut als menschliche (80S), deshalb können Antibiotika gezielt an ihnen angreifen. Menschliche Zellen besitzen ebenfalls Ribosomen, und bakterielle Ribosomen nutzen tRNA, mRNA und rRNA.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 43",
+  "quote": "binden weitgehend an die zu eukaryonten Zellen unterschiedlichen Ribosomenuntereinheiten der Bakterienzelle"
+ },
+ "0|35": {
+  "mnemonic": "Manche Viren tragen Mantel mit Stacheln: Hülle plus Spikes.",
+  "explanation": "Manche Viren besitzen um das Kapsid eine Hülle aus einer Lipiddoppelschicht, in die Spikes als Anheftungsproteine eingelagert sind. Viren haben DNA oder RNA, Kapsomere sind Proteinbausteine, und Viren sieht man nur im Elektronenmikroskop.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 15",
+  "quote": "Diese Hülle besteht aus einer Lipiddoppelschicht"
+ },
+ "0|36": {
+  "mnemonic": "Kapsel = Schleimmantel aus Zucker und Eiweiß, Schutz vor Fresszellen.",
+  "explanation": "Manche Bakterien bilden eine Gallertkapsel aus Polysacchariden und/oder Polypeptiden, die vor dem Immunsystem schützt. Sie besteht nicht aus Murein, ermöglicht keine Phagozytose, sondern schützt davor, und ist kein Artefakt.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 9",
+  "quote": "gallertartige Hüllen der Bakterien und bestehen aus Polysacchariden und/oder Polypeptiden"
+ },
+ "0|37": {
+  "mnemonic": "Pili sind Haken und Brücken: festhalten und Gene tauschen.",
+  "explanation": "Fimbrien und Pili dienen dem Anheften an Oberflächen und, als Fertilitäts- oder Sexpili, der Konjugation. Zur Fortbewegung dienen die Geißeln, und Pili sind kein Merkmal sich teilender Zellen.",
+  "origin": "skript",
+  "source": "Skript: Mikrobiologie_Repetitorium.pdf, Seite 11",
+  "quote": "zum Halten an Flächen oder zur Paarung bzw. zum Zusammenhalten zweier Zellen"
+ },
+ "1|1": {
+  "mnemonic": "TB-Bakterien, Phagen-Bakterienfresser, Malaria-Protozoen, Schnupfen-Viren, Exosporen-Pilze.",
+  "explanation": "Tuberkulose wird von Bakterien verursacht, Phagen befallen nur Bakterien, Malaria von Protozoen (Plasmodien), akute Rhinitis von Viren (Rhinoviren), und über Exosporen vermehren sich Pilze.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 17",
+  "quote": "Dabei handelt es sich um Viren, die ausschließlich Bakterien als Wirtszelle befallen"
+ },
+ "1|2": {
+  "mnemonic": "Epi = kurz und örtlich, En = dauerhaft daheim, Pan = überall.",
+  "explanation": "Kontamination ist Verunreinigung, Infektion Eindringen und Vermehrung von Erregern, Epidemie örtlich und zeitlich begrenzt, Endemie örtlich begrenzt aber zeitlich unbegrenzt, Pandemie weltweite Ausbreitung.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 31",
+  "quote": "in einem begrenzten Gebiet, jedoch in einem unbegrenzten Zeitraum"
+ },
+ "1|3": {
+  "mnemonic": "Gram fürs Auge, ELISA fürs Enzym, Hemmhof für Resistenz, PCR für DNA, RT-PCR für RNA.",
+  "explanation": "Die Gram-Färbung unterscheidet Bakterien im Mikroskop, der ELISA weist Antigene enzymgekoppelt nach, der Hemmhoftest prüft Resistenzen, die PCR vervielfältigt DNA und die RT-PCR schreibt RNA zuerst per reverser Transkriptase in DNA um.",
+  "origin": "skript",
+  "source": "Skript: Skript Mikrobiologie.pdf, Seite 36",
+  "quote": "erfolgt in einer Reverse-Transkriptions-PCR über eine reverse Transkription der RNA in DNA"
+ }
+}

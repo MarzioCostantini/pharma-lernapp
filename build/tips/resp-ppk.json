@@ -1,0 +1,230 @@
+{
+ "0|1": {
+  "mnemonic": "Nase zu? Mimetika machen die Gefäße eng – Lytika nie.",
+  "explanation": "Falsch ist c: Abschwellend wirken alpha-Sympathomimetika wie Xylometazolin über Vasokonstriktion der Schleimhautgefäße, nicht Sympatholytika. Die übrigen Aussagen stimmen, etwa Cromoglicinsäure bei allergischer Rhinitis.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 17",
+  "quote": "Abschwellend wirken α-Sympathomimetika (Vasokonstriktion)."
+ },
+ "0|2": {
+  "mnemonic": "Stinknase stinkt durch Bakterien; Hyposensibilisierung beugt der Allergie vor.",
+  "explanation": "Bei der atrophischen Rhinitis findet man häufig bakterielle Besiedelung, und die spezifische Immuntherapie dient der Prophylaxe der allergischen Rhinitis. Ein Schnupfen dauert ca. 7 bis 10 Tage, perennial heißt ganzjährig, und Autoimmunerkrankungen und Kokain verursachen eine trockene, nicht idiopathische Rhinitis.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "atrophischen Rhinitis (Ozaena, „Stinknase“) häufig bakterielle Besiedelung"
+ },
+ "0|3": {
+  "mnemonic": "Bronchitis verstopft die Röhre: obstruktiv, nicht restriktiv.",
+  "explanation": "Falsch ist a: Die chronische Bronchitis ist eine obstruktive Ventilationsstörung, weil Schleim und Entzündung die Bronchien einengen. Flimmerepithelverlust, Ursachen wie Luftverschmutzung und Infekte sowie die konsequente Behandlung von Exazerbationen stimmen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 17",
+  "quote": "Sie ist obstruktiv. Richtig: Verlust der Flimmerhaare"
+ },
+ "0|4": {
+  "mnemonic": "Die Wurzel ist das Problem, nicht das Zahnfleisch.",
+  "explanation": "Nicht richtig ist e: Das höchste Risiko geht von Wurzelentzündungen der Oberkiefer-Backenzähne und zahnärztlichen Eingriffen aus, nicht von Parodontitis oder Gingivitis. Die Therapie gelingt nur mit Sanierung der Zahnursache.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Parodontitis/Gingivitis sind nicht das höchste Risiko"
+ },
+ "0|5": {
+  "mnemonic": "Larynx = Kehlkopf, -itis = Entzündung: Laryngitis macht heiser.",
+  "explanation": "Laryngitis ist die Entzündung des Kehlkopfs (Larynx). Otitis betrifft das Ohr, Stomatitis die Mundschleimhaut, Sinusitis die Nebenhöhlen und Rhinitis die Nase.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Entzündung des Kehlkopfs (Heiserkeit)."
+ },
+ "0|6": {
+  "mnemonic": "Asthma-Trigger: Infekt, Rauch, Kälte, Analgetika – Schlaf und Wärme nicht.",
+  "explanation": "Zu den Asthmaauslösern zählen Infekte und chemisch-toxische Reize wie Rauch oder Dämpfe. Schlafstörungen sind keine Ursache, der etablierte Begriff ist Analgetika- statt Antipyretika-Asthma, und typisch ist Kälte statt Wärme.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "chemisch-toxische/irritative Reize (Rauch, Dämpfe),"
+ },
+ "0|7": {
+  "mnemonic": "Xylo macht die Nase frei: Alpha-1 verengt die Gefäße.",
+  "explanation": "Xylometazolin ist ein alpha-Sympathomimetikum: Über alpha-1-Rezeptoren verengt es die Schleimhautgefäße und lässt die Nase abschwellen. Höchstens 5 bis 7 Tage anwenden, sonst droht eine Rhinitis medicamentosa.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 11",
+  "quote": "α₁-(und α₂-)Agonisten → Vasokonstriktion der Schleimhautgefäße → Abschwellung."
+ },
+ "0|8": {
+  "mnemonic": "Asthma bremst die Ausatmung, deshalb fällt Tiffeneau runter.",
+  "explanation": "Asthma ist eine obstruktive Ventilationsstörung, deshalb liegt der Tiffeneau-Index (FEV1/VC) unter der Norm. Der Sympathikus wirkt über beta-2 bronchodilatatorisch und damit gegen das Asthma; Hyper- oder Hypoventilation gelten laut Schlüssel nicht als typisches Symptom.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Lungenfunktion: Tiffeneau-Test unter der Norm,"
+ },
+ "0|9": {
+  "mnemonic": "Nachts regiert der Vagus: Histamin stark, Anfall da.",
+  "explanation": "Asthmaanfälle treten typisch nachts auf, weil der Vagus überwiegt und Histamin stärker bronchokonstriktorisch wirkt. Die Sympathikusaktivität ist nachts niedrig, Cortisol erreicht am frühen Morgen sein Maximum, und abends gibt man mehr beta-2-Sympathomimetika, nicht Sympatholytika.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Nächtliche Anfälle sind typisch: nachts überwiegt der Parasympathikus (Vagus),"
+ },
+ "0|10": {
+  "mnemonic": "Asthma-Hilfe inhalativ: Anticholinergika weiten, Montelukast blockt Leukotriene.",
+  "explanation": "Inhalative Anticholinergika erweitern die Bronchien, und Leukotrienrezeptor-Antagonisten wie Montelukast sind Add-on-Therapie beim Asthma. Glukokortikoide gibt man inhalativ oder oral statt subkutan, beta-2-Sympatholytika lösen Bronchospasmen aus, und H2-Blocker wirken am Magen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 12",
+  "quote": "Add-on bei Asthma (auch Analgetika-"
+ },
+ "0|11": {
+  "mnemonic": "Wann, wie oft, in welcher Situation? Drei W-Fragen trennen Bronchitis von Asthma.",
+  "explanation": "Zur Abgrenzung klärt der Hausarzt, seit wann und wie oft der Husten besteht und ob er situativ auftritt (Asthma: Allergen, Kälte, Anstrengung). Sehstörungen, Bauchschmerzen und Mundschleimhautentzündungen sind keine Unterscheidungskriterien.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "seit wann und wie oft Husten besteht"
+ },
+ "0|12": {
+  "mnemonic": "Beta-2 für die zwei Lungenflügel, Beta-1 für das eine Herz.",
+  "explanation": "beta-2-Sympathomimetika wie Salbutamol erweitern die Bronchien und sind die klassischen Bronchospasmolytika. alpha-Mimetika wirken an Gefäßen, beta-1-Mimetika am Herzen, und Parasympathomimetika verengen die Bronchien.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 11",
+  "quote": "Wirkeintritt Minuten, Dauer 4–6 h → Bedarfsmedikation (Reliever)"
+ },
+ "0|13": {
+  "mnemonic": "Glottisödem: Allergie und Arznei lassen den Kehlkopf schwellen.",
+  "explanation": "Allergien und Medikamente (z. B. ACE-Hemmer-Angioödem) sind typische Auslöser eines Glottisödems. Laut Schlüssel gilt Diphtherie hier als falsch, fachlich ist die Kehlkopfdiphtherie aber eine anerkannte Ursache. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Ursachen: Allergien (Insektenstich, Nahrungsmittel),",
+  "conflict": true
+ },
+ "0|14": {
+  "mnemonic": "Brustschmerz und Husten: erst Herz checken (EKG), dann Lunge pusten (Spirometrie).",
+  "explanation": "EKG schließt kardiale Ursachen von Brustschmerz und Leistungsabfall aus, die Spirometrie prüft die Lungenfunktion. Ein EEG misst Hirnströme, ein NMR und das Blutbild gelten laut Schlüssel nicht als Basisdiagnostik.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "EKG (kardiale Ursache ausschließen), Röntgen-Thorax,"
+ },
+ "0|15": {
+  "mnemonic": "Schleimlöser und Hustenstiller lösen keinen Krampf.",
+  "explanation": "Expektorantien fördern den Auswurf und Antitussiva unterdrücken den Hustenreiz, beide erweitern die Bronchien nicht. Xanthin-Derivate, beta-Sympathomimetika und Parasympatholytika sind dagegen echte Bronchospasmolytika.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 17",
+  "quote": "Xanthine, β-Sympathomimetika und Parasympatholytika erweitern die Bronchien."
+ },
+ "0|16": {
+  "mnemonic": "Zäher Schleim plus Keime: Antibiotika inhalieren, Schleim verflüssigen.",
+  "explanation": "Bei Mukoviszidose setzt man an den Atemwegen inhalative Antibiotika gegen chronische Infekte und Mukolytika wie Ambroxol gegen den zähen Schleim ein. beta-1-Blocker und Antihistaminika gehören nicht dazu, und langwirkende beta-2-Sympatholytika würden die Bronchien verengen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 12",
+  "quote": "Mukoviszidose (Atemwege): inhalative Antibiotika (Tobramycin, Colistin, Aztreonam),"
+ },
+ "0|17": {
+  "mnemonic": "Raucher plus Husten plus FEV1 unten bei sauberem Röntgen: COPD.",
+  "explanation": "Die Konstellation aus Raucher, Husten mit Auswurf, Rasselgeräuschen, FEV1-Erniedrigung und unauffälligem Röntgen sowie EKG ist typisch für die COPD. Ein normales Röntgen spricht gegen eine Pneumonie, die Obstruktion gegen eine akute Bronchitis.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Raucher, Husten mit Auswurf, Rasselgeräusche, FEV₁ ↓, Röntgen und EKG o. B."
+ },
+ "0|18": {
+  "mnemonic": "COPD sagt AHA: Auswurf, Husten, Atemnot – plus kaputtes Flimmerepithel.",
+  "explanation": "Laut Schlüssel ist c falsch: Die COPD wird über Auswurf, Husten, Atemnot und Flimmerepithelverlust charakterisiert, nicht über eine Parasympathikusaktivierung. Fachlich ist der vagale Tonus bei COPD allerdings erhöht, weshalb LAMA dort Basistherapie sind. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Auswurf, Husten, Atemnot (Belastungsdyspnoe), Verlust funktionsfähigen Flimmerepithels.",
+  "conflict": true
+ },
+ "0|19": {
+  "mnemonic": "Bei Verstopfung hilft Verflüssigung: Muko- und Sekretolytika.",
+  "explanation": "Mukolytika und Sekretolytika verflüssigen den zähen Schleim und erleichtern das Abhusten bei obstruktiven Atemwegserkrankungen. Beta-4-Rezeptoren gibt es nicht, Histaminika verstärken die Obstruktion, und therapeutisch nutzt man Leukotrien-Antagonisten statt -Agonisten.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 12",
+  "quote": "Oberbegriff für Mukolytika und Sekretolytika"
+ },
+ "0|20": {
+  "mnemonic": "COPD bläht die Lunge (Emphysem) und bringt das Herz aus dem Takt.",
+  "explanation": "Emphysem und Herzrhythmusstörungen sind typische Folgen der COPD, dazu pulmonale Hypertonie (nicht Hypotonie) und Cor pulmonale. Die Mitralklappe sitzt im linken Herzen; eine sekundäre Trikuspidalinsuffizienz kommt beim Cor pulmonale fachlich vor, gilt laut Schlüssel aber als falsch. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 8",
+  "quote": "Lungenemphysem, pulmonale Hypertonie, Cor pulmonale (Rechtsherzbelastung), Herzrhythmusstörungen,",
+  "conflict": true
+ },
+ "0|21": {
+  "mnemonic": "Cor pulmonale: Die Lunge drückt, das rechte Herz leidet.",
+  "explanation": "Das Cor pulmonale ist eine Sonderform der Rechtsherzinsuffizienz als Folge erhöhten Drucks im Lungenkreislauf, z. B. durch COPD. Es ist selbst keine Lungenerkrankung, betrifft nicht das linke Herz und hat nichts mit dem Aortenbogen zu tun.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "also eine Sonderform der Rechtsherzinsuffizienz."
+ },
+ "0|22": {
+  "mnemonic": "Lungendruck rauf, rechtes Herz drauf: Emphysem ja, Aorta nein.",
+  "explanation": "Das Cor pulmonale entsteht durch akute oder chronische Drucksteigerung im Lungenkreislauf, chronisch z. B. durch ein Emphysem. Es führt zum Rechts- statt Linksherzversagen, Ursachen im linken Herzen wie Aortenstenose oder Linksherzinsuffizienz zählen nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Akut: Lungenembolie. Chronisch: COPD,"
+ },
+ "0|23": {
+  "mnemonic": "Pneumokokken-Pieks schützt den Lappen vor Sepsis.",
+  "explanation": "Die Lobärpneumonie wird meist durch Pneumokokken verursacht, kann durch die Pneumokokken-Impfung verhindert werden und als Komplikation zur Sepsis führen. Der Auswurf ist rostbraun statt serös, und Staphylokokken sind nicht der typische Erreger.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Komplikationen: Pleuraerguss, Abszess, Sepsis. Vorbeugung durch Pneumokokken-Impfung"
+ },
+ "0|24": {
+  "mnemonic": "Ex-pektorans = raus aus der Brust: ACC bringt Schleim nach draußen.",
+  "explanation": "Expektorantien wie Acetylcystein fördern den Auswurf von zähem Bronchialsekret. Sie hemmen den Auswurf nicht, wirken nicht auf die Exspiration, passen nicht zum trockenen Reizhusten, und ASS ist ein Analgetikum.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 12",
+  "quote": "Expektorantien sind Arzneimittel wie Acetylcystein."
+ },
+ "0|25": {
+  "mnemonic": "Antihistaminika lindern nur, kausal wirken Karenz und Hyposensibilisierung.",
+  "explanation": "Falsch sind c und d: Abschwellend wirken alpha-Sympathomimetika, nicht Sympatholytika. H1-Antihistaminika behandeln die allergische Rhinitis nur symptomatisch; kausal wirken lediglich Allergenkarenz und Hyposensibilisierung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 11",
+  "quote": "Einzige kausale Therapie der Allergie (neben Allergenkarenz)"
+ },
+ "0|26": {
+  "mnemonic": "Trocken durch Kokain und Autoimmun; Hyposensibilisierung beugt der Allergie vor.",
+  "explanation": "Eine spezifische Immuntherapie beugt der allergischen Rhinitis vor, und trockene Rhinitiden entstehen u. a. bei Autoimmunerkrankungen und chronischem Kokain-Abusus. Bakterien findet man typisch bei der atrophischen statt der idiopathischen Form, ein Schnupfen dauert ca. eine Woche, und perennial heißt ganzjährig.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Abusus, Autoimmunerkrankungen (z. B. Sjögren-Syndrom, Granulomatose mit Polyangiitis), trockene Luft."
+ },
+ "0|27": {
+  "mnemonic": "Backenzahnwurzel oben grenzt an die Kieferhöhle – Maxilla heißt Oberkiefer.",
+  "explanation": "Die Wurzeln der oberen Backenzähne reichen bis an den Boden der Kieferhöhle, daher kann eine Wurzelentzündung eine Sinusitis maxillaris auslösen. Gingivitis und Parodontitis betreffen das Zahnfleisch bzw. den Zahnhalteapparat.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Keime gelangen über die Mundhöhle/Zähne in die Kieferhöhle"
+ },
+ "1|1": {
+  "mnemonic": "Kausal heißt Ursache weg: Allergen meiden oder gewöhnen; alles andere lindert.",
+  "explanation": "Allergenkarenz und Hyposensibilisierung setzen an der Ursache an und sind kausal. Bronchospasmolyse, Blockade der Mediatorfreisetzung (Cromoglicinsäure) und antiphlogistische Therapie (ICS) behandeln nur die Folgen und sind symptomatisch.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 17",
+  "quote": "Kausal sind nur Allergenkarenz und Hyposensibilisierung"
+ },
+ "1|2": {
+  "mnemonic": "Frons = Stirn, Maxilla = Kiefer, Ethmoid = Sieb, Sphenoid = Keil.",
+  "explanation": "Die lateinischen Knochennamen verraten die Höhle: frontalis gehört zur Stirnhöhle, sphenoidalis zur Keilbeinhöhle, maxillaris zur Kieferhöhle und ethmoidalis zu den Siebbeinzellen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "frontalis = Stirnhöhle, maxillaris = Kieferhöhle (am häufigsten), ethmoidalis ="
+ },
+ "1|3": {
+  "mnemonic": "Asthma keucht, Silikose staubt, Boeck knotet, Bronchitis schleimt, Emphysem bläht.",
+  "explanation": "Asthma zeigt Atemnotanfälle mit erschwerter Ausatmung, die Silikose entsteht durch Quarzstaub, die Sarkoidose bildet knotige Granulome. Die chronische Bronchitis ist durch exzessive Schleimproduktion gekennzeichnet, das Emphysem durch Überblähung nach Verlust elastischer Fasern und Alveolarsepten.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Asthma = Atemnot mit erschwerter Ausatmung, Silikose = Quarzstaub,"
+ },
+ "1|4": {
+  "mnemonic": "ABE verstopft (Asthma, Bronchitis, Emphysem), PF versteift (Pneumonie, Fibrose).",
+  "explanation": "Asthma, chronische Bronchitis und Emphysem verengen die Atemwege und sind obstruktiv. Pneumonie und Lungenfibrose schränken die Dehnbarkeit der Lunge ein und sind restriktiv.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Obstruktiv: Asthma, chronische Bronchitis, Emphysem. Restriktiv: Pneumonie, Lungenfibrose."
+ },
+ "1|5": {
+  "mnemonic": "IPratropium blockt den Parasympathikus, THEOphyllin ist ein Xanthin, SALbutamol ein Beta-Mimetikum.",
+  "explanation": "Ipratropium ist ein Parasympatholytikum, Theophyllin ein Xanthin-Derivat, Salbutamol ein beta-Sympathomimetikum und Cromoglicinsäure ein membranstabilisierender Mastzellstabilisator. Ambroxol gilt laut Schlüssel als Mukolytikum, pharmakologisch ist es eigentlich ein Sekretolytikum. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Ipratropium = Parasympatholytikum, Ambroxol = Mukolytikum (laut Schlüssel), Theophyllin = Xanthin,",
+  "conflict": true
+ }
+}

@@ -193,5 +193,271 @@
   "explanation": "Vor einer IGeL muss der Arzt gesetzlich Versicherte darüber informieren, dass die GKV die Kosten nicht übernimmt (§ 630c Abs. 3 BGB, in Textform mit voraussichtlichen Kosten), und auf eine von der GKV bezahlte Behandlungsalternative hinweisen. Verlangt wird ein schriftlicher Vertrag, nicht eine dokumentierte mündliche Zustimmung, Sprechzeit oder Attest.",
   "origin": "claude",
   "source": "Fachwissen"
+ },
+ "0|29": {
+  "mnemonic": "Wer zahlt und wer vertritt, prüft gemeinsam: Kassen plus KV in der Prüfungsstelle.",
+  "explanation": "Nach § 106 SGB V überwachen Krankenkassen und Kassenärztliche Vereinigungen die Wirtschaftlichkeit; dazu bilden die Landesverbände der Krankenkassen und die KVen gemeinsam Prüfungsstelle und Beschwerdeausschuss.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 84",
+  "quote": "verpflichtet, die Wirtschaftlichkeit der vertrags ärztlichen Versorgung zu überwachen. Die"
+ },
+ "0|30": {
+  "mnemonic": "15 berät, 25 bestraft: über 15 % Beratung, über 25 % Regress, außer Praxisbesonderheiten.",
+  "explanation": "Liegen die Verordnungen 15 bis unter 25 % über der Richtgröße, erfolgt eine schriftliche Beratung. Bei mehr als 25 % muss der Arzt den Mehraufwand erstatten (Regress), sofern er ihn nicht durch Praxisbesonderheiten begründen kann.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 85",
+  "quote": "in seiner Praxis (z. B. untypisches Patientenklientel) begründen kann"
+ },
+ "0|31": {
+  "mnemonic": "Regress trifft, wer zu viel oder ohne Grund verordnet.",
+  "explanation": "Ein Regress entsteht, wenn der Arzt unwirtschaftlich verordnet: zu viele Arzneimittel über die Richtgröße hinaus ohne Praxisbesonderheiten oder Verordnungen ohne passende Diagnose bzw. ausgeschlossene Leistungen. Fortbildungsmängel führen zu Honorarkürzung, zu viel abgerechnete Leistungen betreffen die Plausibilitätsprüfung.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 85",
+  "quote": "hat der Vertragsarzt den sich daraus ergebenden"
+ },
+ "0|32": {
+  "mnemonic": "Wer nichts bekommt, spendet sein Budget: Richtgröße ist ein Durchschnitt, kein Patientenlimit.",
+  "explanation": "Der Euro-Betrag der Richtgröße gilt auch für Patienten, die nichts verordnet bekommen. Deshalb kann der Arzt im Rahmen seines Richtgrößenvolumens anderen Patienten mehr verordnen, als die Richtgröße vorsieht; eine feste Obergrenze pro Patient gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 83",
+  "quote": "der Arzt im Rahmen seines Richtgrößenvolumen s anderen Patienten mehr verordnen als die"
+ },
+ "0|33": {
+  "mnemonic": "Richtgröße wird regional verhandelt: KV und Kassen am Tisch, jedes Jahr im November.",
+  "explanation": "Nach § 84 SGB V vereinbaren die Landesverbände der Krankenkassen, die Ersatzkassen und die Kassenärztlichen Vereinigungen jährlich das Ausgabenvolumen und arztgruppenspezifische Richtgrößen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 82",
+  "quote": "sieht vor, dass die Landesverbände der Krankenkassen, die"
+ },
+ "0|34": {
+  "mnemonic": "Richtgröße: Euro pro Patient pro Quartal für Arznei, Verband und Heilmittel.",
+  "explanation": "Die Richtgröße ist der durchschnittliche Euro-Betrag pro Patient und Quartal, der für Arznei- und Verbandmittel einschließlich Sprechstundenbedarf sowie getrennt für Heilmittel zur Verfügung steht. Das Skript betont, dass Richtgrößen quartalsbezogene Werte sind.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 84",
+  "quote": "als dass die Richtgrößen quartalsbezogene"
+ },
+ "0|35": {
+  "mnemonic": "Quartal rechnen, Jahr prüfen.",
+  "explanation": "Die Prüfung bei Überschreitung der Richtgrößenvolumina erfolgt für den Zeitraum eines Jahres; Überschreitungen eines Quartals können in einem anderen ausgeglichen werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 84",
+  "quote": "Die Prüfungen bei Überschreitung der Richtgrößenvolumina sind für den Zeitraum eines Jahres"
+ },
+ "0|36": {
+  "mnemonic": "Einzelner Patient teuer? Egal, solange die Jahressumme stimmt.",
+  "explanation": "Geprüft wird das Richtgrößenvolumen über ein ganzes Jahr. Teure Patienten können durch günstige ausgeglichen werden; entscheidend ist, dass die jährliche Richtgrößensumme eingehalten wird.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 83",
+  "quote": "Sie könnte ohne Probleme in einem Qu artal deutlich mehr und in einem anderen"
+ },
+ "0|37": {
+  "mnemonic": "Erst 10, dann 25 Prozent weniger, danach 2 Jahre Gnadenfrist.",
+  "explanation": "Fehlen die 250 Fortbildungspunkte, wird das Honorar zunächst um 10 % und ab dem fünften Quartal (2. Jahr) um 25 % gekürzt. Danach hat der Arzt zwei Jahre Zeit, die Nachweise nachzuliefern; sonst droht Entzug der Kassenzulassung, nicht der Approbation.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 18",
+  "quote": "Honorarkürzung zwei Jahre Zeit, entsprechende Fortbildungsnachweise zu liefern."
+ },
+ "0|38": {
+  "mnemonic": "Geprüft wird nach Zufall, Durchschnitt, Richtgröße oder Stichprobe, eine Summenprüfung gibt es nicht.",
+  "explanation": "Das SGB V kennt die Auffälligkeits- bzw. Richtgrößenprüfung, Plausibilitätsprüfung, Durchschnittsprüfung sowie die Zufälligkeits- oder Stichprobenprüfung. Eine Summenprüfung ist keine vorgesehene Prüfart.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 84",
+  "quote": "In einer Zufälligkeits - oder Stichprobenprüfung"
+ },
+ "0|39": {
+  "mnemonic": "DRG-Preis = Bewertungsrelation mal Landesbasisfallwert, im Konsens umgelegt.",
+  "explanation": "Die genaue Höhe der Fallpauschale ergibt sich aus Bewertungsrelation und bundeslandspezifischem Preis (Landesbasisfallwert). Bewertet wird nach dem durchschnittlichen Aufwand des Vorjahres, nicht nach tatsächlichen Kosten oder Liegedauer; die Pauschalen sind damit ein konsensbasiertes Umlagemodell.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 56",
+  "quote": "Die genaue Höhe der Fallpauschale bestimmt sich also nach der"
+ },
+ "0|40": {
+  "mnemonic": "DRG zahlt Krankenhaus, Reha und Pflege, aber keine Kur und kein Wellness.",
+  "explanation": "Laut Skript gilt das DRG-System für alle Krankenhäuser der Regelversorgung sowie für Rehabilitations- und Pflegeaufenthalte. Kur- und Wellnessaufenthalte werden nicht über DRG abgerechnet.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 56",
+  "quote": "Regelversorgung, aber auch für Rehabilitations - und Pflegeaufenthalte."
+ },
+ "0|41": {
+  "mnemonic": "Stationär gilt für alle: DRG-Fallpauschale, egal ob Kasse oder privat.",
+  "explanation": "Krankenhäuser erhalten pro Behandlungsfall eine Fallpauschale nach dem DRG-System, das für GKV- und PKV-Patienten gleichermaßen gilt. EBM und GOÄ betreffen die ambulante Abrechnung, Tagespauschalen wurden durch DRG abgelöst.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 55",
+  "quote": "zur Deckung ihrer Betriebskosten pro Patient bzw. Krankenhausfall einen"
+ },
+ "0|42": {
+  "mnemonic": "EBM = Einheitlicher Bewertungs-Maßstab: ambulante Kassenleistungen in Punkten.",
+  "explanation": "Der EBM nach § 87 SGB V bestimmt den Inhalt der abrechnungsfähigen vertragsärztlichen Leistungen und ihr in Punkten ausgedrücktes Wertverhältnis; danach rechnen Vertragsärzte ambulante GKV-Leistungen ab. Stationär wird über DRG abgerechnet.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 53",
+  "quote": "Der einheitliche Bewertungsmaßstab bestimmt den Inhalt der abrechnungsfähigen"
+ },
+ "0|43": {
+  "mnemonic": "Zwölf ist das letzte Buch und das letzte Netz: Sozialhilfe im SGB XII.",
+  "explanation": "Die Sozialhilfe ist im Zwölften Buch Sozialgesetzbuch geregelt. SGB VI betrifft die Renten-, SGB VII die Unfallversicherung, SGB IX Rehabilitation und Teilhabe, SGB XI die Pflegeversicherung.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 45",
+  "quote": "wird gesetzlich geregelt im Zwölften Buch Sozialgesetzbuch (SGB"
+ },
+ "0|44": {
+  "mnemonic": "Fünf Finger für die Kasse: SGB V regelt GKV-Leistungen und Zuzahlungen.",
+  "explanation": "Das SGB V betrifft Organisation, Versicherungspflicht und Leistungen der gesetzlichen Krankenkassen, einschließlich der Eigenbeteiligung (Zuzahlungen) der Versicherten. Pflegegrade stehen im SGB XI, Bürgergeld bzw. ALG II im SGB II.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 45",
+  "quote": "der gesetzlichen Krankenkassen sowie deren"
+ },
+ "0|45": {
+  "mnemonic": "S2 hat zwei Wege: k = Konsens formal, e = Evidenz systematisch.",
+  "explanation": "S2-Leitlinien gibt es als S2k mit formaler Konsensfindung in einem repräsentativen Gremium und als S2e mit systematischer Evidenzrecherche und -bewertung. Der informelle Expertenkonsens ist S1, die volle Logik-, Entscheidungs- und Outcome-Analyse ist S3.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 25",
+  "quote": "S2k: Eine formale Konsensfindung hat stattgefunden."
+ },
+ "0|46": {
+  "mnemonic": "DMP für die großen Chroniker: Herz (KHK), Lunge (COPD, Asthma), Zucker, Rücken, Brust.",
+  "explanation": "DMP gibt es u.a. für Asthma, Brustkrebs, chronische Herzinsuffizienz, chronischen Rückenschmerz, COPD, Depressionen, Diabetes Typ 1 und 2, koronare Herzkrankheit, Osteoporose und rheumatoide Arthritis. Psoriasis, Legasthenie und Refluxösophagitis gehören nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 93",
+  "quote": "Aktuell gibt es für folgende Erkrankungen Disease -Management-Programme:"
+ },
+ "0|47": {
+  "mnemonic": "DMP: Diagnose sicher, Daten freigeben, dabei freiwillig und gratis.",
+  "explanation": "Die DMP-Teilnahme ist freiwillig und kostenlos und jederzeit beendbar. Voraussetzung sind eine gesicherte Diagnose und die unterschriebene Teilnahmeerklärung, mit der der Versicherte in die Erhebung, Verarbeitung und Nutzung seiner Daten einwilligt.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 93",
+  "quote": "Die Teilnahme an einem Disease -Management-Programm (DMP) ist für Patienten freiwillig und"
+ },
+ "0|48": {
+  "mnemonic": "EBID = I wie Individuum: beste Evidenz für den einzelnen Patienten.",
+  "explanation": "Die evidenzbasierte individuelle Entscheidung (EBID) bedeutet, den individuellen Patienten auf Basis der besten verfügbaren Daten und Kenntnisse zu versorgen, also externe Studienevidenz mit eigener Erfahrung und Patientenwunsch zu verbinden.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 91",
+  "quote": "Patienten auf der Basis der besten zur Verfügung stehenden"
+ },
+ "0|49": {
+  "mnemonic": "EbHC = Health Care für die Herde: Leitlinie für das Kollektiv.",
+  "explanation": "In der evidenzbasierten Gesundheitsversorgung (EbHC) wird eine Behandlungsempfehlung nicht für einzelne Kranke, sondern für eine Gruppe von Kranken festgelegt, etwa in Form von Leitlinien. Das unterscheidet sie von der individuellen Entscheidung (EBID).",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 92",
+  "quote": "Eine Behandlungsempfehlung wird nicht für einzelne Kranke, sondern für eine Gruppe von Kranken"
+ },
+ "0|61": {
+  "mnemonic": "Relativ = im Verhältnis: RRR sagt, um wie viel Prozent das Risiko gegenüber Kontrolle fällt.",
+  "explanation": "Die relative Risikoreduktion gibt an, um wie viel Prozent eine Therapie das Krankheitsrisiko im Verhältnis zur Kontrollgruppe senkt (z.B. 5 % auf 4 % = RRR 20 %). Die ARR ist dagegen die einfache Differenz der absoluten Risiken.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 91",
+  "quote": "im Verhältnis zu einer Kontrollgruppe senken kann"
+ },
+ "0|50": {
+  "mnemonic": "VStG: Vergütung reformieren, Spezialfachärzte ambulant stärken.",
+  "explanation": "Das GKV-Versorgungsstrukturgesetz nennt u.a. die Reform des vertragsärztlichen Vergütungssystems und die Sicherstellung der ambulanten (auch spezialfachärztlichen) Versorgung. Die Bedarfsplanung soll flexibler statt fix werden, gestärkt wird die ambulante, nicht die stationäre Rehabilitation.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 23",
+  "quote": "Reform des vertragsärztlichen und vertragszahnärztlichen Vergütungssystems"
+ },
+ "0|51": {
+  "mnemonic": "G-BA = vier Große: KBV, KZBV, DKG und GKV-Spitzenverband, PKV und Pharma bleiben draußen.",
+  "explanation": "Im G-BA treffen sich die Kassenärztliche und Kassenzahnärztliche Bundesvereinigung, die Deutsche Krankenhausgesellschaft und der GKV-Spitzenverband; Patientenvertreter beraten ohne Stimmrecht. PKV, Bundesärztekammer und Pharmaverbände sind nicht stimmberechtigt vertreten.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 10",
+  "quote": "sich die vier großen Spitzenorganisationen der Selbstverwaltung regelmäßig treffen: die"
+ },
+ "0|52": {
+  "mnemonic": "G-BA-Richtlinie = GKV-Gesetz im Kleinen: bindend und entscheidet, was nicht verordnet werden darf.",
+  "explanation": "Der G-BA bestimmt in rechtlich bindenden Richtlinien den Leistungskatalog der GKV und legt z.B. in der Arzneimittel-Richtlinie fest, welche Arzneimittel nicht zu Lasten der GKV verordnet werden dürfen. Er entscheidet, statt nur Vorschläge zu machen, und seine Nutzenbewertung beeinflusst die Preisbildung; das BMG hat die Rechtsaufsicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 10",
+  "quote": "Die verabschiedeten Richtlinien sind rechtlich bindend"
+ },
+ "0|53": {
+  "mnemonic": "DRV entwöhnt von Stoffen: Medikamente, Drogen, Alkohol.",
+  "explanation": "Als Leistung der medizinischen Rehabilitation bietet die Deutsche Rentenversicherung Entwöhnungsprogramme bei Medikamenten-, Drogen- oder Alkoholsucht an. Nikotin-, Spiel- und Kaufsucht werden im Skript nicht genannt.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 15",
+  "quote": "auch Entwöhnungsprogramme der Deutschen Rentenversicherung (DRV) bei Medikamenten"
+ },
+ "0|54": {
+  "mnemonic": "Reha vor Rente: Wer sonst die Rente zahlen müsste, zahlt die Umschulung.",
+  "explanation": "Berufliche Rehabilitation soll die Wiedereingliederung ins Arbeitsleben fördern. Das Skript nennt genau dieses Beispiel: Die DRV finanziert einer Krankenschwester mit Bandscheibenschaden die Fortbildung zur Pharmareferentin, um eine Erwerbsminderungsrente zu vermeiden.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 15",
+  "quote": "DRV bei einer Krankenschwester, die auf Grund von Bandscheibenverschleiß ihren Beruf nicht"
+ },
+ "0|55": {
+  "mnemonic": "Großhandel: 3,15 Prozent plus ein paar Cent fest, nicht 15 Prozent.",
+  "explanation": "Nach der Arzneimittelpreisverordnung darf der Großhandel auf den Herstellerabgabepreis höchstens 3,15 % plus einen Festzuschlag pro Packung aufschlagen (bei Einführung 0,70 Euro, laut Skript heute 0,73 Euro). Ein 15-%-Aufschlag oder eine prozentuale PKV-Zuzahlung existieren nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 76",
+  "quote": "Unternehmers erhebt, beträgt nach Arzneimittelpreisverordnung 3,15% je Packung, höchstens"
+ },
+ "0|56": {
+  "mnemonic": "Apotheke gibt der Kasse 1,77 zurück: Apothekenabschlag pro Rx-Packung.",
+  "explanation": "Für verschreibungspflichtige Arzneimittel zu Lasten der GKV gewährt die Apotheke der Krankenkasse einen gesetzlichen Apothekenabschlag von 1,77 Euro je Packung, wie die Beispielrechnung des Skripts zeigt. Die Zuzahlung beträgt 10 % mit Mindest- und Höchstbetrag, nicht pauschal 3 %.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 77",
+  "quote": "Gesetzlicher Apothekenabschlag (1,77 Euro)"
+ },
+ "0|57": {
+  "mnemonic": "AMNOG: Zusatznutzen = Verhandeln, kein Zusatznutzen = ab in den Festbetrag.",
+  "explanation": "Hat das neue Arzneimittel einen Zusatznutzen, verhandeln GKV-Spitzenverband und Hersteller einen Erstattungsbetrag (Rabatt auf den Herstellerpreis), sonst entscheidet nach sechs Monaten die Schiedsstelle. Ist es ohne Zusatznutzen mit Festbetragsarzneimitteln vergleichbar, wird es in die Festbetragsgruppe einbezogen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 75",
+  "quote": "Arzneimittel, welche pharmakologisch -therapeutisch mit Festbetragsarzneimitteln"
+ },
+ "0|58": {
+  "mnemonic": "Zusatznutzen belegt? Dann an den Verhandlungstisch mit dem GKV-Spitzenverband.",
+  "explanation": "Stuft der G-BA einen Zusatznutzen ein, beginnen Verhandlungen zwischen GKV-Spitzenverband und pharmazeutischem Unternehmer über den Erstattungsbetrag. Die freie Preisgestaltung gilt nur bis zu dieser Einigung (faktisch die ersten sechs Monate); pauschale 15- oder 25-%-Senkungen gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 75",
+  "quote": "BA-Beschluss die Verhandlungen zwischen dem GKV"
+ },
+ "0|59": {
+  "mnemonic": "BMP = Spickzettel für den Patienten: keine Historie, kein Ersatz für Anamnese oder Akte.",
+  "explanation": "Laut Lösungsbogen ist d die falsche Aussage. Nach der BMP-Vereinbarung (§ 31a SGB V) ist der Plan ein Dokument für den Patienten, in Papierform oder elektronisch, ohne Medikationshistorie; er ersetzt weder die Medikationsdokumentation in der Patientenakte noch die Medikationsanamnese. Damit wäre eher e falsch. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "claude",
+  "source": "Internet: AkdÄ, Der bundeseinheitliche Medikationsplan (https://www.akdae.de/arzneimitteltherapie/arzneiverordnung-in-der-praxis/ausgaben-archiv/ausgaben-ab-2015/ausgabe/artikel/2017/2017-01/der-bundeseinheitliche-medikationsplan)",
+  "conflict": true
+ },
+ "0|60": {
+  "mnemonic": "Auf den Plan kommt, was JETZT genommen wird: Rezept plus Selbstmedikation.",
+  "explanation": "Der Medikationsplan soll alle aktuell eingenommenen verschreibungspflichtigen Arzneimittel sowie die Selbstmedikation enthalten, mit Wirkstoff, Dosierung, Einnahmegrund und Hinweisen. Frühere Verordnungen (Historie) und Patientenverfügungen gehören nicht hinein.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 47",
+  "quote": "einnimmt, sowie die Selbstmedikation . Dazu werden unter anderem Wirkstoff"
+ },
+ "0|62": {
+  "mnemonic": "Angehörige pflegen billiger, und beim Rentner ist die Rentenkasse der Chef.",
+  "explanation": "Pflegen Angehörige, erhalten sie geringere Leistungen (Pflegegeld) als bei professioneller Pflege (Sachleistung). Bei Rentnern tritt die Rentenversicherung an die Stelle des Arbeitgebers. Familienmitglieder sind beitragsfrei mitversichert, der Beitragssatz hängt nicht vom Pflegegrad ab.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 65",
+  "quote": "Angehörige oder durch professionelle Pflegekräfte gepflegt wird."
+ },
+ "0|63": {
+  "mnemonic": "Begutachtet wird, was jemand kann, nicht was er hat: Mobilität, Verhalten, Selbstversorgung.",
+  "explanation": "Die Pflegebegutachtung bewertet die Selbstständigkeit in sechs Bereichen: Mobilität, kognitive und kommunikative Fähigkeiten, Verhaltensweisen und psychische Problemlagen, Selbstversorgung, krankheitsbedingte Anforderungen sowie soziale Kontakte. Alter, Schwerbehinderungsgrad und Finanzen zählen nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 64",
+  "quote": "Verhaltensweisen und psychische Probleme 7,5%"
+ },
+ "0|64": {
+  "mnemonic": "Pflegegrad: Punkte zählen, Punkte gewichten, dann addieren, nie multiplizieren.",
+  "explanation": "Der MD vergibt für die Kriterien jedes Bereichs Punkte, die nach festen Prozentanteilen gewichtet und zu einer Gesamtpunktzahl addiert werden; daraus ergibt sich einer der fünf Pflegegrade. Die KV ist nicht beteiligt, Kosten spielen keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 64",
+  "quote": "Die Prozentangaben geben die Gewichtung der Einzelkriterien an den Gesamtpunkten an."
+ },
+ "0|65": {
+  "mnemonic": "Neuer Pflegebegriff: Körper und Kopf zählen gleich.",
+  "explanation": "Pflegebedürftig ist nach SGB XI, wer körperliche, geistige oder seelische Beeinträchtigungen nicht selbstständig kompensieren kann. So erhalten z.B. Demenzkranke gleichberechtigten Zugang; Finanzen, Lebensführung oder Pflege durch Familie sind keine Kriterien.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 64",
+  "quote": "Pflegebedürftig ist, wer körperliche, geistige oder seelische Beeinträchtigungen oder"
+ },
+ "0|66": {
+  "mnemonic": "Enge Breite, kein Tausch: Antiepileptika und Phenprocoumon bleiben, wie verordnet.",
+  "explanation": "Die Substitutionsausschlussliste des G-BA betrifft vor allem Wirkstoffe mit enger therapeutischer Breite, bei denen kleine Unterschiede der Bioverfügbarkeit gefährlich sind, etwa Antiepileptika und Phenprocoumon. Antidepressiva oder Antihypertensiva gehören nicht generell dazu.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 70",
+  "quote": "Betroffen sind vor allem Wirkstoffe mit enger therapeutischer Breite, bei denen"
  }
 }

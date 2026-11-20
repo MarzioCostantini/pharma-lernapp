@@ -1,0 +1,213 @@
+{
+ "0|1": {
+  "mnemonic": "Stimme zwischen Schild und Stell; Husten schießt den Fremdkörper schnell.",
+  "explanation": "Die Stimmbänder spannen sich zwischen Schild- und Stellknorpel, und der Hustenreflex befördert Fremdkörper aus der Trachea. Falsch: Die Riechfähigkeit nimmt im Alter ab, das Septum ist vorne knorpelig und hinten knöchern, und die Rachenmandel dient der Immunabwehr.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Die Stimmbänder sind zwischen Schildknorpel und"
+ },
+ "0|2": {
+  "mnemonic": "Glottis = Engpass: durch die Stimmritze muss jeder Atemzug durch.",
+  "explanation": "Die Stimmritze (Glottis) ist die engste Stelle des Kehlkopfs. Falsch sind die übrigen: Größere Bronchien haben Knorpelplättchen statt Spangen, die Bronchialweite wird vegetativ gesteuert, rechts liegen drei und links zwei Lappen in nur zwei Lungenflügeln.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Die Stimmritze (Glottis) ist die engste Stelle des Kehlkopfs."
+ },
+ "0|3": {
+  "mnemonic": "Rachen hat drei Etagen: Nase, Mund, Kehlkopf – oben, Mitte, unten.",
+  "explanation": "Der Rachen gliedert sich in Nasen-, Mund- und Kehlkopfrachen; Larynx und Epiglottis sind eigene Strukturen und keine Rachenabschnitte. Die übrigen Aussagen stimmen, etwa die Rachenmandel im Nasenrachen und die Lungendurchblutung von 5 bis 6 l/min.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Larynx und Epiglottis sind keine Unterteilungen des Rachens."
+ },
+ "0|4": {
+  "mnemonic": "Trachea: Knorpel stützt, Drüsen schleimen – Flimmerepithel ist mehrreihig, nicht einreihig.",
+  "explanation": "Trachea und Hauptbronchien besitzen ein Knorpelgerüst und Schleimdrüsen in der Submukosa. Ihr Flimmerepithel ist mehrreihig (nicht einreihig) und bewimpert, die Muskulatur ist glatt und nicht quergestreift.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Keine quergestreifte Muskulatur in Trachea und Bronchien."
+ },
+ "0|5": {
+  "mnemonic": "Luftröhre vorne, Speiseröhre hinten – etwa ein Lineal lang (12 cm).",
+  "explanation": "Die Trachea ist etwa 10 bis 12 cm lang und liegt vor der Speiseröhre. Luft wird durch Erweiterung des Brustraums eingesaugt, die rechte Lunge hat drei Lappen, und CO2 ist der stärkste Atemantrieb.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "ca. 10–12 cm lang, liegt vor der Speiseröhre, teilt"
+ },
+ "0|6": {
+  "mnemonic": "Rest bleibt immer drin; CO2 rauf heißt Atmung rauf.",
+  "explanation": "Das Residualvolumen bleibt auch nach maximaler Ausatmung in der Lunge, und ein steigender arterieller pCO2 ist der wichtigste Atemantrieb. Die Einatmung ist aktiv, Tachypnoe ist beschleunigte Atmung, und der Rhythmus entsteht in der Medulla oblongata, nicht im präfrontalen Cortex.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "wichtigster Atemantrieb ist der arterielle pCO₂"
+ },
+ "0|7": {
+  "mnemonic": "Stickstoff bleibt gleich, innen tauscht die Zelle: innere Atmung = Zellatmung.",
+  "explanation": "Der Stickstoffanteil ist in Ein- und Ausatmungsluft mit 78 % gleich, und innere Atmung bezeichnet den Gasaustausch zwischen Blut und Zellen. Einatmungsluft enthält ca. 21 % O2, Ausatmungsluft ca. 4 % CO2 (16 % ist ihr O2-Anteil); äußere Atmung ist der Gasaustausch in der Lunge.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 16",
+  "quote": "gleicher N₂-Gehalt, innere Atmung = Gasaustausch in den Zellen"
+ },
+ "0|8": {
+  "mnemonic": "Gase gehen zu Fuß: Diffusion, kein Taxi (kein aktiver Transport).",
+  "explanation": "O2 und CO2 wandern passiv per Diffusion entlang ihres Partialdruckgefälles durch die alveolo-kapilläre Membran. Die Einatmung ist aktiv, die Alveolaroberfläche beträgt ca. 80 bis 140 m², bei der Einatmung flacht das Zwerchfell ab, und die äußeren Interkostalmuskeln heben die Rippen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "Diffusion entlang des Partialdruckgefälles. Kein aktiver Transport."
+ },
+ "0|9": {
+  "mnemonic": "Ausgeatmet wölbt sich die Kuppel hoch – das Zwerchfell ruht als Dom.",
+  "explanation": "Nach der Ausatmung ist das erschlaffte Zwerchfell kuppelförmig zum Brustraum hochgewölbt. Die Brustwand kleidet die Pleura parietalis aus, der pO2 ist im Gewebe am niedrigsten, links gibt es zwei Lappen, und Trachealknorpel ist hyalin.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "trennt Brust- und Bauchraum, nach der Ausatmung kuppelförmig zum"
+ },
+ "0|10": {
+  "mnemonic": "Alveole: kein Haar, kein Becher, kein Muskel – nur ein Surfactant-Film.",
+  "explanation": "Das Alveolarepithel ist an seiner Oberfläche von Surfactant bedeckt. Es hat keine Kinozilien, keine Becherzellen und keine glatte Muskulatur, und es kann über die Pneumozyten Typ II regenerieren.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Das Alveolarepithel hat keine Kinozilien, keine Becherzellen und wird nicht von glatter Muskulatur unterlagert."
+ },
+ "0|11": {
+  "mnemonic": "Gaumen ist der Boden, Siebbein das Dach – vom Mund aus gesehen.",
+  "explanation": "Falsch ist d: Der harte und weiche Gaumen bilden den Boden, das Dach ist die Siebbeinplatte. Die anderen Aussagen stimmen, auch dass Speisegerüche über den Vagus die Magensäuresekretion anregen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "der Nasenhöhle ist der harte und weiche Gaumen"
+ },
+ "0|12": {
+  "mnemonic": "Sauer macht schnaufen: Azidose führt zu Hyperventilation, CO2 wird abgeatmet.",
+  "explanation": "Falsch ist e: Sinkt der pH unter 7,36, reagiert der Körper mit Hyperventilation, um CO2 abzuatmen (z. B. Kussmaul-Atmung). Richtig sind die übrigen Aussagen, etwa dass das Atemzugvolumen kleiner als das Residualvolumen ist.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "„Azidose → Hypoventilation“ ist falsch."
+ },
+ "0|13": {
+  "mnemonic": "Surfactant gehört in die Bläschen, nicht in die Röhren.",
+  "explanation": "Falsch ist a: Surfactant kleidet die Alveolen aus, nicht die Bronchien. Es ist ein lecithinreiches Phospholipidgemisch, senkt die Oberflächenspannung, verhindert den Alveolenkollaps und wird therapeutisch aus Rinder- oder Schweinelungen gewonnen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "Ort: kleidet die Alveolen aus, nicht die Bronchioli."
+ },
+ "0|14": {
+  "mnemonic": "Kapnos heißt Rauch: Hyperkapnie = zu viel CO2-Rauch im Blut.",
+  "explanation": "Hyperkapnie bezeichnet einen erhöhten CO2-Partialdruck im Blut, das Gegenstück ist die Hypokapnie mit erniedrigtem pCO2.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 26",
+  "quote": "Hyperkapnie = erhöhter CO₂-Partialdruck. Hypoxie = erniedrigter O₂-Partialdruck."
+ },
+ "0|15": {
+  "mnemonic": "Hyp-Oxie: zu wenig Oxygenium.",
+  "explanation": "Hypoxie bedeutet einen erniedrigten Sauerstoff-Partialdruck im Gewebe (bzw. Hypoxämie im Blut); ein erhöhter pO2 heißt Hyperoxie.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "erniedrigter O₂-Partialdruck (im Gewebe bzw. im Blut)"
+ },
+ "0|16": {
+  "mnemonic": "Dünn wie Folie: Plattenepithel plus Endothel – nur 0,5 µm Weg.",
+  "explanation": "Die Gase diffundieren durch die dünne Blut-Luft-Schranke aus einschichtigem Alveolarepithel, Basalmembran und Kapillarendothel. Kein aktiver Transport, Ort sind die Alveolen, CO2 wird überwiegend als Bicarbonat transportiert, und ein hoher pO2-Gradient fördert den Austausch.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "einschichtiges Plattenepithel der Alveole (Pneumozyt I) + gemeinsame Basalmembran +"
+ },
+ "0|17": {
+  "mnemonic": "Waldeyer-Ring: Gaumen, Rachen, Zunge – mehr Mandeln gibt es nicht.",
+  "explanation": "Zum lymphatischen Rachenring gehören Gaumen-, Rachen- und Zungenmandeln (plus Tubenmandeln). Kehlkopf-, Wangen- oder Kiefermandeln gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Lymphatischer Rachenring (Waldeyer): Gaumenmandeln, Rachenmandel, Zungenmandel"
+ },
+ "0|18": {
+  "mnemonic": "Totraum ist tot für den Austausch: 30 % des Atemzugs, null % Gasaustausch.",
+  "explanation": "Falsch ist c: Der Totraum nimmt definitionsgemäß nicht am Gasaustausch teil; die 30 % beschreiben nur seinen Anteil am Atemzugvolumen (150 von 500 ml). Er erwärmt, reinigt und befeuchtet die Luft und trägt unten Flimmerepithel.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 16",
+  "quote": "Der Totraum nimmt definitionsgemäß nicht am Gasaustausch teil."
+ },
+ "0|19": {
+  "mnemonic": "Bronchiolen sind glatt wie Gefäße – quergestreift ist nur, was wir willentlich bewegen.",
+  "explanation": "Falsch ist b: Bronchioli sind knorpelfrei und besitzen glatte, vegetativ gesteuerte Muskulatur, keine quergestreifte. Spasmolyse gelingt über Sympathikusreizung oder Parasympathikusdämpfung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "knorpelfrei, viel glatte Muskulatur"
+ },
+ "0|20": {
+  "mnemonic": "O2 rein, CO2 raus – mehr Tausch gibt es nicht.",
+  "explanation": "Bei der Atmung wird Sauerstoff aufgenommen und Kohlendioxid abgegeben. Kohlenmonoxid, Methan und Ozon sind keine physiologischen Atemgase.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "Ausgetauscht werden Sauerstoff gegen Kohlendioxid."
+ },
+ "0|21": {
+  "mnemonic": "Rippen hoch, Lunge groß; Gummifasern ziehen sie beim Ausatmen zurück.",
+  "explanation": "Die elastischen Fasern ziehen die Lunge bei der Ausatmung zusammen, und das Heben der Rippen vergrößert Brustraum und Lungenvolumen. Die äußeren Interkostalmuskeln dienen der Inspiration, die inneren senken die Rippen, und das Zwerchfell flacht bei der Einatmung ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "Elastische Fasern der Lunge unterstützen die Ausatmung"
+ },
+ "0|22": {
+  "mnemonic": "Extern = Einatmen: externe Interkostalmuskeln heben die Rippen.",
+  "explanation": "Die Kontraktion der äußeren Interkostalmuskeln hebt die Rippen und vergrößert den Brustraum, bei der Exspiration zieht sich die Lunge elastisch zusammen. Bei der Exspiration erschlafft das Zwerchfell, die Bauchpresse verstärkt die Ausatmung, und gesteuert wird aus der Medulla oblongata.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "Mm. intercostales externi heben die Rippen"
+ },
+ "0|23": {
+  "mnemonic": "Spirometer misst nur, was man ein- und ausblasen kann – Rest bleibt verborgen.",
+  "explanation": "Das Spirometer misst ventilierbare Volumina wie die Vitalkapazität. Residualvolumen und damit Totalkapazität sind spirometrisch nicht erfassbar, die Gaszusammensetzung misst ein Gasanalysator.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 6",
+  "quote": "Spirometer misst ventilierbare Volumina: Vitalkapazität, AZV, IRV, ERV, FEV₁."
+ },
+ "0|24": {
+  "mnemonic": "FEV1: eine Sekunde pusten zeigt, wie frei die Lunge ist.",
+  "explanation": "Die Einsekundenkapazität (FEV1) ist das in der ersten Sekunde forciert ausgeatmete Volumen und dient zur Beurteilung der Lungenfunktion, vor allem bei Obstruktion.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 6",
+  "quote": "zur Beurteilung der Lungenfunktion (Obstruktion)."
+ },
+ "0|25": {
+  "mnemonic": "Husten schützt unten, Niesen putzt oben.",
+  "explanation": "Husten ist ein Schutzreflex und typisches Symptom der chronischen Bronchitis, aber keine eigene Erkrankung. Er wird über die Medulla oblongata gesteuert und reinigt die unteren Atemwege; die oberen reinigt das Niesen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 6",
+  "quote": "Husten ist ein Symptom (z. B. der"
+ },
+ "1|1": {
+  "mnemonic": "A wie Atem rein, B wie Blasen raus; C an der Lunge, D im Gewebe.",
+  "explanation": "Pfeil A in die Alveolen ist die Inspiration, Pfeil B heraus die Exspiration. C zwischen Alveolen und Blut ist der Blutgastransport der äußeren Atmung, D zwischen Blut und Gewebe der der inneren Atmung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 5",
+  "quote": "A = Inspiration, B ="
+ },
+ "1|2": {
+  "mnemonic": "Oben: Nase und Rachen. Ab dem Kehlkopf geht es nach unten.",
+  "explanation": "Nasenhöhle und Rachen zählen zu den oberen Atemwegen. Kehlkopf, Luftröhre und Lunge zählen nach der Schlüssel-Logik zu den unteren Atemwegen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 1",
+  "quote": "Laut Schlüssel gehört der Kehlkopf zu den unteren"
+ },
+ "1|3": {
+  "mnemonic": "Spangen in der Trachea, Plättchen weiter unten, Typ-I-Zellen in den Alveolen.",
+  "explanation": "Knorpelspangen versteifen die Trachea, Pneumozyten Typ I bilden das Alveolarepithel, und Knorpelplättchen werden laut Schlüssel den großen Bronchiolen zugeordnet. Fachlich sind Bronchiolen knorpelfrei, Knorpelplättchen kennzeichnen die kleineren Bronchien. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Knorpelspangen → Trachea; Pneumozyt Typ I → Alveolen; Knorpelplättchen → „große",
+  "conflict": true
+ },
+ "1|4": {
+  "mnemonic": "Von oben nach unten: IRV, AZV, ERV, ganz unten der Rest; VC umfasst die drei oberen.",
+  "explanation": "Im Spirogramm ist A das inspiratorische Reservevolumen über der Ruheatmung, B das Atemzugvolumen und C das exspiratorische Reservevolumen darunter. D ist das nie ausatembare Residualvolumen und E die Vitalkapazität (A+B+C).",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 6",
+  "quote": "Vitalkapazität = AZV + IRV + ERV"
+ },
+ "1|5": {
+  "mnemonic": "Eu = gut, Tachy = schnell, Dys = schlecht, Brady = langsam, A = ohne.",
+  "explanation": "Die Vorsilbe verrät die Bedeutung: Eupnoe ist normale Atmung, Tachypnoe beschleunigt, Dyspnoe Atemnot, Bradypnoe verlangsamt und Apnoe der Atemstillstand.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 17",
+  "quote": "Dyspnoe = Atemnot, Bradypnoe = verlangsamt, Apnoe = Atemstillstand."
+ }
+}

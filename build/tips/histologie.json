@@ -1,0 +1,138 @@
+{
+ "0|1": {
+  "mnemonic": "Glatt ist gemütlich: wenig Kraftwerke, Kern in der Mitte, langsam aber stark.",
+  "explanation": "Glatte Muskelzellen haben vergleichsweise wenige Mitochondrien, einen einzelnen mittelständigen Zellkern und kontrahieren langsam und unwillkürlich, aber kräftig.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 65",
+  "quote": "Die Kontraktionen verlaufen langsam und unwillkürlich. Sind aber stark"
+ },
+ "0|2": {
+  "mnemonic": "Wenig eigener Speicher heißt: Calcium muss von draußen kommen.",
+  "explanation": "Weil die glatte Muskulatur nur wenig sarkoplasmatisches Retikulum als Calciumspeicher besitzt, muss sie Ca2+ für die Kontraktion von außen bzw. aus dem Blut aufnehmen. Sie hat blockierbare Ca-Kanäle (Ansatz der Calciumantagonisten) und kontrahiert langsamer als Skelettmuskulatur.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 65",
+  "quote": "Für die Kontraktion muss Ca2+ aus dem Blut aufgenommen werden"
+ },
+ "0|3": {
+  "mnemonic": "Herz = verzweigt, verbunden (Gap Junctions), gestreift und voller Mitochondrien.",
+  "explanation": "Herzmuskelzellen sind quergestreift, verzweigt, haben ein bis zwei (selten mehr) mittelständige Kerne, sehr viele Mitochondrien und sind über Glanzstreifen mit Gap Junctions gekoppelt.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 61",
+  "quote": "Sehr viele Mitochondrien, da das Herz ununterbrochen arbeitet"
+ },
+ "0|4": {
+  "mnemonic": "Skelettmuskel: viele Kerne am Rand, viele Kraftwerke drin.",
+  "explanation": "Die Skelettmuskelfaser entsteht aus verschmolzenen Zellen, hat daher viele randständige Zellkerne und ein mitochondrienreiches Sarkoplasma. Glanzstreifen sind typisch für den Herzmuskel, wenig ATPase für die glatte Muskulatur.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 54",
+  "quote": "Viele randständige Zellkerne"
+ },
+ "0|5": {
+  "mnemonic": "Weißes Fett: ein großer Tropfen, Kern an den Rand, Netz aus Gitterfasern drum.",
+  "explanation": "Weiße Adipozyten sind große Zellen mit einem einzigen großen Fetttropfen, der Zytoplasma und Kern an den Rand drängt. Retikuläre Fasern umflechten die einzelnen Fettzellen; viele kleine Tröpfchen kennzeichnen braunes Fett.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 38",
+  "quote": "Die Fettzellen enthalten einen großen Fetttropfen, der Zytoplasma und Zellkern an den Rand drängt"
+ },
+ "0|6": {
+  "mnemonic": "Glatt = 1 Kern und abgestuft; Herz = Alles-oder-Nichts ohne Tetanus; Skelett = viele Kerne.",
+  "explanation": "I ist glatte Muskulatur (wenige Mitochondrien, ein Kern, abgestufte Antwort). II ist der Herzmuskel, der wegen seiner langen Refraktärzeit nicht tetanisierbar ist. III ist Skelettmuskulatur mit vielen Kernen und Alles-oder-Nichts-Antwort der einzelnen Faser.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Makrophagen machen mobil: Sie wandern aus dem Blut ein.",
+  "explanation": "Mobile Bindegewebszellen sind vor allem Abwehrzellen des Monozyten-Makrophagen-Systems, die aus dem Blut einwandern. Fibroblasten und Fibrozyten sind ortsständig, Erythrozyten und Spermatozyten gehören nicht zum Bindegewebe.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 29",
+  "quote": "in erster Linie handelt es sich um Abwehrzellen des Monozyten"
+ },
+ "0|8": {
+  "mnemonic": "Keratin gehört in Haut und Haar, nicht in den Knochen.",
+  "explanation": "Knochen besteht aus kollagenem Bindegewebe mit eingelagerten Calciumsalzen sowie Osteoblasten, Osteozyten und Osteoklasten. Keratin ist ein Strukturprotein der Epidermis, Haare und Nägel.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 49",
+  "quote": "zwischen Kollagenes Bindegewebe sind reichlich Kalksalze (insbesondere Calcium und Phosphat) eingelagert"
+ },
+ "0|9": {
+  "mnemonic": "Rein ins Blut: Schilddrüse und Nebenniere – Pankreas kann beides.",
+  "explanation": "Schilddrüse und Nebennieren geben ihre Hormone nur ins Blut ab und sind daher rein endokrin. Das Pankreas ist gemischt exo- und endokrin, Speichel- und Talgdrüsen sind exokrin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Gelenkknorpel ist hyalin: glasig, druckfest, elastisch – aber schlecht heilend.",
+  "explanation": "Gelenkflächen sind mit hyalinem Knorpel überzogen, der druckfest und elastisch ist. Seine Chondrozyten liegen in viel Grundsubstanz eingebettet, und da Gelenkknorpel kein Perichondrium und keine Gefäße hat, regeneriert er schlecht.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 43",
+  "quote": "ist sowohl Druckfest als auch elastisch"
+ },
+ "0|11": {
+  "mnemonic": "Hyalin heißt glasig: milchig-bläulich wie mattes Glas, auf Gelenkflächen.",
+  "explanation": "Hyaliner Knorpel erscheint durchscheinend wie mattes Glas (milchig-bläulich) und überzieht die Gelenkflächen. Bandscheiben und Menisken bestehen aus Faserknorpel, die Ohrmuschel aus elastischem Knorpel.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 43",
+  "quote": "Licht scheint hindurch wie durch mattes Glas"
+ },
+ "0|12": {
+  "mnemonic": "Calcium rein = Kontraktion, Calcium raus = Relaxation.",
+  "explanation": "Die Kontraktionsstärke der glatten Muskulatur hängt von der zytosolischen Ca2+-Konzentration ab, und der Ca2+-Transport aus der Zelle fördert die Erschlaffung. Glatte Muskulatur wird vegetativ innerviert, Motoneurone versorgen Skelettmuskeln, und das Zwerchfell ist quergestreift.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 65",
+  "quote": "Der Transport von Ca2+-Ionen aus der Zelle heraus fördert die Muskelrelaxation"
+ },
+ "0|13": {
+  "mnemonic": "Fibro bleibt fix: Fibroblast und Fibrozyt sind sesshaft.",
+  "explanation": "Fibroblasten (aktiv) und Fibrozyten (ruhend) sind ortsständige Bindegewebszellen, die die Interzellularsubstanz bilden. Makrophagen und Mastzellen sind mobil, Osteozyten gehören zum Knochen.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 29",
+  "quote": "können ihre Lage nicht verändern"
+ },
+ "0|14": {
+  "mnemonic": "Glia = Kleber und Versorger der Neurone.",
+  "explanation": "Gliazellen stützen und versorgen die Neurone, z.B. bilden Astrozyten ein stützendes Netzwerk und die Blut-Hirn-Schranke. Ein Neuron hat nur ein Axon, Dendriten empfangen Signale, und Synapsen enden nicht an Bindegewebszellen.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 76",
+  "quote": "sie bilden ein stützendes Netzwerk für die Neurone"
+ },
+ "0|15": {
+  "mnemonic": "Fett ist Bindegewebe im Sondermodus.",
+  "explanation": "Fettgewebe gilt als Sonderform des (retikulären) Bindegewebes. Fibrozyten gehören zum Bindegewebe, Makrophagen sind mobile Zellen, Osteozyten sind Knochenzellen und Chondrozyten Knorpelzellen.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 37",
+  "quote": "Eine Sonderform des retikulären Bindegewebes"
+ },
+ "1|1": {
+  "mnemonic": "Sekret braucht ER, Nerv braucht Filamente, Skelettmuskel hat Kerne und Kraftwerke satt, Haut hat Melanin.",
+  "explanation": "Sekretorische Zellen sind reich an endoplasmatischem Retikulum zur Proteinsynthese. Neurone enthalten viele Neuro- bzw. Mikrofilamente, quergestreifte Muskelfasern viele Mitochondrien und Kerne, und Melanosomen finden sich im Oberflächenepithel der Haut.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Bandscheibe = Stütze, Alveole = Epithel, Nierenkapsel = Bindegewebe, Sarkomer = Muskel, ohne Zentriolen = Nerv.",
+  "explanation": "Zwischenwirbelscheiben bestehen aus Faserknorpel (Stützgewebe), Alveolen aus Epithelzellen, die Nierenkapsel aus straffem Bindegewebe, Sarkomere kennzeichnen quergestreifte Muskeln. Reife Neurone teilen sich nicht mehr und besitzen kein Zentriolenpaar.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 67",
+  "quote": "reife Neurone können sich nicht mehr teilen"
+ },
+ "1|3": {
+  "mnemonic": "Gefäß glatt einfach, Speiseröhre feucht mehrschichtig, Haut verhornt, Niere kubisch, Luftröhre flimmert.",
+  "explanation": "Endothel ist einschichtiges Plattenepithel, die Speiseröhre trägt unverhorntes mehrschichtiges Plattenepithel, die Oberhaut verhorntes. Nierenkanälchen haben einschichtiges isoprismatisches Epithel, die Luftröhre mehrreihiges Flimmerepithel.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 12",
+  "quote": "mehrschichtiges unverhorntes Plattenepithel Mundhöhle, Speiseröhre"
+ },
+ "1|4": {
+  "mnemonic": "Netzhaut und Riechen = Nerv, Iris = glatt, Cornea = Epithel, Zwerchfell = quergestreift.",
+  "explanation": "Retina und Riechepithel enthalten Sinnes- bzw. Nervenzellen, die Iris verstellt die Pupille mit glatter Muskulatur, die Cornea ist außen von Epithel bedeckt und der Zwerchfellmuskel ist willkürlich quergestreift.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|5": {
+  "mnemonic": "Fibro = Faser, Adipo = Fett, Chondro = Knorpel, Osteo = Knochen, Neuron = Nerv.",
+  "explanation": "Fibroblasten bilden das straffe kollagene Bindegewebe, Adipozyten das Fettgewebe, Chondroblasten den Knorpel. Osteoklasten bauen Knochen ab, und Neurone sind die Zellen des Nervengewebes.",
+  "origin": "skript",
+  "source": "Skript: Histologie.pdf, Seite 49",
+  "quote": "Osteoklasten (Bauen den Knochen ab)"
+ }
+}

@@ -172,5 +172,663 @@
   "origin": "skript",
   "source": "Skript: Skript Arzneimittelrecht.docx",
   "quote": "Ein Patent ist somit ein hoheitlich erteiltes gewerbliches Schutzrecht für eine Erfindung"
+ },
+ "0|26": {
+  "mnemonic": "CE = Certified Equipment: sicher und leistungsfähig, nicht billig und nicht fehlerfrei.",
+  "explanation": "Das CE-Kennzeichen sichert zu, dass Sicherheit und Leistungsfähigkeit des Medizinprodukts gegeben sind und das vorgeschriebene Konformitätsbewertungsverfahren durchgeführt wurde. Über Rohstoffe, Preis-Leistung oder absolute Fehlerfreiheit sagt es nichts aus.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "dass die Sicherheit und Leistungsfähigkeit des Medizinprodukts gegeben sind"
+ },
+ "0|27": {
+  "mnemonic": "Ohne CE: das Unikat für einen Patienten und das Testmuster in der Studie.",
+  "explanation": "Ausgenommen von der CE-Kennzeichnungspflicht sind Sonderanfertigungen, also echte Einzelanfertigungen nach schriftlicher Verordnung für einen namentlich benannten Patienten, sowie klinische Testmuster vor der Zertifizierung. Anfertigungen für eine Klinik oder fehlende Katalogeinträge begründen keine Ausnahme.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Eine Ausnahme von der CE-Kennzeichnungspflicht besteht für Sonderanfertigungen"
+ },
+ "0|28": {
+  "mnemonic": "Medizinprodukt wirkt physikalisch: überwachen und Anatomie verändern ja, pharmakologisch oder immunologisch nie.",
+  "explanation": "Medizinprodukte dienen unter anderem der Überwachung von Krankheiten und der Veränderung der Anatomie. Ihre Hauptwirkung wird aber weder pharmakologisch, immunologisch noch metabolisch erreicht. Pharmakologische Kontrazeption, pharmakologische Behandlung und immunologische Abwehr sind daher Sache der Arzneimittel.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Untersuchung, Ersatz oder Veränderung der Anatomie"
+ },
+ "0|29": {
+  "mnemonic": "Implantatpass: Wer hat es bekommen, wer hat es eingesetzt? Patient und Operateur stehen drin.",
+  "explanation": "Der Implantatpass muss unter anderem den vollständigen Namen des Patienten, Hersteller, Bezeichnung und Seriennummer des Produkts, das Implantationsdatum sowie den Namen der verantwortlichen Person und der Einrichtung enthalten. Krankenkasse, Material oder Verwendbarkeitsdatum gehören nicht zu den Pflichtangaben.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "vollständiger Name des Patienten, Name oder Firma des Herstellers"
+ },
+ "0|30": {
+  "mnemonic": "Zweites Blatt = Verhaltens-Blatt: wie verhalten, wann kontrollieren, was bei Problemen.",
+  "explanation": "Neben dem Implantatpass erhält der Patient ein weiteres Dokument mit Hinweisen zu Verhaltensweisen nach der Implantation, zu Kontrolluntersuchungen und zu Maßnahmen bei Problemen. Feste Nachsorgetermine, Reinigung oder ein Verwendbarkeitsdatum sind darin nicht vorgeschrieben.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "ein weiteres Dokument zu Verhaltensweisen nach der Implantation, Kontrolluntersuchungen"
+ },
+ "0|31": {
+  "mnemonic": "Medizinprodukteberater = Beruf plus Produktschulung. Ohne Schulung kein Berater.",
+  "explanation": "Nach § 83 MPDG hat die Sachkenntnis, wer eine naturwissenschaftliche, medizinische, technische oder IT-kaufmännische Ausbildung abgeschlossen hat und auf die jeweiligen Medizinprodukte geschult wurde. Das trifft auf den geschulten Krankenpfleger zu. Bei den anderen fehlt die produktbezogene Schulung oder die Beratertätigkeit.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "auf die jeweiligen Medizinprodukte bezogen geschult worden ist"
+ },
+ "0|32": {
+  "mnemonic": "Arzneibuch regelt Q-P-L-A-B (Qualität, Prüfung, Lagerung, Abgabe, Bezeichnung), Preise nie.",
+  "explanation": "Arzneibücher sind eine Sammlung anerkannter pharmazeutischer Regeln über Qualität, Prüfung, Lagerung, Abgabe und Bezeichnung von Arzneimitteln und ihren Ausgangsstoffen. Die Preisgestaltung ist nicht Gegenstand des Arzneibuchs, sie wird etwa durch die Arzneimittelpreisverordnung geregelt.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "über die Qualität, Prüfung und Lagerung, Abgabe und Bezeichnung von Arzneimitteln"
+ },
+ "0|33": {
+  "mnemonic": "Befreit sind A-K-G: Apotheke, Krankenhausapotheke, Großhändler beim Umpacken. Alle anderen brauchen Erlaubnis.",
+  "explanation": "Wer Arzneimittel gewerbsmäßig herstellt, braucht eine Herstellungserlaubnis. § 13 Abs. 2 AMG befreit nur bestimmte Fälle, etwa Apotheker im üblichen Apothekenbetrieb, Krankenhausträger mit Apotheke und Großhändler beim bloßen Umfüllen, Abpacken und Kennzeichnen. Gesundheitsämter zählen nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Keiner Herstellungserlaubnis bedürfen nach§ 13 Abs.2 AMG u.a. Apotheker"
+ },
+ "0|34": {
+  "mnemonic": "Herstellung und Kontrolle getrennt, Verwandtschaft egal. Der Vertriebsleiter braucht keinen Titel.",
+  "explanation": "Leitung der Herstellung (Schwester) und Leitung der Qualitätskontrolle (Apotheker) sind getrennt besetzt, eine Verwandtschaft ist kein Hindernis. Kontrollleiter und Informationsbeauftragter dürfen in Personalunion arbeiten. Für den Vertriebsleiter verlangt das Gesetz keine besondere Sachkenntnis. Die Erlaubnis kann also erteilt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "der Vertriebsleiter zu unterscheiden, für den keine speziellen Sachkenntnisse nach Gesetz gefordert sind"
+ },
+ "0|35": {
+  "mnemonic": "AMWHV regelt Q-P-R: Qualitätsmanagement, Personal, Räume. Ein Audit-Bericht ans BfArM steht nicht drin.",
+  "explanation": "Die AMWHV regelt unter anderem das Qualitätsmanagementsystem, das Personal, die Betriebsräume und die Ausrüstung. Die Betriebserlaubnis erteilt die Landesbehörde. Eine Pflicht, dem BfArM alle zwei Jahre unaufgefordert einen Audit-Bericht vorzulegen, enthält die Verordnung nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "zum Qualitätsmanagementsystem, zum eingesetzten Personal, zu den Betriebsräumen und der Ausrüstung"
+ },
+ "0|36": {
+  "mnemonic": "AMWHV: Arzneimittel- und Wirkstoff-Herstellungs-Verordnung, die heutige Betriebsverordnung.",
+  "explanation": "Die 2006 erlassene Arzneimittel- und Wirkstoffherstellungsverordnung hat die alte Pharmabetriebsverordnung abgelöst. Sie ist die geltende Betriebsverordnung für pharmazeutische Betriebe. SGB V ist das Krankenversicherungsrecht, der VFA ein Verband.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "so die 2006 erlassene Arzneimittel- und Wirkstoffherstellungsverordnung (AMWHV)"
+ },
+ "0|37": {
+  "mnemonic": "GMP denkt an Leute und Papier: Personal und Verfahrensbeschreibungen, nicht an Kosten.",
+  "explanation": "Die GMP-Regeln betreffen unter anderem das Personal, Räume und Ausrüstung, Versorgungseinrichtungen sowie die Dokumentation der Herstellung mit Verfahrensbeschreibungen und Protokollen. Kosten, allgemeine Arbeitsbedingungen oder ethische Fragen regeln sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Die GMP regeln beispielweise Anforderungen an das Personal"
+ },
+ "0|38": {
+  "mnemonic": "Sachkundige Person: Studium oder Approbation plus zwei Jahre Praxis, und immer da sein.",
+  "explanation": "Nach § 15 AMG braucht die sachkundige Person eine Approbation als Apotheker oder ein abgeschlossenes Hochschulstudium der Pharmazie, Chemie, Biologie, Human- oder Veterinärmedizin. Dazu kommen mindestens zwei Jahre Praxis in der Arzneimittelprüfung, nicht nur eines. Sie muss ihre Aufgaben ständig erfüllen können.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Sie muss ihre Aufgaben ständig erfüllen können."
+ },
+ "0|39": {
+  "mnemonic": "Pharma-Regeln heißen AMG, AMWHV, GMP und DAB. DIN ist Norm, kein Arzneimittelrecht.",
+  "explanation": "Mängel bei Personal, Dokumentation und Lagerung verstoßen gegen die Herstellungsvorschriften aus AMG, AMWHV und GMP-Leitfaden. Auch die Arzneibücher regeln die Lagerung. DIN-Normen sind private technische Normen und keine arzneimittelrechtlichen Herstellungsvorschriften.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "in der Arzneimittel- und Wirkstoffherstellungsverordnung (AMWHV) und dem GMP-Leitfaden"
+ },
+ "0|40": {
+  "mnemonic": "Chargennummer = Zeitstempel: Rückstellmuster finden, Herstellungszeitraum nachverfolgen.",
+  "explanation": "Über die Chargennummer lassen sich Rückstellmuster eindeutig zuordnen und prüfen, Rückrufe durchführen und Herstellungsbedingungen wie der Herstellungszeitraum nachvollziehen. Ein einzelner Blister wird nicht gezielt zurückgerufen, und Lagerbedingungen werden nicht über die Charge festgelegt.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "die Herstellungsbedingungen wie der Herstellungszeitraum nachvollzogen werden"
+ },
+ "0|41": {
+  "mnemonic": "Charge = ein Topf, ein Vorgang, eine Zeitspanne.",
+  "explanation": "Nach § 4 Abs. 16 AMG ist eine Charge die aus derselben Ausgangsmenge in einem einheitlichen Herstellungsvorgang oder bei kontinuierlicher Herstellung in einem bestimmten Zeitraum erzeugte Menge. Eine eigene Zulassung, Mindestgröße oder Wirksamkeitsvorgabe gehört nicht zur Definition.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "in einem einheitlichen Herstellungsvorgang oder bei einem kontinuierlichen Herstellungsverfahren"
+ },
+ "0|42": {
+  "mnemonic": "Rückstellmuster bleiben zurück beim Hersteller, zur Kontrolle der Charge.",
+  "explanation": "Rückstellmuster behält der Hersteller von jeder Charge zurück. Über die Chargennummer können sie während der Laufzeit und darüber hinaus überprüft werden. Mit Ärztemustern, Inventurausgleich oder Demonstrationspackungen haben sie nichts zu tun.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Anhand der Chargennummer können über die Haltbarkeit des Arzneimittels hinaus Rückstellmuster"
+ },
+ "0|43": {
+  "mnemonic": "Fälschung entdeckt? Zuerst die Behörde informieren, sie koordiniert alles Weitere.",
+  "explanation": "Eine Manipulation des Verfalldatums ist eine Arzneimittelfälschung außerhalb des Verantwortungsbereichs des Herstellers. Der pharmazeutische Unternehmer muss Fälschungsverdachtsfälle der zuständigen Behörde melden, die über weitere Maßnahmen entscheidet. Ein Chargenrückruf ist nicht nötig, denn die eigenen Chargen sind einwandfrei.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|44": {
+  "mnemonic": "PEI-Freigabe: staatliche Chargenprüfung, Entscheidung binnen 60 Tagen, also rund zwei Monate.",
+  "explanation": "Das PEI ist nach § 32 AMG für die staatliche Chargenprüfung von Impfstoffen zuständig. Es prüft Qualität, Wirksamkeit und Unbedenklichkeit der Charge, eine eigene Chargenzulassung gibt es nicht. Über die Freigabe entscheidet es binnen 60 Tagen. Die Kosten trägt der Hersteller.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "60 Tagen über die Freigabe der Charge entscheidet."
+ },
+ "0|45": {
+  "mnemonic": "Impfcharge braucht den Behördenstempel: staatlich freigegeben, weil Qualität, Wirksamkeit und Unbedenklichkeit stimmen.",
+  "explanation": "Impfstoffchargen dürfen erst nach behördlicher Freigabe durch das PEI in den Handel. Der Hersteller beantragt die Freigabe und reicht eine Chargenprobe ein. Die Charge muss die geforderte Qualität, Wirksamkeit und Unbedenklichkeit aufweisen. Das Qualitätssystem des Herstellers allein oder eine Kontrolle durch die Apotheke reicht nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "mit einem entsprechenden Antrag auf Chargenfreigabe eine Chargenprobe an das PEI übersendet"
+ },
+ "0|46": {
+  "mnemonic": "Gelegentlich = einer von hundert bis tausend, also 0,1 bis 1 Prozent.",
+  "explanation": "Nach der Einteilung der Nebenwirkungshäufigkeiten gilt: sehr häufig über 10 %, häufig 1 bis 10 %, gelegentlich 0,1 bis 1 %, selten 0,01 bis 0,1 %, sehr selten unter 0,01 %. 0,4 % liegt im Bereich gelegentlich.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "0,1 - 1 % der Behandelten"
+ },
+ "0|47": {
+  "mnemonic": "Häufig = jeder Zehnte bis jeder Hundertste, also 1 bis 10 Prozent.",
+  "explanation": "Sehr häufig bedeutet mehr als 10 % der Behandelten, häufig 1 bis 10 %. Eine Nebenwirkung bei 8 % der Fälle liegt deshalb in der Kategorie häufig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "mehr als 10% der Behandelten 1 - 10 % der Behandelten"
+ },
+ "0|48": {
+  "mnemonic": "Stufenplan regelt Behörden, Wege und Maßnahmen. Ärztliche Teamarbeit und Geld regelt er nicht.",
+  "explanation": "Der Stufenplan koordiniert die Zusammenarbeit der Behörden und weiterer Beteiligter wie pharmazeutischer Unternehmer, Arzneimittelkommissionen und des Patientenbeauftragten. Er bestimmt Informationswege, Informationsmittel und Maßnahmen. Die Zusammenarbeit von Ärzten verschiedener Fachgebiete und Vergütungsfragen regelt er nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Daneben können im Stufenplan Informationswege und Informationsmittel bestimmt werden."
+ },
+ "0|49": {
+  "mnemonic": "Stufe 1 = Hinweis, Stufe 2 = begründeter Verdacht.",
+  "explanation": "Gefahrenstufe I wird schon bei Hinweisen auf eine mögliche Gesundheitsgefährdung eingeleitet und dient dem Informationsaustausch. Gefahrenstufe II setzt einen begründeten Verdacht auf ein gesundheitliches Risiko voraus, bei dem Schutzmaßnahmen für Patienten wahrscheinlich nötig sind.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "begründeter Verdacht eines gesundheitlichen Risikos"
+ },
+ "0|50": {
+  "mnemonic": "Schwerwiegend heißt T-L-S-B-F: tödlich, lebensbedrohlich, stationär, bleibende Behinderung, Fehlbildung.",
+  "explanation": "Meldepflichtig im Pharmakovigilanzsystem sind insbesondere schwerwiegende Nebenwirkungen. Schwerwiegend ist eine Nebenwirkung, die tödlich oder lebensbedrohlich ist, eine stationäre Behandlung auslöst oder verlängert, zu bleibender Behinderung führt oder eine Fehlbildung verursacht. Eine Entlassung aus der Klinik gehört nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Kriterien, die eine Nebenwirkung als schwerwiegend klassifizieren:"
+ },
+ "0|51": {
+  "mnemonic": "Melden geht an die Zulasser: BfArM, PEI, BVL. Statistik und Ministerium lassen nichts zu.",
+  "explanation": "Die Bundesoberbehörde, die ein Arzneimittel zugelassen hat, sammelt auch die Nebenwirkungsmeldungen dazu. Das BfArM ist zuständig, wenn nicht das PEI oder das BVL zuständig ist. Das Statistische Bundesamt und das Bundesministerium für Gesundheit lassen keine Arzneimittel zu und erhalten daher keine Meldungen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "das BfArM ist immer dann zuständig, wenn nicht das Paul-Ehrlich-Institut"
+ },
+ "0|52": {
+  "mnemonic": "Rote Hand = Stoppschild: neue Risiken, Rückrufe, dringende Warnung. Keine Lieferinfos, keine Werbung.",
+  "explanation": "Ein Rote-Hand-Brief informiert Ärzte und Apotheker über neu erkannte schwerwiegende Nebenwirkungen, Rückrufe oder andere dringend wichtige Informationen, um eine Patientengefährdung auszuschließen. Lieferinformationen, Zulassungsneuigkeiten oder bereits bekannte Nebenwirkungen dürfen so nicht verschickt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "neu erkannte schwerwiegende Nebenwirkungen, Rückrufe oder andere dringend wichtige Informationen"
+ },
+ "0|53": {
+  "mnemonic": "Behörde ordnet an, Hersteller schreibt rot: Indikation eingeschränkt, dann Rote-Hand-Brief.",
+  "explanation": "Im Stufenplanverfahren informiert der Hersteller die betroffenen Fachkreise über behördlich angeordnete Maßnahmen mit einem Rote-Hand-Brief. Dieser ist für neu erkannte schwerwiegende Nebenwirkungen vorgesehen und durch das Symbol einer roten Hand gekennzeichnet.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Information der betroffenen Fachkreise mittels „Rote Hand Brief'"
+ },
+ "0|54": {
+  "mnemonic": "Arzt meldet, Referent notiert und leitet weiter: binnen 24 Stunden in die eigene Firma.",
+  "explanation": "Nach § 76 AMG muss der Pharmaberater Mitteilungen über Nebenwirkungen aufzeichnen und schriftlich an seinen Auftraggeber weiterleiten, üblicherweise innerhalb von 24 Stunden. Die Meldung an die Behörde übernimmt das Unternehmen. Abwiegeln oder Aufschieben bis zum nächsten Besuch ist unzulässig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "zum pharmazeutischen Unternehmer, üblicherweise innerhalb von 24 Stunden"
+ },
+ "0|55": {
+  "mnemonic": "Öffentlicher Rückruf heißt meist: verunreinigt oder Qualitätsmangel.",
+  "explanation": "Ein Rückruf bis zum Patienten erfolgt bei ernsten Gefahren, etwa wegen Verunreinigung oder Qualitätsmängeln. Die Behörde kann bei Verstößen das Inverkehrbringen untersagen und den Rückruf anordnen. Eine falsch angegebene Packungsgröße rechtfertigt das nicht, und ein unbedenkliches oder nicht zugelassenes Mittel wäre gar nicht beim Patienten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Diese umfassen die Untersagung des weiteren lnverkehrbringens des Arzneimittels, den Rückruf"
+ },
+ "0|56": {
+  "mnemonic": "Meldung = Wer meldet, was trat auf, welches Mittel, Patient nur verschlüsselt.",
+  "explanation": "Verdachtsmeldungen enthalten den Meldenden, die beobachteten Symptome und das betroffene Arzneimittel. Persönliche Patientendaten wie Name und Geburtsdatum werden aus Datenschutzgründen verschlüsselt, also pseudonymisiert, übermittelt. Klarnamen und Anschrift des Patienten gehören nicht in die Meldung.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "persönliche Angaben zum Patienten wie Name, Geburtsdatum verschlüsselt (pseudonymisiert) übermittelt"
+ },
+ "0|57": {
+  "mnemonic": "Richtig eingenommen und trotzdem taub? Dann steht das Mittel unter Verdacht, bedenklich zu sein.",
+  "explanation": "Bedenklich ist ein Arzneimittel, wenn es auch bei bestimmungsgemäßem Gebrauch den Verdacht schädlicher Wirkungen über ein vertretbares Maß hinaus begründet. Der Patient hat es bestimmungsgemäß eingenommen und einen dauerhaften Hörverlust erlitten. Hinweise auf Fehllagerung, Überdosis oder Kontamination gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "auch bei bestimmungsgemäßem Gebrauch schädliche Wirkungen zu entfalten"
+ },
+ "0|58": {
+  "mnemonic": "NIS = Nicht eIngreifen, nur Sehen: keine klinische Prüfung, aber Anzeige bei KBV und Behörde.",
+  "explanation": "Nicht-interventionelle Studien folgen ausschließlich der ärztlichen Praxis und keinem vorab festgelegten Prüfplan. Sie sind keine klinischen Prüfungen und nicht genehmigungspflichtig. Sie betreffen bereits zugelassene Arzneimittel und müssen unter anderem der Bundesoberbehörde und der Kassenärztlichen Bundesvereinigung angezeigt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Nicht-interventionelle Prüfungen/Anwendungsbeobachtungen sind keine klinischen Prüfungen"
+ },
+ "0|59": {
+  "mnemonic": "Klinische Prüfung fragt: Was wirkt es (Pharmakodynamik)? Was macht der Körper damit (ADME)?",
+  "explanation": "Klinische Prüfungen erforschen am Menschen klinische und pharmakologische Wirkungen und erheben pharmakokinetische Daten zu Resorption, Verteilung, Stoffwechsel und Ausscheidung. Toxikologie gehört in die Präklinik, Nebenwirkungen werden nicht entwickelt, und epidemiologische Methoden kennzeichnen nicht-interventionelle Studien.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "pharmakokinetischer Daten wie Resorption, Verteilung, Stoffwechsel und Ausscheidung"
+ },
+ "0|60": {
+  "mnemonic": "Ethikkommission ist Ländersache: Landesrecht bildet sie, nicht der Bund.",
+  "explanation": "Ethikkommissionen werden nach Landesrecht bei Landesärztekammern, Landesämtern oder Universitäten gebildet und sind unabhängige, gemischt besetzte Gremien. Ohne ihr zustimmendes Votum darf keine Prüfung beginnen, und sie dürfen eigene Erkenntnisse heranziehen. Dass ihre Finanzierung durch Bundesrecht bestimmt wird, ist falsch.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "werden nach Landesrecht bei den jeweiligen Landesärztekammern, an Landesämtern oder an Universitäten gebildet"
+ },
+ "0|61": {
+  "mnemonic": "Prüfplan = Plan vorher: wer prüft und wie (Prüfer, Design). Ergebnisse kommen erst danach.",
+  "explanation": "Der Prüfplan legt vor Studienbeginn Fragestellung, Vorgehen mit Test- und Kontrollgruppen, also das Studiendesign, sowie die teilnehmenden Prüfzentren und Prüfer fest. Ergebnisse gibt es zu diesem Zeitpunkt noch nicht. Die Einwilligung muss schriftlich erfolgen, und Honorare gehören nicht in den Prüfplan.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Für jede klinische Prüfung muss ein dem jeweiligen Wissenschaftsstand entsprechender Prüfplan vorliegen."
+ },
+ "0|62": {
+  "mnemonic": "Studie heißt: schriftlich ja sagen, jederzeit nein sagen dürfen, Prüfplan und Prüfarzt inklusive.",
+  "explanation": "Teilnehmer müssen nach Aufklärung schriftlich einwilligen und können die Einwilligung jederzeit widerrufen. Jede Prüfung folgt einem Prüfplan und wird von einem qualifizierten Prüfer durchgeführt. Die Probandenversicherung ist in jeder Phase Pflicht, und die Prüfpräparate bezahlt nicht die Krankenkasse.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Die Einwilligung kann jederzeit widerrufen werden."
+ },
+ "0|63": {
+  "mnemonic": "Forschung am Menschen? Helsinki hilft: Ethik-Deklaration des Weltärztebundes.",
+  "explanation": "Die Deklaration von Helsinki ist die Erklärung des Weltärztebundes zu den ethischen Grundsätzen der Forschung am Menschen und für klinische Prüfungen maßgeblich. Die Genfer Konvention betrifft das Kriegsvölkerrecht, die übrigen Verträge die europäische Integration.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "zu den ethischen Grundsätzen der Forschung am Menschen"
+ },
+ "0|64": {
+  "mnemonic": "EU/1 = EMA, N1 = akut. Von Langzeit steht nichts auf der Packung.",
+  "explanation": "Die Nummer EU/1/... zeigt eine zentrale Zulassung durch die EMA. Die Aufdrucke für Deutschland und Österreich weisen auf Verschreibungspflicht und Zulassung in beiden Ländern hin. N1 kennzeichnet die kleine Packung für Akuttherapie oder Therapieeinstellung. Eine Langzeittherapie lässt sich daraus nicht ableiten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Zentral zugelassene Arzneimittel sind an ihrer Zulassungsnummer erkennbar, die mit EU/ ... beginnt."
+ },
+ "0|65": {
+  "mnemonic": "Reg.-Nr. plus D12 = registriertes Homöopathikum, fertig verpackt = Fertigarzneimittel.",
+  "explanation": "Die Registrierungsnummer statt einer Zulassungsnummer und die Verdünnungsangabe D12 kennzeichnen ein registriertes homöopathisches Arzneimittel. Als vorgefertigte, für den Verbraucher bestimmte Packung ist es ein Fertigarzneimittel. Es ist nur apothekenpflichtig, und N1 steht für Akuttherapie, nicht für Dauertherapie.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "anhand der Registrierungsnummer und der Angabe der Verdünnungsstufe D... für Dilution zu erkennen"
+ },
+ "0|66": {
+  "mnemonic": "Beipackzettel sagt dem Patienten: Wann nicht nehmen (Gegenanzeigen) und womit nicht (Wechselwirkungen).",
+  "explanation": "Die Packungsbeilage nach § 11 AMG enthält vor der Einnahme wichtige Informationen wie Gegenanzeigen, Vorsichtsmaßnahmen, Wechselwirkungen und Warnhinweise. Angaben zu klinischen Prüfungen, zur Bioverfügbarkeit und zum Vorgehen bei Intoxikation sind Inhalte der Fachinformation für Fachkreise.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Gegenanzeigen, Anwendungsvorsichtsmaßnahmen, Wechselwirkungen, Warnhinweise"
+ },
+ "0|67": {
+  "mnemonic": "Fachinfo = Fach-Plus: weitere Formen und Packungen, dazu Bioverfügbarkeit.",
+  "explanation": "Anders als die Packungsbeilage nennt die Fachinformation auch weitere zugelassene Darreichungsformen und Packungsgrößen. Zusätzlich enthält sie pharmakologische Angaben wie Bioverfügbarkeit und Pharmakokinetik. Dosierung, Wechselwirkungen und Gegenanzeigen stehen auch in der Gebrauchsinformation.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "auch weitere zugelassene Darreichungsformen und Packungsgrößen aufgeführt"
+ },
+ "0|68": {
+  "mnemonic": "T-Rezept: Täter muss sachkundig sein und das Sicherheitskreuz setzen.",
+  "explanation": "Für T-Rezepte mit Thalidomid, Lenalidomid oder Pomalidomid muss der Arzt sachkundig im Umgang mit diesen Arzneimitteln sein. Auf jedem Rezept bestätigt er per Kreuz, dass er die Sicherheitsbestimmungen der Fachinformation einhält. Eine Erlaubnis der GKV oder eine feste Indikation ist nicht vorgeschrieben.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Ärzte müssen sachkundig im Umgang mit diesen Arzneimitteln sein."
+ },
+ "0|69": {
+  "mnemonic": "Packungszahl vergessen? Dann gibt es eben eine Packung.",
+  "explanation": "Nach § 2 der Arzneimittelverschreibungsverordnung gehören Geburtsdatum, Bezeichnung, Wirkstärke, Darreichungsform und abzugebende Menge auf das Rezept. Fehlt die Anzahl der Packungen, ist das Rezept trotzdem gültig, denn dann wird eine Packung abgegeben.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|70": {
+  "mnemonic": "Aut idem tauscht nur Gleiches: gleiche Stärke, gleiche Indikation, gleiche Packungsgröße.",
+  "explanation": "Nach § 129 SGB V darf die Apotheke ein preisgünstiges Arzneimittel abgeben, wenn es in Wirkstärke und Packungsgröße identisch ist, für ein gleiches Anwendungsgebiet zugelassen ist und die gleiche oder eine austauschbare Darreichungsform hat. Hersteller, Kasse oder Charge spielen keine Rolle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|71": {
+  "mnemonic": "N1 = Nummer eins für kurz: zehn Tage Akuttherapie, plus oder minus 20 Prozent.",
+  "explanation": "Nach der Packungsgrößenverordnung ist N1 für die Akuttherapie oder Therapieeinstellung mit einer Behandlungsdauer von zehn Tagen bestimmt. Erlaubt ist eine Abweichung von bis zu 20 Prozent. Die Packungsgröße richtet sich nach Behandlungstagen, nicht nach einer festen Zahl von zehn Tabletten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "N1: Packungen für die Akuttherapie oder zur Therapieeinstellung für eine Behandlungsdauer von"
+ },
+ "0|72": {
+  "mnemonic": "Tee im Supermarkt? Nur frei verkäuflich und mit Standardzulassung.",
+  "explanation": "Außerhalb der Apotheke dürfen nur nicht apothekenpflichtige, also freiverkäufliche Arzneimittel verkauft werden. Arzneilich wirksame Tees sind häufig über die Standardzulassung zugelassen. Zusätzlich braucht der Händler oder eine vor Ort anwesende Person die Sachkenntnis nach § 50 AMG, nicht nur die Firmenzentrale.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "viele pflanzliche Arzneimittel wie arzneilich wirksame Tees"
+ },
+ "0|73": {
+  "mnemonic": "PZN = Packungs-Zahl National: bundeseinheitlich, für zwei Jahre vergeben, verlängerbar.",
+  "explanation": "Die PZN ist ein bundeseinheitlicher Identifikationsschlüssel für Arzneimittel und andere Apothekenprodukte. Sie wird von der Informationsstelle für Arzneispezialitäten (IFA) gegen Gebühr für zwei Jahre mit Verlängerungsmöglichkeit vergeben, nicht von BfArM oder PEI. Sie steht als Strichcode und in Klarschrift auf der Packung.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "für die Dauer von 2 Jahren mit der Möglichkeit der Verlängerung vergeben"
+ },
+ "0|74": {
+  "mnemonic": "BtM-Anlagen: I verboten, II nur Handel, III auch Rezept, dazu ausgenommene Zubereitungen.",
+  "explanation": "Das BtMG unterscheidet nicht verkehrsfähige (Anlage I), verkehrsfähige aber nicht verschreibungsfähige (Anlage II) und verkehrs- und verschreibungsfähige Betäubungsmittel (Anlage III). Daneben gibt es ausgenommene Zubereitungen, die auf normalem Rezept verordnet werden können. Eine Einteilung nach Schmerzlinderung oder Suchtpotenzial gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "verkehrs- und verschreibungsfähigen BtM: Anlage III zum BtMG"
+ },
+ "0|75": {
+  "mnemonic": "BtM verschreiben darf jeder Arzt, eine Spezialschulung braucht er dafür nicht.",
+  "explanation": "Betäubungsmittel dürfen von Ärzten, Zahnärzten und Tierärzten verschrieben werden, wenn ihre Anwendung begründet ist. Das gilt auch für die Behandlung einer Abhängigkeit. Nicht begründet ist sie, wenn der Zweck anders erreichbar ist. Eine besondere Schulung ist für die normale BtM-Verschreibung nicht vorgesehen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Betäubungsmittel dürfen nur von Ärzten, Zahnärzten und Tierärzten"
+ },
+ "0|76": {
+  "mnemonic": "Fentanyl plus Pumpe: AMG, BtMG, HWG und MPG. Das Infektionsschutzgesetz bleibt außen vor.",
+  "explanation": "Fentanyl ist ein Arzneimittel und Betäubungsmittel (AMG, BtMG), PCA-Pumpe, Set und Software sind Medizinprodukte, und für die Werbung gilt das HWG. Das Infektionsschutzgesetz regelt Meldepflichten bei Infektionskrankheiten und spielt für diese Systemlösung keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "welche Krankheiten bei Verdacht, Erkrankung oder Tod und welche labordiagnostischen Nachweise von Erregern meldepflichtig sind"
+ },
+ "0|77": {
+  "mnemonic": "Referentenpflicht: Muster notieren, Nebenwirkungen weitermelden. So arbeitet er im Stufenplan mit.",
+  "explanation": "Nach § 76 AMG muss der Pharmaberater die Musterabgabe dokumentieren und gemeldete Nebenwirkungen aufzeichnen und an den Auftraggeber weitergeben. Damit wirkt er an der Pharmakovigilanz und am Stufenplanverfahren mit. Besuchsdokumentation, Verbesserung der Fachinformation oder Abgabe von Studien sind keine gesetzlichen Pflichten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Der Pharmareferent ist hier Teil der Pharmakovigilanz von Arzneimitteln"
+ },
+ "0|78": {
+  "mnemonic": "Arzt fragt Daten? Referent zeigt die aktuelle Fachinfo.",
+  "explanation": "Nach § 76 AMG muss der Pharmaberater bei der fachlichen Information über ein Arzneimittel die Fachinformation vorlegen, und zwar die gültige Fassung. Sie ist Grundlage und Bezugsdokument des Gesprächs. Eine alte Fassung, ein späteres Fax, die Rote Liste oder eigene Notizen erfüllen diese Pflicht nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Die Fachinformation soll die Grundlage und das Bezugsdokument des"
+ },
+ "0|79": {
+  "mnemonic": "Zwei Muster pro Kalenderjahr: Silvester setzt den Zähler zurück.",
+  "explanation": "Pro Arzt dürfen je Fertigarzneimittel höchstens zwei Muster pro Kalenderjahr abgegeben werden, gleich ob per Post oder durch den Referenten. Die Internistin hat im August und im Dezember je ein Muster erhalten. Das nächste Muster ist daher frühestens im Januar des Folgejahres möglich.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "pro Jahr (Kalenderjahr) nicht mehr als zwei Muster je Fertigarzneimittel"
+ },
+ "0|80": {
+  "mnemonic": "Verfallenes verschenkt verstößt gegen § 8, Rx an den Heilpraktiker gegen § 47.",
+  "explanation": "Arzneimittel mit abgelaufenem Verfalldatum dürfen nach § 8 AMG nicht in Verkehr gebracht werden. Muster verschreibungspflichtiger Arzneimittel dürfen nach § 47 AMG nur an Ärzte, Zahnärzte und Tierärzte gehen, Heilpraktiker erhalten nur nicht verschreibungspflichtige Muster. Zudem überschreitet die Menge die erlaubte Musterzahl.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Arzneimittel mit abgelaufenem Verfalldatum dürfen ebenso nicht in den Verkehr gebracht werden"
+ },
+ "0|81": {
+  "mnemonic": "Insulin plus Pen: AMG, MPG und HWG ja. Kein BtM, keine Infektion, also BtMG und IfSG nein.",
+  "explanation": "Insulin ist ein Arzneimittel (AMG), Pen, Messgerät und Teststreifen sind Medizinprodukte (MPG), und die Werbung unterliegt dem HWG. Das BtMG gilt nur für Betäubungsmittel, das Infektionsschutzgesetz für Meldepflichten bei Infektionskrankheiten. Beide sind hier nicht einschlägig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "da für die Verschreibung und Abgabe betäubungsmittelhaltiger Stoffe Sondervorschriften bestehen"
+ },
+ "0|82": {
+  "mnemonic": "Gerät erklären heißt Medizinprodukteberater sein. Pharmaberater allein reicht nicht.",
+  "explanation": "Über Medizinprodukte darf nach § 83 MPDG nur ein Medizinprodukteberater informieren. Auch ein Pharmareferent muss dafür zuerst die Sachkenntnis nach § 83 MPDG erwerben, insbesondere die produktbezogene Schulung. Ein Zusammenhang mit dem Arzneimittel oder derselbe Hersteller ändert daran nichts.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "zunächst die Sachkenntnis nach § 83 MPDG zu erwerben"
+ },
+ "0|83": {
+  "mnemonic": "Pharmaberater spricht über Arzneimittel: Heparinspritze und Betablocker-Round-Table ja, Pumpe und Prothese nein.",
+  "explanation": "Die Qualifikation als Pharmaberater ist für jede fachliche Information von Heilberufen über Arzneimittel nötig, auch am Telefon, auf Kongressen und bei Round-Table-Gesprächen. Heparin-Fertigspritze und Betablocker sind Arzneimittel. PCA-Pumpe und Hüftprothese sind Medizinprodukte, und reine Lieferinformationen sind keine fachliche Information.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Information über Arzneimittel auf Fachkongressen, bei Round-Table-Gesprächen und Ähnlichem."
+ },
+ "0|84": {
+  "mnemonic": "Off-Label entscheidet der Arzt selbst und haftet selbst. Der Referent empfiehlt nichts.",
+  "explanation": "Ärzte dürfen Arzneimittel grundsätzlich auch außerhalb der Zulassung anwenden, tun dies aber in eigener Verantwortung. Der Pharmaberater darf für nicht zugelassene Indikationen nicht werben, keine Dosierung empfehlen und keine Zulassung in Aussicht stellen. Korrekt ist nur der Hinweis auf die eigene Verantwortung.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Grundsätzlich ist Ärztinnen und Ärzten eine zulassungsüberschreitende Anwendung von Arzneimitteln erlaubt."
+ },
+ "0|85": {
+  "mnemonic": "Muster = Mustern, also anschauen: Information über den Gegenstand, nicht Therapie oder Sparen.",
+  "explanation": "Laut AMG dient ein Muster der Information des Arztes über den Gegenstand des Arzneimittels, also über Aussehen, Darreichungsform und Handhabung. Erprobung am Patienten, Verträglichkeitsprüfung oder Kostensenkung sind keine gesetzlichen Zwecke der Musterabgabe.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Information des Arztes über den Gegenstand des Arzneimittels."
+ },
+ "0|86": {
+  "mnemonic": "Muster-Regel 2-K-S: zwei pro Jahr, kleinste Packung, schriftlich angefordert.",
+  "explanation": "Muster dürfen nur auf schriftliche oder elektronische Anforderung, in der kleinsten Packungsgröße und höchstens zwei pro Jahr je Fertigarzneimittel abgegeben werden. Der Arzt bekommt also nur zwei der gewünschten drei Muster. Mitgeschickt wird die Fachinformation, nicht die Gebrauchsinformation, und eine Uhrzeit muss nicht notiert werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "nur auf schriftliche oder elektronische Anforderung, in der kleinsten Packungsgröße"
+ },
+ "0|87": {
+  "mnemonic": "Vertriebsleiter = Verkauf, nicht Labor: Das AMG verlangt von ihm keine Sachkenntnis.",
+  "explanation": "Das AMG schreibt Sachkenntnisse für die sachkundige Person, die Leiter von Herstellung und Qualitätskontrolle sowie den Pharmaberater vor. Für den Vertriebsleiter verlangt das Gesetz keine besondere Sachkenntnis, also weder Studium noch Berufspraxis noch Managementzertifikat.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "der Vertriebsleiter zu unterscheiden, für den keine speziellen Sachkenntnisse nach Gesetz gefordert sind"
+ },
+ "0|88": {
+  "mnemonic": "§ 76 kurz: Fachinfo zeigen, Nebenwirkungen notieren und weitergeben, Muster dokumentieren.",
+  "explanation": "Nach § 76 AMG muss der Pharmaberater bei fachlicher Information die Fachinformation vorlegen und über Empfänger, Art, Umfang und Zeitpunkt der Musterabgabe Nachweise führen. Nebenwirkungen meldet er an seinen Auftraggeber, nicht direkt an die Behörde. Eine Pflicht zur Musterabgabe oder zur Information aller Ärzte gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "hat er über die Empfänger von Mustern sowie über Art, Umfang und Zeitpunkt"
+ },
+ "0|89": {
+  "mnemonic": "Beweislastumkehr: Nicht der Patient beweist, der Hersteller muss das Gegenteil beweisen.",
+  "explanation": "Nach § 84 Abs. 2 AMG trägt der pharmazeutische Unternehmer die Beweislast für die Frage, ob der Schaden durch das Arzneimittel verursacht wurde. Zugunsten des Geschädigten wird vermutet, dass das Arzneimittel ursächlich war, solange der Unternehmer nicht das Gegenteil beweist.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "dass der pharmazeutische Unternehmer die Beweislast trägt"
+ },
+ "0|90": {
+  "mnemonic": "Keine Warnung im Beipackzettel = Haftung ohne Schuld: Gefährdungshaftung des Herstellers.",
+  "explanation": "Nach § 84 AMG haftet der pharmazeutische Unternehmer verschuldensunabhängig, auch wenn der Schaden auf einer Gebrauchsinformation beruht, die nicht dem Stand der Erkenntnisse entspricht. Hier fehlte jeder Hinweis auf die Gefahr einer Überdosierung. Das Fehlverhalten des Patienten kann den Anspruch als Mitverschulden nach § 85 AMG nur mindern.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|91": {
+  "mnemonic": "Off-Label auf Kasse nach BSG: schwer krank, keine Alternative, begründete Erfolgsaussicht.",
+  "explanation": "Nach dem Grundsatzurteil des Bundessozialgerichts muss eine schwerwiegende Erkrankung vorliegen, für die keine andere Behandlung verfügbar ist. Zudem muss aufgrund der Datenlage eine begründete Aussicht auf Behandlungserfolg bestehen. Vorhandene Alternativen schließen die Erstattung aus, Kosten oder eine Zustimmung des G-BA im Einzelfall sind keine Kriterien.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "auf Grund der Datenlage die begründete Aussicht auf einen Behandlungserfolg besteht"
+ },
+ "0|92": {
+  "mnemonic": "84a = Auskunft auf Anfrage. Der Geschädigte darf fragen, was der Hersteller weiß.",
+  "explanation": "§ 84a AMG gibt dem Geschädigten einen Auskunftsanspruch gegen den pharmazeutischen Unternehmer, wenn Tatsachen die Verursachung durch das Arzneimittel nahelegen. Er umfasst bekannte Wirkungen, Nebenwirkungen und Verdachtsfälle. § 84 regelt die Haftung selbst, §§ 85, 87 und 88 Mitverschulden, Ersatzumfang und Höchstbeträge.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Nach § 84a AMG steht dem Geschädigten ebenfalls ein Auskunftsanspruch"
+ },
+ "0|93": {
+  "mnemonic": "Beipackzettel ist werbefreie Zone.",
+  "explanation": "Das Heilmittelwerberecht verbietet ausdrücklich, in der Packungsbeilage eines Arzneimittels für andere Arzneimittel zu werben. Daran ändern weder eine Abgrenzung vom Pflichttext noch gleiche Indikation oder fehlende Verschreibungspflicht etwas.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Verboten ist weiterhin, in der Packungsbeilage eines Arzneimittels für andere Arzneimittel zu werben."
+ },
+ "0|94": {
+  "mnemonic": "Patientenbroschüre: kein sicherer Erfolg versprechen, kein Rx-Produktname nennen.",
+  "explanation": "Werbung ist irreführend, wenn fälschlich der Eindruck erweckt wird, ein Therapieerfolg sei sicher zu erwarten. Für verschreibungspflichtige Arzneimittel darf nur bei Ärzten und Apothekern geworben werden, in einer Patientenbroschüre also keine Produktnennung. Pflichttexte entfallen außerhalb der Fachkreise nicht, sondern werden durch den Risikohinweis ergänzt.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "ein Therapieerfolg mit Sicherheit erwartet werden kann oder"
+ },
+ "0|95": {
+  "mnemonic": "Der Risiken-Satz verrät: Hier wird ein Arzneimittel beworben, also steckt ein Arzneistoff drin.",
+  "explanation": "Der Pflichthinweis zu Risiken und Nebenwirkungen ist nach § 4 HWG bei Publikumswerbung für Arzneimittel vorgeschrieben. Das Mittel ist also ein Arzneimittel mit mindestens einem Arzneistoff. Verschreibungspflichtig kann es nicht sein, weil dafür keine Publikumswerbung erlaubt ist. Ob es apothekenpflichtig ist, verrät der Satz nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Bei einer audiovisuellen Werbung können die Pflichtangaben insgesamt entfallen"
+ },
+ "0|96": {
+  "mnemonic": "Noch nicht zugelassen = noch nicht beworben, auf keine Art.",
+  "explanation": "Nach § 3a HWG ist Werbung für zulassungspflichtige Arzneimittel, die noch nicht zugelassen sind, verboten. Das gilt auch gegenüber Fachkreisen. Ausstellen von Mustern, Ankündigungsflyer, Standdesign oder Interessenabfragen wären ebenfalls Werbung und damit unzulässig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "die Werbung für zulassungspflichtige Arzneimittel, die noch nicht zugelassen sind"
+ },
+ "0|97": {
+  "mnemonic": "Infobeauftragter = Inhaltsbeauftragter: Er steht für Werbung, Beipackzettel und Fachinfo gerade.",
+  "explanation": "Nach § 74a AMG muss jeder pharmazeutische Unternehmer einen der Behörde namentlich bekannten Informationsbeauftragten bestimmen. Dieser ist unter anderem dafür verantwortlich, dass die Werbung für die Produkte den Anforderungen von HWG und UWG entspricht. Agentur, Autor, Außendienst oder Produktmanager tragen diese gesetzliche Verantwortung nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "dass die Werbung für die Produkte den rechtlichen Anforderungen des HWG und des UWG entspricht"
+ },
+ "0|98": {
+  "mnemonic": "Discounter-Anzeige: Wer liefert (Online-Apotheke mit Adresse) und wer berät nicht (der Markt).",
+  "explanation": "Arzneimittel darf nur die Apotheke abgeben, der Discounter vermittelt nur. Daher muss die Online-Apotheke als Vertragspartner mit Name und Anschrift erkennbar sein, und es muss klar sein, dass im Markt keine Beratung stattfindet. Ein Diclofenac-Gel ist apothekenpflichtig und nicht frei verkäuflich. Der vorgegebene Risikohinweis nennt nicht den Hausarzt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|99": {
+  "mnemonic": "Gewinnspiel für Fachkreise nur ohne Kopplung: kein wirtschaftliches Interesse an Verordnung oder Abgabe.",
+  "explanation": "Zuwendungen und Werbegaben an Fachkreise sind nach § 7 HWG nur in engen Grenzen erlaubt. Ein Gewinnspiel ist nur zulässig, wenn es kein wirtschaftliches Interesse an der Verschreibung oder Abgabe des Arzneimittels weckt. Die Kopplung an Musteranforderungen, Referententreffen oder Pflichtfortbildungen wäre eine unzulässige Beeinflussung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|100": {
+  "mnemonic": "Drageequalität klingt toll, ist aber selbstverständlich: GMP gilt für jedes Arzneimittel.",
+  "explanation": "Jedes Arzneimittel muss nach den GMP-Regeln hergestellt werden, gleichbleibende Qualität ist also kein besonderes Merkmal, sondern Pflicht. Die betonte Drageequalität ist daher ein reiner Werbeslogan. Da im Fernsehen geworben wird, kann das Präparat nicht verschreibungspflichtig sein, und die Apothekenpflicht lässt sich daraus nicht ableiten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Richtlinien zur Qualitätssicherung der Produktionsabläufe in der Produktion von Arzneimitteln"
+ },
+ "0|101": {
+  "mnemonic": "Zitieren nach § 6 HWG: Autor, Datum, Fundstelle nennen, Tabellen wortgetreu. Eigene Schätzungen nicht.",
+  "explanation": "Bei Werbung mit Veröffentlichungen Dritter müssen Verfasser, Zeitpunkt der Veröffentlichung und Fundstelle genannt und Tabellen wortgetreu übernommen werden. Diese Angaben sind also Pflicht und nicht verboten. Untersagt sind dagegen eigene Schätzungen eines voraussichtlichen Nutzens und eine eigenständige Darstellung pharmakodynamischer Ergebnisse, die über die Studie hinausgeht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "stets der Name des Verfassers, der Zeitpunkt der Veröffentlichung sowie die Fundstelle genannt werden"
+ },
+ "0|102": {
+  "mnemonic": "Wahres über Herstellererfolge darf man sagen, Lügen über Wirkung und Sicherheit nie.",
+  "explanation": "Irreführend nach § 3 HWG ist es, Wirkungen zu behaupten, die ein Arzneimittel nicht hat, einen sicheren Erfolg oder Nebenwirkungsfreiheit zu versprechen oder täuschende Angaben zur Zusammensetzung zu machen. Zutreffende Angaben über Erfolge des Herstellers sind dagegen nicht irreführend, verboten sind nur unwahre Angaben.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Arzneimitteln eine therapeutische Wirksamkeit oder Wirkungen zugeschrieben werden, die sie nicht haben"
+ },
+ "0|103": {
+  "mnemonic": "Vergleichende Arzneimittelwerbung: HWG und UWG, das Duo der Werbung.",
+  "explanation": "Für die Werbung mit Arzneimitteln sind das Heilmittelwerbegesetz und das Gesetz gegen den unlauteren Wettbewerb maßgeblich. Die vergleichende Werbung ist in § 6 UWG geregelt. Das AMG regelt keine Werbung, und ein Gesetz gegen Irreführung oder ein Patentschutzgesetz in diesem Sinn gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "neben dem Heilmittelwerbegesetz (HWG) insbesondere das Gesetz gegen unlauteren Wettbewerb (UWG)"
+ },
+ "0|104": {
+  "mnemonic": "§ 8 AMG: keine Mogelqualität, keine Mogelpackung.",
+  "explanation": "Nach § 8 AMG ist es verboten, Arzneimittel in Verkehr zu bringen, die in ihrer Qualität nicht unerheblich gemindert sind oder irreführende Bezeichnungen, Angaben oder Aufmachungen haben. Ein IUPAC-Name oder eine UVP ist nicht vorgeschrieben. Entscheidend ist das abgelaufene Verfalldatum, nicht das Herstellungsdatum.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "sonstige irreführende Bezeichnungen, Angaben oder Aufmachungen haben"
+ },
+ "0|105": {
+  "mnemonic": "Vergleich ja, aber fair: nicht irreführend, nicht verunglimpfend, objektiv nachprüfbar.",
+  "explanation": "Vergleichende Werbung ist nach § 6 UWG zulässig, wenn sie vergleichbare Produkte auf Basis nachprüfbarer Daten vergleicht, nicht zu Verwechslungen führt und den Konkurrenten nicht verunglimpft. Irreführende Werbung ist ohnehin unlauter. Aussagen müssen wahr sein, nicht nur wahr sein dürfen, und Konkurrenten müssen nicht namentlich genannt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "den Ruf des Konkurrenzproduktes nicht ausnutzt sowie den Konkurrenten nicht verunglimpft"
+ },
+ "0|106": {
+  "mnemonic": "Fortbildung: Chef immer informieren, Essen angemessen halten, keine Pauschalen und keine Verlängerungstage.",
+  "explanation": "Nach dem FSA-Kodex sind Unterbringung und Bewirtung nur in angemessenem Rahmen erlaubt, und Kosten für Verlängerungstage oder spätere Rückreise dürfen nicht übernommen werden. Pauschalen für Hotel und Minibar sind unzulässig. Angestellte Ärzte müssen ihren Dienstherrn über die Teilnahme stets informieren, auch in der Freizeit.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "allerdings nicht für Verlängerungstage/spätere Rückreise"
+ },
+ "0|107": {
+  "mnemonic": "Zwei Muster gelten pro Unternehmer und Präparat. Mehr Firmen, mehr Muster, aber Tricks zählen nicht.",
+  "explanation": "Die Grenze von zwei Mustern pro Jahr gilt je Arzt und Fertigarzneimittel des jeweiligen pharmazeutischen Unternehmers. Bringen eigene Vertriebsfirmen das Präparat unter eigenem Namen in Verkehr, ist jede selbst pharmazeutischer Unternehmer. Mehrere Referenten, Quartalsinventuren, Bezirksrotation oder gebündelte Packungen umgehen die Kalenderjahresgrenze unzulässig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Deshalb sind definitionsgemäß sowohl der Zulassungsinhaber als auch der Mitvertreiber pharmazeutische Unternehmer."
+ },
+ "0|108": {
+  "mnemonic": "§ 47-Weg: Unternehmer, Großhandel, Apotheke. Kein Direktweg zu Arzt oder Heilpraktiker.",
+  "explanation": "Apothekenpflichtige Arzneimittel wie ein ACE-Hemmer dürfen vom pharmazeutischen Unternehmer nur an andere pharmazeutische Unternehmer, an Großhändler und an Apotheken abgegeben werden. Direktlieferungen an Heilpraktiker, Zahnärzte oder Gesundheitsämter sind für dieses Präparat nicht vorgesehen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "nur abgegeben werden an:"
+ },
+ "0|109": {
+  "mnemonic": "Spende an die Klinik, nie an den Arzt: Drittmittelkonto oder Sachspende.",
+  "explanation": "Nach dem FSA-Kodex sind Spenden nur an Institutionen wie Kliniken über ein Drittmittelkonto zulässig, nicht an einzelne Angehörige der Fachkreise. Bargeld oder Überweisung aufs Privatkonto sind daher verboten. Eine zweckgebundene Überweisung an die Klinik oder eine Sachspende an das Projekt ist rechtskonform. Geldspenden sind nicht generell verboten.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "über ein Drittmittelkonto zulässig sind, nicht jedoch an einzelne Angehörige der Fachkreise"
+ },
+ "0|110": {
+  "mnemonic": "FSA bindet seine Mitglieder und geht gegen alle anderen notfalls vor Gericht.",
+  "explanation": "Die FSA-Kodizes binden die über 50 Mitgliedsunternehmen, die sich ihnen unterworfen haben. Gegen Unternehmen der übrigen Arzneimittelindustrie kann der FSA bei Wettbewerbsverstößen zivilgerichtlich vorgehen, etwa über das UWG. Fachkreise oder Patientenorganisationen sind nicht Adressaten, und WHO-Regularien spielen keine Rolle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|111": {
+  "mnemonic": "Ohne Einwilligung wird gebündelt, nicht zurücküberwiesen und nicht mit Fach und Wohnort verraten.",
+  "explanation": "Individuelle Zuwendungen werden nur mit Zustimmung des Empfängers namentlich veröffentlicht. Fehlt sie oder wird sie widerrufen, erfolgt die Veröffentlichung in aggregierter Form. Honorare für Forschung wie Anwendungsbeobachtungen werden stets aggregiert veröffentlicht. Eine Rücküberweisung von 50 Prozent oder eine Teilanonymisierung mit Fachrichtung und Wohnort ist nicht vorgesehen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Wenn nicht, erfolgt die Veröffentlichung auch in aggregierter Form."
+ },
+ "1|1": {
+  "mnemonic": "Nur das BfArM bleibt zu Hause. Dezentral, zentral, EMA und Anerkennung gehen über die Grenze.",
+  "explanation": "Das Zulassungsverfahren beim BfArM ist ein rein nationales Verfahren. Dezentralisiertes Verfahren und gegenseitige Anerkennung zielen auf Zulassungen in mehreren Mitgliedstaaten, das zentrale Verfahren bei der EMA auf den ganzen EWR. Alle vier sind daher internationale Verfahren.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Auch beim dezentralen Zulassungsverfahren handelt es sich um ein internationales Verfahren"
+ },
+ "1|2": {
+  "mnemonic": "Mensch zum BfArM, Impfung zu Paul Ehrlich, Tier zum BVL.",
+  "explanation": "Für Humanarzneimittel ist das BfArM zuständig, soweit nicht PEI oder BVL zuständig sind. Sera und Impfstoffe gehören zum Paul-Ehrlich-Institut. Tierarzneimittel lässt das BVL zu, mit Ausnahme der immunologischen Tierarzneimittel, die ebenfalls beim PEI liegen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Das BVL ist zuständig für Arzneimittel, die zur Anwendung bei Tieren bestimmt sind"
+ },
+ "1|3": {
+  "mnemonic": "E-P-A-C-K: Einreichen, Prüfen (Rapporteur), Auswerten (Staaten), CHMP, Kommission.",
+  "explanation": "Zuerst wird der Antrag bei der EMA eingereicht. Dann erstellen nationale Experten als Berichterstatter einen Bewertungsbericht, den die übrigen Mitgliedstaaten prüfen. Danach diskutiert und verabschiedet der CHMP das Votum. Die förmliche Zulassung erteilt zuletzt die Europäische Kommission.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Der AR wird von den übrigen 28 Mitgliedstaaten geprüft"
+ },
+ "1|4": {
+  "mnemonic": "Herstellung hütet Lager und Protokoll-Unterschrift, Kontrolle prüft Spezifikationen und Chargenprotokolle.",
+  "explanation": "Der Leiter der Herstellung ist unter anderem für die ordnungsgemäße Lagerung zuständig und stellt sicher, dass Herstellungsprotokolle von einer befugten Person geprüft werden. Der Leiter der Qualitätskontrolle genehmigt die Spezifikationen und wertet die Chargenprotokolle aus.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "genehmigt z.B. die Spezifikationen (Qualitätsstandards in Testung und Herstellung) und wertet die Chargenprotokolle aus"
+ },
+ "1|5": {
+  "mnemonic": "Suchen, analysieren, Tiere testen, Nutzen abwägen, dann Menschen: S-A-T-N-M.",
+  "explanation": "Am Anfang steht das Wirkstoff-Screening, danach folgt die analytische Prüfung der Substanz. Anschließend wird präklinisch pharmakologisch-toxikologisch geprüft. Erst nach positiver Nutzen-Risiko-Bewertung, also wenn die Risiken ärztlich vertretbar sind, darf der Stoff in den klinischen Phasen I bis III am Menschen erprobt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Am Beginn der Entwicklung steht das Wirkstoff-Screening"
+ },
+ "1|6": {
+  "mnemonic": "Tierversuch klärt Gift und Fruchtbarkeit (LD50), Menschenstudie klärt Wirkung, Dosis und Wert.",
+  "explanation": "LD50 und Fertilitätsstörungen werden in der präklinischen pharmakologisch-toxikologischen Prüfung untersucht. Wirksamkeit und wirksame Dosis werden in den klinischen Phasen I bis III ermittelt. Auch Hinweise auf den pharmako-ökonomischen Nutzen liefert die Vergleichsstudie der Phase III.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Karzinogenität, Fertilitätsstörungen und Entwicklungstoxizität"
+ },
+ "1|7": {
+  "mnemonic": "Krebs, LD50 und Fruchtbarkeit testet man vorher am Tier. Am Menschen nur die Wirksamkeit.",
+  "explanation": "Präklinisch werden unter anderem Toxizität mit LD50, Karzinogenität und Fertilitätsstörungen untersucht, um Gefahren vor der Anwendung am Menschen auszuschließen. Die therapeutische Wirksamkeit wird in den klinischen Prüfungen der Phasen II und III nachgewiesen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Hierzu gehören Untersuchungen zur Toxizität bei einmaliger (LDso, Dosis"
+ },
+ "1|8": {
+  "mnemonic": "Frei verkäuflich = frei greifbar, OTC = sichtbar hinter dem Tresen, Rx = Schublade zu.",
+  "explanation": "Nicht apothekenpflichtige Arzneimittel stehen frei zugänglich im Verkaufsraum. Apothekenpflichtige OTC-Arzneimittel stehen sichtbar, aber nicht zugänglich in Regalen. Verschreibungspflichtige Arzneimittel liegen in Schubladen, für den Kunden weder sichtbar noch zugänglich.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Rezeptpflichtige Arzneimittel liegen in Schubladen, für den Kunden nicht sichtbar und nicht zugänglich."
+ },
+ "1|9": {
+  "mnemonic": "Rot = Kasse, Blau = Privat, Grün = Empfehlung, Gelb = BtM, Weiß = T-Rezept.",
+  "explanation": "Das rote Rezept gilt für GKV-Versicherte, das blaue für Privatversicherte. Das grüne Rezept ist eine ärztliche Empfehlung für ein nicht verschreibungspflichtiges Arzneimittel. Betäubungsmittel werden auf dem gelben BtM-Rezept verordnet, Thalidomid und Analoga auf dem weißen T-Rezept.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "GKV: nicht verschreibungspflichtiges Arzneimittel auf ärztliche"
  }
 }
