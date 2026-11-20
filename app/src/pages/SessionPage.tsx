@@ -204,10 +204,7 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
       {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
       {q.mnemonic && (
         <div className="space-y-1.5 rounded-2xl bg-[#fff7ed] p-4">
-          <div className="flex items-center justify-between gap-2">
-            <span className="label">Eselsbrücke</span>
-            <SourceDot origin="claude" source="Eselsbrücke, von Claude erstellt" />
-          </div>
+          <span className="label">Eselsbrücke</span>
           <p className="text-[15px] font-medium leading-relaxed">{q.mnemonic}</p>
         </div>
       )}
