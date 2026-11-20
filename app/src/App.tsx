@@ -10,6 +10,7 @@ import ExamSetup from './pages/ExamSetup'
 import SettingsPage from './pages/SettingsPage'
 import LoginPage from './pages/LoginPage'
 import { Icon } from './components/Icon'
+import { UpdateBanner } from './components/UpdateBanner'
 
 const NAV = [
   { to: '/', label: 'Lernen', icon: 'home' as const, end: true, tour: 'nav-lernen' },
@@ -41,6 +42,7 @@ export default function App() {
 
   return (
     <div className={clsx('min-h-dvh', !inSession && 'pb-24 md:pb-0')}>
+      <UpdateBanner />
       <header className="chrome chrome-top sticky top-0 z-20">
         <div className="mx-auto flex h-14 max-w-5xl items-center gap-4 px-4">
           <NavLink to="/" className="flex shrink-0 items-center gap-2 font-bold">
