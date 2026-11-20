@@ -1,0 +1,187 @@
+{
+ "0|1": {
+  "mnemonic": "Thalamus = Tor zum Bewusstsein, steht in der Mitte: Zwischenhirn.",
+  "explanation": "Der Thalamus ist der größte Teil des Zwischenhirns (Diencephalon). Er filtert und verschaltet nahezu alle sensorischen Informationen auf dem Weg zur Großhirnrinde.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Di-encephalon: Zirbeldrüse sitzt dazwischen, oben auf dem Zwischenhirn.",
+  "explanation": "Die Epiphyse gehört zum Epithalamus und damit zum Zwischenhirn (Diencephalon). Sie bildet das Schlafhormon Melatonin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "PAD von innen: Pia, Arachnoidea, Dura – zart, spinnig, hart.",
+  "explanation": "Die Pia mater liegt dem Gehirn direkt auf, darüber folgt die Spinnwebenhaut (Arachnoidea) mit dem Liquorraum, außen die harte Dura mater.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Die Schranke liebt das Fett: Lipophiles kommt durch, Hydrophiles bleibt draußen.",
+  "explanation": "Falsch ist d: Die Blut-Hirn-Schranke ist gerade für hydrophile Stoffe kaum durchlässig, lipophile Stoffe passieren leichter. Endothel mit Tight Junctions und Astrozyten kontrollieren den Durchtritt, Glucose wird aktiv über Transporter eingeschleust.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Pyramidenbahn = Pyramide des Willens: bewusste Bewegung von der Rinde zum Muskel.",
+  "explanation": "Die Pyramidenbahn zieht vom primär-motorischen Cortex zu den Motoneuronen im Rückenmark und steuert die willkürliche, vor allem feine Motorik. Atmung, Kreislauf und Darm werden unwillkürlich gesteuert.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Limbisch = emotional: Das Gefühl sagt schrecklich.",
+  "explanation": "Das limbische System bewertet Reize emotional. Die Aussage „Es schmerzt schrecklich“ ist eine gefühlsmäßige Bewertung, während Ort, Dauer oder Stärke vom sensorischen Cortex bzw. dem Bewusstsein erfasst werden.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Mikroglia = Mini-Makrophagen des Gehirns.",
+  "explanation": "Mikrogliazellen sind die ortsständigen Fresszellen des ZNS und übernehmen die Immunabwehr. Astrozyten stützen und versorgen, Oligodendrozyten und Schwann-Zellen bilden Myelin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Zwei Seitenventrikel plus III und IV ergibt vier.",
+  "explanation": "Der Mensch hat vier Hirnventrikel: die beiden Seitenventrikel im Großhirn, den dritten Ventrikel im Zwischenhirn und den vierten Ventrikel zwischen Kleinhirn und Hirnstamm.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Natrium rein macht positiv, Kalium raus macht wieder Ruhe.",
+  "explanation": "Bei der Depolarisation öffnen spannungsgesteuerte Na-Kanäle und Na-Ionen strömen ein. Bei der Repolarisation strömen K-Ionen aus, sodass das Membranpotential wieder negativ wird.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Hyper heißt noch negativer: Plus raus (K) oder Minus rein (Cl).",
+  "explanation": "Eine Hyperpolarisation entsteht, wenn positive Ladung die Zelle verlässt (K-Ausstrom) oder negative Ladung hineinströmt (Cl-Einstrom). Beides macht das Membranpotential negativer als das Ruhepotential.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 7",
+  "quote": "Ayperpolarisation 9.2.1 S.146-147 durch kt rous durch CI-rein"
+ },
+ "0|11": {
+  "mnemonic": "Glutamat gibt Gas, GABA bremst.",
+  "explanation": "Falsch ist c: Glutamat ist der wichtigste erregende Transmitter im ZNS, nicht hemmend. GABA wirkt dagegen hemmend, und jede Synapse verlängert die Leitungszeit.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 5",
+  "quote": "erregend = excitatorisch *Glutamat (ZNS)"
+ },
+ "0|12": {
+  "mnemonic": "Elektrisch leitet nur weiter, chemisch kann modulieren.",
+  "explanation": "Chemische Synapsen leiten das Signal nicht nur weiter, sondern können es verarbeiten und modifizieren, also verstärken, abschwächen oder hemmen. Elektrische Synapsen sind schneller, übertragen aber nur unverändert.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 7",
+  "quote": "nur weiterlétung Modifikation /verarbait.\""
+ },
+ "0|13": {
+  "mnemonic": "GG bremst: GABA und Glycin hemmen.",
+  "explanation": "GABA (Gamma-Aminobuttersäure) und Glycin sind die hemmenden Transmitter, sie öffnen Chlorid-Kanäle und hyperpolarisieren. Acetylcholin und Glutamat wirken erregend, Cholinesterase ist ein Enzym.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 5",
+  "quote": "hemmend = inhibitorisch * GABA (ZNS) → GABA erg"
+ },
+ "0|14": {
+  "mnemonic": "Der Ischiadicus läuft ins Bein, nicht aus dem Kopf.",
+  "explanation": "Der Nervus ischiadicus ist ein peripherer Nerv aus dem Kreuzbeingeflecht (Plexus sacralis) und versorgt das Bein. Vagus, Trigeminus, Facialis und Hypoglossus sind Hirnnerven (X, V, VII, XII).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Cervix heißt Hals: Cervicalnerven sind Halsnerven.",
+  "explanation": "Die acht Cervicalnervenpaare (C1 bis C8) treten aus dem Halsmark aus. Thorakal bedeutet Brust, lumbal Lende, sakral Kreuzbein, coccygeal Steißbein.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Vagus, der Vagabund: wandert in beide Richtungen, hin und zurück.",
+  "explanation": "Der Nervus vagus ist ein gemischter Hirnnerv mit afferenten und efferenten Fasern. Er entspringt dem Hirnstamm, ist der Hauptnerv des Parasympathikus und nutzt Acetylcholin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Post-ganglionär liegt nach dem Ganglion, also draußen; sensible Somata ruhen im Spinalganglion.",
+  "explanation": "Postganglionäre Sympathikusfasern verlaufen in der Peripherie. Die Zellkörper sensibler Neurone liegen in den Spinalganglien außerhalb des Rückenmarks, während motorische Somata und die Pyramidenbahn im ZNS liegen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Sympathikus = Stress: schwitzen, Pupille weit; bremst man ihn, wird das Herz langsamer.",
+  "explanation": "Wird der Sympathikus gehemmt, fällt der Antrieb des Herzens weg und die Frequenz sinkt; Sympathikus-Reizung führt zum Schwitzen. An der Endplatte wirkt Acetylcholin, Myelin beschleunigt die Leitung, und Parasympathikus verursacht Miosis.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Parasympathikus = rest and digest: Verdauen und Entleeren.",
+  "explanation": "Der Parasympathikus fördert Darmdurchblutung und Peristaltik und kontrahiert den Blasenmuskel (Detrusor) zur Entleerung. Herz- und Atemfrequenz sowie Muskeldurchblutung werden vom Sympathikus gesteigert.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Beta-2 = 2 Lungen und weite Gefäße: Beta-2 entspannt.",
+  "explanation": "Beta-2-Rezeptoren erschlaffen glatte Muskulatur, etwa in Bronchien und Gefäßen der Skelettmuskeln. Beta-1 wirkt am Herzen positiv inotrop, Alpha-1 verengt Gefäße.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Efferent geht weg, afferent kommt an.",
+  "explanation": "Informationen werden über Sinne und afferente (zuführende) Nerven zum ZNS geleitet. Efferente und motorische Nerven leiten Befehle vom ZNS zur Peripherie, nehmen also keine Informationen auf.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "Achilles hat nur eine Schwachstelle und nur eine Synapse.",
+  "explanation": "Der Achillessehnenreflex ist ein Eigenreflex: Muskelspindel-Afferenz und Motoneuron sind direkt über eine einzige Synapse verschaltet. Würge-, Pupillen- und Schutzreflexe sind polysynaptische Fremdreflexe.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Von oben nach unten: Großhirn, Mittelhirn, Brücke, verlängertes Mark, dahinter das Kleinhirn.",
+  "explanation": "Im Medianschnitt liegt das Telencephalon oben, darunter folgt der Hirnstamm mit Mesencephalon, Pons und Medulla oblongata. Das Cerebellum liegt hinten unterhalb des Großhirns.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Limbisch fühlt, Kleinhirn balanciert, Medulla hält am Leben.",
+  "explanation": "Das Großhirn ist der größte Teil des ZNS, das limbische System steuert Emotionen, die Medulla oblongata enthält lebenswichtige Reflexzentren, das Kleinhirn koordiniert Bewegungen und im Zwischenhirn liegt der Hypothalamus.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Ruhe, Reiz, Schwelle, Spitze, zurück: R-R-S-D-R.",
+  "explanation": "Aus dem Ruhepotential von etwa minus 70 mV löst ein Reiz bis zum Schwellenpotential eine schnelle Depolarisation aus. Danach folgt die Repolarisation zurück Richtung Ruhepotential.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "Prä vor, post nach dem Ganglion; Sympathikus-Ganglien nahe am Rückenmark, Parasympathikus nahe am Organ.",
+  "explanation": "Die präganglionäre Faser zieht vom ZNS zum Ganglion, die postganglionäre vom Ganglion zum Organ. Sympathische Ganglien liegen im Grenzstrang nahe der Wirbelsäule, parasympathische nahe am Erfolgsorgan; die motorische Faser zieht direkt zum Skelettmuskel.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|5": {
+  "mnemonic": "Bronchien eng durch M3: Axon, Membran, Spalt, Rezeptor.",
+  "explanation": "Das Signal läuft über das Axon zur präsynaptischen Membran, Acetylcholin wird in den synaptischen Spalt ausgeschüttet und bindet am M3-Rezeptor der Bronchialmuskulatur. Alpha-2 gehört zum Sympathikus.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial1_NS_Langer.pdf, Seite 1",
+  "quote": "Parasympathikus ACh und M-Rezeptoren meistens M3"
+ },
+ "1|6": {
+  "mnemonic": "Beta-1 = 1 Herz: Axon, Membran, Spalt, Beta-1.",
+  "explanation": "Die Erregung läuft über das efferente sympathische Axon zur präsynaptischen Membran, Noradrenalin gelangt in den synaptischen Spalt und aktiviert am Herzen Beta-1-Rezeptoren, die die Frequenz steigern.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|7": {
+  "mnemonic": "Alpha-1 zieht zu: Gefäße eng.",
+  "explanation": "Über Axon und präsynaptische Membran wird Noradrenalin in den synaptischen Spalt freigesetzt und aktiviert Alpha-1-Rezeptoren der Gefäßmuskulatur, was zur Kontraktion führt. Beta-1 wirkt am Herzen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|8": {
+  "mnemonic": "Schmerz reist von außen nach innen: Nozizeptor, peripherer Nerv, zentrale Bahn.",
+  "explanation": "Nozizeptoren sind freie Nervenendigungen in der Peripherie, die Schmerz über periphere Nervenfasern zum Rückenmark leiten. Von dort zieht die zentrale Schmerzbahn zum Thalamus und Cortex.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

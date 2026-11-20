@@ -1,0 +1,196 @@
+{
+ "0|1": {
+  "mnemonic": "Infarkt-Trias: stolperndes Herz, nasse Lunge, ST verschoben.",
+  "explanation": "Starke ST-Strecken-Veränderungen im EKG sind typisch für einen Myokardinfarkt. Extrasystolen entstehen durch das geschädigte Myokard, Rasselgeräusche über der Lunge zeigen einen Rückstau bei akuter Linksherzschwäche als Infarktfolge.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Hoher Druck, große Kammer, Puste weg: das Herz ist insuffizient.",
+  "explanation": "Langjährig hoher Blutdruck führt zur Überlastung und Dilatation der linken Kammer. Atemnot und schnelle Ermüdbarkeit passen zur Herzinsuffizienz. Das unauffällige EKG spricht gegen Koronarinsuffizienz oder Rhythmusstörungen, fehlende Entzündungszeichen gegen eine Myokarditis.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Gleichzeitig erregt heißt: Vorhof drückt gegen eine geschlossene Trikuspidalklappe.",
+  "explanation": "Beim AV-Knoten-Rhythmus werden Vorhof und Kammer etwa gleichzeitig erregt. Der Vorhof kontrahiert dann gegen die geschlossene Trikuspidalklappe, das Blut staut sich zurück und die Halsvene pulsiert sichtbar. Aussage e ist deshalb nicht zu erwarten.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Magen und träge Schilddrüse lassen den Druck in Ruhe.",
+  "explanation": "Magengeschwüre beeinflussen den Blutdruck nicht. Eine Hypothyreose ist keine typische Hochdruckursache, klassisch treibt eher die Überfunktion den Druck. Phäochromozytom, Arteriosklerose und Nierenarterienstenose erhöhen den Blutdruck dagegen typischerweise.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Enge Aortenklappe und Fieber: wenig raus, weite Gefäße, Druck fällt.",
+  "explanation": "Bei einer Aortenklappenstenose kann die Kammer nur wenig Blut auswerfen, der Druck in der Peripherie sinkt. Fieber erweitert die Hautgefäße und führt über Schwitzen zu Volumenverlust. Hypervolämie und Schilddrüsenüberfunktion erhöhen eher den Blutdruck.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Rechts staut sich in den Körper: Hals, Bauch, Beine.",
+  "explanation": "Bei Rechtsherzinsuffizienz staut sich das Blut vor dem rechten Herzen in den Körpervenen zurück: sichtbare Halsvenenstauung und Stauungsorgane wie die Stauungsgastritis. Atemnot und Rasselgeräusche sind typisch für den Rückstau in die Lunge bei Linksherzinsuffizienz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Unmittelbar zu ist zu: Thrombus oder Spasmus verschließt die Koronarie.",
+  "explanation": "Ein Infarkt entsteht unmittelbar, wenn eine Koronararterie verschlossen wird, meist durch Thrombose auf einer Koronarsklerose, seltener durch einen Koronarspasmus. Hypercholesterinämie, Rauchen und Bewegungsmangel sind nur Risikofaktoren auf lange Sicht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Links akut: Infarkt schwächt, Krise überlastet.",
+  "explanation": "Ein Herzinfarkt schädigt die Muskulatur der linken Kammer, eine hypertensive Krise überlastet sie durch plötzlich sehr hohe Nachlast. Beides kann akut zum Linksherzversagen führen. Eine Lungenembolie belastet dagegen das rechte Herz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Kardiogen heißt vom Herzen: Infarkt und Druckabfall.",
+  "explanation": "Beim kardiogenen Schock versagt die Pumpleistung des Herzens, meist nach einem großen Myokardinfarkt, und der systolische Blutdruck fällt stark ab. Initial werden die peripheren Gefäße eng gestellt, bei Zentralisation wird die Niere schlechter durchblutet.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Endokrin = Hormone: Cortisol (Cushing) und Schilddrüsenhormon (heißer Knoten).",
+  "explanation": "Eine endokrine Hypertonie entsteht durch Hormonüberschuss: beim Cushing-Syndrom durch Cortisol, beim heißen Schilddrüsenknoten durch zu viel Schilddrüsenhormon. Arteriosklerose und Kochsalz sind keine hormonellen Ursachen, Gastrin beeinflusst den Blutdruck nicht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Paroxysmal = plötzlich: Anfall mit Herzrasen über 120.",
+  "explanation": "Paroxysmal bedeutet anfallsartig, plötzlich beginnend und endend. Bei paroxysmalen supraventrikulären Tachykardien kommt es anfallsweise zu Herzfrequenzen über etwa 120 Schlägen pro Minute, ausgelöst oberhalb der Kammern.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Herzinfarkt zeigt sich im EKG, das Gefäß in der Angiographie.",
+  "explanation": "Ein Koronarverschluss lässt sich im EKG an typischen Veränderungen (z.B. ST-Hebung) erkennen. Die Koronarangiographie stellt die verschlossene Arterie direkt mit Kontrastmittel dar. Perkussion, Auskultation und Blutdruckmessung können den Verschluss nicht nachweisen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Sekundär ist Überfunktion, nicht Unterfunktion: Hypothyreose fällt raus.",
+  "explanation": "Nierenarterienstenose, Conn-Syndrom (Aldosteron), Phäochromozytom (Katecholamine) und Cushing-Syndrom (Cortisol) sind klassische Ursachen einer sekundären Hypertonie. Die Hypothyreose gehört nicht zu diesen typischen Ursachen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Akut heißt: die Reserve reicht nicht mehr.",
+  "explanation": "Bei akuter Herzinsuffizienz können die Kompensationsmechanismen den Sauerstoffbedarf nicht mehr decken. Eine Frequenzsteigerung belastet das kranke Herz zusätzlich, Klappenfehler können eine Herzinsuffizienz verursachen, und nicht jede Atemnot ist kardial bedingt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Links staut in die Lunge: Ödem und blaue Lippen.",
+  "explanation": "Bei Linksherzinsuffizienz staut sich das Blut in die Lunge zurück. Es entsteht ein Lungenödem, der Gasaustausch verschlechtert sich und es kommt zur Zyanose an den Lippen. Halsvenenstauung und Aszites gehören zur Rechtsherzinsuffizienz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Ektop = nicht am Sinus; nomotop = am Sinus, also nicht supraventrikulär oder ventrikulär.",
+  "explanation": "Falsch ist a: Ektope Störungen entstehen außerhalb des Sinusknotens, also in sekundären oder tertiären Zentren. Falsch ist b: Nomotope Störungen gehen vom Sinusknoten aus; die Einteilung in supraventrikulär und ventrikulär gilt für ektope Störungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "ACS = akut und instabil: instabile Angina, NSTEMI, STEMI.",
+  "explanation": "Zum akuten Koronarsyndrom zählen instabile Angina pectoris, NSTEMI und STEMI, also akut lebensbedrohliche Durchblutungsstörungen des Herzens. Die stabile Angina pectoris tritt dagegen nur reproduzierbar bei Belastung auf und gehört nicht dazu.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Nach dem Infarkt: Gefäß offen halten (Stent) und Plättchen bremsen.",
+  "explanation": "Ein Stent hält die verengte Koronararterie mechanisch offen. Thrombozytenaggregationshemmer wie ASS verhindern, dass sich erneut ein Gerinnsel bildet. Paracetamol, Thiazide und MAO-Hemmer schützen nicht vor einem Reinfarkt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Herzschwäche nicht anpeitschen: kein Alpha-Sympathomimetikum, ASS ist kein Herzmittel.",
+  "explanation": "Sympathomimetika erhöhen über Vasokonstriktion die Nachlast und sind bei chronischer Herzinsuffizienz kontraindiziert. ASS hemmt nur die Plättchen und verbessert die Herzinsuffizienz nicht. ACE-Hemmer, Betablocker und Diuretika sind dagegen Standardtherapie.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "kontrainduziert bei Hypertonie, chronische Herzinsuffizienz"
+ },
+ "0|20": {
+  "mnemonic": "Ödeme raus: Thiazid oder Schleife.",
+  "explanation": "Zur Ausschwemmung von Ödemen werden Diuretika wie Thiazide und Schleifendiuretika (Furosemid, Torasemid) eingesetzt. Sie vermindern das Plasmavolumen und wirken kräftig genug. Aldosteronantagonisten und kaliumsparende Mittel wirken nur schwach diuretisch.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "Ödem-Ausschwemmung (Niereninsuffizienz) Verschiebungen des Elektrolythaushalts Thiazide Furosemid Torasemid"
+ },
+ "0|21": {
+  "mnemonic": "ACE-Hemmer: Gefäße weit, aber nur leicht harntreibend.",
+  "explanation": "ACE-Hemmer blockieren die Bildung von Angiotensin II, wirken dadurch gefäßerweiternd und dämpfen leicht den Sympathikus. Diuretisch wirken sie nur leicht. Sie senken die Nachlast und wirken organprotektiv. Eine starke diuretische Wirkung haben sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "RAAS-Wirkungen (+ gering Sympathikus) → Vasodilatation, leicht diuretisch"
+ },
+ "0|22": {
+  "mnemonic": "Plättchen bremsen: ASS und Clopidogrel. Thrombin- und Fibrinmittel greifen anders an.",
+  "explanation": "ASS hemmt die Cyclooxygenase der Thrombozyten, Clopidogrel blockiert den ADP-Rezeptor: Beide hemmen direkt die Plättchenaggregation. Fibrinolytika lösen Fibrin auf, Thrombinhemmer greifen in die Gerinnungskaskade ein, Statine senken Cholesterin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|23": {
+  "mnemonic": "Asthma plus Betablocker: Bronchien machen dicht.",
+  "explanation": "Betablocker können über die Blockade von Beta-2-Rezeptoren an den Bronchien eine Bronchokonstriktion auslösen. Bei Asthma sind sie deshalb nicht indiziert, obwohl sie bei tachykarden Rhythmusstörungen sonst wirken.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 2",
+  "quote": "(nicht bei Asthma verwenden!)"
+ },
+ "0|24": {
+  "mnemonic": "Herzschwäche braucht Entlastung, nicht ASS.",
+  "explanation": "Diuretika, AT1-Antagonisten, ACE-Hemmer und Herzglykoside entlasten das Herz oder stärken seine Pumpkraft und werden bei Herzinsuffizienz eingesetzt. ASS hemmt nur die Thrombozytenaggregation und ist keine Therapie der Herzinsuffizienz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|25": {
+  "mnemonic": "Digoxin und Digitoxin: gleich am Herzen, verschieden im Körper.",
+  "explanation": "Digoxin und Digitoxin wirken am Herzen gleich, unterscheiden sich aber in Kinetik: Digoxin wird über die Niere, Digitoxin über die Leber ausgeschieden und hat eine viel längere Halbwertszeit. Wegen geringer therapeutischer Breite sind sie bei Herzinsuffizienz nicht mehr erste Wahl.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Na-Beta-Ka-Ca: I, II, III, IV.",
+  "explanation": "Die Einteilung nach Vaughan Williams: Klasse I Natriumkanalblocker, Klasse II Betablocker, Klasse III Kaliumkanalblocker, Klasse IV Calciumantagonisten.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 2",
+  "quote": "neg. inotrop, neg. chronotrop Gruppe II Antiarrhythmika"
+ },
+ "1|2": {
+  "mnemonic": "Captopril RAAS, Prazosin Gefäß, Propranolol Herz, Furosemid Niere, Clonidin Kopf.",
+  "explanation": "Captopril hemmt ACE im RAA-System, Prazosin blockiert Alpha-1-Rezeptoren an den Gefäßen, Propranolol blockiert Beta-Rezeptoren am Herzen, Furosemid wirkt an der Henle-Schleife der Niere, Clonidin aktiviert zentrale Alpha-2-Rezeptoren.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "blocken α1-Rezeptoren und damit die Vasokonstriktion durch den Sympathikus"
+ },
+ "1|3": {
+  "mnemonic": "Endungen verraten es: -olol Betablocker, -sartan AT1, -pril ACE, -thiazid Diuretikum.",
+  "explanation": "Metoprolol ist ein selektiver Beta-1-Blocker, Irbesartan ein AT1-Antagonist, Hydrochlorothiazid ein Diuretikum, Verapamil ein Calciumkanalblocker und Captopril ein ACE-Hemmer.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "blocken AT1 = Angiotensin II-Rezeptoren"
+ },
+ "1|4": {
+  "mnemonic": "Nitrate entlasten vorne und hinten, Ca und Beta sparen Sauerstoff.",
+  "explanation": "Nitrate erweitern über NO die Gefäße und senken Vor- und Nachlast. Calciumantagonisten und Betablocker senken über Frequenz und Kontraktionskraft bzw. Gefäßweitstellung vor allem den Sauerstoffbedarf des Herzens.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "Vorlast und Nachlast und dadurch weniger O2-Bedarf des Herzens"
+ },
+ "1|5": {
+  "mnemonic": "Fett, Faser, Fissur, Fibrin-Pfropf.",
+  "explanation": "Zuerst lagern sich Lipide ein, dann bildet sich eine fibröse Plaque mit dünner Deckplatte. Reißt diese ein, entsteht eine ulzerierte Plaque, an der sich schließlich ein Thrombus bildet, der das Gefäß verschließen kann.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|6": {
+  "mnemonic": "Essenziell heißt Ursache unklar, das Alter erklärt das nicht.",
+  "explanation": "Aussage 1 stimmt: Bei essenzieller Hypertonie ist keine Ursache bekannt. Aussage 2 stimmt auch, sie zeigt sich meist erst im mittleren Lebensalter. Das späte Auftreten erklärt aber nicht, warum die Ursache unbekannt ist, also ist die Verknüpfung falsch.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

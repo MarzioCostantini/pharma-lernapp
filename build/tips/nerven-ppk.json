@@ -1,0 +1,201 @@
+{
+ "0|1": {
+  "mnemonic": "Analgetika lindern Schmerz, nicht die Psyche.",
+  "explanation": "Psychopharmaka wirken auf Stimmung, Antrieb oder Denken, wie Antidepressiva, Tranquillantien, Neuroleptika und Analeptika. Analgetika sind Schmerzmittel und gehören nicht dazu.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Neuroleptika blocken Dopamin, deshalb drohen Parkinson-Symptome.",
+  "explanation": "Neuroleptika sind Dopamin-Antagonisten, vor allem an D2-Rezeptoren. Die Blockade im nigrostriatalen System kann ein Parkinson-Syndrom als Nebenwirkung auslösen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Benzos: SAMS – sedierend, anxiolytisch, muskelrelaxierend, antikonvulsiv; nicht entzündungshemmend.",
+  "explanation": "Benzodiazepine verstärken die GABA-Wirkung und wirken dadurch angstlösend, beruhigend, schlaffördernd, krampflösend und muskelentspannend. Eine antiphlogistische Wirkung haben sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 1",
+  "quote": "anxiolytisch Benzodiazepine Sedativ verstärken"
+ },
+ "0|4": {
+  "mnemonic": "Zentral entspannen heißt GABA verstärken.",
+  "explanation": "Zentrale Muskelrelaxantien wie Benzodiazepine oder Baclofen verstärken die hemmende GABA-Wirkung im ZNS bzw. sind GABA-Agonisten und senken so den Muskeltonus.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 1",
+  "quote": "Benzodiazepine Sedativ verstärken (ndo zation- nypnotisch GABA-Wirkung"
+ },
+ "0|5": {
+  "mnemonic": "Lokalanästhetika enden auf -cain.",
+  "explanation": "Lokalanästhetika wie Procain und Lidocain blockieren Natriumkanäle in den Nervenfasern und unterbrechen so die Schmerzleitung. Halothan ist ein Inhalationsnarkotikum, ASS und Paracetamol sind Analgetika.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 1",
+  "quote": "anâsthesie sens. fasern (Nat-Kanal- Blocker"
+ },
+ "0|6": {
+  "mnemonic": "Pethidin ist ein Opioid: Es wirkt am Opioidrezeptor, nicht an der COX.",
+  "explanation": "Pethidin ist ein synthetisches Opioid und wirkt zentral über Opioidrezeptoren. Indometacin, Ibuprofen, ASS und Diclofenac sind NSAR und hemmen die Cyclooxygenase.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Coxibe = COX-2-ibe: Der Name verrät das Ziel.",
+  "explanation": "Coxibe wie Celecoxib hemmen selektiv die Cyclooxygenase 2. Salicylate und Oxicame hemmen beide COX-Isoformen, Opioide und Glukokortikoide wirken auf anderem Weg.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "NSAR: Das A steht für antiphlogistisch – ASS und Diclofenac ja, Paracetamol nein.",
+  "explanation": "ASS und Diclofenac sind nichtsteroidale Antirheumatika und hemmen die Prostaglandinbildung peripher, daher wirken sie entzündungshemmend. Paracetamol und Opiate haben praktisch keine antiphlogistische Wirkung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Indirekt heißt: nicht selbst andocken, sondern mehr Noradrenalin in den Spalt bringen.",
+  "explanation": "Indirekte Sympathomimetika wie Amphetamin oder Ephedrin setzen Noradrenalin frei oder hemmen seine Wiederaufnahme. Dadurch steigt die Noradrenalin-Konzentration im synaptischen Spalt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Amitriptylin macht müde: trizyklisch und dämpfend.",
+  "explanation": "Amitriptylin ist ein trizyklisches Antidepressivum, das die Wiederaufnahme von Noradrenalin und Serotonin hemmt. Durch zusätzliche Blockade von Histamin- und anderen Rezeptoren wirkt es deutlich sedierend.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Depression braucht mehr Noradrenalin, nicht weniger.",
+  "explanation": "Bei Depression besteht ein Mangel an Noradrenalin und Serotonin, daher würden Noradrenalin-Antagonisten die Symptomatik verschlechtern. Wiederaufnahmehemmer, Lichttherapie, Schlafentzug und EKT werden eingesetzt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Depression: zu wenig Stimmungsmacher; Schizophrenie: zu viel Dopamin, also Neuroleptika.",
+  "explanation": "Die Depression wird mit einem Mangel an Noradrenalin und Serotonin erklärt. Schizophrenie geht mit einem Dopamin-Überschuss einher und wird mit Neuroleptika (Dopamin-Antagonisten) behandelt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Parkinson = Schüttellähmung: Zittern trotz steifer Muskeln.",
+  "explanation": "Morbus Parkinson wird klassisch als Schüttellähmung (Paralysis agitans) bezeichnet. Ursache ist der Untergang dopaminerger Neurone der Substantia nigra, betroffen sind die Basalganglien, nicht Pyramidenbahn oder Cortex.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Parkinson-Waage: Dopamin zu leicht, Acetylcholin zu schwer – L-Dopa gleicht aus.",
+  "explanation": "Durch Dopaminmangel überwiegt Acetylcholin in den Basalganglien. Levodopa ersetzt Dopamin und bessert die Minussymptome wie Akinese; Anticholinergika helfen eher bei Tremor und Rigor.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Alzheimer: Acetylcholin fehlt, also Abbau hemmen.",
+  "explanation": "Bei Alzheimer gehen zuerst cholinerge, später auch glutamaterge Neurone zugrunde. Therapeutisch werden Acetylcholinesterase-Hemmer eingesetzt; die Plaques liegen vor allem in der Hirnrinde, nicht im Hirnstamm.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Hirnorganisch heißt: Das Hirn selbst ist verletzt oder schlecht durchblutet.",
+  "explanation": "Ein hirnorganisches Psychosyndrom entsteht durch direkte Schädigung des Gehirns, etwa durch Trauma oder akute Durchblutungsstörungen. Extrakranielle Prozesse, Schlafbedürfnis oder normale Plastizität sind keine Ursachen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "MS: Multiple Schübe, sichtbar im MRT.",
+  "explanation": "Die MS verläuft schubförmig oder chronisch-progredient, die Entmarkungsherde in der weißen Substanz lassen sich am besten im MRT darstellen. Sie beginnt meist im jungen Erwachsenenalter und wird nicht antibiotisch behandelt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "MS kann alles: sehen, fühlen, bewegen – keine Vorliebe nur fürs Fühlen.",
+  "explanation": "Falsch ist d: Bei MS treten je nach Lage der Herde sehr vielfältige Ausfälle auf, motorische, sensible und Sehstörungen, nicht vorzugsweise sensible. Autoimmune Zerstörung der Oligodendrozyten, Glianarben und Kortison im Schub sind zutreffend.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Schizophrenie: Dopamin blocken, zum Beispiel mit Haloperidol, einem Butyrophenon.",
+  "explanation": "Schizophrenie wird mit Neuroleptika behandelt, die als Dopamin-Antagonisten wirken. Butyrophenone wie Haloperidol sind eine klassische Gruppe davon; Lithium, Johanniskraut und MAO-Hemmer sind Mittel gegen affektive Störungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Schizophrenie: Dopamin zu viel, Glutamat aus dem Takt.",
+  "explanation": "Die Dopamin-Hypothese erklärt vor allem die Positivsymptome durch Überaktivität dopaminerger Bahnen. Zusätzlich gilt eine Unterfunktion glutamaterger NMDA-Signale als Mitursache.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Rechts gelähmt, Sprache weg: Der Schaden sitzt links.",
+  "explanation": "Plötzliche Sprachstörung mit Halbseitenlähmung bei erhaltenem Bewusstsein spricht für einen Schlaganfall. Da die Bahnen kreuzen und das Sprachzentrum meist links liegt, ist die linke Hirnhälfte betroffen; ASS wäre vor Ausschluss einer Blutung gefährlich.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "TIA = Schlaganfall auf Probe: gleiche Symptome, aber vorbei innerhalb von 24 Stunden.",
+  "explanation": "Eine TIA zeigt typische Schlaganfallsymptome wie Sprachstörung oder Lähmung eines Arms. Die Symptome bilden sich definitionsgemäß innerhalb von 24 Stunden, meist schon nach Minuten, vollständig zurück.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|23": {
+  "mnemonic": "Hämorrhagisch heißt Blutung: Etwas muss reißen.",
+  "explanation": "Ein hämorrhagischer Schlaganfall entsteht durch das Platzen eines Hirngefäßes, etwa einer Zerebralarterie oder eines Aneurysmas. Thrombosen und Embolien verursachen dagegen ischämische Infarkte.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|24": {
+  "mnemonic": "REM: Rapid Eye Movement, das Hirn ist hellwach, der Körper schlaff.",
+  "explanation": "Falsch ist c: Im REM-Schlaf sind die Neurone des Gehirns sehr aktiv, das EEG ähnelt dem Wachzustand. Gleichzeitig ist der Muskeltonus stark herabgesetzt, und die REM-Phasen werden gegen Morgen länger.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|25": {
+  "mnemonic": "Migräne-Duo: Triptan gegen den Schmerz, MCP gegen die Übelkeit.",
+  "explanation": "Triptane sind Serotonin-Agonisten und wirksam bei schweren Migräneattacken. Metoclopramid lindert Übelkeit und verbessert die Aufnahme der Schmerzmittel; Licht verschlimmert die Beschwerden, eine erbliche Komponente ist bekannt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|26": {
+  "mnemonic": "Trigeminus-Blitz: einseitig, anfallsartig, meist im Ober- und Unterkiefer.",
+  "explanation": "Die Trigeminusneuralgie verursacht blitzartige, einseitige Schmerzattacken, meist im zweiten und dritten Ast (Nervus maxillaris und mandibularis). Frauen sind häufiger betroffen, Mittel der Wahl ist Carbamazepin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|27": {
+  "mnemonic": "Epilepsie bremsen: Natrium blockieren oder GABA erhalten.",
+  "explanation": "Antiepileptika hemmen den Natrium-Einstrom (Na-Kanalblocker) oder verstärken die GABA-Wirkung, zum Beispiel indem sie den Abbau von GABA hemmen. So wird die unkontrollierte Erregung der Nervenzellen gedämpft.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 8",
+  "quote": "→ hemmen Nat-Einstrom oder verstärken GABA-Wirkung"
+ },
+ "0|28": {
+  "mnemonic": "Pilocarpin macht die Pupille eng und lässt das Kammerwasser abfließen.",
+  "explanation": "Pilocarpin ist ein Parasympathomimetikum, das die Pupille verengt und so den Abfluss des Kammerwassers verbessert. Dadurch sinkt der Augeninnendruck beim Glaukom.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 10",
+  "quote": "Parasympathomimetika - Cholinergika *Hypotonie/Schock * Pilocarpin bi Glauhom"
+ },
+ "0|29": {
+  "mnemonic": "Atropin-Tropfen: Pupille weit, Licht blendet, Nähe verschwimmt.",
+  "explanation": "Zur Untersuchung werden Parasympatholytika wie Atropin oder Tropicamid als Mydriatika getropft. Sie weiten die Pupille und lähmen den Ziliarmuskel, daher Lichtempfindlichkeit und Akkommodationsstörung.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 10",
+  "quote": "* Dysmenorrhoe * Atropin 2B. Mydriatikum"
+ },
+ "1|1": {
+  "mnemonic": "A-E-T-A: Analgesie, Exzitation, Toleranz, Asphyxie.",
+  "explanation": "Die klassischen Narkosestadien laufen in der Reihenfolge Analgesie, Exzitation, Toleranz und Asphyxie ab. Ein Prodromalstadium gehört nicht zu den Narkosestadien.",
+  "origin": "skript",
+  "source": "Skript: Dozent Zeichnung.docx, Bild 9",
+  "quote": "1. Analgesie-Stadium (für kleine OPs) 2. Exzitationsstadium"
+ },
+ "1|2": {
+  "mnemonic": "Von oben nach unten: Rinde denkt, Hypothalamus heizt, Medulla bricht, Nerv betäubt, Muskel entspannt.",
+  "explanation": "Psychopharmaka wirken an der Hirnrinde, Antipyretika am Temperaturzentrum im Hypothalamus, Antiemetika am Brechzentrum der Medulla oblongata, Lokalanästhetika an Nervenästen und Parasympatholytika an der glatten Muskulatur.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Nur Schizophrenie ist psychotisch, Narziss ist Persönlichkeit, der Rest neurotisch.",
+  "explanation": "Schizophrenie zählt zu den Psychosen mit Realitätsverlust, Narzissmus ist eine Persönlichkeitsstörung. Phobie, hypochondrische Störung und Anorexia nervosa werden hier den neurotischen Störungen zugeordnet.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "0|1": {
+  "mnemonic": "Reflux? Schau rein (Endoskop) und mach die Pumpe aus (PPI).",
+  "explanation": "Ursache ist ein undichter unterer Ösophagussphinkter, nicht der Pylorus. Endoskopisch sieht man Schleimhautläsionen, und Mittel der Wahl sind Protonenpumpenhemmer wie Pantoprazol. Beschwerden nehmen eher nach dem Essen und im Liegen zu.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 74",
+  "quote": "Medikamentöse Behandlung erfolgt wie bei gastroduodenaler Ulkuskrankheit (z.B. mit Protonenpumpen-Hemmern"
+ },
+ "0|2": {
+  "mnemonic": "Paracetamol ist kein NSAR – es lässt den Magen in Ruhe.",
+  "explanation": "Ulzera entstehen durch ein Übergewicht aggressiver Faktoren: Helicobacter pylori, Stress und NSAR wie ASS oder Diclofenac, die die schützenden Prostaglandine hemmen. Paracetamol hemmt diese im Magen kaum und gilt nicht als Ulkusursache.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 75",
+  "quote": "Ein weiterer Risikofaktor ist die langfristige Einnahme von NSAR"
+ },
+ "0|3": {
+  "mnemonic": "Beleg weg = Säure weg + B12 weg (perniziöse Anämie).",
+  "explanation": "Belegzellen bilden Salzsäure und Intrinsic-Faktor. Gehen sie zugrunde, sinkt die Säureproduktion (Subazidität), und ohne Intrinsic-Faktor wird kein Vitamin B12 aufgenommen, was zur perniziösen Anämie führt.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 21",
+  "quote": "Intrinsic-Faktor zum Schutz von Vitamin B12 (bei Mangel: perniziöse Anämie)"
+ },
+ "0|4": {
+  "mnemonic": "Weniger Säure machen: Pumpe hemmen (PPI) oder Histamin blocken (H2) – Antazida puffern nur.",
+  "explanation": "Protonenpumpenhemmer und H2-Blocker hemmen die Säureproduktion in den Belegzellen direkt. Antazida neutralisieren nur bereits gebildete Säure, Parasympathomimetika würden die Sekretion sogar steigern.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 76",
+  "quote": "Beide Wirkstoffgruppen hemmen die Produktion von Magensäure durch die Belegzellen"
+ },
+ "0|5": {
+  "mnemonic": "Triple-Therapie: 1 Pumpenhemmer + 2 Antibiotika = 3 gegen Helicobacter.",
+  "explanation": "Helicobacter pylori wird mit einer Kombination aus zwei verschiedenen Antibiotika (z.B. Amoxicillin und Clarithromycin) und einem Protonenpumpenhemmer eradiziert (Tripeltherapie).",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 76",
+  "quote": "Kombination aus 2 verschiedenen Antibiotika"
+ },
+ "0|6": {
+  "mnemonic": "Duodenum-Ulkus entartet nicht – Krebsangst gilt eher dem Magenulkus.",
+  "explanation": "Typische Komplikationen eines Ulcus duodeni sind Schmerzen, Blutung, Perforation und narbige Stenose. Eine bösartige Entartung kommt beim Zwölffingerdarmgeschwür praktisch nicht vor, beim Magenulkus muss sie dagegen ausgeschlossen werden.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Steine stecken an Engstellen: am Blasenhals (Cysticus) und am Ausgang (Papille).",
+  "explanation": "Gallensteine bleiben bevorzugt an engen Stellen hängen: im Ductus cysticus beim Verlassen der Gallenblase und an der Papilla duodeni major, wo sie auch den Pankreasgang verlegen und eine Pankreatitis auslösen können.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 96",
+  "quote": "Gallensteine, die den Ductus vateri verlegen"
+ },
+ "0|8": {
+  "mnemonic": "-lithiasis = Stein, -itis = Entzündung; Stein im Gang macht gelb.",
+  "explanation": "Gallensteine können die Gallenwege verschließen und so Bilirubin und Ikterus erhöhen. Cholangitis ist die Entzündung der Gallengänge, Cholelithiasis bedeutet Gallensteinleiden. Choleretika steigern die Galleproduktion, Cholekinetika die Gallenblasenkontraktion.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 92",
+  "quote": "der Gallengänge (Cholangitis) und bei Verschluss der Gallenwege zum Ikterus führen"
+ },
+ "0|9": {
+  "mnemonic": "Kranke Leber: Gelb (Bilirubin hoch) und Blutung (Gerinnung runter).",
+  "explanation": "Bei Leberinsuffizienz wird Bilirubin schlecht ausgeschieden und steigt an, und es werden weniger Gerinnungsfaktoren und Albumin gebildet; dadurch steigt das Blutungsrisiko. Hepatitis B ist eine häufige Ursache, Transaminasen sind eher erhöht.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 91",
+  "quote": "kommt es bei einem chronischen Funktionsverlust zu einer erhöhten Blutungsneigung"
+ },
+ "0|10": {
+  "mnemonic": "Hepatitis A heilt aus – A wie akut, nie chronisch.",
+  "explanation": "Leberzirrhose entsteht vor allem durch chronische Hepatitis (B, C) und Alkohol. Hepatitis A verläuft nur akut und wird nicht chronisch, ist also keine Zirrhoseursache. Portale Hypertonie, Aszites, Varizenblutungen und Gerinnungsmangel sind typische Folgen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 90",
+  "quote": "Häufige Ursachen sind chronische Hepatitis-Infektionen und Alkoholmissbrauch"
+ },
+ "0|11": {
+  "mnemonic": "Zirrhose zeigt Spinnen und Medusa: Spider naevi und Caput medusae.",
+  "explanation": "Durch den Rückstau bei portaler Hypertonie bilden sich Umgehungskreisläufe, sichtbar als Caput medusae um den Nabel; Spider naevi sind typische Gefäßsternchen der Haut. Exophthalmus und Farbsehstörungen gehören nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 91",
+  "quote": "zu weiteren Komplikationen führt (Ösophagusvarizen, Spider navi und Caput medusae)"
+ },
+ "0|12": {
+  "mnemonic": "Chylo aus dem Darm, VLDL verteilt Fett, LDL liefert, HDL räumt auf.",
+  "explanation": "Chylomikronen entstehen in den Enterozyten aus Nahrungsfett, VLDL transportiert vor allem Triglyceride zu den Geweben. LDL liefert Cholesterin an die Zellen, HDL bringt überschüssiges zurück zur Leber. Gesamtcholesterin soll unter etwa 200 mg/dl liegen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 56",
+  "quote": "In den Zellen der Dünndarmschleimhaut (Enterozyten) entstehen aus den Nahrungsfetten"
+ },
+ "0|13": {
+  "mnemonic": "Statine stoppen die Synthese, Colestyramin klaut die Gallensäuren.",
+  "explanation": "Statine hemmen die HMG-CoA-Reduktase und damit die Cholesterinbildung in der Leber. Colestyramin bindet Gallensäuren im Darm, sodass die Leber Cholesterin für neue Gallensäuren verbraucht. Furosemid und Triamteren sind Diuretika, H2-Blocker senken Magensäure.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 100",
+  "quote": "Binden im Dünndarm Gallensäuren, erhöhen deren Ausscheidung mit dem Kot"
+ },
+ "0|14": {
+  "mnemonic": "Tödliches Quartett: dick, Zucker, Druck, Fett.",
+  "explanation": "Zum metabolischen Syndrom gehören Adipositas, Diabetes Typ 2 bzw. Insulinresistenz (meist mit Hyperinsulinämie), Bluthochdruck und Fettstoffwechselstörung (Hyperlipoproteinämie). Elektrolytstörungen gehören nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 97",
+  "quote": "Fettstoffwechselstörung (Hyperlipoproteinämie) Hypertonie Diabetes mellitus Typ 2"
+ },
+ "0|15": {
+  "mnemonic": "Ballaststoffe bringen Bewegung – zu wenig davon macht Verstopfung.",
+  "explanation": "Obstipation entsteht unter anderem durch ballaststoffarme Ernährung, Bewegungs- und Flüssigkeitsmangel. Ballaststoffreiche Kost beugt ihr also vor; die Aussage, sie führe zur Obstipation, ist falsch.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 79",
+  "quote": "ballaststoffarme Ernährung, mangelnde Bewegung"
+ },
+ "0|16": {
+  "mnemonic": "Akuter Durchfall: meist Keime, manchmal Allergie, Gift oder Arznei – und schnell vorbei.",
+  "explanation": "Akute Diarrhoe ist ein unspezifisches Symptom, meist ausgelöst durch Infektionen, aber auch durch Vergiftungen, Nahrungsmittelallergien oder Arzneimittel. Sie dauert definitionsgemäß weniger als zwei Wochen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 79",
+  "quote": "unspezifisches Symptom verschiedener Erkrankungen (z.B. Infektionen, Vergiftungen)"
+ },
+ "0|17": {
+  "mnemonic": "Reisedurchfall = E. coli; Rettung = Wasser und Salz.",
+  "explanation": "Diarrhoe bedeutet häufige flüssige Stühle. Reisediarrhoen werden oft durch enterotoxische E. coli verursacht, und die wichtigste Maßnahme ist der Ersatz von Wasser und Elektrolyten. Laxantien vermindern die Wasserrückresorption.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Hungerödem: wenig Eiweiß = wenig Sog im Blut; Therapie = Eiweiß rein.",
+  "explanation": "Bei Eiweißmangel sinkt das Albumin und damit der kolloidosmotische Druck im Blut, sodass Wasser ins Gewebe austritt. Behandelt wird durch vorsichtige Eiweißzufuhr, nicht primär mit Diuretika.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Crohn kann überall (Mund bis After) – Cortison kühlt die Entzündung.",
+  "explanation": "Morbus Crohn ist eine chronisch entzündliche Darmerkrankung, die schubweise alle Abschnitte des Verdauungstrakts befallen kann. Behandelt wird mit Entzündungshemmern wie Glukokortikoiden; Helicobacter ist keine Ursache.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 85",
+  "quote": "Antiphlogistika (Entzündungshemmer) z.B. Mesalazin, Glukokortikoide"
+ },
+ "0|20": {
+  "mnemonic": "Colitis bremsen: Entzündung dämpfen (Antiphlogistika) und Immunsystem dämpfen (Immunsuppressiva).",
+  "explanation": "Bei Colitis ulcerosa werden die Entzündungsreaktionen mit Antiphlogistika (z.B. Mesalazin, Glukokortikoide) und Immunsuppressiva (z.B. Azathioprin) gehemmt. Säurehemmer und vegetative Wirkstoffe spielen keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 85",
+  "quote": "Immunsuppressiva z.B. Azathioprin, Ciclosporin A"
+ },
+ "0|21": {
+  "mnemonic": "Divertikulitis = linke Appendizitis: Schmerz links unten im Sigma.",
+  "explanation": "Divertikulitis ist die Entzündung einer Darmausstülpung. Meist ist der Dickdarm, vor allem das Sigma, betroffen, daher Schmerzen im linken Unterbauch. Die Divertikulose ist Voraussetzung, nicht Folge; Diuretika helfen nicht.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 82",
+  "quote": "Eine Entzündung der Divertikel (Divertikulitis) geht mit Schmerzen"
+ },
+ "0|22": {
+  "mnemonic": "Sigma = S-Kurve mit Hochdruck – dort beulen Divertikel aus.",
+  "explanation": "Divertikel treten vor allem am Dickdarm auf, am häufigsten im Sigma, wo der Innendruck am höchsten ist.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 82",
+  "quote": "Ausstülpungen (Divertikeln) am Darm (v.a. am Dickdarm)"
+ },
+ "0|23": {
+  "mnemonic": "Typ 1 = Insulin null: absolut leer, früh viel Pipi.",
+  "explanation": "Beim Typ-1-Diabetes zerstören Autoimmunprozesse die Betazellen, sodass ein absoluter Insulinmangel entsteht; Polyurie ist ein frühes Leitsymptom. Er betrifft meist Junge, ist seltener als Typ 2 und wird mit Insulin behandelt.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 105",
+  "quote": "nur in unzureichenden Mengen produziert wird (absoluter Insulinmangel)"
+ },
+ "0|24": {
+  "mnemonic": "Acarbose blockiert die Zuckerschere im Darm.",
+  "explanation": "Acarbose hemmt die Alpha-Glucosidasen im Dünndarm, die Di- und Oligosaccharide zu Glucose spalten. Dadurch wird die Glucoseaufnahme verzögert; Darmerkrankungen sind eher eine Gegenanzeige.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 110",
+  "quote": "Werden diese Enzyme gehemmt, verzögert sich die Glucoseresorption aus dem Darm"
+ },
+ "0|25": {
+  "mnemonic": "Typ 2 bekommt Tabletten: Sulfonylharnstoffe und Glucosidasehemmer (Acarbose).",
+  "explanation": "Sulfonylharnstoffe steigern die Insulinfreisetzung, Alpha-Glucosidasehemmer verzögern die Zuckeraufnahme; beide sind orale Antidiabetika für Typ 2. Anionenaustauscher senken Lipide, Urikosurika Harnsäure, Glukokortikoide erhöhen den Blutzucker.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 110",
+  "quote": "Stimulieren direkt die Freisetzung von Insulin an der Bauchspeicheldrüse"
+ },
+ "0|26": {
+  "mnemonic": "Tier-Insulin = fremdes Eiweiß = Allergiegefahr.",
+  "explanation": "Insulin wird gegeben, wenn orale Antidiabetika nicht mehr ausreichen. Früher verwendete Tierinsuline konnten als Fremdeiweiß Allergien auslösen. Insulin hemmt die Lipolyse und fördert den Kaliumeinstrom in die Zellen; das Gehirn nimmt Glucose insulinunabhängig auf.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 107",
+  "quote": "Auf diese Weise werden Allergien oder Verunreinigungen gegenüber früher verwendeten"
+ },
+ "0|27": {
+  "mnemonic": "Ohne Insulin hungern die Zellen: Eiweiß und Fett werden verbrannt, Ketone entstehen.",
+  "explanation": "Bei Insulinmangel fehlt den Zellen Glucose, daher steigt der Abbau von Proteinen und Fetten, und aus Fettsäuren entstehen vermehrt Ketonkörper. Die Lipogenese ist dagegen vermindert.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 103",
+  "quote": "Protein- und Fettabbau und zur vermehrten Bildung von Ketonkörpern"
+ },
+ "0|28": {
+  "mnemonic": "Diabetes misst man am Zucker, nicht an der Leber.",
+  "explanation": "Diabetes zeigt sich in erhöhtem Blutzucker und Glucose im Urin. Harnuntersuchung, Nüchternblutzucker, Glukosetoleranztest und HbA1c erfassen den Zucker; Leberwerte haben damit nichts zu tun.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 103",
+  "quote": "gekennzeichnet durch eine Hyperglykämie (erhöhter Blutglucosespiegel) und einer daraus folgenden Glucosurie"
+ },
+ "0|29": {
+  "mnemonic": "Zucker zerfrisst Nerven und Muskeln: Neuropathie und Schwäche.",
+  "explanation": "Langfristig schädigt der Diabetes Gefäße und Nerven (Neuropathien). Durch Glucosemangel der Zellen und Proteinabbau entsteht Muskelschwäche. Die Lipolyse ist bei Insulinmangel gesteigert, und statt Anurie tritt Polyurie auf.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 111",
+  "quote": "Mikroangiopathien (Gefäßschäden mit Durchblutungsstörungen) und Neuropathien (Nervenschädigungen)"
+ },
+ "0|30": {
+  "mnemonic": "Diabetes: B-Zellen schwach, Zucker im Harn.",
+  "explanation": "Diabetes beruht auf einer Unterfunktion der B-Zellen bzw. Insulinresistenz; die Hyperglykämie führt zur Glucosurie. Typisch sind hyperosmolares Koma, Acetongeruch und Azidose, nicht Hypoosmolarität oder Alkalose.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 103",
+  "quote": "Hyperglykämie (erhöhter Blutglucosespiegel) und einer daraus folgenden Glucosurie"
+ },
+ "0|31": {
+  "mnemonic": "Insulin schlucken? Nein – der Magen verdaut es wie ein Steak.",
+  "explanation": "Insulin ist ein Peptid und würde von Pepsin und Trypsin im Verdauungstrakt zerstört, daher wird es parenteral gegeben. Die übrigen Aussagen zu Typ-1-Substitution, Diät, Sulfonylharnstoffen und Glitazonen sind korrekt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|32": {
+  "mnemonic": "Typ 2: Metformin als Basis, Glibenclamid als Insulin-Antreiber.",
+  "explanation": "Metformin (Biguanid) ist das Basismedikament beim Typ-2-Diabetes, Glibenclamid (Sulfonylharnstoff) steigert die Insulinfreisetzung. Glukokortikoide erhöhen den Blutzucker, Beta-2-Mimetika und Statine sind keine Antidiabetika.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 109",
+  "quote": "Erschweren die Resorption von Glucose im Darm und verbessern die Insulinempfindlichkeit"
+ },
+ "0|33": {
+  "mnemonic": "Diabetes trifft die kleinen Gefäße: Auge (Retina) und Niere.",
+  "explanation": "Diabetes schädigt die kleinen Gefäße (Mikroangiopathie), besonders in der Netzhaut (Retinopathie) und in den Nieren (Nephropathie). Gallensteine, Hypokaliämie und Hypotonie sind keine typischen Diabetesfolgen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 111",
+  "quote": "Im Auge Netzhautveränderungen, Erblindung In den Nieren Glomerulussklerose"
+ },
+ "1|1": {
+  "mnemonic": "Glossa = Zunge, Stoma = Mund, Gaster = Magen, -itis = Entzündung.",
+  "explanation": "Die Fachbegriffe leiten sich aus dem Griechischen ab: Glossitis (Zunge), Stomatitis (Mund), Gastritis (Magen), Appendizitis (Wurmfortsatz) und Oesophagitis (Speiseröhre).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "PPI stoppt die Pumpe, Antacida puffern, H2 blockt Histamin, Prokinetika schieben an.",
+  "explanation": "PPI hemmen die H+/K+-ATPase, Antazida neutralisieren Säure, H2-Antagonisten blockieren kompetitiv Histamin an den Belegzellen, und Prokinetika fördern die Peristaltik.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 76",
+  "quote": "PPI hemmen die H+/K+-ATPase in den Belegzellen"
+ },
+ "1|3": {
+  "mnemonic": "Loperamid stopft, Anthrachinon treibt, Sucralfat deckt, Antibiotika jagen, Enzyme ersetzen.",
+  "explanation": "Loperamid hemmt die Darmmotilität bei Diarrhoe, Anthrachinone wirken abführend bei Obstipation, Sucralfat schützt die Schleimhaut, Helicobacter wird mit Antibiotika plus Omeprazol eradiziert, und Pankreasinsuffizienz wird mit Enzymersatz behandelt.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 80",
+  "quote": "Motilitätshemmer z.B. das Opioid Loperamid"
+ },
+ "1|4": {
+  "mnemonic": "-tidin = H2, -prazol = Pumpe, Pirenzepin = Parasympathikus aus, Metoclopramid = Motor an.",
+  "explanation": "Cimetidin ist ein H2-Antagonist, Omeprazol ein Protonenpumpenhemmer, Pirenzepin ein Parasympatholytikum, Aluminiumhydroxid ein Antazidum und Metoclopramid ein Prokinetikum.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 76",
+  "quote": "Anticholinerga (Parasympatholytika) z.B. Pirenzepin"
+ },
+ "1|5": {
+  "mnemonic": "Viel Wasser im Darm macht Durchfall, nicht Verstopfung – nur der Grund stimmt.",
+  "explanation": "Aussage 1 ist falsch: Vermehrte Sekretion von Wasser und Elektrolyten ins Darmlumen führt zu Durchfall. Aussage 2 ist für sich richtig, denn dabei wird die Resorptionskapazität der folgenden Darmabschnitte überschritten.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

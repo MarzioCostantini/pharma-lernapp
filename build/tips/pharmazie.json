@@ -1,0 +1,292 @@
+{
+ "0|1": {
+  "mnemonic": "Merke: Pharmazie macht das Mittel, die Klinik prüft den Menschen.",
+  "explanation": "Die Pharmazie befasst sich laut Skript mit Gewinnung, Entwicklung, Prüfung, Herstellung und Abgabe von Arzneimitteln, also auch mit Galenik und Rezeptur. Die klinische Untersuchung eines Patienten nach Einnahme ist dagegen eine ärztlich-klinische Aufgabe.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 8",
+  "quote": "die sich mit der Gewinnung, Wirkung, Entwicklung,"
+ },
+ "0|2": {
+  "mnemonic": "Galenik gestaltet die Form – was der Körper ausscheidet, ist Kinetik.",
+  "explanation": "Die Galenik befasst sich mit Herstellung und Prüfung der Darreichungsformen (Löslichkeit, Stabilität, Grundlagen, Freisetzung). Die Ausscheidung eines Wirkstoffs gehört zur Pharmakokinetik, also zu dem, was der Körper mit dem Stoff macht.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 12",
+  "quote": "Die Galenik beschäftigt sich mit der Herstellung der verschiedenen"
+ },
+ "0|3": {
+  "mnemonic": "Pharmazeutische Phase = AZ: Applikation und Zerfall – bevor das Blut etwas merkt.",
+  "explanation": "Im Phasenschema des Skripts umfasst die pharmazeutische Phase die Applikation sowie Zerfall der Arzneiform, Auflösung und Freisetzung des Wirkstoffs. Resorption, Plasmaeiweißbindung und Metabolisierung gehören bereits zur pharmakokinetischen Phase.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 27",
+  "quote": "Auflösung der Wirkstoffe und deren Freisetzung"
+ },
+ "0|4": {
+  "mnemonic": "Pulver, Granulat, Tablette, Dragee, Kapsel – alles fest, nichts fließt.",
+  "explanation": "Das Skript führt Pulver, Granulate, Tabletten, Dragees und Kapseln unter den festen Arzneiformen. Sie unterscheiden sich sonst in Applikationsort, Hilfsstoffen und Magensaftresistenz, gemeinsam ist nur der feste Aggregatzustand.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 16",
+  "quote": "sind feste Arzneiformen für die orale, vaginale, pulmonale oder rektale Applikation."
+ },
+ "0|5": {
+  "mnemonic": "Tablette wird gewogen, gebrochen, zerfallen lassen – aber nicht sterilisiert.",
+  "explanation": "Das Arzneibuch verlangt für Tabletten Prüfungen auf Gleichförmigkeit von Masse und Gehalt, Bruchfestigkeit und Zerfall. Sterilität wird nur bei Implantationstabletten gefordert, nicht bei oralen Tabletten.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 16",
+  "quote": "Gleichförmigkeit von Masse und Gehalt"
+ },
+ "0|6": {
+  "mnemonic": "Binden und Bremsen bestimmen das Tempo der Wirkung.",
+  "explanation": "Bindemittel halten die Tablette zusammen und Gegensprengmittel verhindern laut Skript den schnellen Zerfall, etwa bei Lutschtabletten. Beide steuern damit Zerfall und Wirkstofffreigabe und beeinflussen die Wirkung direkt, anders als Aroma- oder Füllstoffe.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 13",
+  "quote": "Gegensprengmittel: verhindern den schnellen Zerfall von Tabletten"
+ },
+ "0|7": {
+  "mnemonic": "Trockene Tablette braucht keinen Keimschutz – Konservierung nur, wo Wasser ist.",
+  "explanation": "Tabletten bestehen laut Skript aus Wirkstoffen und Hilfsstoffen wie Binde-, Spreng-, Füll- und Gleitmitteln, aber ohne Konservierungsmittel. Als trockene Arzneiform bieten sie Mikroorganismen kaum Wachstumsbedingungen.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 13",
+  "quote": "Wirkstoffen und (meist auch) Hilfsstoffen (aber keinen Konservierungsmitteln) besteht."
+ },
+ "0|8": {
+  "mnemonic": "Dragee = Zuckermantel für Geschmack und Farbe, nicht für Langzeitwirkung.",
+  "explanation": "Dragees sind Tabletten mit speziell geformtem Kern und vielschichtigem Zuckerüberzug, gut schluckbar und farblich kennzeichenbar. Für eine Retardierung eignen sich dagegen besonders Matrixtabletten, Pellets oder osmotische Systeme.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 14",
+  "quote": "Dragées: Tablette mit Zuckerüberzug (bis zu 50 Schichten), besitzen einen speziell geformten"
+ },
+ "0|9": {
+  "mnemonic": "Matrix = Gerüst: der Wirkstoff sitzt im Klettergerüst und kommt langsam heraus.",
+  "explanation": "Bei Matrixtabletten ist der Arzneistoff in ein polymeres Gerüst aus verdaulichen oder unverdaulichen Hilfsstoffen eingebettet. Aus diesem Strukturgerüst wird er verlangsamt freigesetzt.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "Matrixtabletten: die Arzneistoffe sind in ein polymeres Gerüst (aus verdaulichen oder"
+ },
+ "0|10": {
+  "mnemonic": "Halbfest im Buch: Salbe, Creme, Gel, Paste – das Liniment fehlt.",
+  "explanation": "Als halbfeste Arzneiformen nennt das Arzneibuch laut Skript nur Salben, Cremes, Gele und Pasten. Linimente (Einreibungen) sind nicht im Arzneibuch beschrieben.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 18",
+  "quote": "Salben, Cremes, Gele und Pasten"
+ },
+ "0|11": {
+  "mnemonic": "Emulgator = Ehestifter: Öl und Wasser bleiben fein verteilt beisammen.",
+  "explanation": "Eine Emulsion besteht aus einer öligen und einer wässrigen Flüssigkeit, die mit Hilfe eines Emulgators fein ineinander verteilt sind. Die Flüssigkeiten liegen also gerade nicht entmischt vor, daher ist die Aussage falsch.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 17",
+  "quote": "ölige und wässrige Flüssigkeit mit Emulgator"
+ },
+ "0|12": {
+  "mnemonic": "Polymerfilm hält im Magen dicht und öffnet sich erst im Darm.",
+  "explanation": "Ein spezieller Polymerüberzug wie Eudragit ist im Magensaft stabil und löst sich erst im Darm bei pH über 6, so wird der Wirkstoff nur im Darm freigesetzt. Die anderen Aussagen sind falsch: Suppositorien sind rektal, Kakaobutter schmilzt über 35 °C, sterile Lösungen müssen pyrogenfrei sein.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "stabil im Magensaft durch speziellen synthetischen Polymerüberzug"
+ },
+ "0|13": {
+  "mnemonic": "Was die Hautbarriere durchbricht, muss steril sein: Spritze und Implantat.",
+  "explanation": "Implantate werden laut Skript als sterile Depot-Arzneiformen in Körpergewebe eingepflanzt, und Parenteralia wie Injektionslösungen müssen steril und pyrogenfrei sein. Kapseln, Vaginal- und Filmtabletten werden auf Haut oder Schleimhaut angewendet und brauchen keine Sterilität.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 19",
+  "quote": "Implantate: sterile feste Depot-Arzneiformen, die in Körpergewebe eingepflanzt werden"
+ },
+ "0|14": {
+  "mnemonic": "Retard-Duo: Matrix bremst, Kapsel mit gemischten Körnchen staffelt.",
+  "explanation": "Kapseln mit unterschiedlich dick überzogenen Wirkstoffkernen setzen den Wirkstoff laut Skript retardiert frei, ebenso Matrixtabletten durch ihr Gerüst. Suppositorien, Infusionen und Säfte geben den Wirkstoff dagegen rasch bzw. sofort ab.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 22",
+  "quote": "Verschieden dick überzogene Drageekerne in Kapsel,"
+ },
+ "0|15": {
+  "mnemonic": "Kurze Halbwertszeit? Retard verlängert die Zeit – Pellets machen es möglich.",
+  "explanation": "Retardpräparate setzen den Wirkstoff verlangsamt frei, damit er seltener eingenommen werden muss. Das lohnt besonders bei Stoffen mit kurzer Verweildauer im Körper; Pellets (z. B. MUPS) sind dafür eine typische Arzneiform, Weichgelatinekapseln dagegen technisch schwer retardierbar.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 14",
+  "quote": "Der Patient muss sie nicht so häufig einnehmen"
+ },
+ "0|16": {
+  "mnemonic": "Streithähne trennen: einer in die Schicht, einer in den Mantel.",
+  "explanation": "Mantel- und Schichttabletten enthalten laut Skript mehrere Wirkstoffe, die sich nicht vertragen oder getrennt freigesetzt werden sollen. Durch räumlich getrennte Schichten bzw. Kern und Mantel kommen die inkompatiblen Stoffe nicht miteinander in Kontakt.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "Mantel- und Schichttabletten: enthalten mehrere Wirkstoffe, die sich möglicherweise nicht"
+ },
+ "0|17": {
+  "mnemonic": "Tablette: einfach schlucken, Spiegel stabil – Zäpfchen schwanken.",
+  "explanation": "Bei Suppositorien schwanken die Resorptionsquoten und die Blutspiegel sind ungleichmäßig, Tabletten erlauben eine genauere Steuerung des Plasmaspiegels. Außerdem ist das Schlucken einer Tablette die unkomplizierteste Applikation; Komapatienten und Umgehung des First-Pass sprechen dagegen für Zäpfchen.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 17",
+  "quote": "Die Resorptionsquoten schwanken, es gibt ungleichmäßige Blutspiegel."
+ },
+ "0|18": {
+  "mnemonic": "Magensaftresistent: schützt Magen vor Stoff und Stoff vor Magen – Freigabe erst im Darm.",
+  "explanation": "Der Polymerüberzug ist im Magensaft stabil und löst sich erst im Darm, sodass der Wirkstoff ausschließlich dort freigesetzt und resorbiert wird. Das ist sinnvoll, wenn der Wirkstoff die Magenschleimhaut angreift oder säureempfindlich ist; eine bloße Wirkverzögerung oder Lagerfähigkeit ist nicht der Zweck.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "stabil im Magensaft durch speziellen synthetischen Polymerüberzug"
+ },
+ "0|19": {
+  "mnemonic": "Weichkapsel liebt Öl – Wasser löst die Gelatine auf.",
+  "explanation": "In Weichgelatinekapseln lassen sich nichtwässrige Flüssigkeiten wie Öl verkapseln, also in Öl gelöste oder suspendierte Wirkstoffe. Wässrige Flüssigkeiten sind ausgeschlossen, weil sie die Gelatinehülle auflösen, und Pulver eignen sich schlecht.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 17",
+  "quote": "Möglich ist eine Verkapselung von nichtwässrigen Flüssigkeiten (z.B. in Öl) und halbfesten"
+ },
+ "0|20": {
+  "mnemonic": "Gegen Oxidation: kalt, Stickstoff, Reduktionsmittel, Braunglas – kein pH-Trick.",
+  "explanation": "Das Skript nennt als Oxidationsschutz Temperaturschutz, Stickstoffbegasung, Zusatz von Reduktionsmitteln und Braunglas gegen Licht. Das bloße Absenken des pH-Werts ist keine allgemein geeignete Schutzmaßnahme gegen oxidative Zersetzung.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 20",
+  "quote": "Stickstoffbegasung (in Produkten und Verpackungen, verdrängt den Sauerstoff, hemmt"
+ },
+ "0|21": {
+  "mnemonic": "Pyrogene sind Hitzeprofis: Dampf mit 121 °C kitzelt sie nur.",
+  "explanation": "Exogene Pyrogene sind Lipopolysaccharide aus Bakterien und laut Skript sehr hitzestabil, erst über 230 °C für eine Stunde werden sie zerstört. Eine Dampfsterilisation bei etwa 121 °C entfernt sie daher nicht, Filtration dagegen schon.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 18",
+  "quote": "hitzestabil (> 230°C und 1 h Hitze notwendig)"
+ },
+ "0|22": {
+  "mnemonic": "Pflaster-Prinzip: größere Fläche = größere Dosis, die Matrix gibt passiv ab.",
+  "explanation": "Transdermale therapeutische Systeme sind laut Skript meist Matrix-, selten Membranpflaster und geben den Wirkstoff durch passive Diffusion ab, nicht durch aktiven Transport. Die Dosis wird über die Pflasterfläche festgelegt; auf verletzte Haut oder Schleimhäute gehören sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 19",
+  "quote": "Matrix (häufig) oder Membranpflaster (selten),"
+ },
+ "0|23": {
+  "mnemonic": "Matrix = Marathonläufer: gleichmäßig, selten nachtanken, Patient bleibt dabei.",
+  "explanation": "Eine Matrixtablette ist ein Retardpräparat und setzt den Wirkstoff langsam und gleichmäßig frei, ohne schnelles Anfluten und große Spiegelschwankungen. Daher muss sie seltener eingenommen werden, was laut Skript die Adhärenz verbessert.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 14",
+  "quote": "Nachtruhe ist möglich, dadurch verbessert sich die Adhärenz (Compliance)."
+ },
+ "0|24": {
+  "mnemonic": "Depot = Dauerspiegel und Dabeibleiben (Compliance).",
+  "explanation": "Depot- bzw. Retardpräparate setzen den Wirkstoff verlangsamt und kontrolliert über längere Zeit frei und halten so einen angemessenen Blutspiegel. Weil seltener eingenommen wird, steigt die Compliance; bessere Dosierbarkeit oder Verträglichkeit sind kein allgemeiner Vorteil.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 14",
+  "quote": "sind Arzneiformen, bei der der Wirkstoff verlangsamt und kontrolliert über eine bestimmte Zeit"
+ },
+ "0|25": {
+  "mnemonic": "Plasmaexpander füllt auf und bleibt flüssig – auch im kalten Notarztwagen.",
+  "explanation": "Plasmaexpander wie Gelatine- oder Stärkelösungen sollen das Blutvolumen auffüllen und müssen auch bei niedrigen Temperaturen, etwa im Rettungseinsatz, flüssig und infundierbar bleiben. Sie sind annähernd isoton statt hypoton und werden überwiegend renal ausgeschieden; isoosmotisch ist keine pH-Angabe.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|26": {
+  "mnemonic": "Mehrfach geöffnet = mehrfach Keime – Mehrdosen-Augentropfen brauchen Konservierung.",
+  "explanation": "Augentropfen in Mehrdosenbehältnissen werden wiederholt geöffnet und können dabei verkeimen, daher sind laut Skript meist Konservierungsmittel nötig. Konzentrierte Salzlösungen und ethanolhaltige Zubereitungen konservieren sich selbst, und sterile Parenteralia, die direkt ins Körperinnere gelangen, sollen möglichst ohne Konservierungsmittel auskommen.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 18",
+  "quote": "meist Konservierungsmittel in Mehrdosenbehältnissen (MDO) notwendig"
+ },
+ "0|27": {
+  "mnemonic": "Augentropfen-Pflicht: steril, isoton, isohydrisch, konserviert – Antioxidans nur bei Bedarf.",
+  "explanation": "Für Augentropfen fordert das Skript Sterilität, Isotonie und Isohydrie sowie bei Mehrdosenbehältnissen meist Konservierungsmittel. Antioxidantien sind nur bei oxidationsempfindlichen Wirkstoffen nötig und keine grundsätzliche Herstellungsanforderung.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 18",
+  "quote": "Voraussetzungen: Isotonie und Isohydrie (im Rahmen des Arzneibuches), Sterilität"
+ },
+ "0|28": {
+  "mnemonic": "Zäpfchen kann beides: lokal und systemisch, fest und (wenig) flüssig.",
+  "explanation": "Suppositorien können laut Skript lokal oder systemisch wirken und den First-Pass-Effekt umgehen. Außerdem lassen sich in geringer Menge auch flüssige Wirkstoffe einarbeiten; sie schmelzen aber bei Körpertemperatur und sind nicht besonders haltbar.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 17",
+  "quote": "Sie können systemisch oder lokal wirken"
+ },
+ "0|29": {
+  "mnemonic": "Lebend heißt lebendig halten: Lebendimpfstoff braucht durchgehend 2 bis 8 °C.",
+  "explanation": "Lebendimpfstoffe wie der Masern-Impfstoff enthalten vermehrungsfähige, abgeschwächte Viren, die bei Wärme schnell ihre Wirksamkeit verlieren. Sie müssen daher in einer lückenlosen Kühlkette bei 2 bis 8 °C transportiert und gelagert werden, die übrigen genannten Präparate nicht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|30": {
+  "mnemonic": "Molekül verändert = Chemie; Form, Mischung, Konsistenz verändert = Physik.",
+  "explanation": "Physikalische Instabilitäten betreffen Kristallform, Homogenität, Konsistenz oder Löslichkeit, der Stoff selbst bleibt chemisch gleich. Eine Änderung der Molekularstruktur, etwa durch Oxidation oder Hydrolyse, ist dagegen eine chemische Veränderung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|31": {
+  "mnemonic": "Brause hasst Feuchte: Alu-Röhrchen plus Silikagel im Stopfen.",
+  "explanation": "Brausetabletten sind sehr feuchtigkeitsempfindlich, weil Feuchtigkeit die CO2-Reaktion vorzeitig startet. Laut Skript ist das optimale Behältnis ein Aluminiumröhrchen mit Silikagel als Trockenmittel im Stopfen.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 14",
+  "quote": "optimales Behältnis für Brausetabletten: Aluminiumröhrchen mit Silikagel (Trockenmittel) im"
+ },
+ "0|32": {
+  "mnemonic": "Akut = LD50 (einmal), chronisch = NOEL (nichts mehr sehen).",
+  "explanation": "Bei der akuten Toxizitätsprüfung wird meist eine Einzeldosis gegeben und unter anderem die LD50 ermittelt. In subchronischen und chronischen Studien bestimmt man den NOEL, die höchste Dosis ohne behandlungsbedingte Wirkung; Toxizitätsprüfungen laufen präklinisch am Tier, nicht am Menschen oder in Phase II.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 31",
+  "quote": "höchste Dosis in subchronischen oder chronischen Studien, bei der keine signifikanten"
+ },
+ "0|33": {
+  "mnemonic": "Toxikologie fragt nach Schaden (Krebs, Frucht, Fruchtbarkeit), nicht nach Nutzen (ED50).",
+  "explanation": "Die spezielle Toxikologie prüft laut Skript mutagene, kanzerogene, teratogene und fertilitätsstörende Wirkungen, dazu gehören auch peri- und postnatale Studien. Die ED50 beschreibt dagegen die Wirksamkeit und ist ein pharmakodynamischer, kein toxikologischer Parameter.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 30",
+  "quote": "Fertilitätsstörende Wirkung = Die Fruchtbarkeit senkende Wirkung des Wirkstoffes"
+ },
+ "1|1": {
+  "mnemonic": "Zwei Farben = Kapsel, Kerbe = Tablette, Gitter = Matrix, Tropfen = Guttae, Glanz = Dragee.",
+  "explanation": "Die zweifarbige Steckhülse ist die Kapsel, die weiße Tablette mit Bruchkerbe die Tablette, das Gitterbild zeigt das polymere Gerüst der Matrixtablette, der Tropfen steht für Guttae und die glänzend überzogenen Linsen sind Dragees.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "die Arzneistoffe sind in ein polymeres Gerüst"
+ },
+ "1|2": {
+  "mnemonic": "Öl in Wasser: Wasser außen, Öl innen – der Name verrät die innere Phase zuerst.",
+  "explanation": "Bei einer Öl-in-Wasser-Emulsion ist Öl die innere, dispergierte Phase und Wasser die äußere Phase bzw. das Dispersionsmittel. Damit ist die hydrophile Phase außen, alle drei Aussagen treffen auf O/W zu.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 19",
+  "quote": "Die innere Phase = dispergierte Phase, die äußere = Dispersionsmittel"
+ },
+ "1|3": {
+  "mnemonic": "Schwebt = Suspension, Hartfett = Zäpfchen, O/W = Creme, Alkohol = Tinktur, wenig Wasser = Salbe.",
+  "explanation": "Suspensionen sind Aufschwemmungen fester Teilchen, Suppositorien bestehen aus Hartfett, Cremes sind (hier O/W-)Emulsionen und Tinkturen laut Skript alkoholische Auszüge aus Drogen. Salben sind halbfeste Zubereitungen, die nur sehr wenig Wasser enthalten.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 17",
+  "quote": "Tinkturen (tinctura) = alkoholische Auszüge aus Drogen"
+ },
+ "1|4": {
+  "mnemonic": "Tier vorher, Klinik davor, Phase IV und NIS danach.",
+  "explanation": "Toxizitätsprüfung und präklinische Untersuchungen erfolgen an Tiermodellen, Untersuchungen an begrenzten Patientenkollektiven (Phase II/III) in Kliniken vor der Zulassung. Phase-IV-Studien und nicht-interventionelle Studien wie Anwendungsbeobachtungen laufen laut Skript nach erteilter Zulassung.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 35",
+  "quote": "Klinische Studien, die nach erteilter Zulassung erfolgen, kann man in zwei Arten einteilen:"
+ },
+ "1|5": {
+  "mnemonic": "I = Kinetik am Gesunden, II = erste Wirksamkeit, III = Vergleich, IV = Beobachtung, Tier = Teratogen.",
+  "explanation": "Phase I ermittelt am Menschen die Pharmakokinetik, Phase II prüft erstmals Wirksamkeit und Unbedenklichkeit am Patienten, Phase III vergleicht mit Standardtherapie. Teratogenität und Mutagenität werden präklinisch geprüft, Anwendungsbeobachtungen sind nicht-interventionelle Studien der Phase IV.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 33",
+  "quote": "Untersuchungsziel dieser Phase ist die Ermittlung pharmakokinetischer Eigenschaften des"
+ },
+ "1|6": {
+  "mnemonic": "Beißen im Mund, Ovula in die Vagina, Implantat unter die Haut, Aerosol in die Lunge, Tropfen ins Auge.",
+  "explanation": "Zerbeißkapseln geben den Wirkstoff über die Mundschleimhaut ab (bukkal/sublingual), Ovula werden intravaginal eingeführt und Aerosole pulmonal inhaliert. Implantate werden laut Skript ins Gewebe, typischerweise subkutan, eingepflanzt, Augentropfen werden konjunktival angewendet.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 19",
+  "quote": "Implantate: sterile feste Depot-Arzneiformen, die in Körpergewebe eingepflanzt werden"
+ },
+ "1|7": {
+  "mnemonic": "Tiefe zählen: oben drauf epikutan, Lederhaut intradermal, Fett subkutan, Gefäß intravenös, ganz unten Muskel.",
+  "explanation": "Die Punkte auf der Hautoberfläche (E) stehen für epikutan, die Nadel in der Lederhaut (D) für intradermal, in der Unterhaut (B) für subkutan. Die Nadel im Blutgefäß (C) ist intravenös, die bis in die Muskelschicht reichende Nadel (A) intramuskulär.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|8": {
+  "mnemonic": "Hilfsstoffe helfen bei allem: lösen, färben, binden, sprengen, schmecken, füllen, treiben, stabilisieren.",
+  "explanation": "Das Skript zählt zu den Hilfsstoffen unter anderem Füll-, Binde-, Spreng- und Gleitmittel, Treibstoffe, Geschmacks- und Geruchskorrigentien sowie Farbstoffe; zudem dienen Hilfsstoffe der Stabilitätsverbesserung. Auch Lösungsmittel und Trägersubstanzen sind Hilfsstoffe, daher sind alle Aussagen richtig.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 13",
+  "quote": "Zu den Hilfsstoffen (Träger), die möglichst chemisch inert sein sollten, gehören unter anderem:"
+ },
+ "1|9": {
+  "mnemonic": "Langsam zerfallen, langsam aufgenommen: Retard bremst schon bei der Freisetzung.",
+  "explanation": "Bei Retardzubereitungen bestimmt die Galenik eine verlangsamte Freisetzung, sie zerfallen bzw. lösen sich langsamer auf. Da nur freigesetzter Wirkstoff resorbiert werden kann, wird er dadurch auch verzögert resorbiert; beide Aussagen und das weil sind richtig.",
+  "origin": "skript",
+  "source": "Skript: Skript Pharmazie Allgemeine Pharmakologie.pdf, Seite 15",
+  "quote": "Die veränderte Freisetzung wird durch die Galenik und die Hilfsstoffe bestimmt."
+ }
+}

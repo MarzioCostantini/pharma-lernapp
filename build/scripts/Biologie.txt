@@ -1,14 +1,36 @@
 
 
-######## DATEI: NaWi Vorbereitung PHR Biologie.pdf (10 Seiten, 4 ohne Text)
+######## DATEI: NaWi Vorbereitung PHR Biologie.pdf (10 Seiten, 4 per Texterkennung)
 
 --- NaWi Vorbereitung PHR Biologie.pdf · Seite 1 ---
 Vorbereitung Biologie
 Pharmareferent*innen-Kurs
 
---- NaWi Vorbereitung PHR Biologie.pdf · Seite 2 ---
+--- NaWi Vorbereitung PHR Biologie.pdf · Seite 2 (Texterkennung) ---
+J0000
+PHARMAl AKADEMIE
 Die tierische/ menschliche Zelle
-
+durch Exozytose
+- Mikrovilli
+auszuschleusendes .
+Sekretbläschen
+Mikrotubuli
+- Zentriol
+raues endo-
+Kontaktstelle
+zur Nachbarzelle
+plasmatisches
+Retikulum
+mit Ribosomen
+glattes endo-
+plasmatisches
+Zellkern
+Retikulum
+Nukleolus
+Golgi-Vesikel
+Kernpore
+-Golgi-Apparat
+Mitochondrium
 --- NaWi Vorbereitung PHR Biologie.pdf · Seite 3 ---
 Zellkern, Nukleol us, glattes und rauhes  ER
 
@@ -33,18 +55,75 @@ besteht aus zwei Schichten von Phospholipiden, diese „schwimmen“ darin
 Jede Membran hat zusätzlich weitere Komponenten (unterschiedliche Proteine + 
 Zuckeranteile), je nach Aufgabe/ Funktion  
 
---- NaWi Vorbereitung PHR Biologie.pdf · Seite 8 ---
-
---- NaWi Vorbereitung PHR Biologie.pdf · Seite 9 ---
+--- NaWi Vorbereitung PHR Biologie.pdf · Seite 8 (Texterkennung) ---
+outer face
+hydrophilic (polar) head
+of phospholipid
+hydrophobic
+(nonpolar)
+sugar side chain
+fatty acid tail
+of phospholipid
+o=p
+CH, CH,-Ó
+CH,-N+-CH,
+CH,
+phospholipid molecule
+hydrophilic
+integral (intrinsic) proteins
+peripheral (extrinsic) protein
+(polar) head
+- hydrophobic
+(nonpolar)
+fatty acid tail
+HPOSOTTE
+lipid bilayer
+lil
+phospholipid
+--- NaWi Vorbereitung PHR Biologie.pdf · Seite 9 (Texterkennung) ---
+PHARMAIAKADEMIE
 Mitochondrium äußere/ innere Membran
-
---- NaWi Vorbereitung PHR Biologie.pdf · Seite 10 ---
+Matrixraum
+Intermembran-
+raum
+innere
+Membran
+Crista
+äußere Membran
+--- NaWi Vorbereitung PHR Biologie.pdf · Seite 10 (Texterkennung) ---
+•0000
+PHARMA AKADEMIE
+Konzentrations-
+permeable
+(durchlässige)
+ausgleich durch
+Membran
+Wanderung von
+Teilchen
 Diffusion
- 
+höhere
+niedrigere
+Konzentrationsausgleich
+Konzentration Konzentration
+nach Diffusion
+semipermeable
+Konzentrations-
+Membran
+ausgleich durch
+(undurchlässig
+Wanderung von
+für Teilchen,
+Flüssigkeit
 Osmose
+, durchlässig für
+Flüssigkeit)
+höhere
+niedrigere
+Konzentrationsausgleich
+Konzentration Konzentration
+nach Osmose
 
-
-######## DATEI: Skript Biochemie.pdf (69 Seiten, 0 ohne Text)
+######## DATEI: Skript Biochemie.pdf (69 Seiten, 0 per Texterkennung)
 
 --- Skript Biochemie.pdf · Seite 1 ---
  

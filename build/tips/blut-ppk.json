@@ -1,0 +1,182 @@
+{
+ "0|1": {
+  "mnemonic": "Frau: Hb rund 12 bis 16 g/dl, also etwa 8 mmol/l.",
+  "explanation": "Der Hb-Normbereich bei Frauen liegt etwa bei 12 bis 16 g/dl, umgerechnet ungefähr 7,5 bis 9,9 mmol/l. 14 g/dl liegen mitten darin, 7 g/dl wären eine schwere Anämie, die höheren Werte sind unrealistisch.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "An-ämie = ohne Blut: zu wenig Hb im roten Blutbild.",
+  "explanation": "Anämie bedeutet eine Verminderung von Hämoglobin, meist auch Erythrozyten und Hämatokrit, unter den Normbereich und ist damit eine Veränderung des roten Blutbildes. Der Körper kompensiert typischerweise mit einer erhöhten Herzfrequenz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Hämo-LYSE = Lösen: Erys werden vorzeitig zerstört.",
+  "explanation": "Bei der hämolytischen Anämie werden Erythrozyten vorzeitig abgebaut. Eisenmangel-, perniziöse, aplastische und renale Anämie beruhen dagegen auf einer gestörten oder verminderten Bildung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Eisen fehlt: klein. Niere fehlt: normal. B12 und Folsäure fehlen: groß.",
+  "explanation": "Eisenmangel führt zu kleinen (mikrozytären), die renale Anämie wegen EPO-Mangels zu normal großen Erythrozyten. Vitamin-B12- und Folsäuremangel stören die DNA-Synthese und erzeugen große Zellen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "B12 und Folsäure bauen DNA – fehlen sie, bleiben die Zellen groß und unreif.",
+  "explanation": "Vitamin B12 und Folsäure sind für die DNA-Synthese nötig; bei Mangel reifen die Vorstufen verzögert und es entstehen große, makrozytäre Erythrozyten. Eisenmangel ist mikrozytär, renale und hämolytische Anämien sind meist normozytär.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Wenig Hb plus große Erys = makrozytär.",
+  "explanation": "Erniedrigtes Hämoglobin bei vergrößerten Erythrozyten ist das typische Bild einer makrozytären Anämie, etwa durch Vitamin-B12- oder Folsäuremangel. Eine Eisenmangelanämie hätte kleine Erythrozyten.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Perniziös: Kein Intrinsic Factor, kein B12 – also Spritze statt Tablette.",
+  "explanation": "Bei der perniziösen Anämie fehlt meist durch eine Autoimmungastritis der Intrinsic Factor, sodass Cobalamin nicht resorbiert wird. Die Folge ist eine makrozytäre Störung der Erythropoese; behandelt wird vor allem parenteral mit Vitamin B12.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Niere ohne EPO und B12 ohne Stoffwechsel – beides macht blass.",
+  "explanation": "Bei chronischer Niereninsuffizienz fehlt Erythropoetin, und ein gestörter Vitamin-B12-Stoffwechsel behindert die Blutbildung; beide verursachen eine Anämie. Hypotonie, Hyperkaliämie und Polyurie sind keine Anämieursachen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "-penie = Armut: zu wenig Plättchen.",
+  "explanation": "Die Endung -penie bedeutet Mangel; eine Thrombozytopenie ist eine verminderte Thrombozytenzahl, meist unter 150 000 pro Mikroliter.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Hämorrhagie = Blutung, Diathese = Neigung: Blutungsneigung.",
+  "explanation": "Hämorrhagische Diathese ist der Oberbegriff für eine krankhaft erhöhte Blutungsneigung, verursacht durch Störungen der Thrombozyten, Gerinnungsfaktoren oder Gefäße.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Virchow-Trias: langsamer Fluss, kaputte Wand, dickes Blut – EPO-Mangel gehört nicht dazu.",
+  "explanation": "Thrombosen entstehen nach der Virchow-Trias durch Strömungsverlangsamung, Gefäßwandschäden und erhöhte Gerinnbarkeit, etwa durch Kontrazeptiva oder hohen Hämatokrit. Ein EPO-Mangel senkt eher den Hämatokrit und fördert keine Thrombose.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Primär: Plättchen pappen. Sekundär: Thrombin macht Fibrin.",
+  "explanation": "Aktivierte Thrombozyten aggregieren und bilden bei der primären Hämostase einen weißen Plättchenthrombus. Thrombin wandelt Fibrinogen in Fibrin um; Heparin aktiviert Antithrombin III, und ASS hemmt die Cyclooxygenase, nicht Vitamin K.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "ASS legt die Plättchen lahm: COX weg, Thromboxan weg.",
+  "explanation": "Acetylsalicylsäure hemmt irreversibel die Cyclooxygenase der Thrombozyten und damit die Thromboxanbildung; so wird die Thrombozytenaggregation gehemmt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Heparin wohnt in Mastzellen, kommt vom Schwein, geht nur per Spritze.",
+  "explanation": "Heparin ist eine körpereigene Substanz aus den Granula der Mastzellen und wird überwiegend aus mastzellreicher Schweinedarmschleimhaut gewonnen. Es wird nicht oral resorbiert, senkt keinen Blutdruck und kann wie alle Antikoagulanzien Blutungen auslösen.",
+  "origin": "claude",
+  "source": "Internet: DocCheck Flexikon Heparin (https://flexikon.doccheck.com/de/Heparin)"
+ },
+ "0|15": {
+  "mnemonic": "Heparin plus AT III: Thrombin entsteht nicht und wirkt nicht.",
+  "explanation": "Heparin beschleunigt die Wirkung von Antithrombin III, das aktivierte Gerinnungsfaktoren wie Faktor Xa und Thrombin hemmt. Dadurch wird die Umwandlung von Prothrombin zu Thrombin unterbunden; die Synthese von Gerinnungsfaktoren bleibt unbeeinflusst.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Strepto-KINASE kickt Plasminogen zu Plasmin – Gerinnsel löst sich.",
+  "explanation": "Streptokinase bildet mit Plasminogen einen Komplex, der Plasminogen zu Plasmin aktiviert. Plasmin spaltet Fibrin, weshalb Streptokinase ein Fibrinolytikum ist.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Phenprocoumon (Marcumar) stoppt K in der Leber: II, VII, IX, X fehlen.",
+  "explanation": "Phenprocoumon ist ein Vitamin-K-Antagonist und hemmt in der Leber die Bildung funktionsfähiger Vitamin-K-abhängiger Gerinnungsfaktoren II, VII, IX und X.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Vitamin K = Koagulation: es fördert Gerinnung, statt sie zu verhindern.",
+  "explanation": "Vitamin K wird für die Bildung der Gerinnungsfaktoren benötigt und dient als Gegenmittel bei Cumarin-Überdosierung; es fördert die Gerinnung und eignet sich daher nicht zur Thromboseprophylaxe.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "ASS und Clopidogrel: das Plättchen-Duo im ACS.",
+  "explanation": "ASS hemmt die Cyclooxygenase, Clopidogrel blockiert den ADP-Rezeptor P2Y12; beide hemmen direkt die Thrombozytenaktivierung. Fibrinolytika lösen Fibrin auf, Bivalirudin hemmt Thrombin und Statine senken Cholesterin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Beine bewegen, Strümpfe drücken – das Blut fließt.",
+  "explanation": "Bewegung und Kompressionsstrümpfe beschleunigen den venösen Rückfluss und beugen Thrombosen vor. Streptokinase löst bestehende Gerinnsel, Diuretika dicken das Blut eher ein und Vitamin K fördert die Gerinnung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Phlebothrombose tief und gefährlich, Thrombophlebitis oberflächlich und entzündet.",
+  "explanation": "Die Phlebothrombose betrifft die tiefen Venen und kann zur Lungenembolie führen, ist daher gefährlicher als die oberflächliche Thrombophlebitis. Eine verlangsamte venöse Strömung begünstigt beide Erkrankungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "Sepsis meist bakteriell – Viren sind die Ausnahme.",
+  "explanation": "Die Aussage zu Viren ist falsch: Eine Sepsis wird überwiegend durch Bakterien verursacht, seltener durch Pilze oder Viren. Die übrigen Aussagen zu Streuherd, Fieber und Prognose treffen zu.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|23": {
+  "mnemonic": "Hypo-vol-ämie = zu wenig Volumen im Blut.",
+  "explanation": "Ein hypovolämischer Schock entsteht durch Verlust von Blut oder Flüssigkeit, etwa bei Blutung, Durchfall oder Verbrennung, wodurch das zirkulierende Volumen stark abnimmt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|24": {
+  "mnemonic": "Ödem: Leber macht zu wenig Eiweiß, Herz staut zurück.",
+  "explanation": "Bei Leberzirrhose sinkt das Albumin und damit der kolloidosmotische Druck, bei Herzinsuffizienz steigt der venöse Druck; beides presst Flüssigkeit ins Gewebe. Eine Hyperproteinämie würde Ödemen eher entgegenwirken.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|25": {
+  "mnemonic": "Hodgkin: Lymphknoten-Krebs mit Riesenzellen (Reed-Sternberg).",
+  "explanation": "Morbus Hodgkin ist ein malignes Lymphom des lymphatischen Gewebes. Typisch sind mehrkernige Reed-Sternberg-Riesenzellen und einkernige Hodgkin-Zellen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|26": {
+  "mnemonic": "VLDL = Very Lots of Triglycerides; viel Fett im Blut verkalkt die Gefäße.",
+  "explanation": "Eine Hyperlipoproteinämie ist ein wichtiger Risikofaktor für Arteriosklerose, und VLDL transportieren in der Leber gebildete Triglyceride ins Gewebe. LDL verteilen Cholesterin, HDL führen es zur Leber zurück; Gesamtcholesterin sollte unter etwa 200 mg/dl liegen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Hep-AT, Hiru-Thrombin, COX-ASS, ADP-Rezeptor, Xa-ban.",
+  "explanation": "Heparine wirken über Antithrombin, Hirudine hemmen Thrombin direkt, Cyclooxygenasehemmer blockieren den Arachidonsäureumbau zu Thromboxan, ADP-Hemmstoffe blockieren einen Plättchenrezeptor und Xabane wie Rivaroxaban hemmen Faktor Xa.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Ticlo hemmt Plättchen, Heparin und Cumarin verdünnen, Plasmin und Urokinase lösen auf.",
+  "explanation": "Ticlopidin ist ein ADP-Rezeptor-Hemmer und damit ein Aggregationshemmer. Heparin und Vitamin-K-Antagonisten wirken antikoagulatorisch; Plasmin spaltet Fibrin, und Urokinase aktiviert Plasminogen, beide gehören zur Fibrinolyse.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "-penie wenig, -zytose viel, -taxie wandern, -ose bösartig, -poese bilden.",
+  "explanation": "Leukopenie ist eine verminderte, Leukozytose eine erhöhte Leukozytenzahl. Leukotaxie bezeichnet die gerichtete amöboide Bewegung, Leukose die bösartige Vermehrung (Leukämie) und Leukopoese die Bildung weißer Blutkörperchen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "BSG Entzündung, HbA1c Zucker, Hk Anämie, VIII Hämophilie A, C und S Thrombose.",
+  "explanation": "Eine erhöhte BSG weist auf Entzündung hin, HbA1c spiegelt den Langzeitblutzucker bei Diabetes wider, ein niedriger Hämatokrit passt zur Anämie. Fehlt Faktor VIII, liegt Hämophilie A vor; Protein C und S sind Gerinnungshemmer, ihr Fehlen erhöht die Thromboseneigung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

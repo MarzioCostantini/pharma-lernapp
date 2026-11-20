@@ -1,6 +1,6 @@
 
 
-######## DATEI: Skript Gesundheitsökonomie.pdf (97 Seiten, 0 ohne Text)
+######## DATEI: Skript Gesundheitsökonomie.pdf (97 Seiten, 0 per Texterkennung)
 
 --- Skript Gesundheitsökonomie.pdf · Seite 1 ---
  
@@ -6869,7 +6869,7 @@ Dank.
 Änderungen vorbehalten  
 
 
-######## DATEI: Handout GÖ Präsentation.pdf (114 Seiten, 0 ohne Text)
+######## DATEI: Handout GÖ Präsentation.pdf (114 Seiten, 0 per Texterkennung)
 
 --- Handout GÖ Präsentation.pdf · Seite 1 ---
 HANDOUT

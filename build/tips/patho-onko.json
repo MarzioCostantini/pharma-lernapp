@@ -1,0 +1,281 @@
+{
+ "0|1": {
+  "mnemonic": "Erst Blut, dann Bau, dann Narbe: Exsudation, Proliferation, Narbe – E-P-N wie ein Einkaufsplan.",
+  "explanation": "Zuerst füllt sich der Wundspalt mit Blut und Fibrin (exsudative Phase), danach sprossen Bindegewebe und Granulationsgewebe ein (Proliferation), zuletzt entsteht daraus eine gefäßarme Narbe.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 19",
+  "quote": "exsudative Phase: der Wundspalt wird durch Absonderung von Blutbestandteilen"
+ },
+ "0|2": {
+  "mnemonic": "Reparatur heißt: Lücke füllen, Blut verklebt zuerst.",
+  "explanation": "Die reparative Regeneration ersetzt verloren gegangene Zellen. Am Anfang verschließt gerinnendes Blut als Thrombus den Defekt provisorisch; das Wundgebiet wird dabei eher stärker durchblutet. Astrozyten sind Gliazellen des ZNS und spielen in der Hautwunde keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 20",
+  "quote": "ein Gerinnsel = Thrombus ist entstanden und verschließt den Gewebsdefekt"
+ },
+ "0|3": {
+  "mnemonic": "Entzündung macht die Gefäße WEIT, nicht eng – sonst gäbe es kein Rot und kein Warm.",
+  "explanation": "Entzündungsmediatoren wie Histamin stellen kleine Gefäße weit, dadurch steigt die Durchblutung (Rötung, Wärme) und Flüssigkeit tritt aus (Schwellung). Eine Kapillarkonstriktion ist daher kein Entzündungszeichen.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 25",
+  "quote": "Insbesondere durch dieses biogene Amin werden kleine Gefäße weitgestellt"
+ },
+ "0|4": {
+  "mnemonic": "Lokal gilt das lateinische Quintett RuCaTuDoFu – Fieber spielt im ganzen Körper.",
+  "explanation": "Die fünf lokalen Kardinalsymptome sind Rubor, Calor, Tumor, Dolor und Functio laesa. Fieber ist dagegen ein allgemeines (systemisches) Entzündungszeichen.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 30",
+  "quote": "fünf klinischen lokalen Kardinalsymptome (Rubor, Tumor, Dolor, Calor, Functio laesa)"
+ },
+ "0|5": {
+  "mnemonic": "Tumor heißt bei der Entzündung einfach Schwellung – kein Krebs.",
+  "explanation": "Tumor bedeutet hier Schwellung und gehört zu den fünf Kardinalsymptomen. Akinese, Rigor und Tremor sind Bewegungsstörungen (z.B. Parkinson), Stridor ist ein Atemgeräusch.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 25",
+  "quote": "3. Tumor (= Schwellung)"
+ },
+ "0|6": {
+  "mnemonic": "Eiter = tote Leukozyten: ohne Leukozytenmarsch kein Pus.",
+  "explanation": "Bei der eitrigen (purulenten) Entzündung wandern massenhaft Leukozyten ins Gewebe ein, zerfallen und setzen Enzyme frei; so entsteht Eiter.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 27",
+  "quote": "Dies ist eine Entzündung mit massiver Beteiligung von Leukozyten"
+ },
+ "0|7": {
+  "mnemonic": "Exsudativ sind die vier Flüssigen: serös, fibrinös, blutig, eitrig – Granulom und Narbe bauen statt fließen.",
+  "explanation": "Exsudative Entzündungen sind durch Austritt von Flüssigkeit oder Blutzellen geprägt (serös, fibrinös, hämorrhagisch, eitrig). Die proliferative Entzündung bildet Bindegewebe neu, die granulomatöse bildet Zellknötchen – beide sind also nicht exsudativ.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 29",
+  "quote": "Sie kann unterschieden werden als seröse, fibrinöse, hämorrhagische oder eitrige Entzündung"
+ },
+ "0|8": {
+  "mnemonic": "Die Katecholamine D und N tun nicht weh – Bradykinin, Prostaglandine und H+ schon.",
+  "explanation": "Bradykinin, Prostaglandine und H+-Ionen werden im entzündeten Gewebe freigesetzt und steigern Entzündung und Schmerz. Dopamin und Noradrenalin sind Neurotransmitter bzw. Katecholamine, keine Entzündungsmediatoren.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 26",
+  "quote": "Bradykinin ist im Rahmen von Entzündungen ein die Schmerzempfindung steigernder Stoff"
+ },
+ "0|9": {
+  "mnemonic": "Entzündung im Labor: Leukos rauf, CRP rauf, BSG rauf.",
+  "explanation": "Allgemeine Entzündungszeichen sind Leukozytose, erhöhtes CRP, beschleunigte (nicht erniedrigte) BSG und Fieber. Transaminasen zeigen eher Leberschäden an, eine Thrombozytose ist unspezifisch.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 30",
+  "quote": "die Erhöhung der Akute-Phase-Proteine wie C-reaktives Protein im Blut"
+ },
+ "0|10": {
+  "mnemonic": "SIRS zählt THAL: Temperatur, Herzfrequenz, Atmung, Leukozyten – die BSG fehlt.",
+  "explanation": "Für ein SIRS müssen mindestens zwei Kriterien erfüllt sein: Fieber oder Untertemperatur, Herzfrequenz über 90, Tachypnoe und veränderte Leukozytenzahl. Die BSG gehört nicht zu den SIRS-Kriterien.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 32",
+  "quote": "Mindestens zwei der folgenden SIRS-Kriterien müssen für die Stellung der Diagnose erfüllt sein"
+ },
+ "0|11": {
+  "mnemonic": "Abszess = neue Höhle, Empyem = alte Höhle.",
+  "explanation": "Ein Abszess ist eine Eiteransammlung in einer Höhle, die vorher nicht bestand, sondern erst durch Nekrose (Gewebseinschmelzung) entstanden ist.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 27",
+  "quote": "Der Abszess ist eine Eiteransammlung in einer nicht präformierten (vorher nicht bestehenden) Höhle"
+ },
+ "0|12": {
+  "mnemonic": "Die Phlegmone kriecht flächig – ohne Kapsel, ohne Höhle.",
+  "explanation": "Die Phlegmone ist eine diffuse, nicht abgekapselte eitrige Entzündung, die sich im Bindegewebe entlang von Faszien, Sehnenscheiden oder Muskeln ausbreitet.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 28",
+  "quote": "Die Phlegmone ist eine diffuse eitrige Entzündung des Bindegewebes"
+ },
+ "0|13": {
+  "mnemonic": "Fieber kommt von P und Z: Prostaglandine und Zytokine.",
+  "explanation": "Endogene Pyrogene sind Zytokine wie Interleukin-1, Interleukin-6 und TNF-alpha; sie lassen im Hypothalamus Prostaglandin E2 entstehen, das den Sollwert hochstellt. Corticoide und ASS senken dagegen Fieber.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 31",
+  "quote": "endogene Pyrogene wie Interleukin-1, Interleukin-6 und dem Tumornekrosefaktor"
+ },
+ "0|14": {
+  "mnemonic": "Der Thermostat sitzt im Hypothalamus, nicht in der Hypophyse – und Opioide heizen nicht.",
+  "explanation": "Falsch sind b und e: Das Wärmeregulationszentrum liegt im Hypothalamus, nicht in der Hypophyse, und Opioid-Analgetika sind keine Pyrogene. Bakterielle Endotoxine wirken pyrogen, NSAR senken Fieber und Alkohol beeinträchtigt die zentrale Wärmeregulation.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 30",
+  "quote": "Wärmeregulationszentrum, das sich im Hypothalamus (Zwischenhirn) befindet"
+ },
+ "0|15": {
+  "mnemonic": "Hyperthermie: Sollwert bleibt, Istwert steigt – wie ein überhitztes Auto bei normalem Thermostat.",
+  "explanation": "Bei Hyperthermie bleibt der Sollwert normal, doch der Istwert steigt über 38 Grad, weil Wärmebildung oder -zufuhr die Abgabe übersteigt, etwa bei schwerer Arbeit mit zu wenig Flüssigkeit. Die Temperaturzentren liegen im Hypothalamus, und durch Gefäßweitstellung und Flüssigkeitsverlust fällt der Blutdruck eher.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Hyper-PLAsie = PLUS an Zellen; Prostata ist das Paradebeispiel.",
+  "explanation": "Bei der Hyperplasie vergrößert sich ein Organ durch Zunahme der Zellzahl, ausgelöst durch einen Reiz bzw. eine Mehrbelastung. Typisch ist die benigne Prostatahyperplasie; das Linksherz bei Bluthochdruck hypertrophiert dagegen.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 22",
+  "quote": "Nimmt die Größe eines Gewebes oder Organs durch eine Zunahme der Zellanzahl zu"
+ },
+ "0|17": {
+  "mnemonic": "Skelettmuskel wird dicker, nicht mehr – er kann nur hypertrophieren.",
+  "explanation": "Skelett- und Herzmuskelzellen sind Dauergewebe und reagieren auf Belastung nur mit Hypertrophie. Schilddrüse, Nebennierenrinde, Prostata und glatte Muskulatur können dagegen hyperplastisch werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 22",
+  "quote": "dass Herz- und Skelettmuskel hypertrophieren, während Epithelien"
+ },
+ "0|18": {
+  "mnemonic": "Herz und Bizeps pumpen auf: Hypertrophie bei Mehrbelastung.",
+  "explanation": "Herz- und Skelettmuskulatur können sich nicht mehr teilen und vergrößern bei Mehrbelastung ihre Zellen (Hypertrophie). Schilddrüse und Nebennierenrinde reagieren mit Hyperplasie, der Uterus in der Schwangerschaft mit beidem.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 22",
+  "quote": "Bezüglich der Gewebszugehörigkeit kann man feststellen, dass Herz- und Skelettmuskel hypertrophieren"
+ },
+ "0|19": {
+  "mnemonic": "Krank sind Dys- und Nekro-; Meiose, Apoptose und Hydrolyse sind normales Leben.",
+  "explanation": "Dystrophie (Störung durch Mangel- oder Fehlernährung von Gewebe) und Nekrose (lokaler Gewebstod) sind pathologische Zellveränderungen. Meiose, Apoptose als physiologischer programmierter Zelltod und Hydrolyse sind normale Vorgänge.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 15",
+  "quote": "Hierunter versteht man den lokalen Gewebstod in einem lebenden Organismus"
+ },
+ "0|20": {
+  "mnemonic": "Meta = Wechsel: Metaplasie tauscht ein Gewebe gegen ein anderes.",
+  "explanation": "Bei der Metaplasie wandelt sich ein ausdifferenziertes Gewebe in ein anderes, verwandtes Gewebe um, meist durch einen chronischen Reiz, z.B. Flimmerepithel der Raucherbronchien in Plattenepithel.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 11",
+  "quote": "Als Metaplasie bezeichnet man die Umwandlung eines ausgereiften Gewebes"
+ },
+ "0|21": {
+  "mnemonic": "Mutagen mutiert dauerhaft das Erbgut – nichts daran ist vorübergehend.",
+  "explanation": "Mutagene Stoffe verändern das Erbgut (DNA) dauerhaft und können so Krebs oder Erbschäden auslösen. Eine nur vorübergehende Gesundheitsschädigung passt nicht dazu; die übrigen Paare sind korrekt erläutert.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "Auto-Immun: Antikörper gegen das eigene Auto – Bechterew trifft die Wirbelsäule.",
+  "explanation": "Bei Verlust der Immuntoleranz entstehen Autoantikörper gegen körpereigene Strukturen. Morbus Bechterew ist eine autoimmune Erkrankung der Wirbelsäulengelenke. Die rheumatoide Arthritis ist systemisch, und behandelt wird immunsuppressiv, nicht mit Immunstimulanzien.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 39",
+  "quote": "Autoantikörpern, die sich im Gegensatz zu den Antikörpern gegen fremde Eiweiße gegen eigene Körperzellen"
+ },
+ "0|23": {
+  "mnemonic": "Ein Organ im Visier: Pankreas beim Typ-1-Diabetes, Schilddrüse beim Basedow.",
+  "explanation": "Organspezifische Autoimmunkrankheiten beschränken sich auf ein Zielorgan: Beim Typ-1-Diabetes werden die Betazellen zerstört, beim Morbus Basedow stimulieren Antikörper die Schilddrüse. Hashimoto führt dagegen zur Unterfunktion, und oft ist eine lebenslange Therapie nötig.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 39",
+  "quote": "organspezifische Erkrankungen, die sich auf ein Zielorgan beschränken"
+ },
+ "0|24": {
+  "mnemonic": "IgG ist der Große: rund 80 Prozent aller Antikörper.",
+  "explanation": "IgG macht etwa 80 Prozent der Immunglobuline aus und trägt die normale (sekundäre) Immunantwort. IgE ist dagegen vor allem für allergische Reaktionen zuständig.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 33",
+  "quote": "IgG: ca. 80% der gesamten Immunglobuline"
+ },
+ "0|25": {
+  "mnemonic": "Initiator schädigt die DNA, Promotor gibt Gas bei der Vermehrung.",
+  "explanation": "In der Krebsentstehung verändert der Initiator die DNA; der Promotor löst dann die Vermehrung (Proliferation) der bereits veränderten Zellen aus, ohne selbst krebserregend zu sein. Hinweis: Die Quelle weicht hier vom Lösungsbogen ab – das Skript setzt Tumorpromotoren mit Kokarzinogenen gleich, wodurch auch Antwort e passen würde.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 48",
+  "quote": "Kokarzinogene (Tumorpromotoren) sind Substanzen und Faktoren",
+  "conflict": true
+ },
+ "0|26": {
+  "mnemonic": "Benigne bleibt brav in der Kapsel – scharf begrenzt.",
+  "explanation": "Gutartige Tumoren wachsen verdrängend, sind von einer Bindegewebskapsel umgeben und daher gut gegen das gesunde Gewebe abgrenzbar. Infiltration und Metastasen kennzeichnen maligne Tumoren; langsam wachsen Benigne meist, aber nicht stets.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 43",
+  "quote": "Eine Kapsel aus Bindegewebe umhüllt diese Tumore"
+ },
+ "0|27": {
+  "mnemonic": "Maligne reist: über Blut oder Lymphe in ferne Organe.",
+  "explanation": "Maligne Tumorzellen brechen in Blut- oder Lymphgefäße ein und siedeln sich in anderen Organen als Metastasen an. Sie wachsen meist schnell, sind entdifferenziert, und Grading und Staging sind für Prognose und Therapie entscheidend.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 43",
+  "quote": "Die Ausbreitung von malignen Tumorzellen über das Gefäßsystem"
+ },
+ "0|28": {
+  "mnemonic": "Karzinom kommt aus dem Epithel – Sarkom aus dem Mesenchym.",
+  "explanation": "Karzinome sind bösartige Tumoren des Epithelgewebes (z.B. Bronchialkarzinom). Bösartige Tumoren von Fett, Muskel und Knochen heißen Sarkome.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 44",
+  "quote": "Bösartige Tumore des Epithels die Carzinome"
+ },
+ "0|29": {
+  "mnemonic": "Endet es auf -om, ist es meist fromm; heißt es -sarkom, wird es arg.",
+  "explanation": "Die Endung -om kennzeichnet gutartige mesenchymale Tumoren (Myom, Lipom, Osteom, Fibrom). Das Chondrosarkom ist ein bösartiger Tumor des Knorpelgewebes.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 44",
+  "quote": "bösartiger Tumor des Knorpelgewebes"
+ },
+ "0|30": {
+  "mnemonic": "Lymphome – ob Hodgkin oder Non-Hodgkin – sind immer maligne.",
+  "explanation": "Hodgkin- und Non-Hodgkin-Lymphome sind bösartige Erkrankungen des lymphatischen Systems, die von Lymphozyten ausgehen. Hämolytische Anämie, Leukopenie und hämorrhagische Diathese sind keine Malignome.",
+  "origin": "skript",
+  "source": "Skript: Allg. Patho- und Onkologie.pdf, Seite 69",
+  "quote": "maligne Erkrankungen des lymphatischen Systems"
+ },
+ "0|31": {
+  "mnemonic": "Adenom kommt aus der Drüse, also aus dem Epithel – nicht aus dem Mesenchym.",
+  "explanation": "Lipom, Osteom, Myom und Liposarkom stammen von mesenchymalen Geweben (Fett, Knochen, Muskel). Das Adenom ist ein gutartiger Tumor des Drüsenepithels und damit epithelial.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 44",
+  "quote": "Papillome (Haut, Schleimhaut) oder Adenome (Drüsen)"
+ },
+ "0|32": {
+  "mnemonic": "TNM: Tumorgröße, Nodes (Lymphknoten), Metastasen in der Ferne.",
+  "explanation": "T beschreibt Ausdehnung bzw. Größe des Primärtumors, N den Befall regionaler Lymphknoten und M Fernmetastasen. Histologischer Typ und Differenzierungsgrad (Grading) gehören nicht zum TNM-Kern.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 45",
+  "quote": "N = Nodes = Lymphknoten, Fehlen bzw. Vorhandensein von Lymphknotenmetastasen"
+ },
+ "0|33": {
+  "mnemonic": "Staging misst die Ausdehnung; T steht für den Tumor selbst, M für die Ferne.",
+  "explanation": "Das Staging bestimmt, wie weit sich ein maligner Tumor ausgebreitet hat, und T beurteilt den Primärtumor. M bezeichnet Fernmetastasen, nicht Nahmetastasen, und TNM gilt nicht für alle Tumorarten, z.B. nicht für Leukämien.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 45",
+  "quote": "T = Tumor, Beschreibung von Ausdehnung und Verhalten des Primärtumors"
+ },
+ "0|34": {
+  "mnemonic": "Zyto-STOP: Zytostatika stoppen die Teilung, am besten im Team.",
+  "explanation": "Zytostatika hemmen oder verzögern die Zellteilung und treffen daher vor allem sich schnell teilende Zellen, auch gesunde. Durch die Kombination mehrerer Wirkstoffe in Schemata wird die Wirkung verbessert; gut verträglich sind sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 49",
+  "quote": "Bei der Chemotherapie werden fast immer mehrere Wirkstoffe kombiniert"
+ },
+ "0|35": {
+  "mnemonic": "Chemo leert das Knochenmark: Leuko-PENIE, nicht -ZYTOSE.",
+  "explanation": "Zytostatika schädigen schnell teilende Zellen wie Haarfollikel, Schleimhäute und Knochenmark: Haarausfall, Übelkeit und Thrombopenie sind typisch, durch Zellzerfall auch Hyperurikämie. Die Leukozytenzahl sinkt dabei, eine Leukozytose ist keine typische Nebenwirkung.",
+  "origin": "skript",
+  "source": "Skript: Allg. Patho- und Onkologie.pdf, Seite 82",
+  "quote": "Immunsuppression durch Knochenmarkschädigung"
+ },
+ "1|1": {
+  "mnemonic": "Erst trifft die Noxe (A), dann sprechen die Hormone (B), am Ende zeigt sich das Bild (C).",
+  "explanation": "Die Noxe (A) schädigt die Zellen, dann folgt die Mediatorenfreisetzung von Gewebshormonen wie Histamin (B). Deren Effekte führen zu den Kardinalsymptomen einschließlich Functio laesa (C).",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 25",
+  "quote": "Die Gewebeschädigung führt zunächst zu einer Freisetzung von Entzündungsmediatoren"
+ },
+ "1|2": {
+  "mnemonic": "Mast-Histamin, Helfer-Lymphokine, Neutro-Sprinter.",
+  "explanation": "Mastzellen tragen IgE und schütten nach Antigenbindung Histamin aus. T-Helferzellen steuern die Abwehr über Lymphokine (Zytokine), und neutrophile Granulozyten wandern als Erste schnell ins entzündete Gewebe.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 33",
+  "quote": "Bindung an das Antigen bewirkt die Ausschüttung von Histamin"
+ },
+ "1|3": {
+  "mnemonic": "Hyper- baut auf (progressiv), A-, De- und Nekro- bauen ab (regressiv).",
+  "explanation": "Hypertrophie und Hyperplasie vergrößern Gewebe und gelten als progressive Anpassungen. Atrophie, Degeneration und Nekrose sind regressive Zellveränderungen als Reaktion auf schädigende Noxen.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 18",
+  "quote": "ob mit einer Atrophie, Degeneration oder gar einer Nekrose zu rechnen ist"
+ },
+ "1|4": {
+  "mnemonic": "Ätiologie = Auslöser, Pathogenese = Prozess, Rezidiv = Rückkehr, Mumie = trocken.",
+  "explanation": "Ätiologie ist die Lehre von den Krankheitsursachen, Pathogenese beschreibt Entstehung und Verlauf. Disposition ist die angeborene oder erworbene Anfälligkeit, ein Rezidiv das erneute Auftreten nach Heilung, Mumifikation die trockene Gangrän ohne Fäulnisbakterien.",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 8",
+  "quote": "Die Krankheitsursachen (= Ätiologie) können ganz unterschiedlich sein"
+ },
+ "1|5": {
+  "mnemonic": "Vinca stoppt die Mitose, Cyclo alkyliert, MTX täuscht, -rubicin ist Antibiotikum.",
+  "explanation": "Vinca-Alkaloide (Vincristin, Vinblastin) hemmen den Spindelapparat, Cyclophosphamid alkyliert die DNA, Methotrexat ist als Folsäure-Antagonist ein Antimetabolit, und Idarubicin gehört zu den zytostatisch wirkenden Antibiotika (Anthrazykline).",
+  "origin": "skript",
+  "source": "Skript: Skript Allgemeine Pathologie Onkologie.pdf, Seite 49",
+  "quote": "Cyclophosphamid, Ifosfamid, Carmustin, Lomustin, Nimustin, Chlorambucil, Busulfan"
+ }
+}

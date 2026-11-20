@@ -1,0 +1,218 @@
+{
+ "0|1": {
+  "mnemonic": "Schiefes oder entzündetes Gelenk verschleißt schneller, der Kreislauf ist egal.",
+  "explanation": "Arthrose entsteht durch ein Missverhältnis von Belastung und Belastbarkeit; Gelenkfehlstellungen und eine vorausgegangene Arthritis (bzw. chronische Synovitis) begünstigen sie. Eine nicht-chronische Synovitis wird nicht genannt, und Kreislaufstörungen wie orthostatische Dysregulation oder Tachykardien spielen keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Begünstigende Faktoren: Gelenkfehlstellung (O-/X-Beine, Dysplasie), Übergewicht, Überlastung, Trauma, Alter,"
+ },
+ "0|2": {
+  "mnemonic": "Arthrose = Abnutzung: Anlaufschmerz und schmaler Gelenkspalt, aber kein Rheumafaktor.",
+  "explanation": "Arthrose ist eine degenerative Gelenkerkrankung, im Röntgen sieht man eine Gelenkspaltverschmälerung, Randzacken und Sklerose. Autoantikörper und ein erhöhter Rheumafaktor gehören zur rheumatoiden Arthritis, und der Anlaufschmerz ist gerade typisch für Arthrose.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Röntgen: Gelenkspaltverschmälerung, Randzacken (Osteophyten), subchondrale Sklerose, Zysten."
+ },
+ "0|3": {
+  "mnemonic": "Coxa = Hüfte: Verschleiß im Alter mit Randzacken, im Reizschub NSAR.",
+  "explanation": "Die Coxarthrose ist die Arthrose des Hüftgelenks. Im fortgeschrittenen Stadium zeigen sich Knorpelabbau und Randzacken, und bei aktivierter Coxarthrose helfen NSAR. Sie ist weder autoimmun noch eine typische Erkrankung junger Frauen, sondern des höheren Lebensalters.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Arthrose des Hüftgelenks, Knorpelabbau mit Randzacken, NSAR bei aktivierter Coxarthrose"
+ },
+ "0|4": {
+  "mnemonic": "Lupus liebt Ladies: Frauen 9 zu 1, Schmetterling im Gesicht, ANA im Blut.",
+  "explanation": "Der SLE ist eine Autoimmunerkrankung aus der Gruppe der Kollagenosen mit antinukleären Antikörpern, Schmetterlingserythem sowie Gelenk- und Muskelschmerzen. Frauen im gebärfähigen Alter erkranken etwa neunmal häufiger als Männer, daher trifft e nicht zu.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Frauen (ca. 9 : 1) im gebärfähigen Alter."
+ },
+ "0|5": {
+  "mnemonic": "Bechterew: junger Mann, entzündetes Kreuz, der Buckel kommt erst spät.",
+  "explanation": "Die Spondylitis ankylosans ist eine entzündlich-rheumatische Erkrankung der Wirbelsäule und der Sakroiliakalgelenke, nicht degenerativ. Sie betrifft bevorzugt junge Männer, und die verstärkte Kyphose der Brustwirbelsäule ist eine Spätfolge, keine Frühveränderung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Entzündlich-rheumatische Erkrankung (Spondyloarthritis) der Wirbelsäule und der Sakroiliakalgelenke."
+ },
+ "0|6": {
+  "mnemonic": "Bechterew klettert vom Kreuz nach oben und wird mit TNF-alpha-, nicht TNF-beta-Blockern gebremst.",
+  "explanation": "Morbus Bechterew zählt zum entzündlichen Rheuma und schreitet typischerweise von den Iliosakralgelenken die Wirbelsäule hinauf fort. Therapeutisch werden TNF-alpha-Blocker eingesetzt, nicht TNF-beta-Blocker. Eine Post-Streptokokken-Erkrankung ist das rheumatische Fieber.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Fortschreiten von unten nach oben"
+ },
+ "0|7": {
+  "mnemonic": "Harnsäure heißt Gicht. RA zeigt Morgensteife, Symmetrie, Antikörper und CRP.",
+  "explanation": "Typisch für die rheumatoide Arthritis sind Morgensteifigkeit, symmetrischer Befall der kleinen Fingergelenke, spezifische Antikörper (Rheumafaktor, Anti-CCP) und ein erhöhtes CRP. Ein erhöhter Harnsäurespiegel spricht dagegen für Gicht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "spezifische Antikörper (Rheumafaktor, Anti-CCP/ACPA – hochspezifisch), CRP und BSG erhöht."
+ },
+ "0|8": {
+  "mnemonic": "Autoimmun trifft Haut-Gelenk (Psoriasis) und Kreuz (Bechterew); Verschleiß, Überlastung und Verdrehung nicht.",
+  "explanation": "Psoriasis-Arthritis und Morbus Bechterew gehören zu den Spondyloarthritiden, also zu den entzündlich-rheumatischen, meist autoimmunen Erkrankungen. Tendovaginitis entsteht durch Überlastung, Coxarthrose ist degenerativ und eine Kniegelenksdistorsion eine Verletzung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Morbus Bechterew, Psoriasis-Arthritis, reaktive Arthritis), Kollagenosen (SLE, Sklerodermie, Sjögren),"
+ },
+ "0|9": {
+  "mnemonic": "Bei cP wird gebremst, nicht angeheizt: MTX und NSAR ja, TNF-Aktivator nein.",
+  "explanation": "MTX ist das Basistherapeutikum der ersten Wahl, NSAR lindern symptomatisch. TNF-alpha wird bei der chronischen Polyarthritis gehemmt, nicht aktiviert. Glukokortikoide wirken systemisch oder intraartikulär, nicht topisch, und Antimykotika wirken nur gegen Pilze.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "systemisch oder intraartikulär, nicht topisch (Hautcremes erreichen das Gelenk nicht)."
+ },
+ "0|10": {
+  "mnemonic": "MTX ist der Folsäure-Feind, TNF-alpha-Hemmer das Biologikum: Rheuma bremsen, nicht Tumor bekämpfen.",
+  "explanation": "Methotrexat ist ein Folsäureantagonist und Mittel der ersten Wahl bei rheumatoider Arthritis; TNF-alpha-Hemmer sind Biologika bei unzureichendem Ansprechen. Platinkomplexe, Mitosehemmer und Anthrazykline sind Zytostatika aus der Onkologie.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "Methotrexat (MTX) = Folsäureantagonist – Mittel der 1. Wahl"
+ },
+ "0|11": {
+  "mnemonic": "Steife Finger am Morgen = chronische Polyarthritis, bis das Gegenteil bewiesen ist.",
+  "explanation": "Leitsymptome der chronischen Polyarthritis sind Morgensteifigkeit, Schmerz und Schwellung der kleinen Fingergelenke und später Deformitäten. Muskelkater, Tendovaginitis und Sehnenruptur verursachen keine Gelenkdeformation, Morbus Bechterew betrifft die Wirbelsäule.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Leitsymptome: Morgensteifigkeit (> 30–60 min), symmetrischer Befall der kleinen Finger- und Zehengelenke"
+ },
+ "0|12": {
+  "mnemonic": "Finger dick, dazu müde und abends warm = systemische Entzündung = cP.",
+  "explanation": "Geschwollene, sich deformierende Fingergelenke plus Allgemeinsymptome wie Müdigkeit und abendliche Temperaturerhöhung sprechen für eine systemische Entzündung, also die chronische Polyarthritis. Gicht befällt meist akut ein Gelenk, Arthrose verläuft ohne Allgemeinsymptome, Bechterew betrifft die Wirbelsäule.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Allgemeinsymptome: Müdigkeit, subfebrile Temperaturerhöhung am Abend,"
+ },
+ "0|13": {
+  "mnemonic": "Ibuprofen lindert nur, Basistherapeutika bremsen die Krankheit.",
+  "explanation": "Ibuprofen ist ein NSAR und wirkt nur symptomatisch gegen Schmerz und Entzündung. D-Penicillamin, Chloroquin, Sulfasalazin und TNF-alpha-Hemmer greifen in den Krankheitsprozess ein und gelten als Basistherapeutika.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Ibuprofen ist ein NSAR (symptomatisch). D-Penicillamin, Chloroquin, Sulfasalazin und TNF-α-Hemmer"
+ },
+ "0|14": {
+  "mnemonic": "Kälte und Kortison kühlen den Rheuma-Schub.",
+  "explanation": "Bei rheumatoider Arthritis hilft Kälte (Kryotherapie) im akuten Schub, und steroidale Antirheumatika (Glukokortikoide) werden zur Überbrückung und im Schub eingesetzt. Platinpräparate sind Zytostatika, Protonenpumpenhemmer und Bismutverbindungen sind Magenmittel.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "Nicht-medikamentös bei RA: Kryotherapie (Kälte im akuten Schub),"
+ },
+ "0|15": {
+  "mnemonic": "Purin rein, Harnsäure raus, zu viel davon wird Gicht.",
+  "explanation": "Die Arthritis urica (Gicht) beruht auf einer Störung des Purinstoffwechsels. Harnsäure ist das Endprodukt des Purinabbaus; steigt sie an, fallen Uratkristalle in den Gelenken aus.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Störung des Purinstoffwechsels → Hyperurikämie"
+ },
+ "0|16": {
+  "mnemonic": "Gicht zwickt den großen Zeh (Podagra), und zwar durch zu viel, nicht zu wenig Harnsäure.",
+  "explanation": "Am häufigsten betroffen ist das Großzehengrundgelenk, nicht die Fingergelenke (b trifft nicht zu). Der Gicht liegt eine Hyperurikämie zugrunde, keine Hypourikämie (d trifft nicht zu). Leitsymptom Gichtanfall, erbliche plus exogene Faktoren und das Synonym Arthritis urica stimmen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Großzehengrundgelenk (Podagra), nicht in den Fingergelenken."
+ },
+ "0|17": {
+  "mnemonic": "Uriko-SURIKUM spült raus (Benzbromaron), Uriko-STATIKUM stoppt die Bildung (Allopurinol).",
+  "explanation": "Urikosurika wie Benzbromaron und Probenecid steigern die Harnsäureausscheidung über die Niere. Allopurinol ist ein Urikostatikum, Colchicin, Indometacin und Glukokortikoide werden im akuten Anfall eingesetzt.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "Harnsäureausscheidung über die Niere ↑. Viel"
+ },
+ "0|18": {
+  "mnemonic": "Cyclophosphamid zerstört Zellen: mehr Purine, mehr Harnsäure, Gift für Gichtkranke.",
+  "explanation": "Cyclophosphamid ist ein Zytostatikum und kann durch Zellzerfall die Harnsäure sogar erhöhen. Allopurinol, Benzbromaron, Probenecid und Colchicin sind dagegen etablierte Gichtmittel.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 14",
+  "quote": "Nicht für Gicht: Cyclophosphamid (Zytostatikum, erhöht durch Zellzerfall sogar die Harnsäure),"
+ },
+ "0|19": {
+  "mnemonic": "Im Anfall hilft COLCHICIN, die anderen Clo-/Co-Namen sind Fallen.",
+  "explanation": "Colchicin hemmt die Einwanderung von Leukozyten ins entzündete Gelenk und wird im akuten Gichtanfall eingesetzt. Clofibrat und Colestyramin sind Lipidsenker, Clonidin ein Blutdrucksenker, Clotrimazol ein Antimykotikum.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "Colchicin (Mitosehemmer, hemmt die Leukozytenmigration),"
+ },
+ "0|20": {
+  "mnemonic": "Lordose = Bauch nach vorn gewölbt (Hals und Lende); zu viel davon = Hohlkreuz.",
+  "explanation": "Die Lordose ist eine nach ventral konvexe Krümmung und in Hals- und Lendenwirbelsäule physiologisch; eine verstärkte LWS-Lordose heißt Hohlkreuz. Das Gegenteil ist die Kyphose, nicht die Skoliose, und beim Rundrücken liegt eine Hyperkyphose vor.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "nach ventral konvex gekrümmt, physiologisch in HWS und LWS"
+ },
+ "0|21": {
+  "mnemonic": "Weichteil heißt Muskel, Fett, Sehne. Bechterew sitzt in den Wirbelgelenken.",
+  "explanation": "Zum Weichteilrheuma zählen extraartikuläre Erkrankungen wie Fibromyalgie, Myogelosen, Pannikulitis und Myositis. Die Spondylitis ankylosans ist dagegen eine entzündliche Erkrankung der Wirbelsäule und der Gelenke und gehört eindeutig nicht dazu.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 9",
+  "quote": "Die Spondylitis ankylosans gehört eindeutig nicht zum Weichteilrheuma"
+ },
+ "0|22": {
+  "mnemonic": "Kyphose = Buckel nach hinten, Lordose ihr Gegenteil. Zu viel Buckel drückt die Lunge.",
+  "explanation": "Eine Hyperkyphose der Brustwirbelsäule kann das Atemvolumen verringern, und das Gegenteil der Kyphose ist die Lordose. Die BWS-Kyphose ist physiologisch, bei Osteoporose kann sie sich verstärken, und zwar durch eingebrochene Wirbelkörper, nicht durch abgebrochene Dornfortsätze.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Die Hyperkyphose entsteht durch eingebrochene Wirbelkörper, nicht durch abgebrochene Dornfortsätze."
+ },
+ "0|23": {
+  "mnemonic": "Strepto-Angina: Abszess am Hals, rheumatisches Fieber am Herzen. RA hat andere Ursachen.",
+  "explanation": "Typische Komplikationen der Streptokokkenangina sind der Tonsillarabszess und das rheumatische Fieber mit rheumatischer Endokarditis. Die rheumatoide Arthritis ist eine Autoimmunerkrankung ohne Streptokokken-Auslöser, die Pyelonephritis entsteht aufsteigend. Rheumatischer Herzbeutel gilt als falsch formuliert, gemeint wäre eine Karditis.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Komplikationen: Peritonsillar-/Tonsillarabszess, rheumatisches Fieber mit rheumatischer Endokarditis"
+ },
+ "0|24": {
+  "mnemonic": "Osteoporose macht klein und krumm: Wirbel sacken ein, der Witwenbuckel entsteht.",
+  "explanation": "Bei manifester Osteoporose führen Wirbelkörpereinbrüche zur Abnahme der Körpergröße und zum Rundrücken. Typisch sind chronische Rücken-, nicht Brustkorbschmerzen, die Knochenmasse nimmt ab, und der Östrogenspiegel ist postmenopausal erniedrigt.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Wirbelkörper(einbruch)frakturen → Abnahme der Körpergröße, Rundrücken (Hyperkyphose der BWS,"
+ },
+ "0|25": {
+  "mnemonic": "Bisphosphonate bremsen die Knochenfresser, SERM spielen Östrogen am Knochen. Heparin macht mürbe.",
+  "explanation": "Bisphosphonate hemmen die Osteoklasten, SERM wirken am Knochen östrogenartig; beide bremsen den Knochenabbau. Heparin verursacht bei Langzeitgabe selbst Osteoporose, Interleukin-6-Agonisten und Methotrexat haben in der Osteoporosetherapie keinen Platz.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 14",
+  "quote": "Nicht zur Osteoporosetherapie: Heparin (verursacht bei Langzeitgabe Osteoporose), Interleukin-6-Agonisten, Methotrexat."
+ },
+ "0|26": {
+  "mnemonic": "Schleimbeutel sitzen, wo es reibt: Schulter, Ellenbogen, Knie. Die Großzehe gehört der Gicht.",
+  "explanation": "Eine Bursitis tritt häufig an der Schulter (Bursa subacromialis), am Ellenbogen (Bursa olecrani) und am Knie auf. An Wirbelsäule, Mittelfuß oder Großzehe ist sie untypisch; an der Großzehe denkt man eher an Gicht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 11",
+  "quote": "Bursitis (Schleimbeutelentzündung) tritt häufig an Schulter (Bursa subacromialis), Ellenbogen (Bursa olecrani,"
+ },
+ "0|27": {
+  "mnemonic": "Faserring reißt, Kern quillt: im MRT sichtbar, meist in der Lende, mitten im Leben.",
+  "explanation": "Beim Bandscheibenvorfall reißt der Faserknorpelring und Gallertkern tritt aus; es kommt zu Rückenschmerzen mit oder ohne Ausstrahlung in Bein oder Arm. Diagnostik der Wahl ist das MRT. Betroffen sind meist Lendenwirbel, typischerweise im Alter von 30 bis 50 Jahren.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 10",
+  "quote": "Diagnostik der Wahl: MRT. - Typisches Alter 30–50 Jahre, nicht hohes Lebensalter"
+ },
+ "1|1": {
+  "mnemonic": "Cox = Hüfte, Gon (Genu) = Knie, Podagra = Großzeh, Bechterew = Rücken, cP = Finger.",
+  "explanation": "Morbus Bechterew betrifft die Wirbelsäule, die chronische Polyarthritis die Finger- und Zehengrund- und -mittelgelenke. Gicht befällt typischerweise das Großzehengrundgelenk, die Coxarthrose das Hüftgelenk und die Gonarthrose das Kniegelenk.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Bechterew = Wirbelsäule, cP = Finger-/Zehengrund- und -mittelgelenke, Gicht = Großzehengrundgelenk,"
+ },
+ "1|2": {
+  "mnemonic": "Kortison lindert, Colchicin löscht, Adalimumab bremst, Allopurinol senkt, Bisphosphonat stärkt.",
+  "explanation": "Glukokortikoide behandeln die chronische Polyarthritis symptomatisch, Colchicin den akuten Gichtanfall. Adalimumab ist ein TNF-alpha-Hemmer und damit Basistherapeutikum (Biologikum), Allopurinol dient der Dauertherapie der Gicht, Bisphosphonate der Osteoporosetherapie.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 13",
+  "quote": "TNF-α-Hemmer: Infliximab, Adalimumab, Etanercept, Certolizumab,"
+ },
+ "1|3": {
+  "mnemonic": "Luxation luxt raus, Distorsion dreht, Ruptur reißt, Kommotion erschüttert, Fraktur bricht.",
+  "explanation": "Eine Luxation ist eine Verrenkung, eine Distorsion eine Verdrehung bzw. Verstauchung, eine Ruptur ein Riss. Die Kommotion bezeichnet eine Erschütterung (z. B. Gehirnerschütterung), die Fraktur einen Bruch.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 20",
+  "quote": "Luxation = Verrenkung, Distorsion = Verdrehung, Ruptur = Riss, Kommotion = Erschütterung, Fraktur = Bruch."
+ },
+ "1|4": {
+  "mnemonic": "Bei RA zählt das ganze Paket: Bild (Röntgen, Ultraschall), Klinik (Morgensteife, Funktion), Labor (Anti-CCP).",
+  "explanation": "Die Diagnose der rheumatoiden Arthritis stützt sich auf Klinik (Morgensteifigkeit, Funktionseinschränkung), Bildgebung (Röntgen für Erosionen, Sonographie für Synovitis und Erguss) und Labor mit hochspezifischen Anti-CCP-Antikörpern. Damit werden alle fünf Verfahren eingesetzt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

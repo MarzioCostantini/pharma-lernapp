@@ -1,0 +1,223 @@
+{
+ "0|1": {
+  "mnemonic": "Deuterium = Duo: Massenzahl 2, also 1 Proton plus 1 Neutron, 1 Elektron.",
+  "explanation": "Alle Wasserstoffisotope haben genau 1 Proton und 1 Elektron; sie unterscheiden sich nur in der Neutronenzahl. Deuterium besitzt laut Skript 1 Proton und 1 Neutron (Massenzahl 2), daher ist nur Zeile b vollständig richtig.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 12",
+  "quote": "(1 Proton und 1 Neutron im Kern): schwerer Wasserstoff"
+ },
+ "0|2": {
+  "mnemonic": "Unten Protonen, oben Masse: Neutronen = 99 minus 43 = 56.",
+  "explanation": "Die untere Zahl (Ordnungszahl 43) gibt die Protonen an, die Neutronen ergeben sich aus der Differenz zur Massenzahl: 99 minus 43 = 56. Im neutralen Atom gibt es 43 Elektronen. Als radioaktives Isotop ist Tc-99 für den Menschen grundsätzlich schädlich, auch wenn es in der Diagnostik genutzt wird.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 11",
+  "quote": "erkennbar an der Ordnungszahl, ergibt die Differenz zu 23 die Anzahl der Neutronen"
+ },
+ "0|3": {
+  "mnemonic": "Isotop: Protonen 20 und Elektronen 20 bleiben, nur Neutronen wandern.",
+  "explanation": "Isotope eines Elements haben stets gleiche Protonen- und Elektronenzahl (bei Calcium je 20) und unterscheiden sich nur in der Neutronenzahl; Massenzahl = Protonen + Neutronen. Das trifft nur auf 40/20/20/20 und 46/20/26/20 zu, bei den anderen Zeilen stimmen Neutronen- oder Elektronenzahl nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 12",
+  "quote": "Diese unterschiedlich schweren Atome mit unterschiedlicher Neutronenzahl, aber natürlich gleicher"
+ },
+ "0|4": {
+  "mnemonic": "1. Hauptgruppe = 1 Außenelektron = 1 plus: Na⁺ und K⁺ sind Geschwister.",
+  "explanation": "Die Hauptgruppennummer gibt die Zahl der Außenelektronen an; Natrium und Kalium haben beide ein Außenelektron und deshalb ähnliche chemische Eigenschaften. Sie geben dieses Elektron leicht ab und liegen in Salzen als einfach positive Ionen vor. Schalenzahl und molare Masse unterscheiden sich, da sie in verschiedenen Perioden stehen.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 9",
+  "quote": "Die Hauptgruppennummer (1 bis 8) gibt an, wie viel Außenelektronen das Element besitzt."
+ },
+ "0|5": {
+  "mnemonic": "Nach unten wird's dick und metallisch: Radius und Metallcharakter wachsen abwärts.",
+  "explanation": "Innerhalb einer Gruppe kommen nach unten Schalen hinzu, sodass die Außenelektronen weiter vom Kern entfernt sind: der Atomradius wächst und Elektronen werden leichter abgegeben, also nimmt der Metallcharakter zu. Die Elektronegativität steigt dagegen in der Periode von links nach rechts, Metalle stehen links.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 21",
+  "quote": "Außenelektronen bei mehr Schalen weiter vom positiven anziehenden Kern entfernt sind"
+ },
+ "0|6": {
+  "mnemonic": "Aus Edukten werden Produkte, das Gleichgewicht berechnet das MWG.",
+  "explanation": "Bei einer chemischen Reaktion werden Ausgangsstoffe zu Reaktionsprodukten umgesetzt. Bei Hin- und Rückreaktion stellt sich ein Gleichgewicht ein, dessen Lage das Massenwirkungsgesetz über die Gleichgewichtskonstante beschreibt. Neue Elemente entstehen nicht, und Energie verbrauchende Reaktionen heißen endotherm.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 26",
+  "quote": "Das Massenwirkungsgesetz ist ein grundlegendes chemisches"
+ },
+ "0|7": {
+  "mnemonic": "Wasser ist ein Dipol mit Brücken-Netz: Plus und Minus halten sich fest.",
+  "explanation": "Wasser ist durch die unterschiedliche Elektronegativität von Sauerstoff und Wasserstoff ein Dipol und damit ein polares Lösungsmittel. Über Wasserstoffbrücken verbinden sich die Moleküle zu einem Netz. Zu Anionen richten sich die positiven Wasserstoffatome aus, nicht der Sauerstoff, und Wasser dissoziiert in H⁺ und OH⁻.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 30",
+  "quote": "Insgesamt nennt man das Wasser dadurch einen Dipol und ein polares Lösungsmittel."
+ },
+ "0|8": {
+  "mnemonic": "H-Brücken halten DNA-Leiter und Ethanol-Wasser-Mix zusammen.",
+  "explanation": "Wasserstoffbrücken entstehen zwischen polarisierten Gruppen wie -OH oder -NH₂ und stabilisieren die DNA-Doppelhelix. Ethanol löst sich über seine OH-Gruppe gut in Wasser. Der Dipolcharakter des Wassers ist Ursache, nicht Folge der H-Brücken; HF ist wegen H-Brücken sogar flüssiger als HCl, und H₂ bildet eine Atombindung.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 23",
+  "quote": "die besonders in den Sekundärstrukturen großer Moleküle, wie der"
+ },
+ "0|9": {
+  "mnemonic": "Gleiches löst Gleiches: Wasser löst Ionen, nicht Fett.",
+  "explanation": "Wasser ist polar und löst andere polare Verbindungen sowie Ionen aus Salzen, daher liegen Mineralstoffe im Wasser als Ionen vor. Unpolare, also lipophile bzw. hydrophobe Stoffe löst es nicht. Starke Elektrolyte wie Kochsalz dissoziieren besser als schwache, und Cytoplasma enthält viele gelöste Stoffe.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 21",
+  "quote": "Wasser löst andere polare Verbindungen (z.B. Zucker) oder"
+ },
+ "0|10": {
+  "mnemonic": "Bei 4 Grad ist Wasser am schwersten, der Fisch lebt am Grund trotzdem weiter.",
+  "explanation": "Wasser hat seine größte Dichte bei etwa 4 °C, nicht bei 8 °C; dort leben z. B. Fische am Seegrund im Winter. Mit steigender Temperatur nimmt die Teilchenbewegung zu, bei 37 °C also mehr als bei 4 °C. Der Schmelzpunkt hängt auch vom Druck ab, und die Formel lautet H₂O.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Säure plus Base gibt Salz plus Wasser, Säuren spenden H⁺.",
+  "explanation": "Säuren geben in Wasser Protonen (H⁺) ab, zurück bleibt ein negativ geladenes Säurerest-Ion, bei Salzsäure das einfach negative Chlorid. Säure und Base reagieren in der Neutralisation zu Salz und Wasser. Basen liefern OH⁻ statt Hydronium-Ionen, und Schwefelsäure bildet Sulfat, nicht Nitrat.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 34",
+  "quote": "Säuren sind Stoffe, die bei ihrer Dissoziation in Wasser"
+ },
+ "0|12": {
+  "mnemonic": "Ampholyt = Allrounder: Wasser kann geben und nehmen.",
+  "explanation": "Ampholyte können als Säure und als Base reagieren, z. B. Wasser. Hydrogencarbonat kann ein Proton aufnehmen und so als Base wirken. Na⁺ kann keine Protonen abgeben, Verdünnen verändert den pH-Wert, und Protonendonatoren sind Säuren, nicht Basen.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 35",
+  "quote": "Stoffe, die sowohl als Base und als Säure reagieren können, nennt man Ampholyte."
+ },
+ "0|13": {
+  "mnemonic": "Sulfat = Schwefelsäure, Phosphat = Phosphorsäure, Nitrat = Salpetersäure.",
+  "explanation": "Die Salze der Phosphorsäure heißen Phosphate, Ba₃(PO₄)₂ ist also das Bariumsalz der Phosphorsäure; Sulfate stammen von der Schwefelsäure, Nitrate von der Salpetersäure. Bariumchlorid ist BaCl₂. Lösliche Bariumverbindungen sind giftig, nur das unlösliche Bariumsulfat wird als Röntgenkontrastmittel für den Magen-Darm-Trakt genutzt.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 34",
+  "quote": "die der Phosphorsäure Phosphate. Die Salze der Salpetersäure, HNO3 heißen Nitrate"
+ },
+ "0|14": {
+  "mnemonic": "Kohle verbrennt: C gibt ab (Oxidation), O₂ nimmt (Oxidationsmittel), minus ΔH = exotherm.",
+  "explanation": "Bei C + O₂ → CO₂ gibt Kohlenstoff Elektronen ab und wird oxidiert, Sauerstoff wird reduziert und ist damit das Oxidationsmittel; es liegt ein Redoxvorgang vor. Das negative ΔH zeigt eine exotherme Reaktion an. Nach dem Massenerhaltungssatz bleibt die Masse gleich.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 25",
+  "quote": "dabei wird C oxidiert, es gibt Elektronen ab"
+ },
+ "0|15": {
+  "mnemonic": "OIL: Oxidation Is Loss, Elektronen gehen weg.",
+  "explanation": "Oxidation ist die Abgabe von Elektronen, die Oxidationszahl steigt dabei. Die Verbrennung von Kohlenstoff ist eine Oxidation, und Wasserstoff wird bei Oxidationen eher entzogen als gebildet. Oxidationsempfindliche Arzneimittel werden deshalb unter Schutzgas wie Stickstoff gelagert.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 24",
+  "quote": "Im weiteren Sinne ist die Oxidation die Abgabe von Elektronen,"
+ },
+ "0|16": {
+  "mnemonic": "Metall glänzt, leitet und kann flüssig sein: Quecksilber.",
+  "explanation": "In Metallen bewegen sich freie Elektronen als Elektronenwolke; sie bewirken die gute elektrische und Wärmeleitfähigkeit, beides ist also hoch und nicht gering. Typisch ist zudem der metallische Glanz. Quecksilber und Magnesium sind Metalle, Wasserstoff und Helium dagegen Nichtmetalle.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 22",
+  "quote": "zusammenhalten bzw. binden. Die Bewegung der Elektronenwolken bedingt die elektrische"
+ },
+ "0|17": {
+  "mnemonic": "Ordnungszahl gleich = Element gleich.",
+  "explanation": "Alle Atome eines Elements haben die gleiche Anzahl wichtiger Atombausteine, nämlich die gleiche Protonenzahl (Ordnungszahl). Moleküle können auch aus einer Atomsorte bestehen (z. B. O₂), Wasser ist eine Verbindung, und ein einzelnes Wasserstoff- oder Natriumatom ist kein Molekül.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 7",
+  "quote": "Die Atome sind die kleinsten Teilchen eines Elements und besitzen alle die gleiche Anzahl"
+ },
+ "0|18": {
+  "mnemonic": "Paraffin heißt parum affinis: Alkane wie Butan sind die Faulpelze der Chemie.",
+  "explanation": "Alkane wie Butan enthalten nur unpolare C-C- und C-H-Einfachbindungen ohne funktionelle Gruppe und sind deshalb reaktionsträge (Paraffine). Ethanol (OH-Gruppe) und Aceton (Ketogruppe) sind reaktiver, Benzol ist zudem ringförmig und nicht kettenförmig.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "OIL RIG: Reduction Is Gain, Fe³⁺ nimmt ein Elektron und wird Fe²⁺.",
+  "explanation": "Reduktion ist die Aufnahme von Elektronen, die Oxidationszahl sinkt. Fe³⁺ nimmt bei der Eisenaufnahme ein Elektron auf und wird zu Fe²⁺ reduziert. Die Verbrennung von Kohlenstoff ist eine Oxidation, und bei der Bildung von NAD⁺ aus NADH wird NADH oxidiert.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 25",
+  "quote": "ist die Reduktion die Aufnahme von Elektronen"
+ },
+ "0|20": {
+  "mnemonic": "Säure minus H⁺ = korrespondierende Base: HCl wird zu Cl⁻.",
+  "explanation": "Nach Brönsted entsteht die korrespondierende Base, wenn eine Säure ihr Proton abgibt. HCl gibt H⁺ ab und wird zum Chloridion Cl⁻, das wieder ein Proton aufnehmen könnte. Natronlauge ist die Reaktionspartnerbase, Wasser und Kochsalz sind Produkte der Neutralisation.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Ionenbindung = Elektronen-Geschenk: Na gibt, Cl nimmt, fertig ist Kochsalz.",
+  "explanation": "Bei der Ionenbindung wird ein Elektron von einem Atom auf ein anderes übertragen, es entstehen entgegengesetzt geladene Ionen, die sich anziehen, wie im Kochsalz NaCl. Ein geteiltes Elektronenpaar kennzeichnet die Atombindung, das Elektronengas die Metallbindung; Wasserstoffbrücken sind schwache Dipolkräfte.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 22",
+  "quote": "Natrium hat sein Elektron für alle Zeiten an Chlor übertragen"
+ },
+ "0|22": {
+  "mnemonic": "Jede pH-Stufe ist ein Zehnerschritt: drei Stufen = 10 x 10 x 10 = 1000.",
+  "explanation": "Der pH-Wert ist der negative dekadische Logarithmus der Wasserstoffionenkonzentration. Ein Anstieg um eine Einheit bedeutet zehnmal weniger H⁺-Ionen; von pH 2 auf pH 5 sinkt die Konzentration also um den Faktor 10³ = 1000.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 37",
+  "quote": "ist der negative dekadische Logarithmus der Wasserstoffionenkonzentration bezogen auf"
+ },
+ "0|23": {
+  "mnemonic": "Salz zerfällt im Wasser in Ionen, Zucker, Fett und Gas bleiben ganz.",
+  "explanation": "Dissoziation ist der Zerfall von Elektrolyten, also Säuren, Basen und Salzen, in Ionen. Kochsalz zerfällt in Wasser in Na⁺ und Cl⁻. Ethanol, Sauerstoff und Stärke lösen sich ohne Ionenbildung, Triglyceride lösen sich kaum.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 33",
+  "quote": "Elektrolyte sind Stoffe, die Ionenbindungen besitzen und in"
+ },
+ "1|1": {
+  "mnemonic": "Amalgam = Metall-Legierung, Mineralwasser = Lösung, Luft = homogen, Lachgas = rein, Eisen im Sand = sichtbar heterogen.",
+  "explanation": "Sind die Phasen mit bloßem Auge erkennbar, ist ein Gemisch heterogen wie Eisenfeilspäne in Sand; Luft ist ein homogenes Gasgemisch. Amalgam ist eine Quecksilber-Legierung, Mineralwasser eine Lösung gelöster Salze und Gase, und Lachgas (N₂O) ist eine reine Verbindung, also ein Reinstoff.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 14",
+  "quote": "Sind die unterschiedlichen Phasen mit bloßem Auge erkennbar, ist das Gemisch heterogen."
+ },
+ "1|2": {
+  "mnemonic": "IsoTOPe = gleicher Ort (Protonen), IsoMERe = gleiche Summe (Formel).",
+  "explanation": "Isomere sind Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur. Isotope stehen am gleichen Platz im Periodensystem, haben also die gleiche Protonenzahl, unterscheiden sich aber in der Neutronenzahl und damit in der Massenzahl.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 56",
+  "quote": "Isomere Stoffe sind chemische Verbindungen mit gleicher Summenformel, aber"
+ },
+ "1|3": {
+  "mnemonic": "Teilen = Atom (H₂O), Geben = Ion (Nierenstein), Brücke = Insulin am Rezeptor, Elektronensee = Messing.",
+  "explanation": "In der Atombindung teilen sich zwei Atome ein Elektronenpaar, wie O und H im Wasser. Calciumoxalat in Nierensteinen ist ein Salz mit Ionenbindung, Insulin bindet über schwache Wasserstoffbrücken an seinen Rezeptor, und die Legierung Messing aus Kupfer und Zink wird durch Metallbindung zusammengehalten.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 20",
+  "quote": "Hierbei entsteht die Bindung durch ein gemeinsames Elektronenpaar, das zwei Atomen"
+ },
+ "1|4": {
+  "mnemonic": "Nukleon = Nucleus-Teilchen: Proton plus Neutron; Positron = positives Elektron.",
+  "explanation": "Protonen und Neutronen bilden den Kern und heißen zusammen Nukleonen; das Proton ist positiv, das Neutron ungeladen, beide mit relativer Masse 1. Elektronen sind negativ und sehr leicht und befinden sich in der Hülle. Das Positron ist das positiv geladene Gegenstück zum Elektron mit sehr geringer Masse.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 11",
+  "quote": "Die Protonen und Neutronen des Atomkerns werden zusammen auch Nukleonen"
+ },
+ "1|5": {
+  "mnemonic": "S in der Mitte = Thioether, O = Ether, CHO = Aldehyd, drei Striche = Alkin, zwei = Alken.",
+  "explanation": "Ein Aldehyd trägt die Aldehydgruppe -CHO. Ein Sauerstoff zwischen zwei Alkylresten ergibt einen Ether, ein Schwefel an dieser Stelle einen Thioether. Eine Dreifachbindung kennzeichnet ein Alkin, eine Doppelbindung ein Alken.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 64",
+  "quote": "Ein Aldehyd ist eine Kohlenwasserstoffverbindung mit"
+ },
+ "1|6": {
+  "mnemonic": "COOH = Carbonsäure, OH = Alkohol, NH₂ = Amin, COO-C = Ester, C=O mittendrin = Keton.",
+  "explanation": "Die Carboxylgruppe -COOH kennzeichnet Carbonsäuren. Eine OH-Gruppe am gesättigten C bildet einen Alkohol, NH₂ ein Amin. Die Gruppe -CO-O-C- ist die Esterbindung aus Säure und Alkohol, und eine C=O-Gruppe zwischen zwei C-Atomen ist ein Keton.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 70",
+  "quote": "Kohlenwasserstoffverbindungen, die mindestens eine Carboxylgruppe -COOH besitzen."
+ },
+ "1|7": {
+  "mnemonic": "Andere Gruppe oder Kette = Konstitution, Doppelbindung = cis/trans, Spiegelbild = optisch, Ring-Position = Stellung.",
+  "explanation": "Ethanol und Dimethylether sowie n- und iso-Butan haben gleiche Summenformel, aber anderes Gerüst: Konstitutionsisomerie. Die beiden 2-Buten-Formen unterscheiden sich an der Doppelbindung (cis-trans). Die Alanin-Formen sind Spiegelbilder (optische Isomerie), und die Xylole tragen dieselben Gruppen an verschiedenen Ringpositionen (Stellungsisomerie).",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 56",
+  "quote": "Stellungsisomere oder Ortsisomere haben die gleiche funktionelle Gruppe an unterschiedlichen"
+ },
+ "1|8": {
+  "mnemonic": "Phenol hat OH, ist aber kein Alkohol: das OH sitzt am Benzolring.",
+  "explanation": "Phenol besitzt eine OH-Gruppe und ist trotzdem kein Alkohol, sondern eine schwache Säure. Beide Aussagen stimmen also, aber die Begründung trägt nicht: Eine OH-Gruppe macht einen Stoff eher zum Alkohol; entscheidend ist, dass sie direkt am aromatischen Ring sitzt.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 52",
+  "quote": "kein Alkohol (schwache Säure, auch Karbolsäure) ist und dass Phenole"
+ },
+ "1|9": {
+  "mnemonic": "Luft = 78 Stickstoff, 21 Sauerstoff, Rest Edelgase und etwas CO₂.",
+  "explanation": "Luft ist ein homogenes Gasgemisch aus etwa 78 % Stickstoff, 21 % Sauerstoff, knapp 1 % Edelgasen und wenig CO₂. Stickstoffdioxid und bodennahes Ozon sind Schadstoffe und keine normalen Bestandteile, Edelmetalle kommen in Luft nicht vor.",
+  "origin": "skript",
+  "source": "Skript: Skript Chemie.pdf, Seite 39",
+  "quote": "Unsere Luft ist also ein homogenes Gasgemisch mit folgender Zusammensetzung:"
+ }
+}

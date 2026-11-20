@@ -1,0 +1,131 @@
+{
+ "0|1": {
+  "mnemonic": "Zu viel Schilddrüse = Motor auf Vollgas: Herz rast, Blutdruck steigt.",
+  "explanation": "Ein heißer Knoten und Morbus Basedow führen zur Hyperthyreose; T3/T4 steigern Herzfrequenz und Herzzeitvolumen und erhöhen so den Blutdruck. Kochsalzzufuhr ist keine endokrine Ursache, Gastrinome machen Geschwüre und die Zona reticularis bildet Androgene.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Hypo = alles langsam: müde, kalt, verstopft, Puls lahm - und das Gewicht steigt.",
+  "explanation": "Schilddrüsenhormone erhöhen den Grundumsatz. Fehlen sie bei Hypothyreose, sinkt der Energieverbrauch, sodass eher eine Gewichtszunahme entsteht, zusammen mit Bradykardie, Obstipation, Hypotonie und Müdigkeit.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Schilddrüsenhormone erhöhen diesen Verbrauch"
+ },
+ "0|3": {
+  "mnemonic": "Mehr TSH oder entzündete Drüse lässt Hormon raus; OP, Radiojod und Mangelzufuhr machen eher Hypo.",
+  "explanation": "Vermehrtes TSH stimuliert die Schilddrüse übermäßig, und bei Entzündungen wird gespeichertes Hormon freigesetzt; beides kann eine Hyperthyreose auslösen. Operation, Radiojodtherapie und zu geringe Hormonzufuhr verringern dagegen die Hormonmenge.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Heißer Knoten arbeitet auf eigene Rechnung - der Chef (TSH) wird stillgelegt.",
+  "explanation": "Ein heißer Knoten ist meist ein autonomes Adenom, das T3/T4 unabhängig bildet. Über die negative Rückkopplung hemmen diese Hormone Hypophyse und Hypothalamus, daher sind TSH und TRH erniedrigt; typisch sind eher Hypertonie und Gewichtsabnahme.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "diese Hormone bzw. ihre Effekte hemmen wiederum Hypophyse und Hypothalamus"
+ },
+ "0|5": {
+  "mnemonic": "Eu = gut: Hormone normal, Kropf trotzdem - meist Jodmangel, Deutschlands Nummer eins.",
+  "explanation": "Bei der euthyreoten Struma ist die Schilddrüse vergrößert, die Hormonwerte sind aber normal. Ursache ist vor allem Jodmangel, und sie ist die häufigste Schilddrüsenerkrankung in Deutschland, also weder Hyper- noch Hypothyreose noch primär Autoimmunerkrankung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Basedow: Antikörper drücken den TSH-Knopf - Kropf, Glotzaugen, Herzrasen.",
+  "explanation": "Beim Morbus Basedow bilden aus B-Lymphozyten entstandene Plasmazellen Antikörper, die den TSH-Rezeptor stimulieren; es entsteht eine Hyperthyreose, häufig mit Exophthalmus. Der Grundumsatz ist erhöht und trotz guten Appetits nehmen Patienten ab.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Basedow = die ganze Drüse heiß und groß, nicht nur ein Knoten.",
+  "explanation": "Morbus Basedow ist eine Hyperthyreose mit hohen T3/T4-Spiegeln und meist diffuser Vergrößerung der gesamten Schilddrüse. Typisch ist Tachykardie statt Bradykardie; ein einzelner heißer Knoten spricht für ein autonomes Adenom.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Kein Jod, kein Hormon - TSH peitscht die Drüse, bis sie zum Kropf wächst.",
+  "explanation": "Ohne Jod sinken T3/T4. Weil zu wenig Hormon vorhanden ist, steigern Hypothalamus und Hypophyse die Ausschüttung, also steigen TRH und TSH. Der TSH-Reiz lässt die Schilddrüse wachsen (Hyperplasie, Struma); die Stoffwechsellage ist eher erniedrigt.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx, Bild 1",
+  "quote": "Wenn zu wenig Hormon vorhanden ist"
+ },
+ "0|9": {
+  "mnemonic": "Insulin ist der einzige Senker - alle anderen heben den Zucker.",
+  "explanation": "Insulin aus den Beta-Zellen senkt als einziges der genannten Hormone den Blutzucker. Adrenalin, Glukagon, Wachstumshormon und Cortisol sind Gegenspieler und erhöhen ihn.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "bilden Insulin. Insulin senkt den Blutzucker"
+ },
+ "0|10": {
+  "mnemonic": "Cortisol ist der Abrissunternehmer: baut Eiweiß ab, nicht auf.",
+  "explanation": "Glucocorticoide wirken katabol und steigern Lipolyse, Proteolyse, Glykogenolyse und Gluconeogenese. Sie fördern daher den Eiweißabbau, nicht die Proteinbiosynthese; Blutzuckererhöhung, Osteoporose und Entzündungshemmung sind dagegen typisch.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Erhöht: Lipolyse, Proteolyse, Glykogenolyse und Gluconeogenese"
+ },
+ "0|11": {
+  "mnemonic": "Tumor macht Cortisol allein - ACTH schweigt, die andere Nebenniere schrumpft.",
+  "explanation": "Das vom Tumor gebildete Cortisol hemmt über negative Rückkopplung Hypothalamus und Hypophyse, sodass CRH und ACTH sinken. Ohne ACTH-Reiz atrophiert die gesunde Gegenseite. Es entsteht ein Cushing-Syndrom mit Bluthochdruck, kein Morbus Addison.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx, Bild 3",
+  "quote": "Die Endhormone hemmen Hypophyse und Hypothalamus"
+ },
+ "0|12": {
+  "mnemonic": "Cortisol im Überfluss = Cushing: Vollmond, Stiernacken, hoher Druck, hoher Zucker.",
+  "explanation": "Zu viel Cortisol führt zum Cushing-Syndrom mit Vollmondgesicht, Stiernacken, Infektneigung und Bluthochdruck sowie Steroid-Diabetes. ACTH ist durch Rückkopplung erniedrigt, Hypotonie und Hypoglykämie passen nicht, Aldosteron ist nicht primär erhöht.",
+  "origin": "skript",
+  "source": "Skript: Cushing.pdf, Seite 1",
+  "quote": "Vollmondgesicht Stiernacken Infektionen Bluthochdruck"
+ },
+ "0|13": {
+  "mnemonic": "Addison: Rinde kaputt - ACTH hoch, Haut braun, Zucker und Druck tief.",
+  "explanation": "Bei primärer NNR-Insuffizienz fehlt Cortisol, daher Neigung zur Hypoglykämie. Wegen fehlender Rückkopplung ist ACTH (mit MSH-Wirkung) erhöht, was Haut und Schleimhäute bräunt. Typisch ist Hypotonie, Cushing-Syndrom ist das Gegenteil.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Langzeit-Cortison nimmt Knochen und Muskeln: Osteoporose und Muskelschwund.",
+  "explanation": "Hochdosierte Glucocorticoide wirken katabol: Eiweißabbau führt zu Muskelschwäche, und es entsteht eine Osteoporose, die das Skript unter den Nebenwirkungen nennt. Typisch sind eher Hypertonie, Gewichtszunahme und Steroid-Diabetes, kein Typ-1-Diabetes.",
+  "origin": "skript",
+  "source": "Skript: Cushing.pdf, Seite 1",
+  "quote": "Osteoporose Stammfettsucht ... weitere Nebenwirkungen:"
+ },
+ "0|15": {
+  "mnemonic": "Cortison von außen = Chef schläft: ACTH sinkt, die eigene Rinde wird faul.",
+  "explanation": "Die Langzeittherapie verursacht typische Nebenwirkungen wie Katarakt, Infektanfälligkeit, Hautatrophie und Striae. Zugleich hemmt das zugeführte Cortisol die eigene Cortisolbildung, weil ACTH über Rückkopplung vermindert statt vermehrt ausgeschüttet wird.",
+  "origin": "skript",
+  "source": "Skript: Cushing.pdf, Seite 1",
+  "quote": "Auge: Katarakt Vollmondgesicht Stiernacken Infektionen"
+ },
+ "0|16": {
+  "mnemonic": "Cushing kommt von oben (HVL-Adenom) oder von der Rinde selbst (NNR-Tumor).",
+  "explanation": "Ein ACTH-bildendes Adenom des Hypophysenvorderlappens (Morbus Cushing) oder ein cortisolbildender Nebennierenrindentumor führen zu Cortisolüberschuss. Der Hinterlappen bildet kein ACTH, geringe Glucocorticoidzufuhr senkt Cortisol, und Marktumoren bilden Katecholamine.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Leber liefert, Renin schneidet, ACE wandelt, Angiotensin II drückt über AT1 hoch.",
+  "explanation": "Angiotensin II steigert über AT1-Rezeptoren Gefäßtonus und Blutdruck und fördert die Aldosteronfreisetzung. Angiotensinogen stammt aus der Leber, Renin spaltet Angiotensin I ab, und ACE-Hemmer blockieren erst die Umwandlung von Angiotensin I zu II.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Conn = Aldosteron, Phäo = Adrenalin, Cushing = Cortisol, Riese = STH, Basedow = T3/T4.",
+  "explanation": "Morbus Basedow ist eine Hyperthyreose mit hohem T3/T4, das Conn-Syndrom ein primärer Hyperaldosteronismus. Das Phäochromozytom ist ein Nebennierenmarktumor mit Adrenalinüberschuss, Cushing beruht auf zu viel Cortisol und Gigantismus auf zu viel STH vor Schluss der Wachstumsfugen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Perchlorat sperrt die Tür, Thiouracil blockiert die Werkbank, Radiojod brennt ab.",
+  "explanation": "Perchlorat hemmt kompetitiv die Iodidaufnahme in die Schilddrüse. Thiouracile hemmen die Schilddrüsenperoxidase und damit die Oxidation von Iodid zu Iod. Radioaktives Jod-131 reichert sich in der Schilddrüse an und zerstört das Gewebe durch Strahlung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Aldosteron hält Natrium, wirft Kalium raus: fehlt es, steigt Kalium; zu viel bremst Renin.",
+  "explanation": "Aldosteronmangel bei Addison führt zur Hyperkaliämie, Cortisolmangel zur Hypoglykämie. Aldosteronüberschuss bei Conn hemmt über Volumen und Blutdruck die Reninfreisetzung, Cortisolüberschuss steigert die Glukoneogenese, und Androgenüberschuss verursacht Virilisierung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

@@ -1,18 +1,194 @@
 {
- "Sinnesorgane": [["1YaVlfbzPxgXUXBqvUAOtgXA5EVDNdFYh","Video Sinnesorgane Skript.docx"]],
- "Urogenitalsystem": [["1xM0rLSOl98Ax2PylY4LwNrYb9iaknV3o","Sexualhormone komplett BB.pdf"],["1YXQwJo3O9vcj81arRt1t3TAnOfERLY1Y","Nieren.pdf"],["1QIMNlvmByP6muYd3R9H3sDyeHsBxLcnl","Diuretika Tab.kurz.pdf"]],
- "Verdauung": [["1ywFMozeBLwZQOoUMqEMD7aA6p591VWCN","Verdauung.pdf"]],
- "Pharmazie und Allgemeine Pharmakologie": [["11wW2senRgjuijEekvOcTT5PMub-XMePb","Skript Pharmazie Allgemeine Pharmakologie.pdf"],["1qcI8oAT5EpE_tL6E_xDYZuzqP6POok30","Begleitmaterial_Pharmazie_Pharmakologie.pdf"]],
- "Physik": [["14ozLAGSJ9CnMdbhTwBm160gb0IdtehHv","Skript Physik.pdf"]],
- "Arzneimittelrecht": [["1s_CMxIxOwdcvFgV0dAzx3pTiJgJ4u_my","Skript Arzneimittelrecht.docx"],["14nxvj-P-wHrnhBJQp_4DkaeGHvjbRiSl","Pharmarecht-Kapitel I.pdf"],["1_aQbyU7Z5wQfV5Z0kr8dI1lK9J4jm_jf","Pharmarecht-Kapitel II.pdf"],["1cwNDXqkVoRKitJ7edm_xVsyCaR6lX1q4","Pharmarecht-Kapitel III.pdf"]],
- "Biologie": [["1d1hjRmArul1jcikPlRy4-XRw8NGYDlj7","NaWi Vorbereitung PHR Biologie.pdf"],["1hV9OIbc5037AOkVGsNLVxoctqyqBltSM","Skript Biochemie.pdf"]],
- "Gesundheitsmanagement und -ökonomie": [["1x8XLj5XT0UpYaKBUerg5Cq9Xf7PvCplU","Skript Gesundheitsökonomie.pdf"],["1uJUgiEc5NCuGUa3T6n6E4jwP1cvmD3BU","Handout GÖ Präsentation.pdf"]],
- "Chemie": [["109wqQFt-nd-crTvBGhxcQ2o677a4Ioqq","Skript Chemie.pdf"],["1mM83qivWNmjseYcEoA-gMZSzRfhqX5oc","Chemie_Begleitmaterial_Langer.pdf"]],
- "Allgemeine Pathologie und Onkologie": [["1Xvl5NBcFekn71Hie-V1ZZPqDr0gg2eCm","Skript Allgemeine Pathologie Onkologie.pdf"],["1I29_bLvhg7QbLzetaCwRNY5JDLqzImG4","Allg. Patho- und Onkologie.pdf"],["1t_3o2pCvbZgbvJ1SrX1f4_RFB8DCsecY","Histologie.pdf"]],
- "Mikrobiologie": [["1jL7HFYcD0R0_Bfj7RvTN5Suh_yCW0j6G","Skript Mikrobiologie.pdf"],["12h5CPxrKSoxMKSFBO4iHcDWQRi2IbthV","Mikrobiologie_Repetitorium.pdf"]],
- "Nervensystem": [["1rnC8G_LGa27FhxNZoaeLOZzXupbE35g4","NS_Vorbereitung_PHR-BB.pdf"],["1ojrUsWgnrAx-DvG1Ikw885hQmwndGmRL","Begleitmaterial1_NS_Langer.pdf"],["1GsKEO7e10dJa_T-EowII9e_-BOH_f9z_","Begleitmaterial2_NS_Langer.pdf"]],
- "Hormone": [["12jMZO-cJdESaHZj94Q_kY1QN3xrZnsiA","Hormone Skript Video.docx"],["1nYR-ulU-dfgzbhQniojZLUgRTRb5wiyj","Steuer-Regelsystem.pdf"],["1MSDw5uMlNgJpgXX8eBCLfN5sVBsBwoia","Nebennierenrinden Hormonsynthese.pdf"],["1GZTuKiLO-i-sxeh1gPRgLVlcgKUnc9ec","Cushing.pdf"]],
- "Herz und Kreislauf": [["1R5tKMITtX5ZhJx1pB3xXmjP_ikOs7o5g","HKl_Vorbereitung_PHR-BB.pdf"],["1muxWj9fZ2-ZZy6f3jQKXFWLm7MGc3A1B","Begleitmaterial_Langer_Med.pdf"]],
- "Haut": [["1LVdhaHN254oL3fOE-lSKQjYYGERnCtwo","Haut_V2.pdf"],["1bQeqJVkJzIJEve-ffebKDrD3e6rIxJMy","Haut Dr. B. Borchert.pdf"]],
- "Atmung und Bewegungsapparat": [["1Qpa43RaeFabAJLr-wUdzEoEF-HA7qJkM","Lernskript_Atmung_Bewegungsapparat.pdf"],["1Znwjy1QJAQC9Tt9x_lALKoqVve_09tBI","Begleitmaterial_BewApp1_Langer.pdf"],["1h4bCz_zMkC8ELUGJ1UUEsfdZSbMJ3_Jr","Begleitmaterial_BewApp2_Langer.pdf"]]
+ "Sinnesorgane": [
+  [
+   "1YaVlfbzPxgXUXBqvUAOtgXA5EVDNdFYh",
+   "Video Sinnesorgane Skript.docx"
+  ],
+  [
+   "1fblvyWLfk2ApT0yDOh-tjdGhqAqEM1hx",
+   "Sinne Dozent Screenshots.docx"
+  ]
+ ],
+ "Urogenitalsystem": [
+  [
+   "1xM0rLSOl98Ax2PylY4LwNrYb9iaknV3o",
+   "Sexualhormone komplett BB.pdf"
+  ],
+  [
+   "1YXQwJo3O9vcj81arRt1t3TAnOfERLY1Y",
+   "Nieren.pdf"
+  ],
+  [
+   "1QIMNlvmByP6muYd3R9H3sDyeHsBxLcnl",
+   "Diuretika Tab.kurz.pdf"
+  ]
+ ],
+ "Verdauung": [
+  [
+   "1ywFMozeBLwZQOoUMqEMD7aA6p591VWCN",
+   "Verdauung.pdf"
+  ]
+ ],
+ "Pharmazie und Allgemeine Pharmakologie": [
+  [
+   "11wW2senRgjuijEekvOcTT5PMub-XMePb",
+   "Skript Pharmazie Allgemeine Pharmakologie.pdf"
+  ],
+  [
+   "1qcI8oAT5EpE_tL6E_xDYZuzqP6POok30",
+   "Begleitmaterial_Pharmazie_Pharmakologie.pdf"
+  ]
+ ],
+ "Physik": [
+  [
+   "14ozLAGSJ9CnMdbhTwBm160gb0IdtehHv",
+   "Skript Physik.pdf"
+  ]
+ ],
+ "Arzneimittelrecht": [
+  [
+   "1s_CMxIxOwdcvFgV0dAzx3pTiJgJ4u_my",
+   "Skript Arzneimittelrecht.docx"
+  ],
+  [
+   "14nxvj-P-wHrnhBJQp_4DkaeGHvjbRiSl",
+   "Pharmarecht-Kapitel I.pdf"
+  ],
+  [
+   "1_aQbyU7Z5wQfV5Z0kr8dI1lK9J4jm_jf",
+   "Pharmarecht-Kapitel II.pdf"
+  ],
+  [
+   "1cwNDXqkVoRKitJ7edm_xVsyCaR6lX1q4",
+   "Pharmarecht-Kapitel III.pdf"
+  ]
+ ],
+ "Biologie": [
+  [
+   "1d1hjRmArul1jcikPlRy4-XRw8NGYDlj7",
+   "NaWi Vorbereitung PHR Biologie.pdf"
+  ],
+  [
+   "1hV9OIbc5037AOkVGsNLVxoctqyqBltSM",
+   "Skript Biochemie.pdf"
+  ]
+ ],
+ "Gesundheitsmanagement und -ökonomie": [
+  [
+   "1x8XLj5XT0UpYaKBUerg5Cq9Xf7PvCplU",
+   "Skript Gesundheitsökonomie.pdf"
+  ],
+  [
+   "1uJUgiEc5NCuGUa3T6n6E4jwP1cvmD3BU",
+   "Handout GÖ Präsentation.pdf"
+  ]
+ ],
+ "Chemie": [
+  [
+   "109wqQFt-nd-crTvBGhxcQ2o677a4Ioqq",
+   "Skript Chemie.pdf"
+  ],
+  [
+   "1mM83qivWNmjseYcEoA-gMZSzRfhqX5oc",
+   "Chemie_Begleitmaterial_Langer.pdf"
+  ]
+ ],
+ "Allgemeine Pathologie und Onkologie": [
+  [
+   "1Xvl5NBcFekn71Hie-V1ZZPqDr0gg2eCm",
+   "Skript Allgemeine Pathologie Onkologie.pdf"
+  ],
+  [
+   "1I29_bLvhg7QbLzetaCwRNY5JDLqzImG4",
+   "Allg. Patho- und Onkologie.pdf"
+  ],
+  [
+   "1t_3o2pCvbZgbvJ1SrX1f4_RFB8DCsecY",
+   "Histologie.pdf"
+  ]
+ ],
+ "Mikrobiologie": [
+  [
+   "1jL7HFYcD0R0_Bfj7RvTN5Suh_yCW0j6G",
+   "Skript Mikrobiologie.pdf"
+  ],
+  [
+   "12h5CPxrKSoxMKSFBO4iHcDWQRi2IbthV",
+   "Mikrobiologie_Repetitorium.pdf"
+  ]
+ ],
+ "Nervensystem": [
+  [
+   "1rnC8G_LGa27FhxNZoaeLOZzXupbE35g4",
+   "NS_Vorbereitung_PHR-BB.pdf"
+  ],
+  [
+   "1ojrUsWgnrAx-DvG1Ikw885hQmwndGmRL",
+   "Begleitmaterial1_NS_Langer.pdf"
+  ],
+  [
+   "1GsKEO7e10dJa_T-EowII9e_-BOH_f9z_",
+   "Begleitmaterial2_NS_Langer.pdf"
+  ],
+  [
+   "1sAGT2mvQbfZNjtmkoErGSG34bYSwctN9",
+   "Dozent Zeichnung.docx"
+  ]
+ ],
+ "Hormone": [
+  [
+   "12jMZO-cJdESaHZj94Q_kY1QN3xrZnsiA",
+   "Hormone Skript Video.docx"
+  ],
+  [
+   "1nYR-ulU-dfgzbhQniojZLUgRTRb5wiyj",
+   "Steuer-Regelsystem.pdf"
+  ],
+  [
+   "1MSDw5uMlNgJpgXX8eBCLfN5sVBsBwoia",
+   "Nebennierenrinden Hormonsynthese.pdf"
+  ],
+  [
+   "1GZTuKiLO-i-sxeh1gPRgLVlcgKUnc9ec",
+   "Cushing.pdf"
+  ],
+  [
+   "1cFquKOPF37h4xEyCteaVQCu0csjkhW2z",
+   "Hormone Screenshot Dozent.docx"
+  ]
+ ],
+ "Herz und Kreislauf": [
+  [
+   "1R5tKMITtX5ZhJx1pB3xXmjP_ikOs7o5g",
+   "HKl_Vorbereitung_PHR-BB.pdf"
+  ],
+  [
+   "1muxWj9fZ2-ZZy6f3jQKXFWLm7MGc3A1B",
+   "Begleitmaterial_Langer_Med.pdf"
+  ]
+ ],
+ "Haut": [
+  [
+   "1LVdhaHN254oL3fOE-lSKQjYYGERnCtwo",
+   "Haut_V2.pdf"
+  ],
+  [
+   "1bQeqJVkJzIJEve-ffebKDrD3e6rIxJMy",
+   "Haut Dr. B. Borchert.pdf"
+  ]
+ ],
+ "Atmung und Bewegungsapparat": [
+  [
+   "1Qpa43RaeFabAJLr-wUdzEoEF-HA7qJkM",
+   "Lernskript_Atmung_Bewegungsapparat.pdf"
+  ],
+  [
+   "1Znwjy1QJAQC9Tt9x_lALKoqVve_09tBI",
+   "Begleitmaterial_BewApp1_Langer.pdf"
+  ],
+  [
+   "1h4bCz_zMkC8ELUGJ1UUEsfdZSbMJ3_Jr",
+   "Begleitmaterial_BewApp2_Langer.pdf"
+  ]
+ ]
 }

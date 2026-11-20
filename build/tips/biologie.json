@@ -1,0 +1,272 @@
+{
+ "0|1": {
+  "mnemonic": "Merke: Membran = Lipid-Doppelschicht mit Protein-Rosinen, und keine Zelle ohne Hülle.",
+  "explanation": "Membranen bestehen aus einer Doppelschicht von Phospholipiden, in die je nach Funktion viele Proteine eingelagert sind. Jede Zelle wird von einer solchen Membran begrenzt; sie ist reich an Lipiden, flüssig-beweglich und nicht aus Monosacchariden aufgebaut.",
+  "origin": "skript",
+  "source": "Skript: NaWi Vorbereitung PHR Biologie.pdf, Seite 7",
+  "quote": "Jede Membran hat zusätzlich weitere Komponenten (unterschiedliche Proteine"
+ },
+ "0|2": {
+  "mnemonic": "DNA = Datenspeicher des Lebens: Die Erbinformation steht in der DNA.",
+  "explanation": "Die Erbinformation ist in der DNA gespeichert, die vor allem im Zellkern liegt. Der Mensch hat von jedem Gen zwei Allele, bei der Fortpflanzung mischt sich das Erbgut beider Eltern, und es gibt sowohl dominante als auch rezessive Erbkrankheiten.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 63",
+  "quote": "die Erbinformation der Zelle, die DNA, hauptsächlich im Zellkern lokalisiert ist"
+ },
+ "0|3": {
+  "mnemonic": "Fluid-Mosaik: Lipidsee mit schwimmenden Protein-Mosaiksteinchen.",
+  "explanation": "Das Fluid-Mosaik-Modell beschreibt die Membran als flüssige Doppelschicht aus Phospholipiden, in der Proteine schwimmen; sie ist also lipidreich. Proteine sind sehr wohl enthalten, die Glykokalix ist die Zuckerhülle außen, und lipophile Stoffe passieren die Membran leicht.",
+  "origin": "skript",
+  "source": "Skript: NaWi Vorbereitung PHR Biologie.pdf, Seite 7",
+  "quote": "besteht aus zwei Schichten von Phospholipiden, diese"
+ },
+ "0|4": {
+  "mnemonic": "Mit Membran: Mito und Lyso; ohne: Ribo, Zentri, Nucleolus.",
+  "explanation": "Mitochondrien (Doppelmembran) und Lysosomen (einfache Membran) sind membranumhüllte Kompartimente. Nucleolus, Zentriolen und Ribosomen sind dagegen membranlose Strukturen aus Proteinen bzw. RNA.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Kopf liebt Wasser, Schwanz liebt Fett: Bereich B = fettliebende Schwänze innen.",
+  "explanation": "Bereich B sind die Fettsäureschwänze der Phospholipide. Phospholipide sind amphiphil: Der Phosphatkopf ist hydrophil, die veresterten Fettsäureschwänze sind lipophil, bilden das Membraninnere und bestimmen so die Eigenschaften (z. B. Fluidität) der Membran.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 27",
+  "quote": "amphiphile Moleküle, d.h. an einem Ende lipophil, am anderen Ende hydrophil"
+ },
+ "0|6": {
+  "mnemonic": "Mitochondrien sind Mamas Mitgift: mtDNA verrät die Mutter.",
+  "explanation": "Mitochondriale DNA wird nahezu ausschließlich über die Eizelle von der Mutter vererbt. Ein Vergleich der mtDNA von Sohn und vermuteter Mutter kann daher die Mutterschaft belegen; Phänotyp, Fingerabdruck oder Blutgruppe sind dafür nicht beweiskräftig.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Mitochondrien kommen mit Mama: Die Eizelle liefert sie, das Spermium nicht.",
+  "explanation": "Die Mitochondrien des Embryos stammen aus dem Zytoplasma der Eizelle; die wenigen Spermien-Mitochondrien werden abgebaut. Mitochondrien vermehren sich durch Teilung mit eigener DNA, lösen sich nicht in der Mitose auf und brauchen keinen eigenen Spindelapparat.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Nucleolus = Ribosomen-Fabrik: Hier entsteht die rRNA.",
+  "explanation": "Der Nucleolus (Kernkörperchen) ist der Ort im Zellkern, an dem die ribosomale RNA gebildet wird, schon am Ende einer Zellteilung. Die rRNA bildet zusammen mit Proteinen die Ribosomen.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 61",
+  "quote": "die rRNA am Nukleolus schon am Ende einer Zellteilung"
+ },
+ "0|9": {
+  "mnemonic": "Ein Chromosom ist ein Buch mit vielen Kapiteln: viele Gene pro Chromosom.",
+  "explanation": "Jedes Chromosom ist ein langes DNA-Molekül, auf dem die Erbinformation in vielen verschiedenen Genen angeordnet ist. Der Mensch hat 46 Chromosomen, Körperzellen sind diploid, und das Genom ist in der DNA gespeichert.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 63",
+  "quote": "Die Erbinformationen auf diesen DNA-Molekülen sind als kodierende Sequenzen in verschiedenen Genen zusammengefasst"
+ },
+ "0|10": {
+  "mnemonic": "G-Null = Null Teilung: Nach der Teilung darf die Zelle in Ruhe gehen.",
+  "explanation": "Nach einer Mitose kann eine Zelle den Zyklus verlassen und in die Ruhephase G0 übergehen, in der sie nicht weiter teilt. In der Interphase liegen die Chromosomen entspiralisiert vor, der Spindelapparat bildet sich schon vor der Chromatidentrennung, und die Zentriolen wandern in der Prophase zu den Polen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "G0 = Ziel erreicht: differenziert und teilungsfaul.",
+  "explanation": "Die meisten Körperzellen sind ausdifferenziert und erfüllen ihre spezielle Aufgabe, statt sich zu teilen. Sie haben daher eine niedrige Teilungsaktivität und verweilen in der G0-Phase; Neurone sind ein typisches teilungsinaktives Beispiel.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 58",
+  "quote": "Andere Zellen, wie Neurone, befinden sich in einem teilungsinaktiven Zustand"
+ },
+ "0|12": {
+  "mnemonic": "Omnis cellula e cellula: Jede Zelle stammt aus einer Zelle (Virchow).",
+  "explanation": "Nach der Zelltheorie entsteht jede Zelle durch Teilung aus einer anderen Zelle. Menschliche Zellen haben keine Zellwand, vermehren sich nicht durch Sprossung, die Erbinformation liegt vor allem im Kern, und gleichartige Zellen bilden ein Gewebe, kein Organ.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Phänotyp = Phänomen, das man sieht: gleicher Phänotyp heißt nur gleiches Aussehen.",
+  "explanation": "Der Phänotyp ist das äußere Erscheinungsbild eines Menschen. Ein gleicher Phänotyp sagt nur, dass beide gleich aussehen, nicht dass sie genetisch identisch, verwandt oder Geschwister sind.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Darwin: Survival of the fittest, kleine Änderungen machen über lange Zeit neue Arten.",
+  "explanation": "Darwin beschrieb die natürliche Selektion: Die am besten angepassten Varianten setzen sich langfristig durch, und durch Anhäufung erblicher Veränderungen entstehen neue Arten. Den Begriff Mutation und die DNA als Erbträger kannte er noch nicht, sinngemäß entspricht seine Variation aber diesen Veränderungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Mutation = Motor der Evolution und Trick der Bakterien gegen Antibiotika.",
+  "explanation": "Mutationen erzeugen genetische Vielfalt, auf die die Selektion wirkt, und sind daher wichtig für die Evolution. Bei Bakterien können sie Antibiotika-Resistenzen hervorrufen. Kanzerogene können Mutationen auslösen, eine Mutation betrifft die DNA, und Mutationen in Körperzellen wie Epithelzellen werden nicht vererbt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Mutationen machen vor niemandem Halt, auch nicht vor Bakterien.",
+  "explanation": "Falsch ist, dass Bakterien nicht von Mutationen betroffen sind: Gerade bei Bakterien führen Mutationen häufig zu neuen Eigenschaften wie Antibiotika-Resistenzen. Die übrigen Aussagen stimmen: Mutation ist eine Veränderung der Erbinformation, kann Krebs auslösen, wird per Sequenzierung erkannt und kann durch Röntgenstrahlen entstehen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "aa mal Aa ergibt halb krank, halb Träger: 50 Prozent.",
+  "explanation": "Der taubstumme Vater ist homozygot (aa), die Mutter heterozygote Trägerin (Aa). Jedes Kind erhält vom Vater sicher ein a und von der Mutter mit 50 Prozent Wahrscheinlichkeit ein a, also ist es mit 50 Prozent aa und damit taubstumm; das Geschlecht spielt bei autosomaler Vererbung keine Rolle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Eizelle: 22 Autos, 1 Gono-X, also mehr Autosomen als Gonosomen.",
+  "explanation": "Keimzellen sind haploid und enthalten 22 Autosomen und ein Gonosom, also mehr Autosomen als Gonosomen. Autosomen sind die Nicht-Geschlechtschromosomen, werden von beiden Eltern weitergegeben, und Hämophilie wird X-chromosomal vererbt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Sohn bekommt Mamas X: Trägerin hat ein krankes von zwei X, also 50 Prozent.",
+  "explanation": "Hämophilie wird X-chromosomal rezessiv vererbt. Ein Junge erhält sein X-Chromosom von der Mutter; da die Trägerin ein krankes und ein gesundes X hat, wird der Sohn mit 50 Prozent Wahrscheinlichkeit Bluter. Der gesunde Vater gibt ihm nur sein Y.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Reinerbig krank heißt beide X krank: Der Sohn bekommt sicher ein krankes X, 0 Prozent gesund.",
+  "explanation": "Eine reinerbige Trägerin besitzt das rezessive Allel auf beiden X-Chromosomen. Der Sohn erhält zwingend eines davon und vom Vater nur das Y, das kein gesundes Allel liefert; daher ist er sicher betroffen, die Wahrscheinlichkeit für ein gesundes Kind liegt bei 0 Prozent.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Genom = Gesamtwerk, Gen = einzelnes Kapitel: Ein Genom hat viele Gene.",
+  "explanation": "Das Genom ist die Gesamtheit der Erbinformation und teilt sich in viele einzelne Gene auf. Ein Chromosom trägt viele Gene, der Mensch hat 46 Chromosomen, und die meisten Körperzellen sind diploid.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 62",
+  "quote": "Dabei teilt sich das Genom in viele einzelne Gene auf"
+ },
+ "0|22": {
+  "mnemonic": "Down = Trisomie 21: drei mal Chromosom 21, Zahl stimmt nicht (numerisch).",
+  "explanation": "Das Down-Syndrom beruht auf einer numerischen autosomalen Chromosomenaberration, meist einer freien Trisomie 21. Typisch sind unter anderem ein offener Mund mit vergrößert wirkender Zunge und vermehrtem Speichelfluss; das Risiko steigt vor allem mit dem Alter der Mutter, und viele Organe sind mitbetroffen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|23": {
+  "mnemonic": "Carrier carrien gratis, Endozytose kostet Energie.",
+  "explanation": "Carrierproteine ermöglichen die erleichterte Diffusion von Stoffen wie Glucose entlang des Konzentrationsgefälles, also passiv. Endozytose, das Einstülpen der Membran zur Aufnahme von Partikeln, benötigt dagegen Energie; Ionenpumpen arbeiten aktiv, Kanäle und Diffusion passiv.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 16",
+  "quote": "die hydrophile Glucose durch die lipophile Zellmembran diffundieren kann"
+ },
+ "0|24": {
+  "mnemonic": "Groß kommt per Endozytose rein, Ionen fließen passiv und machen das Membranpotential.",
+  "explanation": "Passive Ionenströme durch Kanäle, vor allem Kalium-Ausstrom, erzeugen das Membranpotential. Große Moleküle wie Proteine werden per Endozytose aufgenommen. Pumpen arbeiten gegen das Gefälle, Wasser wandert per Osmose, und Atemgase diffundieren mit dem Konzentrationsgefälle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|25": {
+  "mnemonic": "Glykokalix = Personalausweis der Zelle: bei jedem individuell, auch bei Geschwistern.",
+  "explanation": "Nicht zutreffend ist, dass die Glykokalix bei Geschwistern identisch sei, denn sie ist ein individuelles Erkennungsmerkmal (z. B. HLA-Muster). Ebenso falsch ist, dass Keimzellen keine Membran hätten: Jede Zelle, auch Ei- und Samenzelle, ist von einer Zellmembran umgeben.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|26": {
+  "mnemonic": "Krebs = Kopiermaschine außer Kontrolle: ständig Mitosen.",
+  "explanation": "Krebszellen teilen sich unkontrolliert, daher sind bei ihnen häufig Mitosen zu sehen. Die meisten Körperzellen sind in der Interphase bzw. G0, Mitosen finden lebenslang statt, ergeben zwei diploide Tochterzellen, und Keimzellen entstehen durch Meiose.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|27": {
+  "mnemonic": "Ribosom baut, Golgi verpackt: Proteine reisen vom Ribosom zum Golgi.",
+  "explanation": "Proteine werden an Ribosomen synthetisiert, frei im Zytosol oder am rauen ER. Membran- und Exportproteine werden ins raue ER eingeschleust und anschließend zum Golgi-Apparat weitertransportiert. Der Vorgang verbraucht ATP und findet weder im Zellkern noch am glatten ER statt.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 66",
+  "quote": "werden am rauen endoplasmatischen Retikulum (ER) gebildet"
+ },
+ "0|28": {
+  "mnemonic": "Ribosomen machen Ribo-Proteine, keine Zucker.",
+  "explanation": "Nicht richtig ist, dass die Ribosomen am ER Kohlenhydrate synthetisieren. Ribosomen am rauen ER bilden Proteine, besonders Membran- und Exportproteine; die übrigen Aussagen über Drüsenzellen, kernlose Zellen, Neurone und Mitochondrien treffen zu.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 66",
+  "quote": "werden am rauen endoplasmatischen Retikulum (ER) gebildet"
+ },
+ "0|29": {
+  "mnemonic": "Lipophil schlüpft durch die Lipidhaut: Diffusion von viel nach wenig, ohne ATP.",
+  "explanation": "Ein lipophiler Stoff kann die Lipiddoppelschicht selbstständig passieren. Dieser passive Vorgang heißt Diffusion: Die Teilchen wandern von der höheren zur niedrigeren Konzentration bis zum Ausgleich, ohne ATP-Verbrauch, und können die Zelle auf gleichem Weg wieder verlassen.",
+  "origin": "skript",
+  "source": "Skript: NaWi Vorbereitung PHR Biologie.pdf, Seite 10",
+  "quote": "höhere niedrigere Konzentrationsausgleich Konzentration Konzentration nach Diffusion"
+ },
+ "0|30": {
+  "mnemonic": "Lyso und Golgi tragen Membran-Mantel, Ribosom und Zytoskelett laufen nackt.",
+  "explanation": "Lysosomen und der Golgi-Apparat sind von einer einfachen Membran umgebene Organellen. Ribosomen bestehen aus rRNA und Proteinen, das Zytoskelett aus Proteinfilamenten; beide besitzen keine Membran.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|31": {
+  "mnemonic": "Spindel aus Mikrotubuli zieht die Schwesterchromatiden auseinander wie Seile.",
+  "explanation": "Die Mitosespindel besteht aus Mikrotubuli, die an den Zentromeren ansetzen und in der Anaphase die Schwesterchromatiden zu den gegenüberliegenden Zellpolen ziehen. Sie entsteht erst in der Prophase, löst die Kernhülle nicht auf und verteilt keine Kernkörperchen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|32": {
+  "mnemonic": "Endozytose = Zelle schluckt aktiv und zahlt mit ATP.",
+  "explanation": "Bei der Endozytose stülpt sich die Membran ein und schnürt Bläschen ab; dafür braucht die Zelle direkt Energie. Diffusion, Osmose, erleichterte Diffusion und Persorption laufen ohne direkten ATP-Verbrauch ab.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|33": {
+  "mnemonic": "Tight = dicht verschweißt; Gap = Lücke mit Tunnel, im Herz als Glanzstreifen.",
+  "explanation": "Tight junctions verschmelzen die Membranen benachbarter Zellen und schränken den Stoffdurchtritt zwischen ihnen stark ein. Gap junctions sind Kanäle für elektrische und metabolische Kopplung und verbinden im Herzmuskel die Zellen elektrisch über die Glanzstreifen; Desmosomen sind Haft-, keine Verschlusskontakte.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|34": {
+  "mnemonic": "Meiose macht Mischung: Keimzellen mit halbem Satz und mehr Vielfalt.",
+  "explanation": "Die Meiose bildet die Keimzellen und liefert vier haploide Zellen. Durch Neukombination der Chromosomen und Crossing-over steigt die genetische Vielfalt einer Population. Körperzellen entstehen dagegen durch Mitose, die nicht von der Meiose abhängt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Ribo baut Protein, Kern kopiert Gene, glattes ER macht Fett, Mito macht ATP, Lyso verdaut.",
+  "explanation": "Ribosomen synthetisieren Proteine, im Zellkern werden DNA und RNA gebildet, das glatte ER synthetisiert Lipide, das Mitochondrium bildet über die Atmungskette ATP, und Lysosomen bauen Proteine und andere Makromoleküle ab.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 22",
+  "quote": "nutzt das Mitochondrium zur ATP-Synthese"
+ },
+ "1|2": {
+  "mnemonic": "Zentriol zieht, Golgi schmückt, raues ER baut, Nucleolus macht rRNA, Lyso verdaut.",
+  "explanation": "Zentriolen organisieren den Spindelapparat, der Golgi-Apparat modifiziert und verpackt Proteine, am rauen ER werden Proteine synthetisiert und gefaltet, der Nucleolus bildet ribosomale RNA, und Lysosomen bauen Makromoleküle ab.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 60",
+  "quote": "Besondere Bedeutung hat dabei der Nucleolus im Zellkern"
+ },
+ "1|3": {
+  "mnemonic": "PMAT: Pro, Meta, Ana, Telo, eine Reduktionsphase gibt es in der Mitose nicht.",
+  "explanation": "In der Prophase kondensieren die Chromosomen, in der Metaphase ordnen sie sich in der Äquatorialebene an, in der Anaphase werden die Chromatiden zu den Polen gezogen, und in der Telophase bilden sich neue Kerne. Die Reduktionsteilung gehört zur Meiose.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "Haut und Mark teilen mitotisch, Hoden meiotisch, Neurone sind fertig differenziert.",
+  "explanation": "Basalzellen der Epithelien und Knochenmarkstammzellen erneuern Gewebe ständig durch Mitose. Keimzellen im Hoden durchlaufen die Meiose, während Nervenzellen im ZNS ausdifferenziert und teilungsinaktiv sind.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 58",
+  "quote": "Stammzellen des Knochenmarks sind für die Blutzellbildung permanent teilungsaktiv"
+ },
+ "1|5": {
+  "mnemonic": "Von klein nach groß: Allel ist Variante vom Gen, Gen liegt auf Chromosom, alles zusammen ist das Genom, gespeichert als DNA.",
+  "explanation": "Ein Allel ist eine Variante eines Gens; ein Gen ist ein DNA-Abschnitt, der für ein Merkmal bzw. Protein kodiert; ein Chromosom ist ein an Histone gebundenes DNA-Molekül; das Genom ist die gesamte Erbinformation, die in Form von DNA gespeichert ist.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 62",
+  "quote": "Bereiche der DNA, die für ein Protein kodieren werden Gen genannt"
+ },
+ "1|6": {
+  "mnemonic": "Gase diffundieren, Glucose nimmt den Carrier, Natrium wird gepumpt, Calcium nimmt den Kanal.",
+  "explanation": "Sauerstoff und Kohlendioxid gelangen per Diffusion zwischen Alveolen und Blut. Muskelzellen nehmen Glucose über Carrier (GLUT4) auf, Natrium wird von der Natrium-Kalium-Pumpe aus der Zelle befördert, und Calcium strömt über Ionenkanäle in die Zelle.",
+  "origin": "skript",
+  "source": "Skript: Skript Biochemie.pdf, Seite 16",
+  "quote": "bauen sie einen speziellen Glucosetransporter (GLUT4) in die Zellmembran ein"
+ },
+ "1|7": {
+  "mnemonic": "Stille Mutation: Erbgut verändert, Organismus merkt nichts.",
+  "explanation": "Beide Aussagen sind richtig und die Verknüpfung passt: Obwohl jede Mutation das Erbgut verändert, wirken sich viele nicht aus, etwa stille Mutationen, die dieselbe Aminosäure kodieren, oder Mutationen in nicht-kodierenden Bereichen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|8": {
+  "mnemonic": "Menschenzelle ohne grüne Pflanzenextras: kein Chloroplast, keine Zellwand, keine große Vakuole.",
+  "explanation": "Menschliche Zellen besitzen Zellkern, Nucleolus, Mitochondrien, Ribosomen und ER, daher sind die Kombinationen 4, 5 und 6 sowie 1 und 2 korrekt. Chloroplasten, Zellwand und große Zentralvakuole sind typisch für Pflanzenzellen; die menschliche Zelle hat nur eine Membran.",
+  "origin": "skript",
+  "source": "Skript: NaWi Vorbereitung PHR Biologie.pdf, Seite 6",
+  "quote": "Membran der Zelle (!!KEINE Zellwand!!) und der Zellorganellen"
+ }
+}

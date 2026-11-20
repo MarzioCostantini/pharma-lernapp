@@ -1,0 +1,152 @@
+{
+ "0|1": {
+  "mnemonic": "Rubor, Calor, Tumor, Dolor – die Gefässe gehen dabei weit auf, nicht zu.",
+  "explanation": "Kennzeichen der Entzündung sind Rötung, Überwärmung, Schwellung, Schmerz und Funktionsverlust. Rötung und Wärme entstehen durch Weitstellung (Dilatation) der Gefässe, die Schwellung durch Exsudation aus durchlässigen Kapillaren; eine Konstriktion passt nicht dazu.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "SIRS-Kriterien: Fieber, schneller Puls, schnelle Atmung, Leukos verändert – die Niere fehlt.",
+  "explanation": "Die SIRS-Kriterien umfassen Fieber oder Untertemperatur, Tachykardie, Tachypnoe und Leukozytose oder Leukopenie. Eine Proteinurie ist kein allgemeines Entzündungszeichen, sondern Ausdruck einer Nierenschädigung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Entzündung = Feuerwehr des angeborenen Systems: eingrenzen und löschen.",
+  "explanation": "Die Entzündung ist die zentrale Reaktion der unspezifischen Abwehr und dient dazu, Erreger einzugrenzen und zu beseitigen. Sie kann Gewebe schädigen und als Sepsis auch lebensbedrohlich werden; mit einer Impfung hängt sie nicht zwingend zusammen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "A-granulo-zytose: A wie ohne – (fast) keine Granulozyten.",
+  "explanation": "Agranulozytose bezeichnet einen starken Abfall der Granulozyten, besonders der neutrophilen, im weissen Blutbild (meist unter 500 pro Mikroliter). Dadurch besteht eine hohe Infektionsgefahr.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Agranulozytose? Erst an die Medikamentenliste denken – z. B. Metamizol, Clozapin, Thyreostatika.",
+  "explanation": "Die häufigste Ursache einer erworbenen Agranulozytose ist eine unerwünschte Arzneimittelwirkung, toxisch oder immunologisch vermittelt, etwa durch Metamizol, Clozapin oder Thyreostatika. Hypotonie, perniziöse Anämie oder Polyglobulie sind keine typischen Ursachen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Allergie braucht B wie Basophile und T wie T-Zellen – Erys und Thrombos schauen zu.",
+  "explanation": "Basophile Granulozyten tragen wie Mastzellen IgE-Rezeptoren und setzen bei der Soforttyp-Allergie Histamin frei. T-Lymphozyten steuern die Sensibilisierung und vermitteln die Spätreaktion vom Typ IV. Erythrozyten und Thrombozyten sind nicht direkt beteiligt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Allergene sind meist grosse Proteine mit vielen Andockstellen.",
+  "explanation": "Allergene sind typischerweise Proteine oder Glykoproteine mit mehreren antigenen Determinanten, an die IgE-Antikörper binden und Mastzellen quervernetzen. Kleine Moleküle wirken nur als Haptene an Trägerproteinen, und es werden spezifische IgE, nicht unspezifische IgM gebildet.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Typ I = IgE = Instant: Mastzelle platzt sofort.",
+  "explanation": "Bei der Typ-I-Reaktion (Soforttyp) bindet das Allergen an IgE auf Mastzellen und Basophilen, die daraufhin degranulieren und Histamin freisetzen. Zytolyse kennzeichnet Typ II, die verzögerte Reaktion Typ IV.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Typ I hat drei Namen: Soforttyp, anaphylaktischer Typ, IgE-Typ.",
+  "explanation": "Die Typ-I-Allergie wird als Soforttyp oder anaphylaktischer Typ bezeichnet, da sie innerhalb von Minuten auftritt und bis zur Anaphylaxie reichen kann. Der zytotoxische Typ ist Typ II, der Immunkomplextyp Typ III.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Heuschnupfen: Nase läuft, juckt, niest – der Blutdruck bleibt.",
+  "explanation": "Die allergische Rhinitis ist eine IgE-vermittelte Typ-I-Reaktion nach vorheriger Sensibilisierung mit Niesen, Juckreiz und vermehrter Sekretbildung. Sie bleibt lokal begrenzt; ein Blutdruckabfall gehört zur systemischen Anaphylaxie, nicht zum Heuschnupfen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Pollen landen in Nase und Nebenhöhlen – Sinusitis statt Niere oder Netzhaut.",
+  "explanation": "Pollen lösen eine Typ-I-Reaktion der oberen Atemwege aus; die Schleimhautschwellung kann sich auf die Nasennebenhöhlen ausdehnen und eine Sinusitis verursachen. Glomerulonephritis, Hämolyse, Psoriasis und Retinitis gehören nicht zum typischen Bild.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Soforttyp trifft Lunge und Haut: Asthma und Quaddeln.",
+  "explanation": "Allergisches Asthma und Urtikaria entstehen durch rasche IgE-vermittelte Histaminfreisetzung. Die allergische Vaskulitis ist eine Typ-III-Reaktion, das Kontaktekzem eine Typ-IV-Reaktion.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Typ III = drei Partner: Antigen, Antikörper, Gefässwand – Arthus.",
+  "explanation": "Bei der Typ-III-Reaktion bilden sich Antigen-Antikörper-Komplexe, die sich in Gefässwänden ablagern und dort Komplement aktivieren und eine Entzündung auslösen; lokal heisst dies Arthus-Reaktion. Anaphylaxie ist Typ I, Zytotoxizität Typ II, die T-Zell-Reaktion Typ IV.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Quincke quillt sofort (Typ I), zytotoxisch ist Typ zwei – Kontakt ist Typ vier.",
+  "explanation": "Das allergische Angioödem (Quincke-Ödem) ist eine IgE-vermittelte Typ-I-Reaktion, und zytotoxische Reaktionen bilden Typ II. Typ I läuft über IgE, nicht IgM; Kontaktallergien sind Typ IV, und Immunkomplexe sind keine Immunsuppressiva.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Im Schock: Tank füllen (Volumen) und Brand dämpfen (Kortison) – Adrenalin zuerst, wenn verfügbar.",
+  "explanation": "Beim anaphylaktischen Schock wird nach Adrenalin vor allem Volumen (Plasmaersatz bzw. Infusionslösung) gegeben, um den Volumenmangel durch Gefässweitstellung auszugleichen, ergänzt durch Glukokortikoide und Antihistaminika. Diuretika und Sedativa würden den Kreislauf zusätzlich verschlechtern.",
+  "origin": "claude",
+  "source": "Internet: AWMF S2k-Leitlinie Akuttherapie und Management der Anaphylaxie (https://register.awmf.org/assets/guidelines/061-025l_S2k_Akuttherapie-Management-Anaphylaxie_2021-10.pdf)"
+ },
+ "0|16": {
+  "mnemonic": "Autoimmun heisst oft: lebenslang Kortison plus Partner-Immunsuppressivum.",
+  "explanation": "Autoimmunerkrankungen werden meist mit Glukokortikoiden behandelt, oft kombiniert mit weiteren Immunsuppressiva, und benötigen häufig eine Dauertherapie. Bei Toleranzverlust werden Antikörper, nicht Antigene, gebildet; Morbus Bechterew betrifft die Wirbelsäule.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Basedow = Schilddrüse allein (organspezifisch); Therapie: Immunmodulatoren.",
+  "explanation": "Morbus Basedow ist eine organspezifische Autoimmunerkrankung, bei der Antikörper den TSH-Rezeptor der Schilddrüse stimulieren. Autoimmunerkrankungen werden oft mit Immunmodulatoren behandelt. Morbus Cushing ist eine Cortisolüberproduktion, und die rheumatoide Arthritis ist systemisch.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Pyelo-nephritis = Bakterien steigen auf – Infektion, kein Eigentor.",
+  "explanation": "Die Pyelonephritis ist eine meist bakterielle, aufsteigende Infektion des Nierenbeckens, typischerweise durch E. coli. Diabetes Typ 1, Morbus Crohn, Hashimoto-Thyreoiditis und Multiple Sklerose gelten als autoimmun bzw. immunvermittelt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Typ 2 ist Lebensstil (Insulinresistenz), Typ 1 ist Autoimmunität.",
+  "explanation": "Der Diabetes mellitus Typ 2 beruht auf Insulinresistenz und nachlassender Insulinsekretion, begünstigt durch Übergewicht, nicht auf Autoimmunität. Psoriasis, Morbus Bechterew, Morbus Addison und rheumatoide Arthritis haben eine autoimmune Komponente.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Lupus und Basedow – das Immunsystem greift Eigenes an; Auge und Herz hier nicht.",
+  "explanation": "Beim systemischen Lupus erythematodes richten sich Autoantikörper z. B. gegen Zellkernbestandteile, beim Morbus Basedow gegen den TSH-Rezeptor. Angina pectoris, Glaukom und Katarakt haben keine Autoimmunursache.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|21": {
+  "mnemonic": "Steroide und Zytostatika – die zwei S, die das Immunsystem bremsen.",
+  "explanation": "Steroidale Antirheumatika (Glukokortikoide) hemmen Zytokinbildung und Lymphozytenaktivierung, Zytostatika wie Methotrexat oder Cyclophosphamid hemmen die Lymphozytenvermehrung. NSAR wirken nur entzündungshemmend, Wachstumsfaktoren wie G-CSF stimulieren eher.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "Immundefekt: angeboren oder erworben – Folge sind Infekte und Tumoren.",
+  "explanation": "Immundefekte sind angeborene (z. B. SCID) oder erworbene (z. B. HIV, Therapie) Abwehrschwächen. Typisch sind schwere, wiederkehrende Infektionen und vermehrte Tumoren. Sie können auch die unspezifische Abwehr betreffen und sind teilweise behandelbar, etwa durch Immunglobulinersatz oder Stammzelltransplantation.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|23": {
+  "mnemonic": "Für die Niere zählt der Gewebeausweis: HLA passt, Organ bleibt.",
+  "explanation": "Die Abstossung eines Transplantats richtet sich vor allem gegen fremde HLA-Moleküle, daher wird für die Spendersuche eine HLA-Typisierung durchgeführt. Die Blutgruppe wird zwar zusätzlich geprüft, reicht allein aber nicht zur Spenderauswahl.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "ACID: Anaphylaxie I, Cytotoxisch II, Immunkomplex III, Delayed IV.",
+  "explanation": "Die Kontaktdermatitis ist eine T-Zell-vermittelte Spätreaktion (Typ IV), die Alveolitis durch Immunkomplexe Typ III, die Lyse von Blutzellen eine zytotoxische Typ-II-Reaktion und die Sofortreaktion im Magen-Darm-Trakt eine IgE-vermittelte Typ-I-Reaktion.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Interferon und Antikörper modulieren gezielt; Kortison, Ciclosporin, Azathioprin unterdrücken.",
+  "explanation": "Interferone und monoklonale Antikörper verändern gezielt einzelne Immunfunktionen und werden hier als Immunmodulatoren eingeordnet. Glukokortikoide, Ciclosporin A (Calcineurinhemmer) und Azathioprin (Purinantagonist) dämpfen die Immunantwort breit und sind klassische Immunsuppressiva.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

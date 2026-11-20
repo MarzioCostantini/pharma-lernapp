@@ -1,6 +1,6 @@
 
 
-######## DATEI: Skript Pharmazie Allgemeine Pharmakologie.pdf (97 Seiten, 1 ohne Text)
+######## DATEI: Skript Pharmazie Allgemeine Pharmakologie.pdf (97 Seiten, 1 per Texterkennung)
 
 --- Skript Pharmazie Allgemeine Pharmakologie.pdf · Seite 1 ---
  
@@ -5240,13 +5240,9 @@ Für welche Wirkstoffgruppen kann die
 Chronopharmakologie von Bedeutung 
 sein? 
 
---- Skript Pharmazie Allgemeine Pharmakologie.pdf · Seite 89 ---
- 
-89 
- 
- 
- 
-
+--- Skript Pharmazie Allgemeine Pharmakologie.pdf · Seite 89 (Texterkennung) ---
+PHARMATAKADEMIE
+89
 --- Skript Pharmazie Allgemeine Pharmakologie.pdf · Seite 90 ---
  
 90 
@@ -5830,7 +5826,7 @@ wir Sie, dies bei onlinekurs@pharmaakademie.com bekannt zu geben. Vielen Dank.
  
 
 
-######## DATEI: Begleitmaterial_Pharmazie_Pharmakologie.pdf (70 Seiten, 7 ohne Text)
+######## DATEI: Begleitmaterial_Pharmazie_Pharmakologie.pdf (70 Seiten, 7 per Texterkennung)
 
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 1 ---
 Pharmazie und Pharmakologie
@@ -6203,9 +6199,8 @@ efffect levels NOEL
 - No observed adverse
 effect levels NOAEL
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 25 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 25 (Texterkennung) ---
 25
-
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 26 ---
 26
 Wirkstoff
@@ -6257,9 +6252,39 @@ gilt die Membran der Zellen
  
 29
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 30 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 30 (Texterkennung) ---
 Membrandurchtritt (Transportvorgänge)
-
+- C. Membrandurchtritt: Vesikuläre Aufnahme in die Zelle und ggf. Ausschleusung
+- A. Membrandurchtritt: Diffusion
+• B. Membrandurchtritt: Transport
+1 Rezeptor- vermitelte
+Endozytuse
+pH5
+- Ligand
+Plasmalemm
+Rezeptor
+Clathrin
+außen
+M
+innen
+außen
+ince
+Adaptine
+Endosom
+Symport
+Antiport
+zu transportierende
+Stoffe
+Energie
+vesikulärer Transport (= Transzgtose)
+Ionenpumpe
+gekoppelter Transport
+Lysosom
+Phagolysosom
+Aktiver Transport
+außen
+innen
+außen
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 31 ---
 Resorption (= Absorption)
 ➢Resorptionsgeschwindigkeit (Zeit bis der freigesetzte Wirkstoff das Blut 
@@ -6316,9 +6341,34 @@ Barrieren/Schranken;
 −Bindung an Plasma- und Gewebeproteine 
 35
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 36 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 36 (Texterkennung) ---
+Wirkstoffwird
+Wirkstoff wird
+stark an die
 Proteinbindung
-
+nicht an die
+Plasmaprotein-
+Plasmaprotein-
+moleküle im
+Blut gebunden
+moleküle im
+Blut gebunden
+Albumin
+Effekt
+Effekt
+Effektorzelle
+Effektorzelle
+Biotransformation
+Biotransformation
+renale Elimination
+renale Elimination
+Plasmakonzentration
+Plasmakonzentration
+freier Wirkstoff
+gebundener Wirkstoff
+freier Wirkstoff
+Zeit
+Zeit
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 37 ---
 Elimination 
 ➢Elimination  ⇒ Abnahme der Wirkstoffkonzentration im Körper 
@@ -6421,9 +6471,8 @@ Anpassung der Dosis und des Applikationsintervalls nach
 therapeutischem Drug Monitoring
 46
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 47 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 47 (Texterkennung) ---
 47
-
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 48 ---
 Pharmakodynamik
 ➢Pharmakodynamik ⇒ Wirkungen des Arzneimittels auf den Organismus d.h. 
@@ -6511,12 +6560,53 @@ verhindern d.h. eine Reaktion hemmen oder abschwächen
 Rezeptoren  (Membranständige Rezeptoren und 
 Cytosolische Rezeptoren)
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 57 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 57 (Texterkennung) ---
 G-Proteine
-
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 58 ---
+Rezeptor
+G-Protein
+Effektorprotein
+Agonist
+Y
+GDP
+GTP
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 58 (Texterkennung) ---
 G-Protein-gekoppelte Effektorproteine
-
+Adenylatcyclase
+DAG
+Phospholipase C
+Proteinkinase.C
+G,Đ
+OG;
+4
+Erleichterung
+einer
+lonenkanal-
+ATP
+Öffnung
+CAMP
+-ІРз
+Ca?-
+transmembranale
+Proteinkinase A
+lonenflüsse
+Aktivierung
+Phosphorylierung von
+Phosphorylierung
+Beeinflussung von
+Funktionsproteinen
+von Enzymen
+z.B. Membranpotential,
+z.B. Glykogenolyse,
+z.B. Kontraktion
+glatter Muskulatur,
+Aktionspotential,
+Lipolyse,
+zellulärer lonen-
+Ca-Kanal-
+Drüsen-
+Aktivierung
+sekretion
+Homöostase
 --- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 59 ---
 Beispiele:  Nicotinischer Acetylcholin-Rezeptor und 
  
@@ -6610,6 +6700,6 @@ Arzneimittels werden gegenübergestellt und Maßnahmen zur Verbesserung bzw.
 Wiederherstellung der Pharmakovigilanz ergriffen
 Arzneimittelsicherheit & Ergänzende Themen siehe Skript
 
---- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 70 ---
+--- Begleitmaterial_Pharmazie_Pharmakologie.pdf · Seite 70 (Texterkennung) ---
 Vielen Dank! Fragen?
 70

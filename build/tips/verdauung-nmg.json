@@ -1,0 +1,208 @@
+{
+ "0|1": {
+  "mnemonic": "Merke: Im Mund startet nur der Zucker – Ptyalin knabbert an der Stärke.",
+  "explanation": "Der Speichel enthält Ptyalin (Speichel-Amylase), das Stärke spaltet. Damit beginnt im Mund die enzymatische Verdauung der Kohlenhydrate; Proteine und Fette werden erst in Magen und Darm bearbeitet.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 10",
+  "quote": "Beginn der chemischen (genauer: enzymatischen) Verdauung von Kohlenhydraten"
+ },
+ "0|2": {
+  "mnemonic": "Speichel = Spucke schützt: feucht halten und Feinde abwehren (Lysozym, IgA).",
+  "explanation": "Speichel schützt die Schleimhaut und macht die Nahrung gleitfähig. Mit Lysozym und Antikörpern (IgA) ist er außerdem Teil der Immunabwehr. Lipide, Proteine und Vitamine verdaut er nicht.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 10",
+  "quote": "Außerdem ist er Teil der Immunabwehr, da er Lysozym"
+ },
+ "0|3": {
+  "mnemonic": "Schmelz ist Spitze im Härtetest, Mark heißt Pulpa – der Rest ist Zahnbein.",
+  "explanation": "Der Zahnschmelz überzieht die Zahnkrone und ist die härteste Substanz des Körpers. Die Zahnhöhle ist mit Weichgewebe gefüllt, das Zahnpulpa oder Zahnmark heißt. Das Erwachsenengebiss hat 32 Zähne, nicht 36.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 12",
+  "quote": "die Zahnkrone überzieht und die härteste Substanz des Körpers ist"
+ },
+ "0|4": {
+  "mnemonic": "Schutzschild Magen: Basisch (Bicarbonat) und gut Blut – beides hält die Wand gut.",
+  "explanation": "Die Nebenzellen bilden Schleim mit alkalischem Bikarbonat, der die Schleimhaut vor Selbstverdauung schützt; eine gute Durchblutung sichert zusätzlich die Regeneration. Pepsinogen und Gastrin fördern dagegen die aggressive Verdauung.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 21",
+  "quote": "Die Nebenzellen produzieren den Magenschleim und das darin enthaltene Bikarbonat zum Schutz"
+ },
+ "0|5": {
+  "mnemonic": "GAH bringt Säure: Gastrin, Acetylcholin, Histamin.",
+  "explanation": "Gastrin aus den G-Zellen stimuliert die Salzsäuresekretion der Belegzellen, ebenso Acetylcholin vom Parasympathikus und Histamin. Sekretin und Cholezystokinin hemmen dagegen eher die Magensaftsekretion.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 21",
+  "quote": "Hormone, die die Salzsäure-Sekretion verstärken, sind Histamin"
+ },
+ "0|6": {
+  "mnemonic": "Speichel hat Lysozym, Pankreas liefert Vorstufen mit -ogen.",
+  "explanation": "Speichel enthält das antibakterielle Lysozym. Das Pankreas bildet seine Proteasen als inaktive Vorstufen, z.B. Chymotrypsinogen. Pankreassaft ist alkalisch (Bikarbonat), nicht sauer, und reine Magensäure hat einen pH um 1-2.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 32",
+  "quote": "als inaktive Vorstufen gebildet (Trypsinogen bzw. Chymotrypsinogen)"
+ },
+ "0|7": {
+  "mnemonic": "Caecum = Blinddarm = erster Dickdarm-Halt nach dem Ileum.",
+  "explanation": "Der Blinddarm (Caecum) ist der erste Abschnitt des Dickdarms, in den das Ileum mündet. Duodenum, Jejunum und Ileum gehören zum Dünndarm, der Pylorus ist der Magenausgang.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 60",
+  "quote": "Blinddarm (Caecum) ist der erste Abschnitt des Dickdarms"
+ },
+ "0|8": {
+  "mnemonic": "Rauf, quer, runter, Kurve: ascendens – transversum – descendens – sigmoideum.",
+  "explanation": "Das Colon wird in Colon ascendens, transversum, descendens und sigmoideum unterteilt. Der Darminhalt steigt rechts auf, läuft quer, steigt links ab und gelangt über die S-Kurve zum Rektum.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 60",
+  "quote": "unterteilt in das Colon ascendens (1), C. transversum (2), C. descendens (3)"
+ },
+ "0|9": {
+  "mnemonic": "Ampulla = Ablage: Das Rektum lagert den Kot bis zum Klo.",
+  "explanation": "Das Rektum ist der Endabschnitt des Darms (ca. 15-20 cm) und speichert den Kot in der Ampulla recti bis zur Entleerung. Der äußere Schließmuskel besteht aus quergestreifter Muskulatur, der Appendix gehört zum Blinddarm.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 60",
+  "quote": "Hier wird der Kot in der Ampulla recti bis zur Stuhlentleerung gespeichert"
+ },
+ "0|10": {
+  "mnemonic": "Stärke im Mund, Sterkobilin im Stuhl – beides beginnt mit St.",
+  "explanation": "Die Kohlenhydratverdauung beginnt im Mund durch Speichel-Amylase. Bilirubin wird im Darm zu Sterkobilin abgebaut, das dem Kot seine braune Farbe gibt. Proteine werden im Magen denaturiert, Fette im Duodenum emulgiert.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 49",
+  "quote": "das mit dem Kot ausgeschieden wird und verantwortlich für dessen bräunliche Färbung"
+ },
+ "0|11": {
+  "mnemonic": "Lipase löst Ester, Protease trennt Peptide – jedem Enzym seine Bindung.",
+  "explanation": "Lipasen spalten die Esterbindungen zwischen Glycerol und Fettsäuren, Proteasen die Peptidbindungen zwischen Aminosäuren. Amylasen spalten glykosidische Bindungen der Stärke; Zellulose kann der Mensch nicht spalten.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 35",
+  "quote": "spalten Esterbindungen der Triglyceride und Phospholipide (echte Fette)"
+ },
+ "0|12": {
+  "mnemonic": "Bikarbonat ist Base – es hebt den pH, senkt ihn nie.",
+  "explanation": "Bikarbonat aus Pankreas- und Gallensaft neutralisiert die Magensäure im Duodenum, erhöht also den pH-Wert. Die Aussage, es erniedrige den pH, ist daher falsch.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 27",
+  "quote": "Bikarbonat zur Neutralisierung der Magensäure im Zwölffingerdarm"
+ },
+ "0|13": {
+  "mnemonic": "Blut und Galle gehen getrennte Wege – und fließen sogar gegeneinander.",
+  "explanation": "Die Leber ist exokrin (Galle) und endokrin (z.B. Angiotensinogen). Gallenkapillaren bilden ein eigenes, vom Blut getrenntes System. In den Sinusoiden mischt sich Pfortaderblut mit arteriellem, nicht venösem Blut; die Leber liegt rechts.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 45",
+  "quote": "Die Gallenkapillaren bilden ein von den Lebersinuoiden getrenntes Kapillarsystem"
+ },
+ "0|14": {
+  "mnemonic": "Blut rein ins Zentrum, Galle raus zum Rand.",
+  "explanation": "Im Leberläppchen fließt das Mischblut von den Periportalfeldern an der Peripherie zur Zentralvene in der Mitte. Die Aussage, Blut fließe vom Zentrum zur Peripherie, ist falsch; nur die Galle fließt in diese Richtung.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 45",
+  "quote": "Flussrichtung: von der Peripherie ins Zentrum"
+ },
+ "0|15": {
+  "mnemonic": "Leber mit K: Klotting-Faktoren nur mit Vitamin K.",
+  "explanation": "Die Leberläppchen sind die funktionellen Grundeinheiten der Leber, und die Leber stellt Blutgerinnungsfaktoren her, wofür sie Vitamin K benötigt. Insulin stammt aus dem Pankreas, Gallensäuren aus der Leber, und makroskopisch gibt es zwei Hauptlappen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 91",
+  "quote": "Da die Leber Blutgerinnungsfaktoren und Plasmaproteine (v.a. Albumin) herstellt"
+ },
+ "0|16": {
+  "mnemonic": "Glisson-Trias: Pfortader, Arterie, Gallengang – drei Röhren im Eck.",
+  "explanation": "Im Periportalfeld (Glisson-Dreieck) verlaufen je ein Ast der Pfortader, der Leberarterie und ein Gallengang. Die Leber ist das größte parenchymatöse Organ und liegt im rechten Oberbauch.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 44",
+  "quote": "ein feiner Ast der Pfortader, der Leberarterie und des kleinen Gallengangs"
+ },
+ "0|17": {
+  "mnemonic": "Blut bilden macht die Leber nur im Mutterleib – danach das Knochenmark.",
+  "explanation": "Die Leber des Erwachsenen hat Stoffwechsel-, Gallen-, Entgiftungs- und Abwehrfunktion (Kupffer-Zellen). Blutzellen bildet sie nur in der Fetalzeit; beim Erwachsenen übernimmt das rote Knochenmark die Blutbildung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Harnstoff entsteht in der Leber, die Niere scheidet ihn nur aus.",
+  "explanation": "Im Harnstoffzyklus der Leberzellen wird giftiges Ammoniak aus dem Eiweißabbau zu Harnstoff umgewandelt. Die Nieren bilden ihn nicht, sondern scheiden ihn mit dem Urin aus.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Galle macht Fett-Enzyme fit: Phospholipase A2 braucht Gallensäuren.",
+  "explanation": "Gallensäuren werden in der Leber gebildet, in der Gallenblase gespeichert und zirkulieren enterohepatisch. Sie emulgieren Fette und unterstützen die Aktivität fettspaltender Enzyme wie der Phospholipase A2; mit Aminosäuren haben sie nichts zu tun.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Aus Cholesterin gemacht, im Ileum zurückgebracht.",
+  "explanation": "Gallensäuren werden in der Leber aus Cholesterol gebildet und sind ein Hauptweg seiner Ausscheidung. Etwa 90 Prozent werden im Darm wieder aufgenommen und über die Pfortader zur Leber zurückgeführt (enterohepatischer Kreislauf).",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 48",
+  "quote": "werden in der Leber aus Cholesterol gebildet und über die Gallengänge in das Duodenum"
+ },
+ "0|21": {
+  "mnemonic": "Albumin bleibt im Blut – in der Galle hat es nichts verloren.",
+  "explanation": "Galle besteht aus Wasser, Gallensäuren, Cholesterin, Phospholipiden, Bilirubin und Bikarbonat. Albumin ist ein Plasmaprotein, das die Leber ins Blut abgibt, nicht in die Galle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|22": {
+  "mnemonic": "Vorne wird gegessen, hinten getrocknet: Duodenum/Jejunum resorbieren, Dickdarm zieht Wasser.",
+  "explanation": "Nährstoffe werden vor allem in Duodenum und Jejunum resorbiert. Im Dickdarm werden nur noch Wasser und Elektrolyte zurückgewonnen. Fette gelangen über die Lymphe ins Blut, nicht die Proteine.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 30",
+  "quote": "v.a. in den vorderen Abschnitten Duodenum und Jejunum"
+ },
+ "0|23": {
+  "mnemonic": "Chylomikronen = Chylus-Fett-Taxi, voll mit Triglyceriden.",
+  "explanation": "In den Enterozyten werden aus Nahrungsfetten die Chylomikronen gebildet, die zum größten Teil aus Triglyceriden bestehen. LDL und HDL sind dagegen cholesterin- bzw. proteinreich.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 56",
+  "quote": "Triglycerid-reiche Chylomikronen"
+ },
+ "0|24": {
+  "mnemonic": "Insulin ist Eiweiß – Pepsin und Trypsin machen Kleinholz daraus.",
+  "explanation": "Insulin ist ein Peptid. Proteasen wie Pepsin im Magen und Trypsin aus dem Pankreas spalten Peptidbindungen und würden es zerlegen. Lipase und Glukosidase spalten nur Fette bzw. Kohlenhydrate.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 31",
+  "quote": "spalten Peptidbindungen, über die die Aminosäuren in einem Protein"
+ },
+ "0|25": {
+  "mnemonic": "Leber = Labor des Körpers: hier werden Arzneistoffe umgebaut.",
+  "explanation": "Die Leber ist das wichtigste Entgiftungsorgan. In ihr werden Arzneistoffe mit Enzymen (z.B. Cytochrom P450) umgebaut und für die Ausscheidung vorbereitet; andere Orte spielen nur eine Nebenrolle.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 39",
+  "quote": "Die Leber ist einerseits das wichtigste Entgiftungsorgan"
+ },
+ "1|1": {
+  "mnemonic": "Paro-Ohr, Sub-Zunge, Sub-Mandibel = unter dem Unterkiefer.",
+  "explanation": "Glandula parotidea liegt beim Ohr (Ohrspeicheldrüse), Glandula sublingualis unter der Zunge, Glandula submandibularis unter dem Unterkiefer. Thyreoidea ist die Schilddrüse, renalis gehört zur Niere.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 7",
+  "quote": "Unterzungenspeicheldrüse (Glandula sublingualis) Unterkieferspeicheldrüse (Glandula submandibularis)"
+ },
+ "1|2": {
+  "mnemonic": "Von oben nach unten: Neben – Beleg – Haupt (Schleim, Säure, Pepsinogen).",
+  "explanation": "Oben in der Drüse liegen die Nebenzellen (Schleim), in der Mitte die Belegzellen (Salzsäure, Intrinsic-Faktor) und am Grund die Hauptzellen (Pepsinogen).",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 21",
+  "quote": "Die Hauptzellen produzieren Pepsinogene, inaktive Vorstufen der Protease Pepsin"
+ },
+ "1|3": {
+  "mnemonic": "Leber baut, Blase staut, Papille lässt raus, Darm nimmt auf, Pfortader bringt nach Haus.",
+  "explanation": "Gallensäuren entstehen in der Leber, werden in der Gallenblase gespeichert, über die Vater-Papille ins Duodenum abgegeben und nach Rückresorption über die Pfortader zur Leber zurückgebracht.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 48",
+  "quote": "werden in der Leber aus Cholesterol gebildet und über die Gallengänge in das Duodenum"
+ },
+ "1|4": {
+  "mnemonic": "Zotte – Milchgang – Venenwinkel – rechtes Herz – Lunge: Fett nimmt den Lymph-Umweg.",
+  "explanation": "Triglyceride werden in der Darmzotte zu Chylomikronen verpackt, gelangen über den Milchbrustgang in den linken Venenwinkel, dann über die Hohlvene durch die Trikuspidalklappe ins rechte Herz und über die Lunge in die Lungenvene.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 56",
+  "quote": "gelangen über den Milchbrustgang (Ductus thoracicus) in den linken Venenwinkel"
+ },
+ "1|5": {
+  "mnemonic": "Chylo fett, VLDL Fett plus, LDL Cholesterin, HDL Protein.",
+  "explanation": "Chylomikronen bestehen vor allem aus Triglyceriden, VLDL enthält noch viele Triglyceride, LDL vor allem Cholesterol und HDL besonders viel Protein. So lassen sich die Säulen über ihre Hauptbestandteile zuordnen.",
+  "origin": "skript",
+  "source": "Skript: Verdauung.pdf, Seite 54",
+  "quote": "v.a. Triglyceride Alle Lipide v.a. Cholesterol Viel Protein"
+ }
+}

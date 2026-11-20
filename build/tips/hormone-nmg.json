@@ -1,0 +1,203 @@
+{
+ "0|1": {
+  "mnemonic": "Schild und Neben geben nur nach innen; Pankreas mischt, Prostata und Niere tun noch anderes.",
+  "explanation": "Schilddrüse und Nebennieren geben ihre Hormone ausschließlich ins Blut ab. Das Pankreas ist nur zu etwa 2 % endokrin und zu 98 % exokrin, die Prostata ist eine exokrine Drüse und die Niere ist vor allem Ausscheidungsorgan.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Es ist zu etwa 2 % endokrin und zu etwa 98 % exokrin"
+ },
+ "0|2": {
+  "mnemonic": "Fett schwimmt nicht allein: Lipophile Hormone fahren im Blut Taxi auf Plasmaproteinen.",
+  "explanation": "Lipophile Hormone lösen sich schlecht im wässrigen Blut und werden deshalb an Plasmaproteine gebunden transportiert, hydrophile meist frei. Hormone stammen nicht von Osteoblasten, wirken langsamer als Nervenreize und werden von endokrinen, nicht exokrinen Drüsen ins Blut abgegeben.",
+  "origin": "skript",
+  "source": "Skript: Hormone Screenshot Dozent.docx, Bild 9",
+  "quote": "lipophile: gebunden an Effekt Effekt Plasmaproteine"
+ },
+ "0|3": {
+  "mnemonic": "ACTH = Adreno-Cortico-Trop: zielt auf den Cortex, also die Rinde, nicht aufs Mark.",
+  "explanation": "ACTH heißt adrenocorticotropes Hormon und ist glandotrop, weil es die Nebennierenrinde als nachgeschaltete Hormondrüse stimuliert. Es ist kein Steroid, sondern ein Peptidhormon, und beeinflusst weder das Nebennierenmark noch Oxytocin.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Beispiel: TSH stimuliert die Schilddrüse, ACTH stimuliert die Nebennierenrinde"
+ },
+ "0|4": {
+  "mnemonic": "Alle HVL-Hormone sind Eiweiß: ACTH ist ein Protein, das die Rinde anfeuert.",
+  "explanation": "ACTH gehört wie Wachstumshormon, Prolaktin, TSH, FSH und LH zu den Peptid- bzw. Proteohormonen des Hypophysenvorderlappens. Es stimuliert die Nebennierenrinde zur Cortisolbildung, nicht das Nebennierenmark und nicht Oxytocin.",
+  "origin": "skript",
+  "source": "Skript: Hormone Screenshot Dozent.docx, Bild 7",
+  "quote": "Wachstumshormon, Prolaktin, TSH, ACTH, FSH, LH"
+ },
+ "0|5": {
+  "mnemonic": "Releasing-Hormone reden nur mit dem Chef direkt darunter: TRH weckt den HVL, der schickt TSH.",
+  "explanation": "TRH ist ein Releasing-Hormon des Hypothalamus und regt direkt den Hypophysenvorderlappen zur TSH-Freisetzung an. Erst TSH wirkt auf die Schilddrüse (Jodeinbau, Wachstum, T3/T4-Freisetzung); Thyroxin selbst stammt nicht aus dem HVL.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "stimuliert im HVL die TSH-Freisetzung"
+ },
+ "0|6": {
+  "mnemonic": "A und O gehören nach hinten: Wo Adiuretin oder Oxytocin steht, ist es nicht rein Vorderlappen.",
+  "explanation": "Adiuretin und Oxytocin werden über den Hypophysenhinterlappen abgegeben. Nur Antwort b enthält ausschließlich Hormone des Vorderlappens: Thyreotropin, Corticotropin und Somatotropin.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "HHL: enthält/sekretiert ADH und Oxytocin."
+ },
+ "0|7": {
+  "mnemonic": "Calci-TON-in tont den Calciumspiegel runter, Parathormon pumpt ihn hoch.",
+  "explanation": "Calcitonin aus der Schilddrüse ist ein Peptidhormon, das den Calciumspiegel senkt. Die anderen Zuordnungen sind vertauscht: Uteruskontraktion macht Oxytocin, Milchbildung Prolaktin, Sekretionsphase Progesteron, Stoffwechselsteigerung Schilddrüsenhormone.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Peptidhormon zur Regulation des Calciumspiegels und senkt den Calciumspiegel"
+ },
+ "0|8": {
+  "mnemonic": "Wasserlösliche klopfen außen, fettlösliche gehen rein: Rezeptoren sitzen an der Membran oder innen.",
+  "explanation": "Hormonrezeptoren liegen je nach Hormon in der Zellmembran oder im Zellinneren. Viele Membranrezeptoren lösen nach Bindung des Hormons die Bildung eines second messengers in der Zelle aus. Rezeptoren sind spezifisch, ihre Zahl ist regulierbar und Steroidrezeptoren liegen intrazellulär.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "die Bildung eines second messengers innerhalb der Zelle"
+ },
+ "0|9": {
+  "mnemonic": "Erst klingelt der Hormon-Bote draußen, dann rennt cAMP als zweiter Bote drinnen los.",
+  "explanation": "Second messenger sind Botenstoffe innerhalb der Zelle, die das Signal nach Aktivierung eines Membranrezeptors weiterleiten, z. B. cAMP, IP3, DAG und cGMP. Sie entstehen erst nach der Rezeptoraktivierung; Hormone und Neurotransmitter sind dagegen first messenger.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "ein zweiter Botenstoff innerhalb der Zelle, der das Signal weiterleitet"
+ },
+ "0|10": {
+  "mnemonic": "Die zwei S - Steroide und Schilddrüse - gehen durch die Wand bis in den Kern.",
+  "explanation": "Steroidhormone und Schilddrüsenhormone sind lipophil, passieren die Zellmembran und binden an Kern- bzw. intrazelluläre Rezeptoren. Angiotensin II, Insulin und Adrenalin sind hydrophil und nutzen Membranrezeptoren.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Lipophile Hormone sind vor allem Steroidhormone und Schilddrüsenhormone"
+ },
+ "0|11": {
+  "mnemonic": "Pankreas-Paar: Insulin senkt, Glucagon hebt - Glykogen ist nur der Speicher.",
+  "explanation": "Das Pankreas bildet endokrin die Hormone Insulin und Glucagon, exokrin dagegen Verdauungssaft. Glykogen ist ein Speicherzucker, Pepsin ein Magenenzym und Gastrin ein Hormon des Magens.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "endokrin produziert sie Hormone wie Insulin und Glucagon"
+ },
+ "0|12": {
+  "mnemonic": "Endo ins Blut, Exo in den Darm: Hormone nach innen, Enzyme nach außen.",
+  "explanation": "Die endokrinen Langerhans-Inseln geben Hormone wie Insulin und Glucagon direkt ins Blut ab und steuern so den Glucosestoffwechsel. Der exokrine Teil liefert Enzyme für den Verdauungssaft. Die übrigen Aussagen vertauschen endokrin und exokrin.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Langerhans-Inseln sind kleine Zellgruppen im Pankreas, die Hormone direkt ins Blut abgeben"
+ },
+ "0|13": {
+  "mnemonic": "Insulin ist der Lagerverwalter: Zucker rein in die Zelle und ab ins Glykogen-Lager.",
+  "explanation": "Insulin fördert in Leber und Muskel die Speicherung von Glucose als Glykogen. Es stammt aus den B-Zellen, senkt den Blutzucker, hemmt die Glukoneogenese, und seine Freisetzung wird durch den Sympathikus eher gehemmt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Insulin baut auf: Wachstum und Eiweißbau an, Fett- und Glykogenabbau aus.",
+  "explanation": "Insulin ist ein anaboles Hormon: Es fördert Proteinbiosynthese und Wachstum. Den Abbau von Fettsäuren und Glykogen hemmt es, und die Glucoseaufnahme in Muskel- und Fettzellen steigert es.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Östrogen macht den Weg frei: dünnflüssiger Zervixschleim lässt zum Eisprung Spermien durch.",
+  "explanation": "Östrogene machen das Zervixsekret um die Ovulation dünnflüssig und spermiendurchlässig. Die Sekretionsphase bewirkt Progesteron, Östrogene schließen die Wachstumsfugen, wirken anabol und prägen weibliche Geschlechtsmerkmale.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Cortisol kommt aus dem Cortex - und der Cortex macht Steroide aus Cholesterin.",
+  "explanation": "Cortisol wird in der Nebennierenrinde gebildet, die ausschließlich Steroidhormone aus Cholesterin herstellt. Es ist also weder Peptid-, Proteo- noch Gewebshormon oder Aminosäurederivat.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "besitzt drei Bereiche zur Bildung von Steroidhormonen"
+ },
+ "0|17": {
+  "mnemonic": "Cortisol bremst die Magensäure nicht - es macht eher Geschwüre.",
+  "explanation": "Cortisol hemmt die Magensaftsekretion nicht, sondern fördert sie eher und schwächt den Schleimhautschutz, daher drohen Magengeschwüre. Die übrigen Effekte (mehr Herzleistung, Gefäßverengung durch Verstärkung der Katecholamine, weniger Glucoseaufnahme, Wasserretention) gehören zum Cortisol-Spektrum.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Niere macht EPO fürs Knochenmark: Peptid, wasserlöslich, rote Blutkörperchen ahoi.",
+  "explanation": "Die Niere bildet hydrophile Hormone wie Erythropoetin, ein Peptidhormon, das im roten Knochenmark die Blutbildung anregt. Renin wird ins Blut abgegeben, spaltet Angiotensinogen (nicht Angiotensin) und wirkt eher mittel- bis langfristig auf den Blutdruck.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Histamin macht rot, heiß und undicht: Gefäße weit, Kapillaren durchlässig.",
+  "explanation": "Histamin erweitert die Arteriolen, statt sie zu kontrahieren, daher Rötung und Blutdruckabfall. Richtig ist: Es kommt in Mastzellen vor, wirkt entzündungsfördernd, erhöht die Kapillardurchlässigkeit und ist zentral bei Allergien vom Soforttyp.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "T3 ist der Turbo: dreimal Jod, voll Gas - Grundumsatz rauf.",
+  "explanation": "Schilddrüsenhormone steigern den Stoffwechsel und erhöhen den Grundumsatz. T3 stammt aus Tyrosin, wird von der Schilddrüse freigesetzt, steigert die Herzfrequenz und ist wirksamer als T4.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Fazit: Erhöhung des Grundumsatzes"
+ },
+ "0|21": {
+  "mnemonic": "Prostaglandine schützen den Magen - deshalb machen NSAR Magengeschwüre.",
+  "explanation": "Prostaglandine hemmen die Magensäureproduktion und fördern Schleim, sie schützen also die Magenschleimhaut. Schmerzsensibilisierung, Bronchodilatation (PGE2), bessere Nierendurchblutung und Fieber sind dagegen typische Prostaglandinwirkungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Von oben nach unten: Releasing ruft, glandotrop treibt die Drüse, effektorisch wirkt am Ziel.",
+  "explanation": "Der Hypothalamus schickt Releasing-Hormone zur Hypophyse (a), die Hypophyse ein glandotropes Hormon zur peripheren Drüse (b), und diese gibt ein effektorisches, peripheres Hormon ab, das direkt eine Wirkung im Zielgewebe auslöst (c).",
+  "origin": "skript",
+  "source": "Skript: Hormone Screenshot Dozent.docx, Bild 15",
+  "quote": "effektorische Hormone: direkt eine Wirkung auslösend, (manchmal auch peripheres Hormon"
+ },
+ "1|2": {
+  "mnemonic": "Glandotrop hat eine Drüse als Ziel (TSH, ACTH); STH, MSH und ADH wirken selbst.",
+  "explanation": "Effektorische Hormone wirken direkt am Zielgewebe: STH und MSH aus dem Vorderlappen, ADH aus dem Hinterlappen. TSH und ACTH sind glandotrope Vorderlappenhormone, da sie Schilddrüse bzw. Nebennierenrinde stimulieren.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Effektorische Hormone wirken direkt auf Zielgewebe, ohne zuerst eine andere Hormondrüse zu aktivieren"
+ },
+ "1|3": {
+  "mnemonic": "Nur T4 ist Aminosäure-Kind, nur Aldosteron ist Steroid - der Rest ist Peptid.",
+  "explanation": "STH, Prolaktin und Insulin sind Peptidhormone. Thyroxin ist ein Aminosäureabkömmling des Tyrosins, Aldosteron als Hormon der Nebennierenrinde ein Steroidhormon.",
+  "origin": "skript",
+  "source": "Skript: Hormone Screenshot Dozent.docx, Bild 7",
+  "quote": "Thyroxin und Trijodthyronin lipophil Aminosäureabkömmlinge"
+ },
+ "1|4": {
+  "mnemonic": "TSH = Eiweiß, Adrenalin = Tyrosin-Kind, Prostaglandin = Arachidonsäure-Kind.",
+  "explanation": "TSH ist ein Peptid- bzw. Proteohormon der Hypophyse. Adrenalin ist ein Katecholamin aus der Aminosäure Tyrosin, und Prostaglandine gehören zu den Eicosanoiden aus Arachidonsäure.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Aus Arachidonsäure entstehen Eicosanoide: Prostaglandine, Thromboxane, Leukotriene"
+ },
+ "1|5": {
+  "mnemonic": "Wachstum von oben (Hypophyse), Thyroxin vom Hals, Insulin vom Bauch, Aldosteron von der Nierenkappe.",
+  "explanation": "Wachstumshormon (Somatotropin) wird im Hypophysenvorderlappen gebildet, Thyroxin in der Schilddrüse, Insulin in den Beta-Zellen des Pankreas und Aldosteron als Mineralocorticoid in der Nebennierenrinde.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "Somatotropin = Wachstumshormon = GH"
+ },
+ "1|6": {
+  "mnemonic": "Kette lesen: GnRH ruft LH/FSH, LH sprengt den Follikel; ACTH ruft Cortisol, Cortisol liefert Energie.",
+  "explanation": "GnRH setzt FSH und LH frei, ACTH steuert die Cortisolfreisetzung, LH löst Eisprung und Gelbkörperbildung aus. Vasopressin (ADH) hält in der Niere Wasser zurück, und Cortisol sichert über Blutzuckererhöhung die Energieversorgung.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "ADH = Adiuretin = Vasopressin: Wirkung in der Niere"
+ },
+ "1|7": {
+  "mnemonic": "Insulin senkt, Glucagon hebt, Progesteron taktet, Testosteron vermännlicht, Adrenalin stresst.",
+  "explanation": "Insulin aus Beta-Zellen senkt, Glucagon aus Alpha-Zellen erhöht den Blutzucker. Progesteron reguliert den Menstruationszyklus, Testosteron bildet männliche Geschlechtsmerkmale aus, und Adrenalin aus dem Nebennierenmark vermittelt die Stressreaktion.",
+  "origin": "skript",
+  "source": "Skript: Hormone Skript Video.docx",
+  "quote": "bilden Glucagon. Glucagon erhöht den Blutzucker"
+ },
+ "1|8": {
+  "mnemonic": "Merke MPOSI: Menstruation, Proliferation, Ovulation, Sekretion, Ischämie - dann wieder von vorn.",
+  "explanation": "Nach der Blutung baut Östrogen die Schleimhaut auf (Proliferationsphase), zur Zyklusmitte folgt die Ovulation, danach wandelt Progesteron die Schleimhaut um (Sekretionsphase). Sinkt Progesteron, wird die Schleimhaut minderdurchblutet (Ischämiephase) und abgestoßen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|9": {
+  "mnemonic": "Phospholipase schneidet frei; COX macht Prostaglandine und Thromboxan, LOX macht Leukotriene.",
+  "explanation": "Phospholipase setzt Arachidonsäure aus Membranphospholipiden frei (3). Die Cyclooxygenasen bilden daraus Prostaglandine bis zum Prostaglandin H2, aus dem Thromboxan entsteht (1, 5); die Lipoxygenase bildet Leukotriene (2, 4).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

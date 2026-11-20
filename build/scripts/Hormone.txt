@@ -297,20 +297,971 @@ Welche Wirkung hat das Nebennierenmark?
 Welche Hormone bilden Hoden und Ovarien?
 Wie regulieren Insulin und Glucagon den Blutzucker?
 
+--- Hormone Skript Video.docx · Bild 1 (Texterkennung) ---
+Hypothalamus - Hypophysen - System
+Steuerung der Hormonproduktion im Körper
+1. Hypothalamus
+TRH
+CRH
+GnRH
+GHRH
+Dopamin
+(Steuerzentrum
+Wachstums-
+(PIH)
+Thyreotropin-
+Corticotropin-
+Gonadotropin-
+im Gehirn)
+Releasing-
+Releasing-
+Releasing-
+Hormon-
+Prolaktin-
+Hormon
+Hormon
+Hormon
+Releasing-
+Inhibierendes
+Hormon
+Hormon
+2. Hypophyse
+TSH
+ACTH
+FSH
+LH
+GH
+PRL
+(Schaltzentrale)
+Adrenocortico-
+Wachstums-
+Thyreotropes
+Follikel-
+Luteinisierendes
+Prolaktin
+Hormon
+tropes
+stimulierendes
+Hormon
+hormon
+(Milchbildungs-
+Hormon
+Hormon
+Hormon)
+3. Zielorgane
+(Hormondrüsen
+im Körper)
+Viele Organe
+Schilddrüse
+Nebenniere
+Eierstöcke
+Hoden
+Brustdrüse
+(Rindenmark)
+(Frau)
+(Mann)
+(Knochen, Muskeln,
+Organe)
+4. Wirkung
+Bildung von
+Bildung von
+Bildung von
+Bildung von
+(Was machen die
+Östrogen
+Fördert Wachstum
+Fördert
+T3 und T4
+Cortisol
+Testosteron
+von Knochen,
+Milchbildung
+Hormone?)
+(steigern den
+(Stresshormon)
+(weibliche
+(männliche
+Muskeln und
+nach der
+Stoffwechsel)
+Geschlechtsmerkmale, Geschlechtsmerkmale,
+Gewebe
+Geburt
+Zyklus)
+Spermienbildung)
+Rückkopplung
+Wenn ausreichend Hormon vorhanden ist→ wird die Ausschüttung von
+(Feedback)
+Hypothalamus und Hypophyse gehemmt (negative Rückkopplung).
+Wenn zu wenig Hormon vorhanden ist → wird die Ausschüttung gesteigert.
+→ Stimulation: regt die Ausschüttung an
+→ Rückkopplung: Hemmung bei ausreichendem Hormon
+Ziel: Stabiler Hormonhaushalt
+(Homöostase)
+--- Hormone Skript Video.docx · Bild 2 (Texterkennung) ---
+HORMONKLASSEN - VORKOMMEN UND FUNKTION
+HORMONKLASSE
+VORKOMMEN / BILDUNGSORTE
+EINFACHE ERKLÄRUNG
+laut Präsentation
+1. PEPTID-/
+Hypothalamus | Hypophyse | Pankreas | Magen-Darm-Trakt |
+Aus Aminosäuren aufgebaute Hormone.
+Gewebshormone / Zytokine
+Viele sind wasserlöslich und binden an
+PROTEOHORMONE
+Membranrezeptoren.
+aus Aminosäuren
+Signal-
+weiterleitung
+aufgebaut
+Hypothalamus
+Hypophyse
+Pankreas
+Magen-Darm-Trakt
+Gewebshormone/
+Zytokine
+2. AMINOSÄURE-
+Schilddrüse | Nebennierenmark | Mastzellen (Histamin)
+Aus einzelnen Aminosäuren abgeleitete
+DERIVATE
+Botenstoffe.
+Dazu zählen z. B. Schilddrüsenhormone
+COOH
+HO
+und Katecholamine.
+-CH2—NH2
+Ta (Schilddrüsenhormon)
+OH
+HO
+HO
+NH-CH3
+aus einzelnen
+Schilddrüse
+Nebennierenmark
+Mastzellen
+Aminosäuren abgeleitet
+(Histamin)
+HO
+Adrenalin (Katecholamin)
+3. STEROIDHORMONE
+Nebennierenrinde | Gonaden (Eierstöcke und Hoden)
+Fettlösliche Hormone.
+Sie können Zellmembranen
+passieren und wirken oft über
+Kern-/intrazelluläre
+Rezeptoren.
+Wirkung im
+Zellkern
+Nebennierenrinde
+Eierstöcke
+Hoden
+(Genregulation)
+Abkömmlinge
+(Östrogene, Progesteron)
+von Cholesterin
+(Testosteron)
+4. FETTSÄURE-DERIVATE
+Aus Arachidonsäure entstehen Eicosanoide:
+Lokale Gewebshormone aus Fettsäuren;
+(EICOSANOIDE)
+Prostaglandine, Thromboxane, Leukotriene
+wichtig z. B. bei Entzündung,
+Schmerz, Blutgerinnung und
+COOH
+1оо ООоЛ000
+COOH
+[0 00 0 011
+Bronchien.
+"YYYYY
+Prostaglandine
+Thromboxane
+Leukotriene
+Zellmembran-
+CH
+(z. B. Schmerz,
+(z. B. Blutgerinnung)
+(z. B. Bronchien,
+aus Arachidonsäure
+Phospholipide
+Arachidonsäure
+Entzündung)
+Entzündung)
+Entzündung/Schmerz
+Blutgerinnung
+Bronchien
+--- Hormone Skript Video.docx · Bild 3 (Texterkennung) ---
+Hierarchische Hormonachse: Steuerung von oben nach unten
+Signale werden von höheren Ebenen (Hypothalamus) an niedrigere Ebenen (Zielgewebe) weitergegeben.
+1. HYPOTHALAMUS
+3. SCHILDDRÜSE
+Steuerzentrum im Gehirn
+Releasing-/
+glandotrope
+ZIELGEWEBE
+Hormone
+(Thyroidea)
+T3 / T4
+Inhibiting-
+2. HYPOPHYSE
+Stoffwechsel, Wärmebildung,
+Hormone
+Herz-Kreislauf, Wachstum
+HVL /HHL
+(Vorder-/ Hinterlappen)
+glandotrope
+4. NEBENNIERENRINDE
+ZIELGEWEBE
+Hormone
+Cortisol
+ERKLÄRUNG
+(Adrenal Cortex)
+u.a.
+Stoffwechsel, Immunantwort,
+Blutdruck, Stressreaktion
+Negative
+Hypothalamus
+Steuert die Hypophyse
+Rückkopplung
+durch Releasing- oder
+(Hemmt die
+Inhibiting-Hormone.
+übergeordnete
+Hypophyse (HVL/HHL)
+effektorische
+Sexualhormone
+ZIELGEWEBE
+Ebene)
+Gibt glandotrope oder
+Hormone
+5. GONADEN
+(Testosteron,
+effektorische Hormone
+(Hoden / Eierstöcke)
+Östrogen,
+an Zielstrukturen ab.
+Progesteron)
+Fortpflanzung, sekundäre
+3-6
+Endokrine Drüsen
+Geschlechtsmerkmale,
+Werden durch glandotrope
+Fruchtbarkeit
+Hormone stimuliert und
+bilden eigene Hormone.
+Gewebe
+Kann direkt durch effekto-
+effektorische
+6. GEWEBE
+ZIELGEWEBE
+Hormone
+rische Hormone der
+(Direkte Wirkung)
+Hypophyse beeinflusst
+z. B. Muskel, Fettgewebe,
+werden.
+Leber, Knochen, u. a.
+- - Negative Rückkopplung
+Die Endhormone hemmen
+Hypophyse und Hypothalamus,
+wenn genügend vorhanden.
+ZUSAMMENFASSUNG DES PRINZIPS
+Hypothalamus -
+Hypophyse
+Rückkopplung
+(steuert)
+(schaltet)
+(hemmt bei
+Endokrine Drüsen
+Zielgewebe
+Überschuss)
+(werden aktiviert)
+(reagiert)
+--- Hormone Skript Video.docx · Bild 4 (Texterkennung) ---
+Hierarchische Hormonachse: Steuerung von oben nach unten
+Schilddrüse
+T3/T4
+Zielgewebe
+glandotrop
+Hypothalafflagsing/inhibitingHormq1gpophysel
+Steuerzentrum
+HVL / HHL
+glandotrop
+Nebennieren Cortisol Usw.
+Zielgewebe
+glandotrop
+rinde
+effektorisch
+Sexualhormone
+Gonaden
+_Zielgewebe
+Gewebe
+--- Hormone Skript Video.docx · Bild 5 (Texterkennung) ---
+Rezeptorprinzip: hydrophil vs. lipophil
+Second
+Hydrophiles
+bindet außen
+Membranrezep
+Signal
+Effekt
+Messenger
+Zellantwort
+Hormon
+tor
+z. B. CAMP
+Lipophiles
+diffundiert
+durch
+bindet innen
+Kern-
+Effekt
+/intrazell.
+Genwirkung
+Hormon
+Zellmembran
+Rezeptor
+--- Hormone Skript Video.docx · Bild 6 (Texterkennung) ---
+Rezeptorprinzip: hydrophil vs. lipophil
+HYDROPHILE HORMONE
+1. Hormon
+2. Bindung an
+3. Signalübertragung
+4. Effekt
+5. Zellantwort
+Membranrezeptor
+(Second Messenger)
+Hydrophiles
+Schnelle Veränderung
+CAMP
+Hormon
+der Zellfunktion
+Adenylat-
+cAMP
+cyclase
+Proteinkinase A
+VERGLEICH AUF EINEN BLICK
+Der Rezeptor aktiviert
+Hydrophil
+Lipophil
+Das Hormon bindet
+intrazelluläre Botenstoffe,
+Phosphorylierung von
+außen an einen
+Zielproteinen
+nicht membran-
+membran-
+Membranrezeptor.
+z. B. cAMP (Second Messenger).
+gangig
+gangig
+• Hydrophile Hormone können die Zellmembran nicht passieren.
+MERKMALE • Wirkung erfolgt schnell über Membranrezeptoren und Second Messenger.
+Rezeptor an der
+Rezeptor im
+Zellmembran
+Zellinneren
+• Beispiele: Peptidhormone (z. B. Insulin, Glukagon, ADH)
+Second Messenger
+Genregulation
+LIPOPHILE HORMONE
+(z. B. cAMP, IP3)
+(Transkription)
+1. Hormon
+2. Diffusion durch
+3. Bindung an
+4. Effekt
+5. Genwirkung
+schnelle Wirkung
+langsame Wirkung
+Zellmembran
+intrazellulären Rezeptor
+(Sekunden-Minuten)
+(Stunden-Tage)
+Lipophiles
+Veränderte Bildung von
+Hormon
+Proteinen → langsame,
+→
+langanhaltende Wirkung
+kurzfristig,
+langanhaltend,
+schnell regulierbar
+nachhaltige Wirkung
+(im Zytoplasma oder Zellkern)
+Der Hormon-Rezeptor-Komplex
+Beispiele:
+Beispiele:
+Das Hormon diffundiert
+Das Hormon bindet an einen
+beeinflusst die Genexpression
+Insulin, Ğlukagon,
+Cortisol, Östrogen,
+durch die Zellmembran.
+Rezeptor im Zellinneren.
+(z. B. Aktivierung der Transkription).
+ADH
+Schilddrüsenhormone
+• Lipophile Hormone können die Zellmembran passieren.
+MERKMALE
+• Wirkung erfolgt über intrazelluläre (Kern-)Rezeptoren.
+• Beispiele: Steroidhormone (z. B. Cortisol, Aldosteron), Schilddrüsenhormone, Vitamin D
+--- Hormone Skript Video.docx · Bild 7 (Texterkennung) ---
+Schilddrüsenachse und negative Rückkopplung
+HVL
+TRH
+TSH
+T3/T4
+T3 / T4
+Hypothalamus
+Adenohypophy
+Schilddrüse
+Wirkung
+se
+--- Hormone Skript Video.docx · Bild 8 (Texterkennung) ---
+Calcium-Regulation: Gegenspieler
+Calciumspiegel
+Calcitonin
+Calciumspiegel
+zu hoch
+Schilddrüse
+sinkt
+Parathormon
+Calciumspiegel
+Calciumspiegel
+Nebenschilddrüs
+zu niedrig
+steigt
+e
+--- Hormone Skript Video.docx · Bild 9 (Texterkennung) ---
+Pankreas: Blutzucker-Regulation
+Blutzucker
+Blutzucker
+Beta-Zellen
+Aufnahme in
+erhöht
+Insulin
+sinkt
+Zellen
+L Glucose aus
+Blutzucker
+Alpha-Zellen
+Blutzucker
+Glucagon
+niedrig
+steigt
+Leber
 
-######## DATEI: Steuer-Regelsystem.pdf (1 Seiten, 1 ohne Text)
+######## DATEI: Steuer-Regelsystem.pdf (1 Seiten, 1 per Texterkennung)
 
---- Steuer-Regelsystem.pdf · Seite 1 ---
- 
+--- Steuer-Regelsystem.pdf · Seite 1 (Texterkennung) ---
+Hypothalamus Hypophysen System
+GH-RH
+PRL-RH
+Hypothalamus
+TRH
+CRH
+Gn-RH
+GH-IH
+PRL-IH
+Stahi
+Wachstums-
+ACTH
+FSH
+-LH -
+Prolaktin
+Hypophyse
+TSH
+hormon
+Frau
+Frau
+Mann
+Hormon-
+drüse
+Neben-
+Schilddrüse
+nierenrinde
+Eierstöcke
+Eierstöcke
+Hoden
+Tz, T4
+Kortisol
+Ostrogen
+Progesteron Testosteron
+Zielzellen in den verschiedenen Organen
+
+######## DATEI: Nebennierenrinden Hormonsynthese.pdf (1 Seiten, 1 per Texterkennung)
+
+--- Nebennierenrinden Hormonsynthese.pdf · Seite 1 (Texterkennung) ---
+Cholesterin
++
+Pregnenolon
+(Gestagen)
+DHEA
+DHEAS
+Androstendion
+(Androgen)
+(Androgen)
+Androstendio
+Ostror
+Testosteron
+(Östrogen'
+(Androgen)
+Aromatase
+[5 alpha- Reduktase
+17 beta Ostradiol (E2)
+Dihydrotestosteron (DHT)
+(Östrogen)
+(Androgen)
+
+######## DATEI: Cushing.pdf (1 Seiten, 1 per Texterkennung)
+
+--- Cushing.pdf · Seite 1 (Texterkennung) ---
+Auge: Katarakt
+Vollmondgesicht
+Stiernacken
+Infektionen
+Bluthochdruck
+Magen- und
+Zwölffingerdarm-
+geschwüre
+„Steroid-"Diabetes
+Hemmung der
+eigenen Kortisol-
+bildung
+Osteoporose
+Stammfettsucht
+... weitere Nebenwirkungen:
+emotionale
+schlecht hei-
+Immunsuppres-
+bei Anwen-
+lende Wunden,
+„Steroidakne"
+Infektneigung,
+sion, dadurch
+Labilität,
+Euphorie oder
+der Haut
+dung auf
+Blutbildverän-
+Depression
+derung
+verletzbare,
+atrophische
+Haut
+
+######## DATEI: Hormone Screenshot Dozent.docx
+Hormone
 
 
-######## DATEI: Nebennierenrinden Hormonsynthese.pdf (1 Seiten, 1 ohne Text)
-
---- Nebennierenrinden Hormonsynthese.pdf · Seite 1 ---
- 
 
 
-######## DATEI: Cushing.pdf (1 Seiten, 1 ohne Text)
 
---- Cushing.pdf · Seite 1 ---
- 
+Hydrophil ist gut wasserlöslich und lipophil ist fett löslich 
+
+
+
+
+
+--- Hormone Screenshot Dozent.docx · Bild 1 (Texterkennung) ---
+P PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+bbbb47.dmsolutionsonline.de- Zum Beenden des Volbildmodus Esc drücken
+Was sind Hormone?
+• Signal- und Botenstoffe
+• heute: Psycho- Neuro- Endokrino-
+Immunologie
+Folie 2 von218
+1 Sehr starker Poll...
+13:55
+Heute
+Q Suche
+--- Hormone Screenshot Dozent.docx · Bild 2 (Texterkennung) ---
+Ubungsaufgaben Hormone PPK
+BigBlueButton - Videokonfe
+X
+bbb47.dmsolutionsonline.de/htm|5client/?sessionToken=6hihrwpnptftqclc
+*
+Videokonferenz Seminar Hormone + Sinne v
+:
+Petra Misselwitz
+rowerron-bllosenilmb asenation - mormone enn onne Daberes uno sex.normone - powerrolnt
+Sekretion / Freisetzung der Hormone
+autokrin
+parakrin
+neuroendokrin>> Neuroendokrinologie
+Caroline Winkel
+endokrin
+Petra Misselwitz -
+Zietzellen O
+-olle s von 28
+88
+• Suche
+1298
+Cakia Irmechor
+Stark bewölkt
+18.04.2026
+Q
+--- Hormone Screenshot Dozent.docx · Bild 3 (Texterkennung) ---
+• PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+X*
+bbb47.dmsolutionsonline.de - Zum Beenden des Vollbildmodus
+Esc
+drücken
+CAVE!
+Endokrin <→ Exokrin
+Exokrine Drüse
+Endokrine Drüse
+Endokrine Drüse
+ohne Follikelbildung
+mit Follikelbildung
+Sekret-
+Gewebsoberfläche
+entleerung
+Goodbe
+000000
+alolelololololo le le ololololdlolo
+0000000
+e000016
+blasenförmig
+diffus verteilte
+gruppierte
+Drüsenzellen
+Drüsenzellen
+(Follikel)
+ponnodeoga
+ррворноg
+ooobala
+DOol
+OPPO
+6600
+•Blutgefäße
+verteilen
+sezernierte
+Hormon-
+moleküle
+88
+Folie 9 von 218
+18°C
+13:58
+Stark bewölkt
+• Suche
+18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 4 (Texterkennung) ---
+6- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+2. Funktion der Hormone
+• steuern langfristig Anpassung an Umwelt
+• und haben Einfluss auf ?
+Folie 10 von218
+2 18°C
+14:02
+Stark bewölkt
+Q Suche
+--- Hormone Screenshot Dozent.docx · Bild 5 (Texterkennung) ---
+p- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+1. Sekretion der Hormone
+• endokrin: ins Blut
+• neuroendokrin: über Nervenbahnen, ins Blut
+Folie 5 von 218
+2 18°C
+14:00
+Stark bewölkt
+Q Suche
+^
+C18042026
+--- Hormone Screenshot Dozent.docx · Bild 6 (Texterkennung) ---
+P- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+Funktion der Hormone
+• Einfluss auf:
+- Wachstum und Entwicklung
+- Fortpflanzung
+- Anpassung an Belastung..
+Folie 11 von218
+2 18°C
+C ÷
+Stark bewölkt
+Q Suche
+--- Hormone Screenshot Dozent.docx · Bild 7 (Texterkennung) ---
+Übungsaufgaben Sinnesorgane X
+BigBlueButton - Videokonfe
+X
+bbb47.dmsolutionsonline.de/htm|5client/?sessionToken=6hihrwpnptftqclc
+A
+Videokonferenz Seminar Hormone + Sinne v
+:
+Petra Misselwitz
+rowerron-bllosenilmb asenation - hormone enn onne Daberes uno sex.normone - rowerrolnt
+3. Chemische Herkunft der Hormone
+LERNEN!
+Klasse
+Hormon
+Hauptbildungsort
+Caroline Winkel
+• Thyroxin und Trijodthyronin lipophil
+Aminosäureabkömmlinge
+Schilddrüse
+von Tyrosin
+• Adrenalin und Noradrenalin (= Katecholamine rr auch 13.6.5)
+Nebennierenmark
+• Oxytocin, Adiuretin
+Hypothalamus
+Peptidhormone
+• Releasing-Hormone (RH), Inhibiting-Hormone (IH)
+• Wachstumshormon, Prolaktin, TSH, ACTH, FSH, LH
+Hypophysenvorderlappen
+hydrophil
+• Kalzitonin
+Schilddrüse
+• Parathormon (PTH)
+Nebenschilddrüse
+• Insulin
+Bauchspeicheldrüse
+Steroidhormone
+• Aldosteron, Kortisol
+Nebennierenrinde
+Petra Misselwitz →
+lipophil
+VitaminD Hormon
+• Testosteron
+Hoden
+s.u.
+• Östrogene und Progesteron
+Eierstöcke
+Arachidonsäureabkömmlinge
+• Prostaglandine, ThromboxaR
+, Leukotriene
+Überall im Körper
+-olle / von 2a
+88
+14-12
+Sakia Irmscher
+Teilw. sonnig
+Cucho
+18.04.2026
+Q
+--- Hormone Screenshot Dozent.docx · Bild 8 (Texterkennung) ---
+• PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+bbb47.dmsolutionsonline.de - Zum Beenden des Vollbildmodus Esc drücken
+4. Bildungsorte
+• Organe (Drüsen)
+• einzelne Zellen und Gewebe
+Folie 20 von218
+1 18°C
+Teilw. sonnig
+Q Suche
+--- Hormone Screenshot Dozent.docx · Bild 9 (Texterkennung) ---
+• PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+X*
+5. Transport der Hormone im Blut
+Wirkstoff wird
+Wirkstoff wird
+nicht an die
+stark an die
+Plasmaprotein-
+Plasmaprotein-
+moleküle im
+moleküle im
+Blut gebunden
+Blut gebunden
+• lipophile:
+gebunden an
+Effekt
+Effekt
+Plasmaproteine
+Effektorzelle
+Effektorzelle
+• hydrophile:
+i.d.R. frei im
+Biotransformation
+Biotransformation
+BlutR
+renale Elimination
+renale Elimination
+Folie 21 von218
+) 18°C
+14:18
+Teilw. sonnig
+Suche
+^1x 18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 10 (Texterkennung) ---
+6- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+7. Abbau und Ausscheidung
+• Leber und Nieren
+Rechte Niere
+Untere Hohlvene
+Truncus
+(aufgeschnitten)
+(Vena cava inferior)
+• z.T schon im Blut
+coelacus
+Linke
+Nebenniere
+Linke Neben-
+nierenvene
+A. mesenterica
+superior
+Aufbau der Leber
+Linke
+Nierenarterie
+und -vene
+Untere Hohlvene
+- Aorta
+Nierenhilus
+Linke Niere
+Rechter
+A. mesenterica
+inferior
+Leberlappen
+M. psoas major
+A. und v.
+Lebc
+testicularis
+Harnleiter
+A. und V. iliaca
+communis
+Rektiim
+-Leberarterie
+Harnblase
+Harnröhre
+Gallenblase
+Pfortader
+Gallengang
+Folie 26 von219
+18°C
+14:26
+Teilw. sonnig
+Q Suche
+18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 11 (Texterkennung) ---
+- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+-
+XX
+10. Hypothalamus
+• Bereich im Zwischenhirn regelt u.a.:
+- Temperatur
+- Kreislauf
+- Atmung
+- Abwehr- und Fluchtverhalten
+- Hunger / Durst
+- Sexualität
+- Wasserhaushalt...
+Folie 36 von220
+18°C
+i o g
+Stark bewölkt
+• Suche
+-
+--- Hormone Screenshot Dozent.docx · Bild 12 (Texterkennung) ---
+P- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+10. Hypothalamus
+• durchzogen von Nervenfasern,
+• diese bilden Peptidhormone:
+- Liberine (Releasing Hormone)
+- Statine (Release Inhibiting Hormone)
+- Adiuretin = Antidiuretisches Hormon
+(ADH) = Vasopressin
+- Oxytocin
+Folie 37 von220
+18°C
+14:54
+Stark bewölkt
+Q Suche
+O
+^-18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 13 (Texterkennung) ---
+- PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+MERKSATZ
+„Die Liberine und Statine sind
+das ,A und O6 des
+Hypothalamus"
+A: Adiuretin (ADH)
+O: Oxytocin
+Folie 38 von 220
+18°C
+Stark bewölkt
+Q Suche
+--- Hormone Screenshot Dozent.docx · Bild 14 (Texterkennung) ---
+• PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+Hypothalamus Hypophysen System:
+„Chefetage"
+höhere Zentren des ZNS
+Hypothalamus:
+Releasing, Inhibiting-Hormone
+Hypophysenvor
+h lappen:
+glandotropes Hormon
+Rückkoppelung
+auf verschiedenen
+Ebenen
+Hormondrüse:
+peripheres Hormon
+Stoffwechseleffekte
+Rezeptoren messen
+Stoffwechseleffekte
+Folie 39 von 220
+1 18°C
+Stark bewölkt
+Q Suche
+^
+18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 15 (Texterkennung) ---
+• PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+Hilfestellung:
+• Glandula: Drüse
+z.B. Glandula Thyreoidaea=Schilddrüse
+• glandotrope Hormone: auf eine Drüse wirkend
+• effektorische Hormone: direkt eine Wirkung
+auslösend, (manchmal auch peripheres Hormon
+genannt)
+Folie 41 von 220
+18°C
+O
+15:01
+Stark bewölkt
+Q Suche
+L
+C
+^
+18.04.2026
+--- Hormone Screenshot Dozent.docx · Bild 16 (Texterkennung) ---
+© Übungsaufgaben Sinnesorgane X
+b BigBlueButton - Videokonfe 4
+X
+X
+< > C
+-5 bbb47.dmsolutionsonline.de/html5client/?sessionToken=6hihrwpnptftqclc
+*
+NACHRICHIENI
+Videokonferenz Seminar Hormone + Sinne v
+Gemeinsamer Chat
+Q Petra Misselwitz
+→ PowerPoint-Bildschirmpräsentation - Hormone PhR ohne Diabetes und Sex.Hormone - PowerPoint
+Geтe тe Notzen
+IEILNEHMER (18)
+AlOSSO OnSannlnlaldnl
+Potra Misse witz
+Petra Misselwitz
+Caroline Winkel -
+a wvonkamora
+• Petra-misselwitz@web.de
+Alexandra Westermann
+Ania lämme
+Mobll
+Mobll
+arlota Simek
+Caroline Winkel
+o Webkamera
+Petra Misselwitz -
+Eileen Plänitz
+van Salazar Rohleder de Su.
+Inhanna berkmann
+Konstantin Wohlleb
+Foe Von
+Manjinder Parkash
+19°C
+Q Suche i
+15:54
+Sakia Irmscher-
+Stark bewölkt
+18.04.2026
+Przemyslaw Slominski
+Rene Walke

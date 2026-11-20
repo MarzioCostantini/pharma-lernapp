@@ -1,0 +1,197 @@
+{
+ "0|1": {
+  "mnemonic": "WHO = Wohlbefinden hoch drei: Körper, Geist und Soziales, nicht nur Freisein von Krankheit.",
+  "explanation": "Die WHO-Charta von 1948 definiert Gesundheit als Zustand völligen körperlichen (physischen), geistigen (psychischen) und sozialen Wohlbefindens und ausdrücklich nicht nur als Abwesenheit von Krankheit und Gebrechen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 8",
+  "quote": "Gesundheit ist ein Zustand völligen psychischen, physischen und sozialen Wohlbefindens"
+ },
+ "0|2": {
+  "mnemonic": "KV = nur für Kassen-Ärzte. Ohne Kassenzulassung keine KV-Mitgliedschaft.",
+  "explanation": "Mitglied der Kassenärztlichen Vereinigung sind nur Ärzte, die zur ambulanten Behandlung von Kassenpatienten zugelassen sind (Vertragsärzte, angestellte Ärzte bei Vertragsärzten/MVZ, ermächtigte Krankenhausärzte). Amtsarzt mit reiner Privatpraxis gehört nicht dazu; Ärztekammer ist Pflicht, Hartmannbund, Marburger Bund und Virchow-Bund sind freiwillig möglich.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 19",
+  "quote": "gehören automatisch alle Ärzte, Zahnärzte und Psychotherapeuten an, die zur ambulanten"
+ },
+ "0|3": {
+  "mnemonic": "Landarztmangel? Die Struktur der Versorgung muss her: Versorgungs-STRUKTUR-Gesetz.",
+  "explanation": "Um die Versorgung gerade in ländlichen Gebieten zu verbessern und sicherzustellen, wurden im GKV-Versorgungsstrukturgesetz (und später im TSVG) entsprechende Grundlagen geschaffen, etwa eine flexiblere Bedarfsplanung.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 23",
+  "quote": "die Versorgung in ländlichen G ebieten zu verbessern und sicherzustellen"
+ },
+ "0|4": {
+  "mnemonic": "KV prüft und bildet: Wirtschaftlichkeitsprüfung plus Fortbildung. Berufsrecht und Facharzt-Weiterbildung macht die Kammer.",
+  "explanation": "Zu den Aufgaben der KV gehören u.a. Sicherstellungs- und Gewährleistungsauftrag, die Durchführung von Wirtschaftlichkeitsprüfungen bei Vertragsärzten und von ärztlichen Fortbildungen. Berufsrecht und Weiterbildungsordnung liegen dagegen bei den Ärztekammern.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 22",
+  "quote": "Durchführung von Wirtschaftlichkeitsprüfungen bei Vertragsärzten"
+ },
+ "0|5": {
+  "mnemonic": "Geprüft wird, was der Arzt TUT und was er VERORDNET, nicht seine Möbel und sein Personal.",
+  "explanation": "Die Wirtschaftlichkeitsprüfung überwacht die ärztlichen Handlungen des niedergelassenen Arztes (Behandlungs- und Versorgungsleistungen) und die ärztlich veranlassten Leistungen, also die Verordnungen. Personal, Sprechzeiten oder Praxisausstattung sind nicht Gegenstand.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 84",
+  "quote": "versteht man die Überwachung ärztlicher Handlungen des"
+ },
+ "0|6": {
+  "mnemonic": "WANZ: wirtschaftlich, ausreichend, notwendig, zweckmäßig, und nie mehr als nötig.",
+  "explanation": "Nach § 12 SGB V müssen Leistungen ausreichend, zweckmäßig und wirtschaftlich sein und dürfen das Maß des Notwendigen nicht überschreiten. Festbeträge dürfen gerade nicht beliebig überschritten werden; Eignung und Verschlimmerungsverhütung sind keine Definition des Wirtschaftlichkeitsprinzips.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 82",
+  "quote": "ausreichend, zweckmäßig und wirtschaftlich sein und dürfen das Maß des Notwendigen nicht"
+ },
+ "0|7": {
+  "mnemonic": "IV dezentral, MVZ zentral: beide bündeln verschiedene Anbieter.",
+  "explanation": "Integrierte Versorgung ist ein dezentraler, funktioneller Zusammenschluss unterschiedlicher Leistungsanbieter; auch Einrichtungen wie Medizinische Versorgungszentren (zentraler Zusammenschluss) können teilnehmen. Bloß vernetzte Arztpraxen nennt das Skript ausdrücklich nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 95",
+  "quote": "Integrierten Versorgung um einen dezentrale n, funktionellen Zusammenschluss unterschiedlicher"
+ },
+ "0|8": {
+  "mnemonic": "IV-Vertrag: Kasse plus Pflege plus Pharma, aber ohne KV.",
+  "explanation": "Vertragspartner der Krankenkassen in der Integrierten Versorgung können u.a. ambulante Pflegeeinrichtungen, Apotheker, Krankenhäuser und auch pharmazeutische Unternehmen sein. Voraussetzung ist ein Einzelvertrag; nicht automatisch alle approbierten Ärzte oder alle Reha-Einrichtungen, und Sozialämter oder KVen sind nicht vorgesehen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 95",
+  "quote": "Auch pharmazeutische Unternehmen und Pflegekassen können Vertragspartner der"
+ },
+ "0|9": {
+  "mnemonic": "Gesundheit kostet doppelt: Kranken- und Pflegeversicherung gehen vom Brutto, Unfall zahlt der Chef allein.",
+  "explanation": "Kranken- und Pflegeversicherung werden je zur Hälfte von Arbeitgeber und Arbeitnehmer getragen und damit vom Bruttolohn abgezogen; sie finanzieren das Gesundheitswesen. Die Unfallversicherung zahlt der Arbeitgeber allein, Renten- und Arbeitslosenversicherung finanzieren nicht das Gesundheitswesen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 44",
+  "quote": "(zahlt der Arbeitgeber allein)"
+ },
+ "0|10": {
+  "mnemonic": "In der Solidargemeinschaft spart jeder: der Arzt beim Verordnen, die Kasse in der Verwaltung.",
+  "explanation": "Krankenkassen müssen in ihren Verwaltungsangelegenheiten sparsam und wirtschaftlich verfahren, Ärzte müssen Kassenleistungen wirtschaftlich erbringen. Beiträge richten sich nicht nach dem Krankheitsrisiko, sondern nach dem Einkommen; Zusatzbeiträge sind eine Möglichkeit, keine Pflicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 47",
+  "quote": "Verwaltungsangelegenheiten sparsam und wirtschaftlich zu verfahren."
+ },
+ "0|11": {
+  "mnemonic": "Fonds reicht nicht? Dann Zusatz-Beitrag, das Loch wird vom Versicherten gestopft.",
+  "explanation": "Reicht das aus dem Gesundheitsfonds zugewiesene Geld einer Krankenkasse nicht aus, kann sie von ihren Mitgliedern einen Zusatzbeitrag verlangen (mit Sonderkündigungsrecht). Über einen Kassenwechsel entscheidet der Versicherte, nicht der Arbeitgeber.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 51",
+  "quote": "kann sie seit 2010 einen Zusatzbeitrag von Ihren Mitgliedern verlangen."
+ },
+ "0|12": {
+  "mnemonic": "14,6 geteilt durch zwei = 7,3: halbe-halbe, beim Rentner zahlt die Rentenversicherung die andere Hälfte.",
+  "explanation": "Der allgemeine Beitragssatz beträgt 14,6 %; der Arbeitgeber bzw. bei Rentnern die Rentenversicherung trägt 7,3 %, der Arbeitnehmer bzw. Rentner ebenfalls 7,3 % (zuzüglich ggf. halber Zusatzbeitrag).",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 48",
+  "quote": "Davon trägt der Arbeitgeber 7,3 % (bzw. die"
+ },
+ "0|13": {
+  "mnemonic": "Grenze hoch, Beitrag hoch: mehr Einkommen wird verbeitragt, die Kasse nimmt mehr ein.",
+  "explanation": "Beiträge werden nur auf das Einkommen bis zur Beitragsbemessungsgrenze gezahlt. Wird die Grenze angehoben, wird bei Gutverdienern mehr Einkommen verbeitragt, die Einnahmen der GKV steigen, ohne dass sich der Beitragssatz ändert.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 48",
+  "quote": "Diese Beiträge müssen nur für das Einkommen unterhalb dieser"
+ },
+ "0|14": {
+  "mnemonic": "Morbi-RSA: kranke (morbidus) Versicherte bringen der Kasse mehr Geld; Einkommen wird ebenfalls ausgeglichen.",
+  "explanation": "Seit Einführung des Gesundheitsfonds gilt der morbiditätsorientierte Risikostrukturausgleich: Für Versicherte aus Risikogruppen erhält eine Kasse mehr Geld aus dem Fonds. Der RSA gleicht zudem die unterschiedliche Einkommens- und Versichertenstruktur der Kassen aus.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 50",
+  "quote": "Für Versicherte, die zu einer dieser Risikogruppen gehören, erhält eine"
+ },
+ "0|15": {
+  "mnemonic": "Einnahmen der GKV: Beiträge plus Bund plus Zusatz, Sparen bei Kosten ist keine Einnahme.",
+  "explanation": "Die GKV finanziert sich über den Gesundheitsfonds aus Beiträgen, Bundeszuschüssen aus Steuermitteln für versicherungsfremde Leistungen und sonstigen Einnahmen wie Zusatzbeiträgen. IGeL zahlt der Patient an den Arzt, geringere Verwaltungskosten senken nur Ausgaben.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 49",
+  "quote": "werden aus Steuermitteln für versicherungsfremde Leistungen an die GKV"
+ },
+ "0|16": {
+  "mnemonic": "Rabattvertrag wirkt entlang der Arzneimittelkette: Hersteller, Großhandel, Arzt, Apotheke, Patient, nicht beim Pflegedienst.",
+  "explanation": "Rabattverträge bestimmen, welches Präparat die Apotheke abgeben muss; damit betreffen sie Hersteller und Pharmareferenten, Großhandel, Ärzte, Apotheker und Patienten, die nur noch das Rabattarzneimittel ihrer Kasse bekommen. Ein ambulanter Pflegedienst ist an Verordnung und Abgabe nicht beteiligt.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 73",
+  "quote": "Die Rabattverträge haben zur Folge, dass nicht mehr alle Patienten des Arztes die gleichen"
+ },
+ "0|17": {
+  "mnemonic": "Rabatt gibt der, der verkauft, dem, der bezahlt: Hersteller an Krankenkasse.",
+  "explanation": "Rabattverträge nach § 130a SGB V schließen die gesetzlichen Krankenkassen direkt mit den Herstellern (pharmazeutischen Unternehmern); diese gewähren Rabatte und werden dafür exklusiver Lieferant der Kasse.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 73",
+  "quote": "Die gesetzlichen Krankenkassen können mit den Herstellern von Arzneimitteln sogenannte"
+ },
+ "0|18": {
+  "mnemonic": "Aut idem tauscht nur, was gleich ist: Wirkstoff, Stärke, Packung, Indikation, Darreichungsform.",
+  "explanation": "Beim Austausch muss das abgegebene Arzneimittel in Wirkstoff, Wirkstoffstärke, Packungsgröße, mindestens einer Indikation und in der Darreichungsform übereinstimmen. Der Hersteller darf gerade wechseln; Nebenwirkungen oder Kassenzugehörigkeit sind keine Kriterien.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 70",
+  "quote": "Arzneimittel abzugeben, das in Wirkstoff , Wirkstoffstärke , Packungsgröße"
+ },
+ "0|19": {
+  "mnemonic": "Unwirtschaftlich = unvollständig oder unbewiesen: Bestandteile fehlen oder Nutzen fehlt.",
+  "explanation": "Als unwirtschaftlich gelten Arzneimittel, die die für das Therapieziel erforderlichen Bestandteile nicht enthalten, deren therapeutischer Nutzen nicht nachgewiesen ist oder deren Wirkung wegen zu vieler Wirkstoffe nicht sicher beurteilbar ist. Hohe Kosten allein machen ein Mittel nicht unwirtschaftlich.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 78",
+  "quote": "die für das Therapieziel erforderlichen Bestandteile nicht enthalten sind."
+ },
+ "0|20": {
+  "mnemonic": "Festbetrag = Deckel, der Preise drückt: Wettbewerb anheizen, Qualität sichern.",
+  "explanation": "Festbeträge sollen eine wirtschaftliche und qualitätsgesicherte Versorgung gewährleisten und einen wirksamen Preiswettbewerb auslösen: Sie orientieren sich am unteren Preisdrittel einer Gruppe, damit auch die übrigen Arzneimittel ihre Preise senken. Überprüft werden sie jährlich, nicht quartalsweise.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 78",
+  "quote": "Damit soll eine Preissenkung auch für alle"
+ },
+ "0|21": {
+  "mnemonic": "Rabatt halbiert oder streicht: Zuzahlung halb oder null.",
+  "explanation": "Ist ein Arzneimittel auf der Zuzahlungsbefreiungsliste oder über einen Rabattvertrag begünstigt, kann die Krankenkasse die Zuzahlung um die Hälfte ermäßigen oder ganz aufheben. Auch Kinder und Befreite zahlen nichts. Die reguläre Zuzahlung liegt sonst zwischen 5 und 10 Euro.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 71",
+  "quote": "über die Rabattverträge die Zuzahlung um die Hälfte"
+ },
+ "0|22": {
+  "mnemonic": "5-10-10: mindestens 5, höchstens 10, dazwischen 10 Prozent.",
+  "explanation": "Die Zuzahlung beträgt 10 % des Apothekenverkaufspreises, mindestens 5 und höchstens 10 Euro. 10 % von 60,10 Euro sind 6,01 Euro; dieser Betrag liegt zwischen den Grenzen und ist daher zu zahlen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 71",
+  "quote": "Euro. Dazwischen 10 % vom Apothekenverkaufspreis"
+ },
+ "0|23": {
+  "mnemonic": "Privat heißt: erst selbst zahlen, dann Rechnung einreichen.",
+  "explanation": "Die Zuzahlungsregel gilt nur für Arzneimittel zu Lasten der GKV, nicht für PKV-Patienten. Privatversicherte zahlen in der Apotheke den vollen Preis und lassen sich die Kosten nach dem Kostenerstattungsprinzip von ihrer Versicherung erstatten.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 71",
+  "quote": "Die Regelung gilt nur für verschreibungspflichtige AM, die zu Lasten der GKV"
+ },
+ "0|24": {
+  "mnemonic": "Befreiungsliste im Netz: für alle offen, Apotheken bekommen sie elektronisch.",
+  "explanation": "Die Liste der zuzahlungsbefreiten Arzneimittel ist im Internet für jeden einsehbar und wird alle 14 Tage aktualisiert; die Apotheken erhalten die Daten elektronisch, da sie die Zuzahlung bei der Abgabe berücksichtigen müssen.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 71",
+  "quote": "für jeden über das Internet für jeden einsehbar und wird"
+ },
+ "0|25": {
+  "mnemonic": "Geld kommt vom Bund aus Steuern, nicht vom Ministerium als eigener Zuschuss.",
+  "explanation": "Die Einnahmen der GKV hängen von Beitragssatz, Beitragsbemessungsgrenze, Wirtschaftslage (Löhne) und über die Zuweisungen auch von der Morbidität ab. Bundeszuschüsse stammen aus Steuermitteln des Bundes; einen eigenen Zuschuss des Bundesgesundheitsministeriums gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 49",
+  "quote": "werden aus Steuermitteln für versicherungsfremde Leistungen an die GKV"
+ },
+ "0|26": {
+  "mnemonic": "Einer für alle, alle für einen: Starke zahlen mehr, Kranke bekommen, was sie brauchen.",
+  "explanation": "Nach dem Solidaritätsprinzip richten sich die Beiträge nach der finanziellen Leistungsfähigkeit, sodass Gutverdienende absolut mehr zahlen; der Leistungsanspruch richtet sich nach der Bedürftigkeit, die Gemeinschaft finanziert also die Therapie der Kranken.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 52",
+  "quote": "Es besagt, dass sich die Beiträge nach der finanziellen"
+ },
+ "0|27": {
+  "mnemonic": "GKV = Sache, PKV = Rechnung: Privatpatient zahlt und bekommt erstattet.",
+  "explanation": "In der PKV werden Leistungen nach dem Kostenerstattungsprinzip erbracht: Der Versicherte schließt einen privaten Behandlungsvertrag, bezahlt die Rechnung und reicht sie zur Erstattung bei seinem Versicherer ein. Die GKV arbeitet dagegen nach dem Sachleistungsprinzip.",
+  "origin": "skript",
+  "source": "Skript: Skript Gesundheitsökonomie.pdf, Seite 60",
+  "quote": "Die Leistungen werden nach dem Kostenerstattungsprinzip"
+ },
+ "0|28": {
+  "mnemonic": "IGeL-Regel: Kasse zahlt nicht, sag es! Kassenalternative gibt es, sag es auch!",
+  "explanation": "Vor einer IGeL muss der Arzt gesetzlich Versicherte darüber informieren, dass die GKV die Kosten nicht übernimmt (§ 630c Abs. 3 BGB, in Textform mit voraussichtlichen Kosten), und auf eine von der GKV bezahlte Behandlungsalternative hinweisen. Verlangt wird ein schriftlicher Vertrag, nicht eine dokumentierte mündliche Zustimmung, Sprechzeit oder Attest.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

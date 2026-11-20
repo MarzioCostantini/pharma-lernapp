@@ -1,0 +1,212 @@
+{
+ "0|1": {
+  "mnemonic": "Passiv ist alles, was sich nicht selbst bewegt: Knochen, Patella, Gelenke, Bänder. Aktiv ist nur der Muskel.",
+  "explanation": "Knochen einschließlich Sesambeinen wie der Patella zählen zum passiven Bewegungsapparat, ebenso Gelenke, Haften und Bänder (a falsch). Die Skelettmuskulatur ist quergestreift, nicht glatt, und das Steißbein gehört zur Wirbelsäule.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Knochen (inkl. Sesambeine wie die Patella), Gelenke, Haften (Synarthrosen), Bänder,"
+ },
+ "0|2": {
+  "mnemonic": "Siebbein wie ein Sieb: Durch seine Löcher fädeln die Riechfäden des N. olfactorius.",
+  "explanation": "Das Siebbein ist ein Schädelknochen. Seine Siebplatte (Lamina cribrosa) bildet das Dach der Nasenhöhle und wird von den Riechfasern des N. olfactorius durchzogen. Mit Hand- oder Fußwurzel, Röhrenknochen oder Kehlkopf hat es nichts zu tun.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Siebbeinplatte (Lamina cribrosa), durchzogen von den Fasern des N. olfactorius."
+ },
+ "0|3": {
+  "mnemonic": "ISG = Ilium plus Sakrum: Die Hüfte hängt am Kreuzbein, nicht am Steiß. Haften sind passiv.",
+  "explanation": "Synarthrosen (Haften) gehören zum passiven, nicht zum aktiven Bewegungsapparat (c falsch). Die Hüftbeine sind über die Iliosakralgelenke mit dem Kreuzbein verbunden, nicht mit dem Steißbein (e falsch). Muskeln sind aktiv, Osteoid wird durch Kalksalze hart, und das Os femoris sitzt im Hüftgelenk am Hüftbein.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "Die Hüftbeine sind über die Iliosakralgelenke (ISG) mit dem Kreuzbein verbunden,"
+ },
+ "0|4": {
+  "mnemonic": "Keratin gehört zu Haut, Haar und Nagel, nicht in den Knochen.",
+  "explanation": "Knochen besteht aus Zellen (Osteoblasten, Osteozyten, Osteoklasten) und einer Matrix aus Kollagen und Calciumphosphat. Keratin ist dagegen das Strukturprotein von Haut, Haaren und Nägeln und kein Knochenbestandteil.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "ist ein Protein der Haut, Haare und Nägel und kein Knochenbestandteil."
+ },
+ "0|5": {
+  "mnemonic": "Pronation: Brot von oben nehmen, Handfläche nach unten. Supination: Suppe tragen, Handfläche nach oben.",
+  "explanation": "Pronation ist die Drehung, bei der die Handfläche nach unten zeigt, Supination die Gegenbewegung nach oben. Abduktion, Adduktion und Innenrotation bezeichnen andere Bewegungen (Abspreizen, Heranführen, Drehung zur Körpermitte).",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Drehung der Handfläche nach unten (bzw. hinten)"
+ },
+ "0|6": {
+  "mnemonic": "Osteoid wird hart durch Calciumphosphat, nicht durch Knorpel. Peak Bone Mass erst um 30.",
+  "explanation": "Knochen entstehen aus embryonalem Bindegewebe (Mesenchym). Das weiche Osteoid wird durch Einlagerung von Calciumphosphat hart, nicht durch Knorpel. Die Knochenmasse steigt bis etwa zum 30. Lebensjahr, und Vitamin D wird für die Calciumresorption gebraucht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 6",
+  "quote": "Knochen entwickeln sich aus embryonalem Bindegewebe (Mesenchym): desmal"
+ },
+ "0|7": {
+  "mnemonic": "Haften haften fest: keine Kapsel, kein Spalt. Symphyse = Knorpel, Schien-/Wadenbein unten = Band.",
+  "explanation": "Haften sind unechte Gelenke ohne Gelenkspalt und ohne Gelenkkapsel (a und b falsch). Die Symphyse ist eine Knorpelhaft, die distale Verbindung von Schien- und Wadenbein eine Bandhaft. Die Epiphysenfuge ist eine Knorpelhaft, keine Knochenhaft.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "Unechte Gelenke = Haften (Synarthrosen): kein Gelenkspalt, keine Gelenkkapsel."
+ },
+ "0|8": {
+  "mnemonic": "Knie: hyalin auf der Gelenkfläche, Faser im Meniskus. Elastisch nur in Ohr und Kehldeckel.",
+  "explanation": "Die Gelenkflächen sind mit hyalinem Knorpel überzogen. Menisken bestehen aus Faserknorpel, elastischer Knorpel kommt im Knie nicht vor. Weil Knorpel gefäßfrei ist und nur über Diffusion aus der Synovia ernährt wird, regeneriert er schlecht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "ernährt und ist deshalb schlecht regenerationsfähig."
+ },
+ "0|9": {
+  "mnemonic": "Peri-Ost = um den Knochen herum: die Knochenhaut.",
+  "explanation": "Die Knochenhaut heißt Periost; sie ist gefäß- und nervenreich und sorgt für Dickenwachstum und Frakturheilung, enthält aber kein Mark. Der Schaft heißt Diaphyse, das Längenwachstum erfolgt an der Epiphysenfuge, und der Schwammknochen ist die Spongiosa, nicht die Kompakta.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "Knochenhaut: gefäß- und nervenreich (Schmerz!), sorgt für Dickenwachstum und Frakturheilung."
+ },
+ "0|10": {
+  "mnemonic": "Band bindet Bein an Bein, Sehne zieht vom Muskel zum Knochen.",
+  "explanation": "Bänder verbinden Knochen mit Knochen und stabilisieren Gelenke. Sehnen übertragen die Muskelkraft und verlaufen deshalb zwischen Muskel und Knochen. Bänder setzen nicht an Muskeln an.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 2",
+  "quote": "Bänder verbinden Knochen mit Knochen. Sehnen verbinden Muskel mit Knochen."
+ },
+ "0|11": {
+  "mnemonic": "Synovia = Schmieröl plus Knorpelfutter.",
+  "explanation": "Die Synovialflüssigkeit wirkt als Schmiermittel und vermindert die Reibung. Außerdem ernährt sie den gefäßfreien Gelenkknorpel per Diffusion. Den Knochen versorgt sie nicht, und das Knacken im Gelenk verhindert sie nicht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "ernährt den Gelenkknorpel und vermindert die Reibung (Schmiermittel)."
+ },
+ "0|12": {
+  "mnemonic": "Brustwirbel 1-2-4: ein Dorn, zwei Quer, vier Gelenkfortsätze, dazu Körper und Bogen.",
+  "explanation": "Ein Brustwirbel hat Körper, Bogen, einen Dornfortsatz, zwei Querfortsätze und vier Gelenkfortsätze. Skoliosen sind pathologisch, C1 heißt Atlas und C2 Axis, zwischen Atlas und Axis liegt keine Bandscheibe, und die Brustwirbelsäule zeigt eine Kyphose.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "Brustwirbel: Körper, Bogen, 1 Dornfortsatz, 2 Querfortsätze, 4 Gelenkfortsätze"
+ },
+ "0|13": {
+  "mnemonic": "Syn = zusammen, Anti = gegen: Bizeps und Trizeps sind Gegenspieler.",
+  "explanation": "Die Skelettmuskulatur ist der aktive Teil des Bewegungsapparats; gleichsinnig wirkende Muskeln heißen Synergisten, gegensinnig wirkende Antagonisten. Die Streifen liegen quer zur Faserrichtung, der Muskel besteht aus Muskelbauch und Sehnen (nicht Bändern) und macht ca. 40 % der Körpermasse aus.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "Synergisten wirken gleichsinnig, Antagonisten gegensinnig"
+ },
+ "0|14": {
+  "mnemonic": "Sarkomer = das Muskel-Meter: kleinste Messeinheit von Z-Scheibe zu Z-Scheibe.",
+  "explanation": "Das Sarkomer reicht von Z-Scheibe zu Z-Scheibe und ist die kleinste funktionelle, sich wiederholende Einheit der Myofibrille. Myofibrillen und Filamente sind übergeordnete bzw. untergeordnete Bauteile, Sarkolemm und sarkoplasmatisches Retikulum sind Membranstrukturen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "Sarkomere (von Z-Scheibe zu Z-Scheibe) = kleinste funktionelle Einheit"
+ },
+ "0|15": {
+  "mnemonic": "Fibrillen ziehen: Myofibrillen aus dünnem Aktin und dickem Myosin.",
+  "explanation": "Die kontraktilen Elemente der Muskelfaser sind die Myofibrillen, die aus parallelen dünnen (Aktin) und dicken (Myosin) Filamenten bestehen. Spindelzellen kennzeichnen glatte Muskulatur, das Sarkolemm ist die Zellmembran, und das Sarkomer wird von Z-Scheiben, nicht M-Bändern begrenzt.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "Filamente: dünn = Aktin (+ Troponin, Tropomyosin), dick = Myosin"
+ },
+ "0|16": {
+  "mnemonic": "Mimik macht Miene in der Haut, und Kraft entsteht aus vielen schnellen Zuckungen.",
+  "explanation": "Eine willkürliche Kontraktion entsteht durch Überlagerung vieler rasch aufeinanderfolgender Einzelzuckungen; die mimische Muskulatur setzt in der Haut an. ATP wird bei der Kontraktion verbraucht, nicht gespeichert, und der Muskeltonus ist die Grundspannung in Ruhe.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Willkürliche Kontraktion = Überlagerung vieler rasch aufeinanderfolgender Einzelzuckungen"
+ },
+ "0|17": {
+  "mnemonic": "Calcium ist der Zündschlüssel: Ca an Troponin, und die Filamente gleiten.",
+  "explanation": "Calcium wird aus dem sarkoplasmatischen Retikulum freigesetzt und bindet an Troponin. Dadurch werden die Bindungsstellen am Aktin frei, Myosinköpfe bilden Querbrücken und die Filamente gleiten aneinander vorbei.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Auslösendes Ion für das Filamentgleiten: Ca²⁺."
+ },
+ "0|18": {
+  "mnemonic": "Ein Neuron, viele Fasern = motorische Einheit. Das SR ist der Calcium-Tresor.",
+  "explanation": "Ein Motoneuron innerviert mehrere Muskelfasern (motorische Einheit), und das sarkoplasmatische Retikulum ist das glatte ER der Muskelzelle mit Calciumspeicher. Der Ursprung liegt am weniger bewegten Knochen, die Faser enthält Myofibrillen und nicht umgekehrt, und an der Endplatte wirkt Acetylcholin.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Motorische Einheit: ein Motoneuron innerviert mehrere Muskelfasern"
+ },
+ "0|19": {
+  "mnemonic": "Skelettmuskel hört auf den Nerv: Acetylcholin an der Endplatte, nicht Adrenalin oder Histamin.",
+  "explanation": "Der Skelettmuskel wird durch Nervenimpulse des zerebrospinalen Nervensystems erregt, die an der motorischen Endplatte Acetylcholin freisetzen. Glatte Muskelzellen haben einen zentralen Kern, Skelettmuskelkerne liegen am Rand, das Sarkolemm umschließt die Myofibrillen, und Histamin ist kein vegetativer Überträgerstoff.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 7",
+  "quote": "Der normale Reiz für den Skelettmuskel ist der Nervenimpuls des zerebrospinalen"
+ },
+ "1|1": {
+  "mnemonic": "Humerus oben am Arm, Ulna im Unterarm, Ischium zum Sitzen, Femur im Oberschenkel, Sternum mittig.",
+  "explanation": "In der Abbildung liegt das Brustbein (Sternum) bei B, der Oberarmknochen (Humerus) bei C und die Elle (Ulna) im Unterarm bei D. Das Sitzbein (Os ischii) im unteren Becken ist A, der Oberschenkelknochen (Os femoris) E.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "B = Sternum, C = Humerus, D = Ulna, A = Os ischii (Sitzbein),"
+ },
+ "1|2": {
+  "mnemonic": "Scharnier 1, Ei und Sattel 2, Kugel 3. Das plane Gelenk gleitet nur: 0.",
+  "explanation": "Das Scharniergelenk erlaubt nur Beugen und Strecken (1 Freiheitsgrad), Ei- und Sattelgelenk je zwei, das Kugelgelenk drei. Das plane Gelenk erlaubt nur geringe Gleitbewegungen und wird laut Lösungsschlüssel mit keinem Freiheitsgrad gewertet; vier Freiheitsgrade gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "0 laut Schlüssel (nur geringe Gleitbewegungen,"
+ },
+ "1|3": {
+  "mnemonic": "Finger klappt (Scharnier), Schulter kreist (Kugel), Daumen reitet (Sattel), Unterarm dreht (Rad).",
+  "explanation": "Die Fingergelenke (Interphalangealgelenke) sind Scharniergelenke, das Schultergelenk ein Kugelgelenk und das proximale Handgelenk ein Eigelenk. Das Daumenwurzelgelenk ist das klassische Sattelgelenk, das distale Radioulnargelenk ein Rad- bzw. Zapfengelenk für die Unterarmdrehung.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Scharnier = Interphalangealgelenk, Kugel = Schulter, Ei = Handgelenk, Sattel = Daumenwurzelgelenk,"
+ },
+ "1|4": {
+  "mnemonic": "Kurz wie Würfel (Wurzelknochen), platt wie ein Schild (Schulterblatt), Röhre wie ein Rohr (Elle).",
+  "explanation": "Hand- und Fußwurzelknochen sind kurze Knochen, Schulterblatt und Rippen platte Knochen, Elle und Schienbein Röhrenknochen. Die anderen Paare mischen Typen: Das Hüftbein ist platt, Schädelknochen sind platt, Mittelhandknochen Röhrenknochen.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "Schulterblatt, Rippen, Brustbein, Schädeldach, Darmbeinschaufel"
+ },
+ "1|5": {
+  "mnemonic": "Gelb wie Fett im Schaft, rot wie Blut in den platten Knochen.",
+  "explanation": "Beim Erwachsenen enthält die Diaphyse der Röhrenknochen gelbes Fettmark. Rotes, blutbildendes Mark bleibt in platten und kurzen Knochen wie Darmbeinschaufel und Schädelknochen erhalten.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 3",
+  "quote": "Gelbes Fettmark in der Diaphyse der Röhrenknochen."
+ },
+ "1|6": {
+  "mnemonic": "Babys Fontanelle = Band, Rippe an Brustbein = Knorpel, Kreuzbein = verschmolzener Knochen.",
+  "explanation": "Fontanellen sind bindegewebige Verbindungen, also Bandhaften. Die erste Rippe ist knorpelig mit dem Brustbein verbunden (Knorpelhaft). Das Kreuzbein besteht aus verschmolzenen Sakralwirbeln und ist damit eine Knochenhaft.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Bandhaft = Fontanellen, Knorpelhaft = 1. Rippe–Brustbein, Knochenhaft = Kreuzbein."
+ },
+ "1|7": {
+  "mnemonic": "ADduktion = ADDieren, heranholen; ABduktion = ABhauen, wegführen.",
+  "explanation": "Flexion bedeutet Beugung, Extension Streckung. Adduktion ist das Heranziehen an den Körper, Abduktion das Wegführen. Die Außenrotation dreht von der Körpermitte weg.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Flexion = Beugung, Extension = Streckung, Adduktion = Heranziehen, Abduktion = Wegführen,"
+ },
+ "1|8": {
+  "mnemonic": "Hyalin glättet Luftröhre und Gelenk, elastisch wackeln Ohr und Kehldeckel, Faser federt Meniskus und Bandscheibe.",
+  "explanation": "Hyaliner Knorpel bildet die Trachealringe und den Gelenkflächenüberzug, elastischer Knorpel Kehldeckel und Ohrknorpel, Faserknorpel Menisken und Bandscheiben. Die übrigen Kombinationen mischen jeweils zwei Knorpelarten.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 18",
+  "quote": "Hyalin = Trachealringe und Gelenkflächen, elastisch = Kehldeckel und Ohrknorpel,"
+ },
+ "1|9": {
+  "mnemonic": "Cervix = Hals, Occiput = Hinterkopf, Thorax = Brust, Lumbus = Lende, Sacrum = Kreuzbein.",
+  "explanation": "Die lateinischen Lagebegriffe leiten sich von Körperregionen ab: cervical vom Hals, occipital vom Hinterhaupt, thorakal von der Brust. Lumbal bezieht sich auf die Lende, sakral auf den Kreuzbeinbereich.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 4",
+  "quote": "cervical = zum Hals, occipital = zum Hinterhaupt, thorakal = zur Brust,"
+ },
+ "1|10": {
+  "mnemonic": "Nerv gibt das Signal, Calcium raus = Kraft, Calcium rein ins SR = Ruhe.",
+  "explanation": "Die Innervation erfolgt über Motoneurone. Zur Kontraktion wird Calcium aus dem sarkoplasmatischen Retikulum freigesetzt, zur Relaxation wird es aktiv dorthin zurücktransportiert. Kalium-Einstrom und Natrium-Ausstrom sind physiologisch falsch beschrieben.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Innervation = Motoneurone, Kontraktion = Ca²⁺-Freisetzung aus dem SR, Relaxation = Ca²⁺-Rücktransport ins SR."
+ },
+ "1|11": {
+  "mnemonic": "N-A-C-K-V: Neuron, Acetylcholin, Calcium, Komplex (Aktin-Myosin), Verkürzung.",
+  "explanation": "Zuerst wird das Motoneuron aktiviert, dann bindet Acetylcholin an seinen Rezeptor der Endplatte. Daraufhin strömt Calcium ins Sarkoplasma, der Aktin-Myosin-Komplex bildet sich, und schließlich verkürzt sich die Faser unter ATP-Verbrauch.",
+  "origin": "skript",
+  "source": "Skript: Lernskript_Atmung_Bewegungsapparat.pdf, Seite 19",
+  "quote": "Motoneuron aktiviert → ACh bindet am Rezeptor → Ca²⁺-Einstrom ins Sarkoplasma"
+ }
+}

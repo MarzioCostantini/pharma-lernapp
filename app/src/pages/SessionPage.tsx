@@ -8,6 +8,7 @@ import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
 import { OriginalImage, SolutionSheet } from '../components/Original'
 import { Icon } from '../components/Icon'
+import { SourceDot } from '../components/SourceDot'
 import type { Mode, Question } from '../lib/types'
 
 export const MODE_LABEL: Record<Mode, string> = {
@@ -201,11 +202,22 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
       {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
+      {q.mnemonic && (
+        <div className="space-y-1.5 rounded-2xl bg-[#fff7ed] p-4">
+          <div className="flex items-center justify-between gap-2">
+            <span className="label">Eselsbrücke</span>
+            <SourceDot origin="claude" source="Eselsbrücke, von Claude erstellt" />
+          </div>
+          <p className="text-[15px] font-medium leading-relaxed">{q.mnemonic}</p>
+        </div>
+      )}
       {q.explanation && (
         <div className={clsx('space-y-1.5 rounded-2xl p-4', q.explanationConflict ? 'bg-warn-soft' : 'bg-subtle')}>
-          <div className="label">Warum?</div>
+          <div className="flex items-center justify-between gap-2">
+            <span className="label">Warum?</span>
+            <SourceDot origin={q.explanationOrigin ?? 'claude'} source={q.explanationSource} />
+          </div>
           <p className="text-[15px] leading-relaxed">{q.explanation}</p>
-          <p className="text-xs text-muted">Zusätzliche Erklärung, nicht Teil des Originals · {q.explanationSource}</p>
         </div>
       )}
       <div className="flex flex-wrap gap-x-5 gap-y-2">

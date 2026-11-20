@@ -1,6 +1,6 @@
 
 
-######## DATEI: Sexualhormone komplett BB.pdf (4 Seiten, 0 ohne Text)
+######## DATEI: Sexualhormone komplett BB.pdf (4 Seiten, 0 per Texterkennung)
 
 --- Sexualhormone komplett BB.pdf · Seite 1 ---
 1 
@@ -216,11 +216,31 @@ wird ab 1.Tag der Befruchtung gebildet
 dient in Tests dem Schwangerschaftsnachweis 
 
 
-######## DATEI: Nieren.pdf (3 Seiten, 1 ohne Text)
+######## DATEI: Nieren.pdf (3 Seiten, 1 per Texterkennung)
 
---- Nieren.pdf · Seite 1 ---
- 
-
+--- Nieren.pdf · Seite 1 (Texterkennung) ---
+Nephrotisches Syndrom
+Zunahme der Filterporosität
+Zunahme der hepatischen Proteinsynthese
+Zunahme von
+Verlust von
+gerinnungs-
+gerinnungs-
+fördernden
+hemmenden
+Hyperlipo-
+Hypalbuminämie
+Dysproteinämie
+Faktoren
+Faktoren
+proteinämie
+Generalisierte
+Lipidurie
+Arteriosklerose-
+Albuminurie
+Thromboseneigung
+Odeme
+risiko 4
 --- Nieren.pdf · Seite 2 ---
 Folgen einer akuten Glomerulonephritis: 
 Nephritisches Syndrom
@@ -255,7 +275,7 @@ Fibrose + Hypertrophie am
 Herzen
 
 
-######## DATEI: Diuretika Tab.kurz.pdf (1 Seiten, 0 ohne Text)
+######## DATEI: Diuretika Tab.kurz.pdf (1 Seiten, 0 per Texterkennung)
 
 --- Diuretika Tab.kurz.pdf · Seite 1 ---
 Diuretika 

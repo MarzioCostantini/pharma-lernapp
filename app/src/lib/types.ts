@@ -31,6 +31,8 @@ export interface Question {
   explanation?: string // optional, clearly marked additional explanation (never replaces original text)
   explanationSource?: string
   explanationConflict?: boolean
+  explanationOrigin?: 'skript' | 'claude'
+  mnemonic?: string // Eselsbrücke (always created by Claude)
 }
 
 export interface CatalogMeta {

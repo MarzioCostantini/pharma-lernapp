@@ -1,0 +1,232 @@
+{
+ "0|1": {
+  "mnemonic": "Die sieben SI-Basiseinheiten: Meter, Kilogramm, Sekunde, Ampere, Kelvin, Mol, Candela – alles andere ist abgeleitet.",
+  "explanation": "Das SI kennt sieben Basisgrößen mit ihren Basiseinheiten, darunter die Sekunde (Zeit) und das Candela (Lichtstärke). Newtonmeter, Volt und Watt sind daraus abgeleitete Einheiten.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 9",
+  "quote": "Im SI kennen wir 7 physikalische Basisgrößen (Grundgrößen)"
+ },
+ "0|2": {
+  "mnemonic": "Stunde, Minute, Tag: gesetzlich erlaubt, aber nicht SI – die Basis der Zeit ist nur die Sekunde.",
+  "explanation": "Basiseinheit der Zeit ist die Sekunde. Minute, Stunde und Tag sind lediglich von der Sekunde abgeleitete, gesetzlich zulässige Einheiten, die nicht zum SI gehören.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 19",
+  "quote": "nicht zum SI gehörenden Einheiten Minute, Stunde und Tag"
+ },
+ "0|3": {
+  "mnemonic": "Chemiker wiegen in Gramm und messen in Kubikzentimetern: Dichte in g/cm³.",
+  "explanation": "Dichte ist Masse durch Volumen. In der Chemie nimmt man dafür üblicherweise die Masse in Gramm und das Volumen in Kubikzentimetern, also g/cm³.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 29",
+  "quote": "Definiert wird die Dichte als das Verhältnis aus Masse und Volumen"
+ },
+ "0|4": {
+  "mnemonic": "SI-Dichte = Kilogramm durch Kubikmeter – also braucht man kg und m.",
+  "explanation": "Dichte ist Masse pro Volumen mit der SI-Einheit kg/m³. Benötigt werden dafür die Basiseinheiten Kilogramm und Meter (Volumen = Meter hoch drei); Gramm und Liter sind keine SI-Basiseinheiten.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 29",
+  "quote": "Dichte = Masse / Volumen [kg/m3 oder kg/l]"
+ },
+ "0|5": {
+  "mnemonic": "Bar und Liter sind Alltagsgäste, keine SI-Bürger: Druck in Pascal, Volumen in Kubikmeter.",
+  "explanation": "Die SI-Einheit des Drucks ist das Pascal, bar ist nur eine ältere Zusatzeinheit. Das Volumen wird im SI in Kubikmetern angegeben, der Liter ist keine SI-Einheit. Masse in kg, Zeit in s und Strom in A sind dagegen korrekt.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 28",
+  "quote": "Die Maßeinheit des Drucks ist das Pascal"
+ },
+ "0|6": {
+  "mnemonic": "Merke: F = m mal a – Kraft gleich Masse mal Beschleunigung.",
+  "explanation": "Kraft ist eine abgeleitete Größe und als Produkt aus Masse und Beschleunigung definiert (F = m x a). Ihre Einheit ist das Newton.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 25",
+  "quote": "ist das Produkt aus Masse und Beschleunigung"
+ },
+ "0|7": {
+  "mnemonic": "Null Kelvin ist das kälteste Null: absoluter Nullpunkt, minus 273 Grad Celsius, nichts bewegt sich mehr.",
+  "explanation": "Der absolute Nullpunkt liegt bei 0 K (etwa -273 °C); Minustemperaturen gibt es auf der Kelvinskala nicht. 37 °C entsprechen 310 K, 1 °C Unterschied ist 1 K, intensive Teilchenreibung bedeutet hohe Temperatur und SI-Einheit ist Kelvin.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 16",
+  "quote": "Der absolute Nullpunkt ist mit 0 Kelvin (0 K, -273,15°C) angegeben."
+ },
+ "0|8": {
+  "mnemonic": "Donner zählen: etwa 3 Sekunden pro Kilometer – Schall in Luft rund 340 m/s.",
+  "explanation": "Schall breitet sich in Luft mit etwa 340 m/s aus. Rund 1440 bis 1480 m/s gelten für Wasser, über 5000 m/s für Stahl, und 300 000 km/s ist die Lichtgeschwindigkeit.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 39",
+  "quote": "Schallgeschwindigkeit in Luft: 340m/s"
+ },
+ "0|9": {
+  "mnemonic": "Frequenz = wie oft pro Sekunde: Hertz = 1/s.",
+  "explanation": "Die Frequenz gibt die Anzahl von Schwingungen oder Ereignissen pro Zeiteinheit (Sekunde) an. Ihre Einheit Hertz entspricht daher 1/s.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 38",
+  "quote": "Die Anzahl von Wellen (allgemein von Ereignissen) in einer Zeiteinheit (Sekunde s)"
+ },
+ "0|10": {
+  "mnemonic": "Dezibel = Dezi-Bel, die Lautstärke-Logleiter.",
+  "explanation": "Der Schalldruck könnte in Pascal angegeben werden; üblich ist aber die davon abgeleitete logarithmische Größe Dezibel (dB) als Maß für den Schalldruckpegel bzw. die Lautstärke.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 38",
+  "quote": "gebräuchlich ist allerdings eine abgeleitete logarithmische Größe, das Dezibel [dB]"
+ },
+ "0|11": {
+  "mnemonic": "Zeit tickt im Cäsium-Takt und kennt keine Richtung: Atomuhr und Skalar.",
+  "explanation": "Die Sekunde wird mit Cäsium-Atomuhren genau gemessen, und die Zeit braucht keine Richtungsangabe, ist also ein Skalar. SI-Einheit ist die Sekunde, ein Tag hat 1440 Minuten, und Geschwindigkeit ist Länge durch Zeit (nicht Zeit zum Quadrat).",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 19",
+  "quote": "Die genaue Messung der Sekunde (Zeit) erfolgt mittels so genannter Atomuhren, in denen Cäsium"
+ },
+ "0|12": {
+  "mnemonic": "Druck drückt geteilt: Kraft durch Fläche, gemessen in Pascal.",
+  "explanation": "Druck ist eine zusammengesetzte (abgeleitete) Größe: Kraft geteilt durch Fläche, Einheit Pascal. Er ist weder Produkt noch Quotient Fläche durch Kraft, und Kraft und Fläche sind selbst keine Basisgrößen.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 28",
+  "quote": "Druck = Kraft / Fläche"
+ },
+ "0|13": {
+  "mnemonic": "Wasser ist mit 4 °C (277 K) am dichtesten; Tripelpunkt 0,01 °C und 6 mbar: drei Zustände auf einmal.",
+  "explanation": "Wasser hat wegen seiner Anomalie die größte Dichte bei 4 °C, also 277 K. Am Tripelpunkt (0,01 °C, 6 mbar) stehen fest, flüssig und gasförmig im Gleichgewicht. Dichte ist Masse durch Volumen in kg/m³, und mehr Masseteilchen bedeuten höhere Dichte.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 29",
+  "quote": "Wasser erreicht seine größte Dichte bei einer Temperatur von 4°C (277 K)"
+ },
+ "0|14": {
+  "mnemonic": "Molare Masse: Gramm pro Mol – 1 Mol Glukose wiegt 180 g.",
+  "explanation": "Die molare Masse gibt an, wie viel Gramm ein Mol eines Stoffes wiegt; ihre übliche Einheit ist daher g/mol. Ein Mol Glukose mit 180 u hat zum Beispiel eine Masse von 180 g.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 14",
+  "quote": "so würden diese eine Masse von 180g besitzen"
+ },
+ "0|15": {
+  "mnemonic": "Stoffmenge zählt Teilchen, nicht Gramm: Einheit Mol.",
+  "explanation": "Die Stoffmenge ist eine SI-Basisgröße, die die Teilchenzahl angibt; ihre Einheit ist das Mol mit rund 6,022 x 10 hoch 23 Teilchen. g/mol ist die molare Masse, mg/ml eine Konzentration.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 14",
+  "quote": "Diese gewaltig große Anzahl von einem Stoff ist also ein Mol des Stoffes."
+ },
+ "0|16": {
+  "mnemonic": "4 plus 273 = 277: Wasser ist bei 277 K am dichtesten.",
+  "explanation": "Wasser erreicht seine größte Dichte bei 4 °C. Umgerechnet in Kelvin (plus 273) sind das 277 K.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 16",
+  "quote": "4°C = 277K (4+ 273)"
+ },
+ "0|17": {
+  "mnemonic": "Null Kelvin gleich minus 273 Grad: Hier steht jedes Molekül still.",
+  "explanation": "Am absoluten Nullpunkt käme die Molekularbewegung völlig zum Erliegen. Er liegt bei 0 K, das entspricht etwa -273 °C; negative Kelvinwerte gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 16",
+  "quote": "Brown-Molekularbewegung wäre zum völligen Erliegen gekommen"
+ },
+ "0|18": {
+  "mnemonic": "Anomalie des Wassers = Dichte-Anomalie: bei 4 °C am schwersten, Eis schwimmt oben.",
+  "explanation": "Die Anomalie des Wassers beschreibt, dass Wasser seine größte Dichte nicht im festen Zustand, sondern bei 4 °C hat und sich darunter wieder ausdehnt. Sie wird also mit der Dichte beschrieben.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 29",
+  "quote": "spricht man von der Anomalie des Wassers"
+ },
+ "0|19": {
+  "mnemonic": "Strahlung schadet dem Erbgut, hilft aber der Diagnose: Mutation und Szintigraphie.",
+  "explanation": "Ionisierende radioaktive Strahlung kann das Erbgut schädigen und Mutationen auslösen; zugleich werden Radionuklide diagnostisch, etwa in der Szintigraphie, genutzt. Sie entsteht beim Zerfall instabiler Kerne, Epsilon-Strahlen gibt es nicht, und lange Halbwertszeit heißt langsames Abklingen.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 50",
+  "quote": "Es gibt aber auch radioaktive Stoffe, welche zu diagnostischen Zwecken eingesetzt werden."
+ },
+ "0|20": {
+  "mnemonic": "Jod-131 trifft die Schilddrüse, Szintigramm zeigt die Organe.",
+  "explanation": "Radioaktive Isotope reichern sich in Organen an und werden über ihre Gammastrahlung im Szintigramm sichtbar. Radioaktives Jod-131 sammelt sich in der Schilddrüse und kann dort Krebs verursachen. UV und Infrarot sind keine radioaktive Strahlung, und lange Halbwertszeit bedeutet langsames Abklingen.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 50",
+  "quote": "Die Bilddarstellung mit Radiopharmaka ist die Szintigraphie."
+ },
+ "0|21": {
+  "mnemonic": "Abstand der Wellen = Tonhöhe, Höhe der Wellen = Lautstärke.",
+  "explanation": "Beide Kurven haben denselben Wellenabstand, also gleiche Frequenz und damit gleiche Tonhöhe. Sie unterscheiden sich nur in der Amplitude, die ein Maß für die Lautstärke ist, deshalb sind sie nicht gleich laut.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 38",
+  "quote": "Die Y-Achse kennzeichnet die Höhe der Wellen oder die Amplitude, den Schalldruck und ist daher ein Maß für die Lautstärke."
+ },
+ "0|22": {
+  "mnemonic": "P = U mal I, also I = P durch U: 80 W / 230 V = 0,348 A = 348 mA.",
+  "explanation": "Elektrische Leistung ist Spannung mal Stromstärke. Umgestellt ergibt sich I = P / U = 80 W / 230 V, also etwa 0,348 A, was 348 mA entspricht.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 33",
+  "quote": "Elektrische Leistung (P) = Spannung (U) x Stromstärke (I)"
+ },
+ "0|23": {
+  "mnemonic": "Kontrastmittel schluckt Strahlen: mehr Absorption, mehr Kontrast im Bild.",
+  "explanation": "Röntgenbilder entstehen, weil Gewebe Strahlen unterschiedlich stark absorbieren. Kontrastmittel verstärken die Absorption in Organen mit geringer Eigenabsorption, sodass diese hell und gut abgrenzbar dargestellt werden.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 51",
+  "quote": "Um Organe und Strukturen mit geringerer Absorption hervorzuheben"
+ },
+ "0|24": {
+  "mnemonic": "Weniger Pumpe, weniger Volumen = weniger Druck.",
+  "explanation": "Blutdruck ist der Druck des Blutes auf die Gefäßwände; er steigt mit Herzkraft, Blutvolumen und Gefäßverengung. Eine geringere Schlagkraft des Herzens und weniger Blutvolumen durch Diuretika senken ihn, Gefäßverengung, Kälte oder gesteigerte Herztätigkeit würden ihn erhöhen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|25": {
+  "mnemonic": "Weitsichtig? Plus-Glas: konvex sammelt – Sammellinse für die Nähe.",
+  "explanation": "Bei Weitsichtigkeit liegt der Brennpunkt beim Nahsehen hinter der Netzhaut. Eine konvexe Linse, also eine Sammellinse, verstärkt die Brechkraft und verlagert den Brennpunkt nach vorn auf die Netzhaut.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 46",
+  "quote": "Dies wäre durch konvexe Linsen, also Sammellinsen, möglich."
+ },
+ "1|1": {
+  "mnemonic": "Candela für Licht, Mol für Stoff, Ampere für Strom, Kilogramm für Masse, Sekunde für Zeit.",
+  "explanation": "Jede SI-Basisgröße hat genau eine Basiseinheit: Lichtstärke in Candela, Stoffmenge in Mol, Stromstärke in Ampere, Masse in Kilogramm und Zeit in Sekunde.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 9",
+  "quote": "Im SI kennen wir 7 physikalische Basisgrößen (Grundgrößen)"
+ },
+ "1|2": {
+  "mnemonic": "Kondensieren macht nass, Erstarren hart, Sublimieren überspringt das Flüssige, Verdampfen macht Dampf, Schmelzen macht flüssig.",
+  "explanation": "Gas zu Flüssigkeit heißt Kondensieren, Flüssigkeit zu Feststoff Erstarren, Feststoff direkt zu Gas Sublimieren, Flüssigkeit zu Gas Verdampfen und Feststoff zu Flüssigkeit Schmelzen.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 18",
+  "quote": "Es ändert sich der Aggregatzustand von:"
+ },
+ "1|3": {
+  "mnemonic": "Ton ist regelmäßig, Geräusch ist chaotisch, Knall ist ein kurzer Schlag, der schnell abklingt.",
+  "explanation": "Ein Ton ist eine gleichmäßige Sinusschwingung. Ein Geräusch zeigt ständig wechselnde Frequenzen und Amplituden. Ein Knall ist eine plötzliche, stoßartige Druckänderung mit schnell abklingender Amplitude.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 39",
+  "quote": "Ständig wechselnde Frequenzen und Amplituden werden als Geräusch bezeichnet"
+ },
+ "1|4": {
+  "mnemonic": "Doppler sieht den Blutfluss, EKG das Herz, Röntgen den Knochen, EEG das Gehirn, Ultraschall die Galle.",
+  "explanation": "Die Dopplersonographie misst Blutströme und erkennt Gefäßverengungen wie an der Halsschlagader. Das EKG zeigt Herzinfarkte, Röntgen Knochenbrüche, das EEG epileptische Hirnströme und die Sonographie Gallensteine.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 40",
+  "quote": "Die Doppler-Sonografie kann Flüssigkeitsströme, vor allem Blut, darstellen"
+ },
+ "1|5": {
+  "mnemonic": "Neuro = Nerv, Kardio = Herz, Enzephalo = Gehirn, Okulo = Auge, Olfakto = Riechen.",
+  "explanation": "Die Namen verraten das Organ: Elektroneurographie misst die Nervenleitgeschwindigkeit, EKG die Herzmuskelaktivität, EEG die Hirnströme, Elektrookulographie das Ruhepotential der Netzhaut und Elektroolfaktographie die Potenziale des Riechepithels.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 33",
+  "quote": "Elektroolfaktogramm: Ableitung der elektrischen Potenziale des Riechepithels"
+ },
+ "1|6": {
+  "mnemonic": "I = U / R: Widerstand runter, Strom rauf.",
+  "explanation": "Nach dem Ohm-Gesetz ist die Stromstärke der Quotient aus Spannung und Widerstand. Bei gleicher Spannung sind Stromstärke und Widerstand umgekehrt proportional, deshalb steigt der Strom, wenn der Widerstand sinkt; beide Aussagen und das weil stimmen.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 15",
+  "quote": "Also, die Stromstärke ist der Quotient aus der Spannung und dem Widerstand."
+ },
+ "1|7": {
+  "mnemonic": "Lösen, Zersetzen und bloßes Verdampfen sind keine festen Umwandlungspunkte; der Punkt für flüssig zu gasförmig heißt Siedepunkt.",
+  "explanation": "Die Umwandlungspunkte sind Schmelz-, Erstarrungs-, Siede-, Kondensations-, Sublimations- und Resublimationspunkt. Lösen und Zersetzen sind keine Wechsel des Aggregatzustands, und Verdampfen geschieht auch unterhalb des Siedepunkts, sodass der gültige Umwandlungspunkt der Siedepunkt ist.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 18",
+  "quote": "Es ändert sich der Aggregatzustand von:"
+ },
+ "1|8": {
+  "mnemonic": "Ohne Materie kein Schall: Im Weltall hört dich niemand schreien.",
+  "explanation": "Schall besteht aus Dichteschwankungen von Materie und braucht daher ein Medium. Im Vakuum ist keine Materie vorhanden, also kann sich dort kein Schall ausbreiten. Nur Aussage 2 stimmt.",
+  "origin": "skript",
+  "source": "Skript: Skript Physik.pdf, Seite 39",
+  "quote": "Im Vakuum ist Schall nicht möglich!"
+ }
+}

@@ -1,6 +1,6 @@
 
 
-######## DATEI: Skript Chemie.pdf (81 Seiten, 1 ohne Text)
+######## DATEI: Skript Chemie.pdf (81 Seiten, 1 per Texterkennung)
 
 --- Skript Chemie.pdf · Seite 1 ---
  
@@ -452,12 +452,179 @@ Schlagworte: Chemie, Periodensystem der Elemente,
 Hauptgruppen, Metalle, Nichtmetalle, Halogene, 
 Edelgase 
 
---- Skript Chemie.pdf · Seite 8 ---
- 
- 
+--- Skript Chemie.pdf · Seite 8 (Texterkennung) ---
+Edeigase
+Halogene
+Nichtmetale
+Halbmetalle
+Übergangametalle (Nebengruppen | - VIШ)
+Metalle
+Erdalkallmetalle
+Alkallmetalle
+Metalle
+Periode
+Actinoide (89 - 103)
+Lanthanoide (57 -71)
+Frarcium
+2Fr "Ra
+Cnosum
+12°CS
+Rubicium
+,Rb
+KaFun
+"Na
+Wtain
+metalle
+Alkali-
+gruppe
+Haupt-
+radloaktves Element
+kUnstilches Element
+Actnolde
+Lanthanoide
+56
+137,
+"Sr
+*Ca
+Мagеguт
+2*Mg
+metalle
+gruppe
+Ва
+Be
+Erdalkali-
+Haupt-
+Scandus
+89 - 103
+57-71
+*Sc
+gruppe
+Ne ben-
+1La
+261
+1 Hf
+Дiconum
+*Zr
+Tloalun
+gruppe
+Ne be n-
+122Db1sg
+Tares
+181 та
+*ND
+"V
+gruppe
+Neben-
+(Anzahl Prolonen, Blektranen))
+Ordnungszahl -
+(Anzanl Kernteilchen)
+Massezahl
+'Pr
+74
+18W
+Moletcle
+42Mo
+"Cr
+gruppe
+Ne ben-
+Ora*
+1'Nd
+10Bh
+19 Re
+Tecvellum
+*TC
+Rhoniam
+gruppe
+Ne be n-
+4Pm
+110gHs
+„Np „Pu „Am
+Dutzum
+76
+PuRentun
+,Ru
+"Fe
+Helium
+N
+•150Sm
+OS
+He
+10gMt,,Ds„Rg„2Cn„UutFInsUuP,sLV,Uus, Uuo a
+moum
+Foocium
+Cabal
+"Co
+NeDengruppe
+NEu
+Pt
+„,Rg 2Cn n,s ut
+„Au "Hg "" T
+„Ag "ca "in
+Kote
+"Cu "Zn
+gruppe
+Neben-
+• „BK ""Cr "Es"10Fm'""MdNO,Lr
+15тЪ ""Dy
+Guodiabol
+gruppe
+Ne ben-
+Thaiium
+Galla
+1°Ga
+ALMaiur
+13Al
+11
+Bargruppe Kahlenslafi Stickstaff
+gruppe
+Haupt-
+"Ge
+Konionaton
+"C
+gruppe
+Ann
+Slaum
+gruppe
+Haupt-
+,Er
+Sb
+Phosphor
+31
+"N
+gruppe
+gruppe
+Haupt-
+odçoz
+84
+Tenz
+12Te
+Sder
+"Se
+S:hweto
+gene
+Chalko
+gruppe
+Haupt-
+13Yb
+co
+gene
+Halo
+gruppe
+Haupt-
+VIL
+"Lu
+2Ne
+Rn
+Xe
+18
+He
+gase
+E del-
+gruppe
+Haupt-
+VIIL
+schale
 8
- 
-
 --- Skript Chemie.pdf · Seite 9 ---
  
  
@@ -5460,7 +5627,7 @@ wir Sie, dies bei onlinekurs@pharmaakademie.com bekannt zu geben. Vielen Dank.
  
 
 
-######## DATEI: Chemie_Begleitmaterial_Langer.pdf (9 Seiten, 0 ohne Text)
+######## DATEI: Chemie_Begleitmaterial_Langer.pdf (9 Seiten, 0 per Texterkennung)
 
 --- Chemie_Begleitmaterial_Langer.pdf · Seite 1 ---
 © Dr. Julia Langer 

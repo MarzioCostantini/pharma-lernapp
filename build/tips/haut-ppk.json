@@ -1,0 +1,139 @@
+{
+ "0|1": {
+  "mnemonic": "Primär = Pop-up auf gesunder Haut: Blase und Mitesser erscheinen zuerst.",
+  "explanation": "Primäreffloreszenzen entstehen direkt aus dem Krankheitsprozess auf zuvor gesunder Haut, dazu zählen Blase und Komedo. Erosion, Schuppe und Nekrose sind spätere Folgestadien und damit Sekundäreffloreszenzen.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 32",
+  "quote": "Primäreffloreszenzen sind die direkte Folge einer Hauterkrankung und entstehen"
+ },
+ "0|2": {
+  "mnemonic": "Kruste und Schrunde kommen hinterher: sekundär heißt später.",
+  "explanation": "Sekundäreffloreszenzen entwickeln sich aus Primäreffloreszenzen oder durch äußere Schädigung, so wie Kruste und Rhagade. Quaddel, Papel und Fleck entstehen dagegen direkt und sind primär.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 32",
+  "quote": "Sekundäreffloreszenzen sind spätere Entwicklungsstufen einer Hauterkrankung"
+ },
+ "0|3": {
+  "mnemonic": "Decumbere heißt liegen: Wer lange liegt, bekommt ein Druckgeschwür.",
+  "explanation": "Dekubitus bedeutet Wundliegen: Durch anhaltenden Druck wird das Gewebe minderdurchblutet und es entsteht ein Druckgeschwür, typisch bei bettlägerigen Patienten.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 37",
+  "quote": "Die Frage 3 bezieht sich auf den Dekubitus"
+ },
+ "0|4": {
+  "mnemonic": "Neurodermitis kommt von innen und meist in der Kindheit, nicht erst in den Wechseljahren.",
+  "explanation": "Neurodermitis ist als atopisches Ekzem ein endogenes Ekzem mit genetischer Prädisposition, nicht exogen. Sie beginnt oft im Säuglings- oder Kindesalter und bessert sich meist mit dem Alter, statt nach der Menopause zuzunehmen.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 32",
+  "quote": "d.h. es liegt i.d.R. eine genetische Prädisposition vor"
+ },
+ "0|5": {
+  "mnemonic": "Karbunkel = Bakterien, Warze = Virus; nur Tinea und Candida sind Pilze.",
+  "explanation": "Ein Karbunkel ist ein Verbund verschmolzener Furunkel und damit eine bakterielle Pyodermie, Warzen werden von Papillomaviren verursacht. Tinea, Soor und Candidose sind dagegen Pilzerkrankungen der Haut.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 48",
+  "quote": "Karbunkel = Cluster von subkutan miteinander"
+ },
+ "0|6": {
+  "mnemonic": "Candida ist Hefe, wie im Hefeteig, nur auf der Zunge.",
+  "explanation": "Candida albicans ist ein Hefepilz und Erreger der Candidosen, etwa des Mundsoors. Er gehört normalerweise zur Hautflora und wird nur opportunistisch krankmachend.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 47",
+  "quote": "Ursache: Infektionen mit Hefepilzen der Gattung"
+ },
+ "0|7": {
+  "mnemonic": "Soor liebt Schwäche: Cortison und Immunsuppressiva öffnen dem Hefepilz die Tür.",
+  "explanation": "Candida ist ein opportunistischer Erreger, der vor allem bei geschwächter Abwehr krank macht. Glucocorticoide und Immunsuppressiva dämpfen das Immunsystem und begünstigen so Soor.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 47",
+  "quote": "nur bei geschwächtem Immunsystem Pathogenität"
+ },
+ "0|8": {
+  "mnemonic": "Psoriasis kommt meist bei Jugendlichen und Erwachsenen, kaum im Krabbelalter.",
+  "explanation": "Psoriasis ist eine häufige, genetisch und immunologisch bedingte Dermatose, teils mit Psoriasis-Arthritis. Sie beginnt typischerweise im jungen Erwachsenenalter oder später, bei Kleinkindern ist sie selten, daher ist e falsch.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 45",
+  "quote": "Nicht abschließend geklärt, aber zu einem erheblichen Teil genetisch"
+ },
+ "0|9": {
+  "mnemonic": "Warzen = Viren (HPV); Neurodermitis = atopisch, nummulär heißt münzförmig und ist etwas anderes.",
+  "explanation": "Warzen werden durch Papillomaviren ausgelöst, nicht durch Pilze. Neurodermitis heißt atopisches Ekzem; das nummuläre Ekzem ist eine eigene, münzförmige Ekzemform.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 46",
+  "quote": "Auslöser von Warzen (Verrucae)"
+ },
+ "0|10": {
+  "mnemonic": "Para-onyx = neben dem Nagel: Paronychie ist die Nagelwall-Entzündung.",
+  "explanation": "Paronychie bezeichnet die Entzündung des Nagelwalls, nicht der Talgdrüsen-Haarfollikel-Einheit; Letzteres entspricht Akne bzw. Follikulitis. Die übrigen Aussagen zu Abszess, Karbunkel, Neurodermitis und seborrhoischem Ekzem stimmen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Zweimal P: Akne braucht Propionibakterien, Warzen kommen von Papillomaviren.",
+  "explanation": "Bei Akne fördern verstopfte Talgdrüsenausgänge das Wachstum von Propionibakterien und damit Entzündungen. Humane Papillomviren verursachen Warzen; Pyodermien entstehen durch Staphylo- und Streptokokken, nicht E. coli.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 44",
+  "quote": "Bakterienwachstums (v.a( Propionibakterien) und Entstehung von"
+ },
+ "0|12": {
+  "mnemonic": "Lyme: Zecke, Wanderröte, später Gelenke; Bakterien, also Antibiotika.",
+  "explanation": "Die Borreliose ist eine bakterielle, durch Zecken übertragene Erkrankung, deren Erstsymptom ein Erythema migrans sein kann. Als systemische Erkrankung kann sie später Gelenke befallen (Lyme-Arthritis); behandelt wird mit Antibiotika.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 37",
+  "quote": "bakterielle Erkrankung Borreliose. Das Erstsymptom kann ein"
+ },
+ "0|13": {
+  "mnemonic": "Pustel = Eiter = Bakterien: Cortison bremst die Abwehr, Keime nutzen die Lücke.",
+  "explanation": "Pustelbildung ist das Leitsymptom einer bakteriellen Hautentzündung (Pyodermie). Cortison dämpft die lokale Abwehr, sodass sich das Ekzem bakteriell infizieren kann.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 35",
+  "quote": "Pyodermie (bakterielle Hautentzündung) Pustelbildung"
+ },
+ "0|14": {
+  "mnemonic": "Phlegmone fließt flächig: Eiter ohne Kapsel breitet sich diffus aus.",
+  "explanation": "Die Phlegmone ist eine diffuse, sich flächig ausbreitende eitrige Entzündung, die bis in die Subkutis vordringt. Eiter in einer natürlichen Höhle wäre ein Empyem, in einer neu entstandenen Höhle ein Abszess.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 48",
+  "quote": "Erysipel und Phlegmone = Diffuse bakterielle Entzündungen"
+ },
+ "0|15": {
+  "mnemonic": "Gürtelrose: Virus schläft im Spinalganglion, wacht auf und brennt wie ein Feuergürtel.",
+  "explanation": "Herpes zoster ist die Reaktivierung des Varizella-Zoster-Virus, das in Spinalganglien persistiert. Er verursacht Missempfindungen, brennende Schmerzen und Bläschen und kann monatelange Neuralgien hinterlassen; er ist weder bakteriell noch eine Pilzerkrankung.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 46",
+  "quote": "juckende Bläschen am betroffenen Hautareal, monatelange"
+ },
+ "0|16": {
+  "mnemonic": "Streckseiten, Schuppen, scharfe Ränder, Tüpfelnägel: das ist Psoriasis.",
+  "explanation": "Typisch für Psoriasis sind rötliche, scharf begrenzte, schuppende Herde an Streckseiten wie Ellenbogen und Knien. Tüpfelnägel sind ein klassischer Nagelbefund der Schuppenflechte.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 45",
+  "quote": "Rötliche, inselförmige, scharf umgrenzte Effloreszenzen bevorzugt an"
+ },
+ "0|17": {
+  "mnemonic": "Lupus liebt Frauen: etwa neun von zehn Erkrankten sind weiblich.",
+  "explanation": "Lupus erythematodes ist eine Autoimmunerkrankung mit Autoantikörpern, Schmetterlingserythem und möglichem Befall von Niere, Herz oder Gehirn. Frauen erkranken etwa neunmal häufiger als Männer, daher ist e falsch.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 49",
+  "quote": "greift aber auch andere Organe an"
+ },
+ "0|18": {
+  "mnemonic": "Haare fallen durch Stress, Gene, Zytostatika und Hormone, nicht durch seltenes Waschen.",
+  "explanation": "Haarausfall und Glatzenbildung werden durch psychischen Stress, genetische Veranlagung, Zytostatika und hormonelle Schwankungen ausgelöst. Wie oft man die Haare wäscht, beeinflusst den Haarausfall nicht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|19": {
+  "mnemonic": "Kaputte Barriere lässt mehr durch: entzündete Haut resorbiert stärker, nicht schwächer.",
+  "explanation": "In entzündeter Haut ist die Hornschichtbarriere gestört und die Durchblutung erhöht, die Resorption ist daher gesteigert. Stratum corneum als Depot, Harnstoff als Penetrationsförderer, amphiphile Wirkstoffe und das Lebensalter beeinflussen die Resorption wie beschrieben.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|20": {
+  "mnemonic": "Paracetamol senkt Fieber und Schmerz, löscht aber keinen Hautbrand.",
+  "explanation": "Bei entzündlichen Dermatosen setzen Dermatologen Entzündungshemmer wie Glucocorticoide, juckreizstillende Mittel sowie je nach Erreger Antibiotika oder Antimykotika ein. Paracetamol wirkt kaum entzündungshemmend und spielt daher keine Rolle.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 41",
+  "quote": "und Salben, Entzündungshemmer (z.B. Glukokortikoide),"
+ }
+}

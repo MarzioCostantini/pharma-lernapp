@@ -1,0 +1,104 @@
+{
+ "0|1": {
+  "mnemonic": "Glaukom = Glas unter Druck: erhöhter Augeninnendruck.",
+  "explanation": "Der häufigste Risikofaktor des Glaukoms (Grüner Star) ist ein erhöhter Augeninnendruck durch gestörten Kammerwasserabfluss, der den Sehnerv schädigt.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 45",
+  "quote": "häufigster Risikofaktor ist erhöhter"
+ },
+ "0|2": {
+  "mnemonic": "Ohne A im Dunkeln nichts zu sehen: A wie Abendsehen.",
+  "explanation": "Vitamin A ist Bestandteil des Sehfarbstoffs (Retinal); ein Mangel stört vor allem die Stäbchen und führt zur Nachtblindheit.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 24",
+  "quote": "Mangel an Vitamin A kann zur Nachtblindheit"
+ },
+ "0|3": {
+  "mnemonic": "Weitsichtig: Augapfel zu kurz, Nähe verschwommen, Sammellinse sammelt nach.",
+  "explanation": "Bei Weitsichtigkeit ist der Augapfel zu kurz, das Bild naher Objekte liegt hinter der Netzhaut, weil die Brechkraft nicht reicht; eine Sammellinse verlegt es auf die Netzhaut. Ein zu langer Augapfel und Zerstreuungslinsen gehören zur Kurzsichtigkeit.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 37",
+  "quote": "Korrektur Hyperopie mit Sammellinse"
+ },
+ "0|4": {
+  "mnemonic": "Rot-Grün: Gen-Fehler im Zapfen, X-chromosomal, darum trifft es vor allem Männer.",
+  "explanation": "Ein genetischer Defekt der Zapfen kann zur Rot-Grün-Blindheit führen. Er wird X-chromosomal vererbt (häufiger bei Männern), bessert sich nicht, Blauschwächen kommen vor, und Brillen können ihn nicht ursächlich heilen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 24",
+  "quote": "genet. Defekt in Zapfen kann zu Rot-Grün-"
+ },
+ "0|5": {
+  "mnemonic": "Zucker zerkratzt die kleinen Netzhautgefäße; guter Zucker schützt die Makula.",
+  "explanation": "Die diabetische Retinopathie ist eine Mikroangiopathie der kleinen Netzhautgefäße; bei der Makulopathie wird der Ort des schärfsten Sehens geschädigt. Gute Blutzuckereinstellung schützt, erhöhte Blutfette und Blutdruck sind Risikofaktoren. Die Sehzellen liegen in der Netzhaut, nicht in der Regenbogenhaut.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Katarakt = grauer Nebel: kommt langsam, auch durch Kortison oder Röteln.",
+  "explanation": "Die Katarakt (Grauer Star) ist eine Linsentrübung mit langsam zunehmendem Sehschärfeverlust; Ursachen sind u. a. Alter, Kortison und Röteln in der Schwangerschaft (nicht Streptokokken). Therapie ist die Operation mit Linsenaustausch, nicht Osmodiuretika; Grüner Star ist das Glaukom.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 41",
+  "quote": "auch Röteln in Schwangerschaft"
+ },
+ "0|7": {
+  "mnemonic": "Kurzsichtig sieht kurz gut: Nähe scharf, Ferne verschwommen.",
+  "explanation": "Falsch ist a: Fehlsichtigkeit beruht auf Augapfellänge oder Brechkraft, nicht auf der Irismuskulatur. Falsch ist e: Bei Myopie liegt das scharfe Bild ferner Objekte vor der Netzhaut, die Ferne wird unscharf, nicht die Nähe.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 39",
+  "quote": "Das scharfe Bild ferner Objekte"
+ },
+ "0|8": {
+  "mnemonic": "An-osmie = ohne Osme (Geruch): Corona, Kokain oder Schädelbasisbruch kappen die Riechleitung.",
+  "explanation": "Anosmie ist der Verlust des Geruchssinns, z. B. nach SARS-CoV-2-Infektion oder Schädelbasisbruch mit Abriss der Riechfasern. Sie betrifft den I. Hirnnerv (N. olfactorius), nicht den N. facialis, und Kokainmissbrauch ist eine mögliche Ursache.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Otitis media: Oto = Ohr, -itis = Entzündung, media = Mitte.",
+  "explanation": "Otitis media bedeutet Mittelohrentzündung. Stomatitis betrifft die Mundschleimhaut, Sinusitis die Nasennebenhöhlen, Rhinitis die Nasenschleimhaut.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Leitung = Weg blockiert (Pfropf, Paukenerguss); Empfindung = Empfänger kaputt (Schnecke, Nerv, Hirn).",
+  "explanation": "Man unterscheidet Schallleitungs- und Schallempfindungsstörung. Leitungsstörungen entstehen im Gehörgang oder Mittelohr, z. B. durch Cerumen oder Mittelohrentzündung; Schäden an Cochlea, VIII. Hirnnerv oder Hörzentrum sind Empfindungsstörungen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 63",
+  "quote": "wird unterschieden in Schallleitungsstörung und"
+ },
+ "0|11": {
+  "mnemonic": "Tinnitus: nur ich hör's; Disco laut, Ohr pfeift.",
+  "explanation": "Tinnitus ist ein Ohrgeräusch, das nur der Patient wahrnimmt, ein- oder beidseitig, und kann nach hoher Lärmbelastung auftreten, z. B. nach einem Discobesuch. Er ist keine Gehörgangsverlegung.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 61",
+  "quote": "Geräusch wird nur vom Patienten wahrgenommen"
+ },
+ "1|1": {
+  "mnemonic": "Weit sieht man weit, nah braucht Sammeln; kurz sieht man kurz, fern braucht Zerstreuen.",
+  "explanation": "Bild 1 zeigt den Brennpunkt hinter der Netzhaut (Weitsichtigkeit), korrigiert mit Sammellinse (a); Bild 2 zeigt ihn davor (Kurzsichtigkeit), korrigiert mit Zerstreuungslinse (b).",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 35",
+  "quote": "Korrektur Myopie mit Zerstreuungslinse"
+ },
+ "1|2": {
+  "mnemonic": "Kat-Arktis = trüber Nebel, Glaukom = Druck, Myopie = Mini-Blick, Strabismus = schräg, Astigmatismus = verzerrt.",
+  "explanation": "Katarakt ist die Linsentrübung, das Glaukom geht meist mit erhöhtem Augeninnendruck einher, Myopie ist Kurzsichtigkeit, Strabismus Schielen, und beim Astigmatismus verhindert eine ungleich gekrümmte Hornhaut punktförmige Abbildungen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 45",
+  "quote": "häufigster Risikofaktor ist erhöhter"
+ },
+ "1|3": {
+  "mnemonic": "Knall zerreißt Trommelfell; Dauerlärm und Haarzellen sitzen innen; Hörgerät verstärkt Druck.",
+  "explanation": "Ein Explosionstrauma verletzt per Druckwelle Trommelfell und Mittelohr (richtig). Lärmschwerhörigkeit ist eine Schallempfindungsstörung und Haarzellen liegen im Innenohr (beide falsch). Mumps kann das Innenohr schädigen, Hörgeräte sind Schalldruckverstärker (richtig).",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 62",
+  "quote": "kann durch Druckwelle zu Verletzungen des"
+ },
+ "1|4": {
+  "mnemonic": "Para = daneben, Hypo = weniger, An = gar nicht, Hyper = zu viel, -algesie = Schmerz.",
+  "explanation": "Parästhesie ist eine Missempfindung ohne realen Reiz, Hypästhesie vermindertes Berührungsempfinden, Anästhesie komplette Gefühllosigkeit, Hyperästhesie Überempfindlichkeit, und Hypalgesie betrifft die Schmerzwahrnehmung (Algesie wie Analgetikum).",
+  "origin": "skript",
+  "source": "Skript: Video Sinnesorgane Skript.docx",
+  "quote": "Hypo = runter → Gefühl reduziert"
+ }
+}

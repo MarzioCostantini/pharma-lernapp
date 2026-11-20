@@ -1,6 +1,6 @@
 
 
-######## DATEI: Lernskript_Atmung_Bewegungsapparat.pdf (27 Seiten, 0 ohne Text)
+######## DATEI: Lernskript_Atmung_Bewegungsapparat.pdf (27 Seiten, 0 per Texterkennung)
 
 --- Lernskript_Atmung_Bewegungsapparat.pdf · Seite 1 ---
 Lernskript Atmung & Bewegungsapparat
@@ -2531,7 +2531,7 @@ Lernskript Atmung & Bewegungsapparat – IHK Geprüfte/r Pharmareferent/in
 Seite 27 von 27
 
 
-######## DATEI: Begleitmaterial_BewApp1_Langer.pdf (6 Seiten, 2 ohne Text)
+######## DATEI: Begleitmaterial_BewApp1_Langer.pdf (6 Seiten, 2 per Texterkennung)
 
 --- Begleitmaterial_BewApp1_Langer.pdf · Seite 1 ---
 Knochenformen und Beispiele 
@@ -2718,28 +2718,25 @@ Zytoplasma der Muskelzellen
 kontraktile Einheit der Myofibrillen
 Zellmembran der Muskelzellen
 
---- Begleitmaterial_BewApp1_Langer.pdf · Seite 4 ---
-Muskelkontraktion 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 4 (Texterkennung) ---
+Muskelkontraktion
+Pic
+ENTSPANNT.+-
+ADP,
+ADP,
+5
+Pic
+ADP,
+ADP:
+Es tкаr
+iTctts
+DER KONTRAKTIONSZYKLUS,
+6
+KONTRAHIERT,
+80808358
+ADP:
+ATР
+АTP:
 --- Begleitmaterial_BewApp1_Langer.pdf · Seite 5 ---
 Fachbegriffe für Orte/Richtungen 
  
@@ -2806,11 +2803,10 @@ distal
  
  
 
---- Begleitmaterial_BewApp1_Langer.pdf · Seite 6 ---
- 
+--- Begleitmaterial_BewApp1_Langer.pdf · Seite 6 (Texterkennung) ---
 
 
-######## DATEI: Begleitmaterial_BewApp2_Langer.pdf (2 Seiten, 0 ohne Text)
+######## DATEI: Begleitmaterial_BewApp2_Langer.pdf (2 Seiten, 0 per Texterkennung)
 
 --- Begleitmaterial_BewApp2_Langer.pdf · Seite 1 ---
  

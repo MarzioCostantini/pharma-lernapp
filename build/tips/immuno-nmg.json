@@ -1,0 +1,122 @@
+{
+ "0|1": {
+  "mnemonic": "Unspezifisch = Mauern und Kanonen: Haut-Barrieren und Komplement schiessen auf alles.",
+  "explanation": "Zur angeborenen, unspezifischen Abwehr gehören physikalische und chemische Barrieren (Haut, Schleimhaut, Magensäure) sowie humorale Faktoren wie das Komplementsystem. Lymphozyten und Immunglobuline sind Teil der spezifischen Abwehr; auch die unspezifische Abwehr unterscheidet grundsätzlich zwischen selbst und fremd.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "B wie Blut-Flüssigkeit: B-Zellen und Ig sind humoral, T wie Tat: T-Zellen kämpfen zellulär.",
+  "explanation": "Immunglobuline sind gelöste Proteine im Blut und gehören damit zur spezifischen humoralen Abwehr. T-Lymphozyten wirken direkt als Zellen und bilden die spezifische zelluläre Abwehr. Phagozyten gehören dagegen zur unspezifischen zellulären Abwehr.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Erlernt heisst: kennt sich selbst und vergisst nichts – Selbst-Fremd-Unterscheidung plus Gedächtnis.",
+  "explanation": "Die erworbene (adaptive) Immunantwort ist spezifisch, unterscheidet zwischen körpereigen und körperfremd und bildet Gedächtniszellen. Beteiligt sind T- und B-Lymphozyten; Autoaggressivität ist krankhaft, nicht physiologisch.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "NK-Zellen lochen und killen: Perforin bohrt, Granzym zündet die Apoptose.",
+  "explanation": "NK-Zellen sind Lymphozyten der angeborenen Abwehr, die virusinfizierte und entartete Zellen erkennen. Sie setzen Perforine und Granzym B frei, die die Zielzelle durchlöchern und in die Apoptose treiben. Würmer werden vor allem von Eosinophilen bekämpft.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Gedächtnis = Zweitkontakt im Turbo: Gedächtniszellen liefern sofort massenhaft passende Antikörper.",
+  "explanation": "Das immunologische Gedächtnis zeigt sich darin, dass bei erneutem Kontakt mit demselben Erreger Gedächtniszellen sehr rasch und in grosser Menge spezifische Antikörper bilden (Sekundärantwort). Die anderen Aussagen beschreiben Antigene, Zelltypen oder Ig-Klassen, nicht das Gedächtnis.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "MHC = HLA, der Personalausweis auf der Zelloberfläche.",
+  "explanation": "MHC-Moleküle sind Oberflächenproteine, die Antigene präsentieren; beim Menschen heissen sie HLA. Es gibt Klasse I (auf allen kernhaltigen Zellen) und Klasse II (nur auf antigenpräsentierenden Zellen), daher werden nicht alle MHC-Moleküle auf allen Zellen ausgeprägt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Lympho-kine kommen von Lympho-zyten – vor allem von T-Helfern, den Dirigenten der Abwehr.",
+  "explanation": "Lymphokine sind Zytokine, die überwiegend von aktivierten T-Lymphozyten, besonders T-Helferzellen, freigesetzt werden (z. B. IL-2, Interferon-gamma). Sie koordinieren die Aktivierung von B-Zellen, zytotoxischen T-Zellen und Makrophagen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "B wie Bomber: B-Zellen werden zu Plasmazellen und feuern Antikörper ab.",
+  "explanation": "Nach Antigenkontakt vermehren sich B-Lymphozyten klonal und differenzieren zu Plasmazellen, die spezifische Immunglobuline bilden. Diese neutralisieren Erreger und Toxine auch ausserhalb der Gefässe. T-Zellen, Phagozyten und NK-Zellen bilden keine Antikörper.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Komplement startet mit G und M: Gib Mir Komplement.",
+  "explanation": "Der klassische Weg des Komplementsystems wird durch Antigen-Antikörper-Komplexe mit IgM und IgG aktiviert, die den Faktor C1q binden. IgM ist als Pentamer besonders wirksam. IgA, IgE und IgD aktivieren den klassischen Weg praktisch nicht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "IgA = Abwehr an der Aussenhaut innen: Schleimhäute, Speichel, Tränen, Muttermilch.",
+  "explanation": "IgA wird als sekretorisches Dimer in Sekrete wie Speichel, Tränen, Darm- und Bronchialschleim sowie Muttermilch abgegeben und schützt so die Schleimhautoberflächen. Die erste Abwehrlinie im Blut ist dagegen IgM.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Toleranz durch Ausweis: Wer den richtigen MHC-Ausweis zeigt, wird nicht angegriffen.",
+  "explanation": "Körperzellen tragen individuelle MHC-Moleküle, an denen das Immunsystem sie als körpereigen erkennt. Selbstreaktive Lymphozyten werden während der Reifung aussortiert, sodass Zellen mit eigenem MHC und eigenen Peptiden toleriert werden. Antigene Strukturen kommen im Körper durchaus vor.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Lebendimpfstoff lebt, aber beisst nicht; Antikörper-Spritze leiht Schutz sofort aus.",
+  "explanation": "Lebendimpfstoffe enthalten vermehrungsfähige, aber abgeschwächte Erreger. Auch Antikörperpräparate gelten als Impfstoffe im weiteren Sinn (passive Immunisierung). Toxoide enthalten entgiftete Toxine, und Humansera dienen nur der passiven Immunisierung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Allergie richtet sich gegen Fremdes (IgE), Autoimmunität gegen Eigenes – nicht verwechseln.",
+  "explanation": "Allergien sind überschiessende Reaktionen auf an sich harmlose körperfremde Antigene nach vorheriger Sensibilisierung und werden in die Typen I bis IV eingeteilt. Sie beruhen nicht auf Autoimmunglobulinen; diese kennzeichnen Autoimmunerkrankungen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Autoimmun = Eigentor durch Toleranzverlust, nicht Schwäche und nicht Sensibilisierung.",
+  "explanation": "Autoimmunreaktionen entstehen durch den Verlust der Selbsttoleranz, sodass autoreaktive T-Zellen oder Autoantikörper körpereigenes Gewebe angreifen. Es handelt sich um eine fehlgeleitete, nicht um eine verminderte Immunantwort, und sie setzt keine Sensibilisierung durch ein äusseres Allergen voraus.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Plasma und Helfer sind Profis (spezifisch), Granulozyten und Monozyten schlagen auf alles.",
+  "explanation": "Neutrophile und eosinophile Granulozyten sowie Monozyten bzw. Makrophagen gehören zur angeborenen, unspezifischen Abwehr. T-Helferzellen und antikörperbildende Plasmazellen sind Lymphozyten der erworbenen, spezifischen Abwehr.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Mast-Zelle mästet sich mit Histamin, Helfer reden mit Lymphokinen, Neutrophile rennen zuerst.",
+  "explanation": "Mastzellen tragen IgE auf der Oberfläche und schütten bei Antigenbindung Histamin aus. T-Helferzellen koordinieren über Lymphokine, und neutrophile Granulozyten wandern als erste Zellen rasch ins entzündete Gewebe ein.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "IL-1 ist die Eins vom Makrophagen, IL-2 und Interferon-gamma kommen vom T-Helfer.",
+  "explanation": "Interleukin-1 wird vor allem von Makrophagen gebildet. Interleukin-2 und Interferon-gamma sind typische Lymphokine aktivierter T-Helferzellen (Th1).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "IL-1 heizt (Fieber), IL-2 teilt (Lymphozyten), Interferon-gamma frisst (Phagozytose, MHC-II).",
+  "explanation": "IL-1 wirkt im Hypothalamus stark fiebererzeugend. IL-2 fördert die Vermehrung und Differenzierung von Lymphozyten. Interferon-gamma aktiviert Makrophagen zur Phagozytose und steigert die Bildung von MHC-II-Proteinen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|5": {
+  "mnemonic": "Fressen, Andocken, IL-1, IL-2, Plasmazelle – die B-Zelle zündet die Stufen nacheinander.",
+  "explanation": "Die B-Zelle nimmt den Erreger auf und präsentiert Fragmente auf MHC-II; passende T-Helferzellen binden daran. Danach aktiviert IL-1 der B-Zelle die T-Helferzelle, die IL-2 freisetzt, und IL-2 lässt die B-Zelle zur antikörperbildenden Plasmazelle reifen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|6": {
+  "mnemonic": "Aktiv ist anstrengend, aber lang; passiv ist geliehen, sofort, aber kurz.",
+  "explanation": "Bei der aktiven Immunisierung bildet der Körper selbst Antikörper und Gedächtniszellen, der Schutz tritt verzögert ein, hält aber lange. Bei der passiven Immunisierung werden fertige Antikörper (Sera, Immunglobuline) gegeben: sofortiger, aber nur wenige Wochen anhaltender Schutz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

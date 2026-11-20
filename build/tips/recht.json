@@ -1,0 +1,176 @@
+{
+ "0|1": {
+  "mnemonic": "Deutsche Bundesoberbehörden sind B-P-B: BfArM, PEI, BVL. EMA sitzt in Amsterdam, FDA in den USA.",
+  "explanation": "Bundesoberbehörden sind deutsche Behörden des Bundes. Im Arzneimittelrecht sind das BfArM, das PEI und das BVL. Die EMA ist eine Agentur der Europäischen Union, die FDA die US-amerikanische Behörde. Beide sind daher keine deutschen Bundesoberbehörden.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Das BfArM ist eine eigenständige Bundesoberbehörde mit Sitz in Bonn"
+ },
+ "0|2": {
+  "mnemonic": "BfArM = Bonner Wächter: schützt vor Gefahren (Pharmakovigilanz) und hütet die Opiumstelle.",
+  "explanation": "Das BfArM überwacht die Risiken der Arzneimittel im Markt (Pharmakovigilanz), wehrt also Gesundheitsgefahren ab. Über seine Bundesopiumstelle erteilt es die Erlaubnis für den legalen Betäubungsmittel- und Grundstoffverkehr. Impfstoffe gehören zum PEI, Tierarzneimittel zum BVL. Medizinprodukte entwickelt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Die Bundesopiumstelle des BfArM ist zudem die zuständige Behörde"
+ },
+ "0|3": {
+  "mnemonic": "BVL = Behörde für Viecher und Lebensmittel: Tierarzneimittel zulassen, auch im EU-Verfahren mitwirken.",
+  "explanation": "Das BVL ist eine eigenständige Bundesoberbehörde im Geschäftsbereich des Landwirtschaftsministeriums und für Tierarzneimittel zuständig. Dazu gehören die Zulassung und die Mitarbeit bei EU-Zulassungsverfahren. Es gehört nicht zum BfArM und meldet Nebenwirkungen nicht an das BfArM.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Das BVL ist zuständig für Arzneimittel, die zur Anwendung bei Tieren bestimmt sind"
+ },
+ "0|4": {
+  "mnemonic": "Sonde füttert, Katheter führt: enteral = Lebensmittel, beschichteter Katheter = Medizinprodukt.",
+  "explanation": "Diätetika zur enteralen Ernährung dienen überwiegend der Ernährung und sind daher Lebensmittel. Beim beschichteten Katheter bestimmt das Medizinprodukt die Hauptfunktion, der Arzneistoff wirkt nur unterstützend. Nikotinpflaster, parenterale Infusionslösungen und Impfstoffe sind dagegen Arzneimittel.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Diätetika zur enteralen Ernährung sind Lebensmittel"
+ },
+ "0|5": {
+  "mnemonic": "Stoff ist, was lebt oder chemisch ist, nicht die Verpackung: Glas ist Behältnis, kein Stoff.",
+  "explanation": "§ 3 AMG zählt als Stoffe chemische Elemente und Verbindungen, Pflanzen, Pilze, Tierkörper einschließlich lebender Tiere und Mikroorganismen einschließlich Viren auf. Radioaktive Substanzen sind chemische Elemente. Ampullenglas ist nur ein Behältnis und kein Ausgangsstoff für Arzneimittel.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Tierkörper, auch lebende Tiere, sowie Körperteile von Mensch und Tier"
+ },
+ "0|6": {
+  "mnemonic": "Aus Blut gemacht = Blutzubereitung. Hämoglobin aus Erythrozyten ist ein Blutbestandteil.",
+  "explanation": "Nach § 4 Abs. 2 AMG sind Blutzubereitungen Arzneimittel, die aus Blut gewonnene Konserven, Blutbestandteile oder Zubereitungen aus Blutbestandteilen sind. Hämoglobin aus menschlichen Erythrozyten ist ein solcher Blutbestandteil. Sera, Impfstoffe und Testantigene sind anders definiert.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Qualität = I-G-R: Identität, Gehalt, Reinheit plus Eigenschaften. Geschmack ist Geschmackssache.",
+  "explanation": "§ 4 Abs. 15 AMG definiert Qualität als Beschaffenheit nach Identität, Gehalt, Reinheit, sonstigen chemischen, physikalischen und biologischen Eigenschaften oder nach dem Herstellungsverfahren. Der Geschmack wird dort nicht genannt.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "nach Identität, Gehalt, Reinheit, sonstigen chemischen, physikalischen, biologischen Eigenschaften"
+ },
+ "0|8": {
+  "mnemonic": "Zulassung braucht Q-W-U: Qualität, Wirksamkeit, Unbedenklichkeit. Geld und Mechanismus zählen nicht.",
+  "explanation": "Für die Zulassung muss der pharmazeutische Unternehmer Daten vorlegen, mit denen die Behörde Wirksamkeit, Unbedenklichkeit und pharmazeutische Qualität beurteilen kann. Wirtschaftlichkeit und Wirkmechanismus sind keine Zulassungsvoraussetzungen. Die Reinheit ist nur ein Teil der Qualität.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "die Wirksamkeit, die Unbedenklichkeit und die pharmazeutische Qualität des Arzneimittels zu beurteilen"
+ },
+ "0|9": {
+  "mnemonic": "Ganz Europa als Markt? Dann führt der Weg über Amsterdam zur EMA.",
+  "explanation": "Soll ein Arzneimittel auf den gesamten europäischen Markt, wird es zentral über die EMA zugelassen. Nach eingehender Prüfung und Entscheidung der Europäischen Kommission gilt die Zulassung EU-weit. Nationale Behörden wie BfArM, PEI oder BVL lassen nur für Deutschland zu, die FDA nur für die USA.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "eine EU-weite Zulassung für Arzneimittel erreicht werden"
+ },
+ "0|10": {
+  "mnemonic": "EWR = EU plus L-N-I (Liechtenstein, Norwegen, Island). Die Schweiz bleibt draußen.",
+  "explanation": "Die zentrale Zulassung gilt im Europäischen Wirtschaftsraum, also in allen EU-Staaten sowie in Liechtenstein, Norwegen und Island. Die Schweiz gehört weder zur EU noch zum EWR und hat ihre eigene Zulassungsbehörde.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Der EWR besteht aus allen EU-Staaten sowie den Staaten Liechtenstein, Norwegen und Island."
+ },
+ "0|11": {
+  "mnemonic": "mab + Autoimmun = Muss zur EMA. Biotech und Autoimmun gehen nur zentral.",
+  "explanation": "Für biotechnologisch hergestellte Arzneimittel, etwa monoklonale Antikörper, und für neue Wirkstoffe gegen Autoimmunerkrankungen ist das zentrale Verfahren Pflicht. Nationale, dezentrale oder Anerkennungsverfahren scheiden aus. Die Zulassung gilt dann im ganzen EWR.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Verfahren auf Basis von Hybridomen und monoklonalen Antikörpern"
+ },
+ "0|12": {
+  "mnemonic": "PIP = Plan im Paket: Bei jedem neuen Arzneimittel liegt der Kinderplan gleich bei.",
+  "explanation": "Seit 2008 muss für jedes neu zuzulassende Arzneimittel bei Einreichung der Unterlagen ein pädiatrisches Prüfkonzept vorgelegt werden. Es muss vom Pädiatrieausschuss PDCO genehmigt werden, nicht nur bei Bedarf eingereicht. Es ist in jedem Verfahren Pflicht, auch national. Ein bloßes Umrechnen von Erwachsenendaten genügt nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "für jedes neu zuzulassende Arzneimittel ein pädiatrisches Prüfkonzept bei Einreichung der Zulassungsunterlagen"
+ },
+ "0|13": {
+  "mnemonic": "PUMA ist nur für Kinder: keine Erwachsenengruppe nötig, kein Elternnutzen als Begründung.",
+  "explanation": "Die PUMA wird für bereits für Erwachsene zugelassene Arzneimittel ausschließlich für die pädiatrische Anwendung erteilt. Sie muss nicht alle Altersgruppen umfassen und kann sich auf eine Darreichungsform beschränken. Eine nicht pädiatrische Altersgruppe ist nicht vorgeschrieben, und ein Nutzen für Eltern oder Volkswirtschaft ist keine vorgesehene Begründung.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "eine weitere Zulassung ausschließlich für die Verwendung in der pädiatrischen Bevölkerung beantragt wird"
+ },
+ "0|14": {
+  "mnemonic": "Dezentral = mehrere Wunschländer auf einmal, zentral = gleich alle.",
+  "explanation": "Im dezentralisierten Verfahren wird ein Antrag gleichzeitig bei den Behörden der gewünschten Mitgliedstaaten gestellt. Ein Referenzmitgliedstaat prüft, die übrigen schließen sich an. So erhält man eine Zulassung in mehreren, aber nicht allen EU-Staaten. Das zentrale Verfahren gilt dagegen für den gesamten EWR.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "eine Zulassung des Arzneimittels in mehr als einem europäischen Mitgliedstaat erreicht werden kann"
+ },
+ "0|15": {
+  "mnemonic": "Paul Ehrlich testet: Testantigene wie Tuberkulin gehören zum PEI.",
+  "explanation": "Das PEI ist zuständig für Sera, Impfstoffe, Blutzubereitungen, Allergene, Testsera und Testantigene. Ein Tuberkulin-Stempeltest enthält ein Testantigen aus Mykobakterien und wird daher national vom PEI zugelassen, nicht vom BfArM.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Sera, Impfstoffe, Blut-zubereitungen Allergene, Testsera, Testantigene"
+ },
+ "0|16": {
+  "mnemonic": "Neue Packung, neue Nummer: Was nicht zugelassen ist, darf nicht in Verkehr.",
+  "explanation": "Der pharmazeutische Unternehmer darf ein Arzneimittel nur so in Verkehr bringen, wie es zugelassen ist, also auch nur in den zugelassenen Behältnissen und Packungsgrößen. Ein halb befüllter 100-ml-Behälter braucht deshalb eine eigene Zulassung. Liefervertrag, geringere Menge oder Sonderanfertigung ändern daran nichts.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "der pharmazeutische Unternehmer das Arzneimittel immer nur so in Verkehr bringen, wie es zugelassen ist"
+ },
+ "0|17": {
+  "mnemonic": "Versagen bei U und N: Unterlagen lückenhaft oder Nutzen-Risiko schlecht. Kosten zählen nicht.",
+  "explanation": "§ 25 AMG nennt als Versagungsgründe unter anderem unvollständige Unterlagen, ein nicht ausreichend geprüftes Arzneimittel, mangelnde Qualität, fehlende Wirksamkeit und ein ungünstiges Nutzen-Risiko-Verhältnis. Hohe Verordnungskosten oder nur eine Darreichungsform sind keine Versagungsgründe.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Nach §25 AMG darf die zuständige Bundesoberbehörde die Zulassung aus folgenden Gründen versagen:"
+ },
+ "0|18": {
+  "mnemonic": "Tierimpfstoff-VO: S-I-I-T (Sera, Impfstoffe, Immunmodulatoren, Tuberkuline). Allergene fehlen.",
+  "explanation": "Nach der Tierimpfstoff-Verordnung ist das PEI für Sera, Impfstoffe, Immunmodulatoren und Antigene wie Tuberkuline zuständig, die zur Anwendung am Tier bestimmt sind. Allergene werden in dieser Aufzählung nicht genannt.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Sera, Impfstoffe, Immunmodulatoren und Antigene wie Tuberkuline"
+ },
+ "0|19": {
+  "mnemonic": "Gentechnik geht nach Amsterdam: Rekombinantes muss zentral zur EMA.",
+  "explanation": "Arzneimittel, die mit rekombinanter DNS-Technologie hergestellt werden, fallen zwingend unter das zentrale Zulassungsverfahren. Ein gentechnisch hergestelltes Faktor-VIII-Konzentrat wird daher auch für den deutschen Markt über die EMA zugelassen, nicht national durch PEI oder BfArM.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Arzneimittel, die mit Hilfe eines biotechnologischen Verfahrens hergestellt werden"
+ },
+ "0|20": {
+  "mnemonic": "Neue Indikation = neue Studie: erst Prüfplan, dann Zulassungsantrag.",
+  "explanation": "Für eine Indikationsausweitung braucht der pharmazeutische Unternehmer eine Erweiterung der Zulassung. Dafür muss er durch klinische Studien belegen, dass das Arzneimittel auch in der neuen Indikation wirksam ist. Erfahrungsberichte oder Gutachten von Ärzten reichen nicht aus.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Nachweis, dass das Arzneimittel auch in der neuen Indikation therapeutisch wirksam ist"
+ },
+ "0|21": {
+  "mnemonic": "Vor der Zulassung nur Fakten zum Verfahren, keine Werbung: Wir warten auf die Zulassung.",
+  "explanation": "Werbung für Indikationen, für die ein Arzneimittel noch nicht zugelassen ist, ist nach § 3a HWG verboten. Der Referent darf nur sachlich sagen, dass die Studien abgeschlossen sind und die Zulassung beantragt ist. Positive Ergebnisse, Erfahrungen von Kollegen, Erstattungsaussagen oder Muster dafür sind unzulässig.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "auch die Werbung für Indikationen, für die ein Arzneimittel nicht zugelassen ist"
+ },
+ "0|22": {
+  "mnemonic": "Reimport: Karton und Beipackzettel auf Deutsch, der Blister darf fremdsprachig bleiben.",
+  "explanation": "Der Importeur muss die ausländischen Beschriftungen auf der Packung ändern, meist durch Überkleben, und den Beipackzettel durch einen deutschsprachigen ersetzen. Je nach Zulassungslage ist ein vereinfachtes oder gar kein Zulassungsverfahren nötig. Auf der Durchdrückpackung darf die ausländische Beschriftung bleiben.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Auf der Durchdrückpackung kann die ausländische Beschriftung bleiben."
+ },
+ "0|23": {
+  "mnemonic": "8 Jahre Antrag, 10 Jahre Markt, bioäquivalent heißt gleich, nicht andersartig.",
+  "explanation": "Nach § 24b AMG darf nach 8 Jahren auf die Unterlagen Bezug genommen und nach 10 Jahren vermarktet werden. Bioäquivalenz bedeutet, dass die Bioverfügbarkeitsstudie vergleichbare Plasmaspiegelverläufe zeigt. Andersartige Verläufe würden gerade keine Bioäquivalenz und keine Austauschbarkeit belegen.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "muss er Bioäquivalenzstudien durchführen und so die Austauschbarkeit mit dem Originalpräparat belegen"
+ },
+ "0|24": {
+  "mnemonic": "SPC = Super-Plus-Chance: maximal 5 Jahre extra, insgesamt höchstens 15 Jahre ab Zulassung.",
+  "explanation": "Das ergänzende Schutzzertifikat wird nach der Zulassung erteilt und verlängert die Patentlaufzeit um höchstens fünf Jahre. Die so verlängerte Schutzdauer darf höchstens 15 Jahre ab Erstzulassung betragen. Es verdoppelt nichts und hat mit Akteneinsicht nichts zu tun.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "verlängert die Grundlaufzeit des Patents des Arzneimittels um maximal fünf Jahre"
+ },
+ "0|25": {
+  "mnemonic": "Patent = hoheitliches Schutzrecht, angemeldet beim DPMA in München, gilt 20 Jahre.",
+  "explanation": "Ein Patent ist ein hoheitlich erteiltes gewerbliches Schutzrecht für eine Erfindung und wird beim Deutschen Patent- und Markenamt in München angemeldet. Es setzt eine gewerblich anwendbare Erfindung voraus und läuft 20 Jahre ab Anmeldung, nicht 15. Eine Pflicht zur Freigabe für WHO-Arzneimittel gibt es nicht.",
+  "origin": "skript",
+  "source": "Skript: Skript Arzneimittelrecht.docx",
+  "quote": "Ein Patent ist somit ein hoheitlich erteiltes gewerbliches Schutzrecht für eine Erfindung"
+ }
+}

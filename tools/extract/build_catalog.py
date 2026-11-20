@@ -11,6 +11,7 @@ Manual corrections read off the original pages live in tools/extract/overrides.j
 import fitz, json, os, re, shutil, hashlib, unicodedata, sys
 sys.path.insert(0, os.path.join(os.getcwd(), 'tools/extract'))
 import explanations as EXPL
+import tips as TIPS
 from PIL import Image
 
 ROOT = os.getcwd()
@@ -177,12 +178,15 @@ def main():
                     'source': {'qFile': e['qName'], 'lFile': e['lName'], 'pages': q.get('pages') or [pg0],
                                'origin': 'verified' if verified else q.get('source', 'ocr')},
                 }
-                for fld in ('hint', 'k', 'stem', 'options', 'liste1', 'liste2', 'figure', 'notes', 'columns'):
+                for fld in ('hint', 'k', 'stem', 'options', 'liste1', 'liste2', 'figure', 'columns'):
                     if q.get(fld) not in (None, [], ''):
                         item[fld] = q[fld]
                 if dup:
                     item['duplicateOf'] = dup
-                EXPL.attach(cid, e['topic'], si, q['num'], item)
+                if not TIPS.attach(cid, e['topic'], si, q['num'], item):
+                    EXPL.attach(cid, e['topic'], si, q['num'], item)
+                    if item.get('explanation'):
+                        item['explanationOrigin'] = 'skript' if item.get('explanationSource', '').startswith('Skript') else 'claude'
                 item['reasons'] = reasons
                 item['status'] = 'review' if reasons else 'ok'
                 allq.append(item)
@@ -203,7 +207,7 @@ def main():
                 lines.append(f'- {q["section"]} Nr. {q["num"]}: ' + '; '.join(rs))
         lines.append('')
     open(f'{ROOT}/build/review-report.md', 'w').write('\n'.join(lines))
-    print(lines[2]); print('Erklärungen:', dict(EXPL.attach.stats))
+    print(lines[2]); print('Erklärungen (alt):', dict(EXPL.attach.stats), '| Lerntipps (neu):', dict(TIPS.stats))
     from collections import Counter
     c = Counter(re.sub(r'[\d\[\]\'",]+', '#', r)[:60] for q in allq for r in q['reasons'])
     for k, v in c.most_common(25):

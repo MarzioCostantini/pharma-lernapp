@@ -1,0 +1,186 @@
+{
+ "0|1": {
+  "mnemonic": "Die Niere ist Regler, keine Fabrik: Volumen und pH regelt sie, Harnstoff macht die Leber.",
+  "explanation": "Die Niere reguliert über die Natrium- und Wasserausscheidung das Blutvolumen und kann bei Alkalose vermehrt Bicarbonat ausscheiden. Harnstoff und Harnsäure entstehen in der Leber, Erythrozyten im Knochenmark; die Niere liefert nur das Signal Erythropoetin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Niere = Druck und pH. Aldosteron kommt aus der Neben-Niere, nicht aus der Niere.",
+  "explanation": "Über Renin-Angiotensin-Aldosteron und die Salz-Wasser-Ausscheidung steuert die Niere den Blutdruck, über H+- und Bicarbonat-Ausscheidung den Blut-pH. Harnsäure entsteht in der Leber, Chylomikronen in der Darmschleimhaut, Aldosteron in der Nebennierenrinde.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "ANF = Atrialer Faktor: A wie Atrium. Blutzucker regelt das Pankreas, nicht die Niere.",
+  "explanation": "Falsch ist c: ANF (atriales natriuretisches Peptid) wird in den Herzvorhöfen gebildet, nicht in der Niere. Falsch ist e: den Blutzucker regulieren vor allem Insulin und Glukagon aus dem Pankreas. Flüssigkeitshaushalt, Blutdruck und pH reguliert die Niere dagegen sehr wohl.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Kelch und Becken leiten ab, Rinde und Mark bilden den Harn.",
+  "explanation": "Harnableitend sind die Hohlräume, die den fertigen Harn sammeln: Nierenkelche, Nierenbecken und anschließend der Harnleiter. Nierenrinde, Markpyramiden und die Henle-Schleife gehören zum Nierenparenchym, in dem der Harn gebildet wird.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Endokrin heißt ins Blut: Renin startet RAAS, EPO macht rote Blutkörperchen.",
+  "explanation": "Renin aus der Niere spaltet Angiotensinogen zu Angiotensin I und ist damit der Startpunkt des RAAS; es wird ins Blut, nicht ins Tubulussystem abgegeben. Erythropoetin aus der Niere steigert die Erythrozytenbildung. Aldosteron stammt aus der Nebennierenrinde.",
+  "origin": "skript",
+  "source": "Skript: Nieren.pdf, Seite 3",
+  "quote": "Renin (aus Niere) Angiotensin Converting Enzym (ACE),"
+ },
+ "0|6": {
+  "mnemonic": "Magnesium macht die Schleife aufwärts; Wasser im Sammelrohr richtet sich nach dem Durst.",
+  "explanation": "Magnesium wird überwiegend im dicken aufsteigenden Teil der Henle-Schleife resorbiert. Die Wasserresorption im distalen Tubulus und Sammelrohr wird über ADH an die Flüssigkeitsbilanz angepasst. Glukose wird proximal resorbiert, gewundene Abschnitte liegen in der Rinde, Glukosurie entsteht erst beim Überschreiten der Nierenschwelle.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "PUrine geben URat (Harnsäure), PYrimidine geben Ammoniak und damit Harnstoff.",
+  "explanation": "Pyrimidinbasen werden zu CO2, Ammoniak und beta-Aminosäuren abgebaut; der Ammoniak wird in der Leber im Harnstoffzyklus zu Harnstoff entgiftet. Harnsäure ist dagegen das Endprodukt des Purinabbaus, Kreatinin stammt aus dem Muskel, Bilirubin aus dem Hämabbau.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Nukleinsäuren geben zweimal Harn-: Harnsäure aus Purinen, Harnstoff aus Pyrimidinen.",
+  "explanation": "Beim Abbau der Nukleinsäuren entsteht aus den Purinbasen Harnsäure und aus den Pyrimidinbasen Ammoniak, der zu Harnstoff umgebaut wird. Inulin ist ein körperfremdes Polysaccharid, Monosaccharide und Natriumchlorid sind keine Nukleinsäure-Metabolite.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Eiweiß, Amino, Ammoniak, Harnstoff: der Stickstoff aus Eiweiß geht als Harnstoff.",
+  "explanation": "Beim Abbau von Aminosäuren wird die Aminogruppe als Ammoniak frei und in der Leber im Harnstoffzyklus zu Harnstoff umgewandelt, der über die Niere ausgeschieden wird. Harnsäure stammt aus Purinen, Aldosteron ist ein Hormon.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Kreatin im Muskel, Kreatinin im Urin.",
+  "explanation": "Kreatinin entsteht in der Muskulatur gleichmäßig aus Kreatin bzw. Kreatinphosphat, dem Energiespeicher des Muskels. Deshalb hängt der Kreatininspiegel auch von der Muskelmasse ab. Harnstoff stammt aus dem Eiweißstoffwechsel, Harnsäure aus dem Purinabbau.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "HCG = Hallo, Ch(K)ind Gekommen: das Schwangerschaftshormon im Urintest.",
+  "explanation": "Humanes Choriongonadotropin ist das Schwangerschaftshormon. Es wird ab der Befruchtung bzw. Einnistung vom Trophoblasten gebildet, gelangt in den Harn und wird in Schwangerschaftstests nachgewiesen.",
+  "origin": "skript",
+  "source": "Skript: Sexualhormone komplett BB.pdf, Seite 4",
+  "quote": "dient in Tests dem Schwangerschaftsnachweis"
+ },
+ "0|12": {
+  "mnemonic": "Inulin geht nur rein (filtriert), nie zurück (resorbiert) und nie extra (sezerniert).",
+  "explanation": "Inulin wird glomerulär frei filtriert, im Tubulus aber weder rückresorbiert noch sezerniert. Seine Clearance entspricht daher genau der glomerulären Filtrationsrate. Es ist ein körperfremdes Polysaccharid, kein Muskelmetabolit wie Kreatinin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Gesunder Harn ist Salz und Harnstoff; Nitrit, Blut und Ketone sind Warnzeichen.",
+  "explanation": "Im Endharn des Gesunden finden sich vor allem Wasser, Elektrolyte wie Natriumchlorid und harnpflichtige Stoffe wie Harnstoff. Nitrit weist auf Bakterien hin, Hämoglobin auf Blutung oder Hämolyse, Ketone auf Fastenzustand oder entgleisten Diabetes.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Clearance = Klärvolumen: wie viel Plasma pro Minute von einem Stoff befreit wird.",
+  "explanation": "Die Clearance gibt an, welches Plasmavolumen pro Zeiteinheit von einem Stoff vollständig befreit wird, und ist damit ein Maß für dessen renale Elimination und eine wichtige Kenngröße der Nierenfunktion. Sie ist für jeden Stoff verschieden; die Kreatinin-Clearance entspricht etwa der GFR und ist keineswegs null.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Alle Eizellen bei der Geburt schon an Bord; Perimetrium = Peritoneum über dem Uterus.",
+  "explanation": "Die Eierstöcke enthalten bei Geburt bereits alle Eizellanlagen, später werden keine neuen gebildet. Das Perimetrium ist der Bauchfellüberzug der Gebärmutter. Der Uterus liegt zwischen Blase und Rektum, befruchtet wird die Eizelle (die Zygote ist schon das Ergebnis), die Brust zählt zu den sekundären Merkmalen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Follikel feiern in der Rinde, das Mark bleibt für Gefäße.",
+  "explanation": "Falsch ist b: Die Follikel liegen in der Rindenschicht des Ovars, das Mark enthält vor allem Blutgefäße und Bindegewebe. Die übrigen Aussagen stimmen: Follikelflüssigkeit enthält Östrogene, der Gelbkörper entsteht aus dem Follikelrest, die Plazenta übernimmt später die Hormonbildung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Von innen: Funktionalis fällt ab, Basalis bleibt, Muskel drückt, Peritoneum deckt.",
+  "explanation": "Innen liegt das Endometrium, dessen oberflächliche Funktionalis bei der Menstruation abgestoßen wird, darunter die regenerierende Basalis. Es folgt die Muskelschicht Myometrium und außen der Bauchfellüberzug Perimetrium.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|18": {
+  "mnemonic": "Leydig liefert Testosteron, Tubuli liefern Spermien; der Samenstrang nimmt den Leistenkanal.",
+  "explanation": "Die Leydig-Zwischenzellen bilden unter LH-Einfluss Testosteron; die Spermatogenese läuft in den Samenkanälchen. Die Hoden wandern meist bis zur Geburt aus der Bauchhöhle in den Hodensack, der Samenstrang zieht durch den Leistenkanal. Jeder Hoden hat seinen eigenen Nebenhoden, ein Spermium hat 22 Autosomen plus 1 Gonosom.",
+  "origin": "skript",
+  "source": "Skript: Sexualhormone komplett BB.pdf, Seite 1",
+  "quote": "endokrin: Testosteron, Dihydrotestosteron, z.T. Estrogene und Progesteron in Leydig"
+ },
+ "0|19": {
+  "mnemonic": "Primär ist, was zur Fortpflanzung gebaut ist: Penis und Samenbläschen.",
+  "explanation": "Primäre Geschlechtsmerkmale sind die bei Geburt angelegten Geschlechtsorgane einschließlich der Anhangsdrüsen wie Samenbläschen. Schambehaarung und Stimmlage sind sekundäre, in der Pubertät entstehende Merkmale; eine Brustbildung durch Fettgewebe bei Adipositas ist kein Geschlechtsmerkmal.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Blut rein (Arterie), Harn raus (Ureter); innen Becken, dann Mark, außen Rinde.",
+  "explanation": "Die Arteria renalis tritt am Hilus ein (a), der Ureter verlässt das Nierenbecken nach unten (e). Das Nierenbecken (d) sammelt den Harn zentral, nach außen folgen die Markpyramiden (c) und ganz außen die Nierenrinde (b).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Kapsel, Proximal, Schleife, Distal, Sammelrohr: KPSDS, so fließt der Harn.",
+  "explanation": "Das Nephron beginnt mit der Bowman-Kapsel um das Glomerulum (d), es folgen proximaler Tubulus (e), Henle-Schleife (a) und distaler Tubulus (b), der in das Sammelrohr (c) mündet.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Glomerulum, Proximal, Henle, Distal, Sammelrohr: G-P-H-D-S.",
+  "explanation": "Inulin wird im Glomerulum filtriert und durchläuft dann ohne Resorption oder Sekretion nacheinander proximalen Tubulus, Henle-Schleife, distalen Tubulus und Sammelrohr.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "Tubuli, Kelche, Ureter, Blase, Urethra: vom Bilden zum Ableiten.",
+  "explanation": "Das Pharmakon gelangt über die Tubuli in den Harn, der über die Nierenkelche ins Nierenbecken und dann über den Ureter in die Harnblase fließt und schließlich über die Urethra ausgeschieden wird.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|5": {
+  "mnemonic": "Filtern, proximal, frühdistal, Sammelrohr, Papille: dann tropft es ins Becken.",
+  "explanation": "Nach der Filtration im Glomerulum passiert der Harn den proximalen Tubulus, danach den frühdistalen Tubulus und das Sammelrohr. Die Sammelrohre münden an den Nierenpapillen in die Kelche.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|6": {
+  "mnemonic": "Sympathikus spannt, Niere eng, Renin rennt, Aldosteron hält Salz und Wasser.",
+  "explanation": "Volumenmangel aktiviert den Sympathikus, der die Nierengefäße verengt. Die verminderte Nierendurchblutung steigert die Reninfreisetzung, über Angiotensin II wird Aldosteron vermehrt ausgeschüttet, und Aldosteron fördert die Retention von Natrium und Wasser.",
+  "origin": "skript",
+  "source": "Skript: Nieren.pdf, Seite 3",
+  "quote": "Synthese von Aldosteron • Na+ und Wasserretention"
+ },
+ "1|7": {
+  "mnemonic": "Effektiv = Druck drinnen minus (Gegendruck Kapsel plus Eiweißsog).",
+  "explanation": "Der effektive Filtrationsdruck ergibt sich aus dem hydrostatischen Druck in den Glomeruluskapillaren (d) abzüglich der Gegenkräfte, also dem Druck in der Bowman-Kapsel plus dem kolloidosmotischen Druck der Plasmaproteine (a).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|8": {
+  "mnemonic": "PAH wird proximal hinein-gepumpt; Zucker und Aminosäuren werden proximal zurückgeholt.",
+  "explanation": "PAH wird im proximalen Tubulus aktiv sezerniert, weshalb seine Clearance den renalen Plasmafluss anzeigt. Glukose und Aminosäuren werden nahezu vollständig im proximalen Tubulus über Natrium-Cotransporter rückresorbiert.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|9": {
+  "mnemonic": "Bluten, Bauen, Springen, Sekret, Sauerstoffmangel: M-P-O-S-I.",
+  "explanation": "Nach der Menstruationsblutung baut sich die Schleimhaut östrogengesteuert in der Proliferationsphase auf, es folgt die Ovulation, danach die progesterongeprägte Sekretionsphase. Fällt Progesteron ab, kommt es zur Ischämiephase, die in die nächste Blutung übergeht.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|10": {
+  "mnemonic": "O-E-U-Z-V: Ovar, Eileiter, Uterus, Zervix, Vagina.",
+  "explanation": "Nach dem Eisprung verlässt das Ei das Ovar, wird vom Eileiter aufgefangen und in den Uterus transportiert. Unbefruchtet geht es zugrunde und gelangt über die Zervix in die Vagina.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|11": {
+  "mnemonic": "Hoden, Nebenhoden, Leiter, Prostata, Röhre: Spermien reisen von der Fabrik zum Ausgang.",
+  "explanation": "Spermien entstehen in den Hodenkanälchen, reifen im Nebenhodengang, werden über den Samenleiter transportiert, passieren die Prostata und gelangen schließlich in die Harnsamenröhre.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

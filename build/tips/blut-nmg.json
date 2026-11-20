@@ -1,0 +1,128 @@
+{
+ "0|1": {
+  "mnemonic": "Merke: Plasma ist flüssig, 90 % Wasser; Lymphe entsteht aus dem Druckgefälle an der Kapillare.",
+  "explanation": "Blutplasma ist flüssig und besteht zu etwa 90 % aus Wasser mit gelösten Stoffen und Proteinen. Lymphe entsteht, weil am arteriellen Kapillarschenkel mehr Flüssigkeit abgepresst als venös zurückgeholt wird; sie fließt über den Ductus thoracicus ins Venenblut zurück und ist proteinärmer als Plasma.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Stamm-Zelle ist der Stamm-Baum aller Blutzellen; CSF sind die Gärtner, die ihn verzweigen.",
+  "explanation": "Alle Blutzellen gehen aus pluripotenten Stammzellen im roten Knochenmark hervor, ihre Differenzierung steuern Wachstumsfaktoren wie CSF. EPO fördert die Erythrozyten-, nicht die Granulozytenbildung; Blutmauserung meint den Abbau alter Blutzellen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|3": {
+  "mnemonic": "Plättchen = Pflaster: Thrombozyten dichten Wunden ab.",
+  "explanation": "Thrombozyten verkleben an verletzten Gefäßwänden und leiten die Blutstillung ein. Erythrozyten transportieren Sauerstoff, Antikörper sind Globuline, Leukozyten entstehen im roten Knochenmark, und das Alter von Granulozyten erkennt man an der Kernform, nicht an der Färbung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "120 Tage rollen, dann Milz-Endstation.",
+  "explanation": "Erythrozyten leben etwa 120 Tage und werden danach vor allem in der Milz abgebaut. Sie sind bikonkav, kernlos, ohne Mitochondrien und besitzen keinen Spindelapparat.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Ery ohne Kern und ohne Kraftwerk, aber voll Hämoglobin für O2.",
+  "explanation": "Hämoglobin bindet Sauerstoff und ist das Transportprotein der Erythrozyten. Reife Erythrozyten haben weder Kern noch Mitochondrien und gewinnen Energie anaerob über Glykolyse; sie leben etwa 120 Tage, für ihre Bildung sind Eisen, B12 und Folsäure, nicht Vitamin K wichtig.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Erythro-BLAST: Der Blast stößt den Kern raus, danach kommt nur noch Netz (Retikulum).",
+  "explanation": "Im späten Erythroblasten-Stadium wird der Zellkern ausgestoßen; daraus entsteht der kernlose Retikulozyt mit Resten von RNA-Netzstruktur, der zum Erythrozyten reift.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Hämatokrit = Hämato-Anteil: wie viel vom Blut sind Zellen.",
+  "explanation": "Der Hämatokrit gibt den Volumenanteil der Blutzellen, praktisch fast nur der Erythrozyten, am Gesamtblut an, beim Mann etwa 40 bis 52 Prozent, bei der Frau etwa 37 bis 48 Prozent.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Hb: vier Ketten, vier Häm, vier Eisen – Eisen, nicht Mangan!",
+  "explanation": "Hämoglobin ist ein Protein aus vier Globinketten, die jeweils eine Häm-Gruppe tragen. Im Zentrum jedes Häms sitzt ein zweiwertiges Eisen-Ion, das ein O2-Molekül binden kann; Mangan kommt nicht vor.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Hämo-glo-BIN der rote Farbstoff: 4 Ketten, 4 Eisen, 4 O2.",
+  "explanation": "Hämoglobin ist der rote Blutfarbstoff. Es ist ein Tetramer (α2β2) mit vier Eisen-Ionen und bindet maximal vier O2; sauerstoffreiches Blut ist hellrot, nicht dunkelrot.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Hb puffert: Proteine fangen H+ ab.",
+  "explanation": "Hämoglobin ist neben Bicarbonat das wichtigste Puffersystem des Blutes, weil seine Histidinreste Protonen aufnehmen. Es wird vor allem in Milz und Leber abgebaut, das Eisen wird wiederverwertet, und Sterkobilin und Urobilinogen stammen aus dem Häm, nicht aus dem Globin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Antigen am Ery, Antikörper im Plasma – immer gegen das, was man nicht hat.",
+  "explanation": "Die Blutgruppenmerkmale (Agglutinogene) sitzen auf der Erythrozytenoberfläche, die Agglutinine gegen das jeweils fehlende Merkmal im Plasma. Gruppe 0 hat Anti-A und Anti-B, A hat Anti-B, AB keine; etwa 85 % sind Rhesus-positiv.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "B wie Besitz: Blutgruppe B besitzt Antigen B und bildet Anti-A.",
+  "explanation": "Die Blutgruppe ist nach dem Antigen auf den Erythrozyten benannt; Menschen mit Gruppe B tragen Antigen B und haben im Plasma Antikörper gegen A.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Plättchen kleben, ohne Kern, ein paar Hunderttausend pro Mikroliter.",
+  "explanation": "Thrombozyten sind kernlose Abschnürungen der Megakaryozyten und für die Blutstillung zuständig. Der übliche Normbereich liegt bei etwa 150 000 bis 400 000 pro Mikroliter; an der spezifischen Abwehr sind sie nicht beteiligt.",
+  "origin": "claude",
+  "source": "Internet: DocCheck Flexikon Thrombozytenzahl (https://flexikon.doccheck.com/de/Thrombozytenzahl)"
+ },
+ "0|14": {
+  "mnemonic": "Plättchen-Pfropf plus Calcium: Ohne Ca kein Klebstoff.",
+  "explanation": "Aktivierte Thrombozyten bilden zuerst einen Pfropf; mehrere Gerinnungsschritte benötigen Calciumionen (Faktor IV). Plasmin löst Fibrin auf statt es zu bilden, Erythrozyten werden nur passiv eingeschlossen, und Faktorenmangel verlängert die Gerinnungszeit.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Serum = Plasma ohne Fibrinogen (Faktor I); Na und Cl regieren die Elektrolyte.",
+  "explanation": "Plasmaproteine sind zu groß, um intakte Kapillarwände zu passieren, und halten so den kolloidosmotischen Druck. Natrium und Chlorid sind die mengenmäßig wichtigsten Plasmaelektrolyte; Fibrinogen ist Faktor I, und den größten Proteinanteil stellt Albumin.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Blut puffert mit Bi und Phos: Bicarbonat und Phosphat.",
+  "explanation": "Das Bicarbonat-Kohlensäure-System ist der wichtigste Blutpuffer, ergänzt durch Phosphat- und Proteinpuffer. Wasser, Wasserstoffperoxid und Thrombozyten haben keine Pufferfunktion.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Lymphe = Milch und Müllabfuhr: Chylomikronen und Makrophagen.",
+  "explanation": "Die Darmlymphe transportiert Nahrungsfette als Chylomikronen und ist deshalb milchig; außerdem enthält Lymphe Abwehrzellen wie Lymphozyten und Makrophagen. Erythrozyten gehören normalerweise nicht hinein.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Ery atmet, Granu färbt, Thrombo klebt, Mono frisst, B wird Plasma.",
+  "explanation": "Erythrozyten transportieren O2, Granulozyten werden nach Färbbarkeit in neutro-, eosino- und basophile eingeteilt, Thrombozyten wirken bei der Gerinnung, Monozyten werden im Gewebe zu Makrophagen und aktivierte B-Lymphozyten zu antikörperbildenden Plasmazellen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Neutro tötet Bakterien, Eosino jagt Würmer, Baso ist die Mastzelle.",
+  "explanation": "Neutrophile töten Bakterien u. a. mit Sauerstoffradikalen, Eosinophile wehren Parasiten wie Würmer ab und Basophile enthalten wie Mastzellen Histamin und Heparin, daher Mastzellen des Blutes.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Kollagen kitzelt, COX kocht, Thromboxan ruft, Fibrinogen vernetzt, Pfropf sitzt.",
+  "explanation": "Kontakt mit Kollagen aktiviert die Plättchen, darauf wird die Cyclooxygenase aktiv und bildet Thromboxan, das weitere Thrombozyten rekrutiert. Fibrinogen vernetzt die Plättchen über ihre Rezeptoren, und am Ende steht der Thrombozytenpfropf.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "Höhenluft: wenig O2, viel EPO, mehr Erys, höherer Hämatokrit.",
+  "explanation": "Bei Sauerstoffmangel schüttet die Niere vermehrt Erythropoetin aus, wodurch mehr Erythrozyten gebildet werden. Dadurch steigt der Zellanteil im Blut, also der Hämatokrit; beide Aussagen und die Begründung stimmen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

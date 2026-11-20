@@ -1,6 +1,6 @@
 
 
-######## DATEI: Skript Mikrobiologie.pdf (78 Seiten, 0 ohne Text)
+######## DATEI: Skript Mikrobiologie.pdf (78 Seiten, 0 per Texterkennung)
 
 --- Skript Mikrobiologie.pdf · Seite 1 ---
  
@@ -4800,7 +4800,7 @@ wir Sie, dies bei onlinekurs@pharmaakademie.com bekannt zu geben. Vielen Dank.
 Änderungen vorbehalten 
 
 
-######## DATEI: Mikrobiologie_Repetitorium.pdf (73 Seiten, 0 ohne Text)
+######## DATEI: Mikrobiologie_Repetitorium.pdf (73 Seiten, 0 per Texterkennung)
 
 --- Mikrobiologie_Repetitorium.pdf · Seite 1 ---
 „Begleitmaterial“ („Handout“):

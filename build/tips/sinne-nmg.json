@@ -1,0 +1,139 @@
+{
+ "0|1": {
+  "mnemonic": "Iris als Doppelagent: Sympathikus macht weit, Parasympathikus macht eng. Ziliarmuskel ist der Linsen-Fitnesstrainer.",
+  "explanation": "Die Iris enthält den M. sphincter pupillae (Parasympathikus) und den M. dilatator pupillae (Sympathikus); der Ziliarmuskel passt die Linsenwölbung an (Akkommodation). Falsch: Das Auge nimmt einen Frequenzbereich wahr, die Linse kann im Alter nicht mehr rund werden, Farben sehen die Zapfen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 29",
+  "quote": "Akkomodation: Anpassung der Linse an"
+ },
+ "0|2": {
+  "mnemonic": "Merke: Hornhaut ist die stärkste Kurve im Auge, die Bindehaut bindet Lid und Augapfel zusammen.",
+  "explanation": "Die Bindehaut überzieht die Innenseite der Lider und schlägt auf die Vorderfläche des Augapfels um; die stark gekrümmte Hornhaut leistet den Großteil der Lichtbrechung. Falsch: Es gibt 3 Augenhäute, 6 äußere Augenmuskeln, und der Glaskörper ist gefäßfrei.",
+  "origin": "skript",
+  "source": "Skript: Video Sinnesorgane Skript.docx, Bild 7",
+  "quote": "Konjunktiva (Bindehaut): überzieht die Vorderseite und Innenseite der Lider"
+ },
+ "0|3": {
+  "mnemonic": "Fern = Faul: Ziliarmuskel entspannt, Zonulafasern ziehen, Linse wird flach.",
+  "explanation": "Beim Blick in die Ferne entspannt sich der Ziliarmuskel, die Zonulafasern spannen sich und ziehen die Linse flach; das ist entspanntes Sehen mit geringerer Brechkraft.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 30",
+  "quote": "Linse flacher = entspanntes Sehen"
+ },
+ "0|4": {
+  "mnemonic": "A wie Augen: Vitamin A steckt im Retinal des Sehfarbstoffs.",
+  "explanation": "Stäbchen und Zapfen enthalten Sehfarbstoff mit Retinal, einem Vitamin-A-Abkömmling (Rhodopsin in den Stäbchen). Ohne Vitamin A kein Sehpigment.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 24",
+  "quote": "Stäbchen und Zapfen enthalten Sehfarbstoff und"
+ },
+ "0|5": {
+  "mnemonic": "Iris war die Göttin des Regenbogens: Iris = Regenbogenhaut.",
+  "explanation": "Die Iris ist die Regenbogenhaut; sie bildet zusammen mit Aderhaut und Ziliarkörper die mittlere Augenhaut, denn die Aderhaut geht vorne in Ziliarkörper und Iris über.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 19",
+  "quote": "Aderhaut geht vorn in Ziliarkörper und Iris über"
+ },
+ "0|6": {
+  "mnemonic": "Adaptation = Ampel für Licht; Sympathikus im Dunkeln: Mydriasis macht die Pupille Maxi.",
+  "explanation": "Adaptation ist die Anpassung an die Helligkeit; im Dunkeln und bei Sympathikusaktivität erweitert sich die Pupille (Mydriasis). Falsch: Die Pupille ist eine Öffnung der Iris, nicht der Cornea, bei Dunkeladaptation werden die Sinneszellen empfindlicher, und im Alter trübt die Linse.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 28",
+  "quote": "Pupillenerweiterung = Mydriasis: bei:"
+ },
+ "0|7": {
+  "mnemonic": "Nah = Nervig: Ziliarmuskel angespannt, Linse kugelig, Bildschirmarbeit ermüdet.",
+  "explanation": "Für nahe Objekte muss die Linse stärker gekrümmt werden; dazu kontrahiert der Ziliarmuskel, was anstrengendes Sehen ist (z. B. am Bildschirm). Der Ziliarmuskel wird parasympathisch gesteuert, und nahe Objekte senden divergente Strahlen, die mehr Brechkraft brauchen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 30",
+  "quote": "Nahsehen = Linse stärker gekrümmt"
+ },
+ "0|8": {
+  "mnemonic": "Im Dunkeln wacht der Sympathikus: Dilatator zieht, Pupille weit; in der Ferne liegt die Linse flach.",
+  "explanation": "Bei Dunkelheit ist der Sympathikus aktiv, der M. dilatator pupillae spannt sich an und es entsteht eine Mydriasis (keine Miosis). Beim Fernsehen ist der Ziliarmuskel entspannt und die Linse abgeflacht; anstrengend ist das Nahsehen.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 28",
+  "quote": "Pupillenerweiterung = Mydriasis: bei:"
+ },
+ "0|9": {
+  "mnemonic": "Innen wohnt die Schnecke: Treppen und Corti gehören zur Cochlea.",
+  "explanation": "Scala vestibuli (Vorhoftreppe) und Corti-Organ liegen in der Schnecke (Cochlea) des Innenohrs mit den Sinneszellen für das Gehör. Paukenhöhle, Ohrtrompete und Steigbügel gehören zum Mittelohr.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 51",
+  "quote": "Schnecke/ Cochlea (Sinneszellen für Gehör)"
+ },
+ "0|10": {
+  "mnemonic": "Hohe Frequenz, kurze Welle; ab 130 dB tut es weh.",
+  "explanation": "Wellenlänge und Frequenz sind umgekehrt proportional (Wellenlänge = Schallgeschwindigkeit / Frequenz); die Schmerzschwelle liegt bei etwa 130 dB. Der Mensch hört etwa 20 Hz bis 20 kHz, höhere Frequenz bedeutet höheren Ton, die Lautstärke hängt von der Amplitude ab.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Hammer, Amboss, Steigbügel: leiten und verstärken; Hirnnerv acht hört und balanciert.",
+  "explanation": "Der Schall wird vom Außen- über das Mittelohr zum Innenohr geleitet; die Gehörknöchelchen in der Paukenhöhle übertragen und verstärken ihn, die Hörreize laufen über den N. vestibulocochlearis (VIII). Das Innenohr liegt im Felsenbein, auf dem Trommelfell sitzt der Hammer.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 52",
+  "quote": "Schallwellen vom Außen- über Mittel- zum Innenohr geleitet"
+ },
+ "0|12": {
+  "mnemonic": "Gleichgewicht wohnt im Ohr, nicht im Hirn: Vestibularorgan sitzt im Felsenbein.",
+  "explanation": "Das Vestibularorgan (Vorhof und Bogengänge) liegt im Innenohr im Felsenbein, nicht in der Medulla oblongata; seine Signale werden nur über den N. vestibulocochlearis dorthin und zum Kleinhirn weitergeleitet.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 51",
+  "quote": "Vorhof und Bogengänge (Sinneszellen für"
+ },
+ "0|13": {
+  "mnemonic": "Olfactorius = Olfaktorisch = Riechen, Hirnnerv Nummer I: zuerst riecht man.",
+  "explanation": "Der Riechnerv ist der N. olfactorius, der I. Hirnnerv; er leitet die Signale der Riechzellen zum Riechkolben.",
+  "origin": "skript",
+  "source": "Skript: Video Sinnesorgane Skript.docx",
+  "quote": "es meistens das man Olfactorius dem Riechorgan zuordnet"
+ },
+ "0|14": {
+  "mnemonic": "Olfaktorisch riechen, limbisch fühlen: Gerüche wecken Gefühle.",
+  "explanation": "Riechen ist die olfaktorische Wahrnehmung; die Geruchsbahn ist mit Hypothalamus und limbischem System verknüpft. Falsch: Riechzellen reagieren nur chemisch, das Riechepithel (ca. 5 cm²) liegt am Dach der Nasenhöhle, und es gibt über 10.000 Geruchsqualitäten.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 10",
+  "quote": "Riechen: olfaktorische ? Wahrnehmung"
+ },
+ "0|15": {
+  "mnemonic": "Primär = Profi: Sinneszelle macht selbst das Signal; Haut-Oberfläche = Oberflächensensibilität.",
+  "explanation": "Primäre Sinneszellen wandeln Reize selbst in elektrische Signale ans ZNS um; die Reizerfassung der Haut heißt Oberflächensensibilität. Falsch: Die Netzhaut hat Stäbchen und Zapfen, die Ohrtrompete verbindet das Mittelohr mit dem Rachen, und Stäbchen sind lichtempfindlicher als Zapfen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Zunge kann mehr als schmecken: sie tastet und schmerzt auch; Ohr hört Luftschwingungen.",
+  "explanation": "Schall sind Schwingungen von Luftmolekülen bestimmter Intensität und Frequenz, der adäquate Reiz des Gehörs; auf der Zunge gibt es auch Tast- und Schmerzsensoren. Falsch: Es gibt auch süß, Nozizeptoren reagieren auf Schmerz und Merkelzellen auf Druck.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 53",
+  "quote": "Schallwellen sind Schwingungen von Luftmolekülen"
+ },
+ "0|17": {
+  "mnemonic": "Tief = Bewegungsapparat (Muskeln, Sehnen, Gelenke); Oberfläche = Mechano, Thermo, Schmerz.",
+  "explanation": "Propriozeptoren der Tiefensensibilität sitzen in Muskeln, Sehnen und Gelenkkapseln (z. B. Ruffini-Körperchen für die Gelenkstellung); die Oberflächensensibilität umfasst Mechano-, Thermo- und Schmerzrezeptoren. Die Leitung läuft über Spinalnerven und Rückenmark, nicht den N. vagus.",
+  "origin": "skript",
+  "source": "Skript: Sinne Dozent Screenshots.docx, Bild 8",
+  "quote": "Sensoren in Gelenkkapseln (Ruffini Körperchen)"
+ },
+ "0|18": {
+  "mnemonic": "Efferent = Exit vom Gehirn; motorisch fährt zum Muskel.",
+  "explanation": "Efferente bzw. motorische Nerven leiten Befehle vom ZNS zur Peripherie (Muskeln, Drüsen). N. glossopharyngeus (Geschmack), N. opticus und afferente Nerven leiten Informationen zum Gehirn.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Korn→Horn, Kon→Binde, RetiNA→Netz, ChoRO→rot→Ader, Macula→Fleck.",
+  "explanation": "Cornea ist die Hornhaut, Konjunktiva die Bindehaut, Retina die Netzhaut, Choroidea die gefäßreiche Aderhaut, und die Macula lutea ist der gelbe Fleck als zentrale Stelle des schärfsten Sehens.",
+  "origin": "skript",
+  "source": "Skript: Video Sinnesorgane Skript.docx, Bild 7",
+  "quote": "Macula lutea (Gelber Fleck): zentrale Stelle der Netzhaut für scharfes Sehen"
+ },
+ "1|2": {
+  "mnemonic": "Von außen nach innen: Trommelfell, Hammer, Amboss, Steigbügel; die Trompete bläst zum Rachen.",
+  "explanation": "Das Trommelfell (b) trennt Gehörgang und Paukenhöhle, auf ihm sitzt der Hammer (c), es folgen Amboss (d) und Steigbügel (e) am ovalen Fenster; die Ohrtrompete (a) führt zum Rachen.",
+  "origin": "skript",
+  "source": "Skript: Video Sinnesorgane Skript.docx, Bild 6",
+  "quote": "Hammer Amboss Steigbügel Bogengänge"
+ }
+}

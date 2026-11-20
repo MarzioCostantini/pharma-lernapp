@@ -1,0 +1,195 @@
+{
+ "0|1": {
+  "mnemonic": "Sinus sitzt oben: wo die obere Hohlvene in den rechten Vorhof mündet.",
+  "explanation": "Der Sinusknoten liegt in der Wand des rechten Vorhofs an der Einmündung der Vena cava superior. Er ist der primäre Schrittmacher, wird vegetativ (nicht vom AV-Knoten) innerviert und meist von der rechten Koronararterie versorgt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|2": {
+  "mnemonic": "Adrenalin auf Beta-1: Herz gibt Gas.",
+  "explanation": "Aktiviert wird das Herz vom Sympathikus über adrenerge Rezeptoren, vor allem Beta-1-Rezeptoren: Sie steigern Herzfrequenz und Kontraktionskraft. Cholinerge bzw. muscarinerge Rezeptoren vermitteln dagegen die bremsende Wirkung des Parasympathikus.",
+  "origin": "skript",
+  "source": "Skript: Begleitmaterial_Langer_Med.pdf, Seite 1",
+  "quote": "Herz-Frequenz und -Kraft über ß1-"
+ },
+ "0|3": {
+  "mnemonic": "Von außen nach innen: P-E-M-E, Perikard, Epikard, Myokard, Endokard.",
+  "explanation": "Ganz außen liegt der Herzbeutel (Perikard), dem Herzen direkt auf sitzt das Epikard (inneres Blatt), darunter folgt die Muskelschicht Myokard, und innen kleidet das Endokard die Herzhöhlen aus.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|4": {
+  "mnemonic": "Herzbeutel = Doppelpack: Epikard innen, Perikard außen.",
+  "explanation": "Der Herzbeutel besteht aus zwei Blättern: dem dem Herzen aufliegenden Epikard und dem bindegewebigen Perikard, dazwischen liegt ein Gleitspalt. Das Myokard ist quergestreift mit meist einem zentralen Kern, die Ventrikelwand ist dicker als die Vorhofwand.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|5": {
+  "mnemonic": "Pressorezeptoren hocken an Aortenbogen und Karotis; Venen nahe am Herzen: fast null Druck.",
+  "explanation": "Die Pressorezeptoren für den arteriellen Druck sitzen vor allem im Aortenbogen und im Karotissinus. In den herznahen großen Venen ist der Druck sehr niedrig (etwa 0 bis 5 mmHg). Sinkt der Gefäßwiderstand, fällt der Blutdruck dagegen ab.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|6": {
+  "mnemonic": "Kurz und schnell: Nerven. Lang und langsam: Hormone.",
+  "explanation": "Kurzfristig, innerhalb von Sekunden, wirkt der Sympathikus, ausgelöst über Pressorezeptoren und Chemorezeptoren. Renin, ADH und ANP sind hormonelle Mechanismen, die über die Niere und das Blutvolumen erst mittel- bis langfristig wirken.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|7": {
+  "mnemonic": "Lunge umgekehrt: schlechte Luft, enge Gefäße. Gewebe: viel CO2, weite Gefäße.",
+  "explanation": "Falsch ist a: Schlechte Belüftung führt in der Lunge zur Vasokonstriktion (Euler-Liljestrand-Mechanismus), damit Blut zu gut belüfteten Bereichen fließt. Falsch ist d: CO2 und H-Ionen wirken lokal gefäßerweiternd und steigern die Durchblutung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|8": {
+  "mnemonic": "Beim Austreiben sind die Segel zu, die Taschen offen.",
+  "explanation": "In der Austreibungsphase öffnen sich die Taschenklappen (Aorten- und Pulmonalklappe), damit Blut in die Arterien strömt. Die Segelklappen (Trikuspidal- und Mitralklappe) sind geschlossen, sonst würde Blut in die Vorhöfe zurückfließen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|9": {
+  "mnemonic": "Vorhof fertig: Mitral macht zu, Aorta ist noch zu.",
+  "explanation": "Am Ende der Vorhofsystole ist die Kammer gefüllt, die Mitralklappe beginnt sich zu schließen und die Kammersystole startet. Die Aortenklappe ist noch geschlossen, sie öffnet erst in der Austreibungsphase. Trikuspidal- und Pulmonalklappe gehören zur rechten Herzhälfte.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Wenig Füllung meldet: Volumen fehlt, also Sympathikus und Angiotensin hoch.",
+  "explanation": "Geringe Dehnung der Vorhöfe und herznahen Venen signalisiert Volumenmangel. Der Körper reagiert mit mehr Sympathikustonus, Vasokonstriktion und Aktivierung des RAAS mit mehr Angiotensin II. ADH wird vermehrt freigesetzt und Wasser zurückgehalten.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|11": {
+  "mnemonic": "Koronarreserve: Herz kann seine Durchblutung etwa verfünffachen.",
+  "explanation": "Die Koronardurchblutung lässt sich bei Belastung auf etwa das Vier- bis Fünffache der Ruhedurchblutung steigern. Die Koronararterien liegen auf dem Herzen (subepikardial), führen sauerstoffreiches Blut und sind beim Hinterwandinfarkt sehr wohl betroffen.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|12": {
+  "mnemonic": "Enge Gefäße, hoher Druck: Vasokonstriktion pumpt den Druck hoch.",
+  "explanation": "Vasokonstriktion erhöht den peripheren Gefäßwiderstand und damit unmittelbar den Blutdruck. Bradykardie, Diurese, Blutverlust und Vasodilatation senken dagegen Herzzeitvolumen, Blutvolumen oder Widerstand und damit den Druck.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|13": {
+  "mnemonic": "Venen brauchen Nachbarn: Muskel drückt, Arterie pocht.",
+  "explanation": "Der venöse Rückstrom wird durch die Muskelpumpe (Muskeln drücken die Venen mit Klappen aus) und die arteriovenöse Kopplung gefördert: Die Pulswelle der begleitenden Arterie komprimiert die Vene. Windkessel und Frank-Starling betreffen Arterien bzw. das Herz.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Frank-Starling: Was reinkommt, muss raus, mehr Füllung, mehr Auswurf.",
+  "explanation": "Mehr venöser Rückstrom dehnt die Kammerwand stärker vor. Die Herzmuskelfasern kontrahieren dadurch kräftiger, das Schlagvolumen steigt. So passt das Herz seine Auswurfleistung automatisch an das Blutangebot an.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Venen = Volumenspeicher: Kapazitätsgefäße.",
+  "explanation": "Venen und Venolen speichern rund 75 bis 80 Prozent des Blutvolumens und heißen deshalb Kapazitätsgefäße. Sie gehören zum Niederdrucksystem, haben glatte Muskulatur und führen im Körperkreislauf sauerstoffarmes Blut.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|16": {
+  "mnemonic": "Sinus ist der Chef, AV der Stellvertreter.",
+  "explanation": "Die normale Erregung entsteht im Sinusknoten als primärem Schrittmacher mit der höchsten Eigenfrequenz. Von dort läuft sie über AV-Knoten, His-Bündel und Tawara-Schenkel zu den Purkinje-Fasern. Pressorezeptoren messen nur den Blutdruck.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|17": {
+  "mnemonic": "Perfusion braucht Gefälle: Druckdifferenz treibt das Blut durchs Gewebe.",
+  "explanation": "Der Perfusionsdruck ist die Druckdifferenz zwischen arteriellem Zufluss und venösem Abfluss eines Gefäßgebiets, etwa im Kapillarbett. Nur dieses Gefälle treibt das Blut durch das Gewebe; Nachlast und Vorlast beschreiben dagegen die Belastung des Herzens.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|1": {
+  "mnemonic": "Im Bild ist links rechts: rechte Herzseite liegt auf der linken Bildseite.",
+  "explanation": "In der Abbildung sieht man das Herz von vorn, die rechte Herzhälfte liegt also links im Bild. Daher gehören das rechte Atrium und der rechte Ventrikel zu den links markierten Arealen, linkes Atrium und linker Ventrikel zu den rechts markierten; das Septum trennt beide Kammern.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|2": {
+  "mnemonic": "Ventilebene: Aorta in der Mitte, Mitral und Trikuspidal hinten, Pulmonal vorne.",
+  "explanation": "In der Ventilebene liegt die Aortenklappe zentral, die Pulmonalklappe ganz vorne. Die beiden größeren Segelklappen liegen hinten, die zweisegelige Mitralklappe links, die dreisegelige Trikuspidalklappe rechts. Daraus ergibt sich die Zuordnung laut Lösung.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|3": {
+  "mnemonic": "Aorta oben im Bogen, Segelklappen zwischen Vorhof und Kammer.",
+  "explanation": "Die Aorta ist das große Gefäß mit Bogen oben. Die Mitralklappe trennt linken Vorhof und linke Kammer, die Trikuspidalklappe rechten Vorhof und rechte Kammer, die Pulmonalklappe liegt am Abgang der Lungenarterie, und das Septum trennt die beiden Kammern.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|4": {
+  "mnemonic": "Sie Alle Hören Toll Pfeifen: Sinus, AV, His, Tawara, Purkinje.",
+  "explanation": "Die Erregung entsteht im Sinusknoten, wird im AV-Knoten verzögert, läuft über das His-Bündel in die Tawara-Schenkel im Septum und verteilt sich zuletzt über die Purkinje-Fasern in der Kammermuskulatur bis zur Herzspitze.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|5": {
+  "mnemonic": "In = Kraft rein, Chrono = Uhr, Dromo = Lauf, Bathmo = Schwelle.",
+  "explanation": "Inotropie beschreibt die Kontraktionskraft, Chronotropie die Schlagfrequenz (chronos = Zeit), Dromotropie die Überleitungsgeschwindigkeit (dromos = Lauf) und Bathmotropie die Erregbarkeit (bathmos = Schwelle).",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|6": {
+  "mnemonic": "Mitral muss am meisten aushalten, die Aorta bringt Blut zu Hirn und Körper.",
+  "explanation": "Durch die Trikuspidalklappe fließt CO2-reiches venöses Blut. Die Mitralklappe trägt als Segelklappe den hohen Druck der linken Kammer. Durch die Pulmonal-Taschenklappe strömt sauerstoffarmes Blut zur Lunge, über die Aortenklappe gelangt Blut zu Gehirn und Körper.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|7": {
+  "mnemonic": "Na rein, Ca hält das Plateau, K raus zum Schluss.",
+  "explanation": "Phase 1, der steile Aufstrich, entsteht durch schnellen Natrium-Einstrom. Das Plateau entsteht durch Calcium-Einstrom bei gleichzeitigem Kalium-Ausstrom. Die Repolarisation am Ende erfolgt durch verstärkten Kalium-Ausstrom.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|8": {
+  "mnemonic": "Anspannen und Austreiben = Arbeit (Systole); Entspannen und Füllen = Pause (Diastole).",
+  "explanation": "Die Kammersystole umfasst die Anspannungsphase (alle Klappen zu, Druckaufbau) und die Austreibungsphase. Zur Diastole gehören die Entspannungsphase (alle Klappen zu, Druckabfall) und die Füllungsphase.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|9": {
+  "mnemonic": "Rechts rein, Lunge, links raus: Trikuspidal, Pulmonal, Vorhof, Mitral, Aorta.",
+  "explanation": "Vom rechten Vorhof gelangt das Blut durch die Trikuspidalklappe in die rechte Kammer und über die Pulmonalarterie zur Lunge. Über die Lungenvenen erreicht es den linken Vorhof, fließt durch die Mitralklappe in die linke Kammer und wird in die Aorta gepumpt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|10": {
+  "mnemonic": "Darm, Pfortader, Leber, Hohlvene, rechts, Lunge, links.",
+  "explanation": "Nach Resorption im Darm gelangt der Wirkstoff über die Pfortader zur Leber, dann über die untere Hohlvene zum rechten Herzen, von der rechten Kammer in die Lunge, zurück in den linken Vorhof und schließlich über Aorta in die Koronarien.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|11": {
+  "mnemonic": "Aus der Lunge: links Vorhof, Kammer, Aorta, Körper, Hohlvene, zurück zur Lunge.",
+  "explanation": "Sauerstoffreiches Blut fließt von der Lunge in den (linken) Vorhof, dann in den Ventrikel und die Aorta. Nach dem Körperkreislauf kehrt es über die Hohlvenen zum rechten Herzen zurück und gelangt über die Lungenarterie wieder zur Lunge.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|12": {
+  "mnemonic": "Endo = innen und Klappen, Myo = Muskel und Masse, Epi = außen drauf.",
+  "explanation": "Das Endokard kleidet das Herz innen aus und bildet die Herzklappen. Das Myokard als Muskelschicht bestimmt Größe und Gestalt des Herzens. Das Epikard überzieht das Herz außen als Abschluss.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|13": {
+  "mnemonic": "RAAS der Reihe nach: Renin, Angiotensin I, Angiotensin II, Aldosteron, Wasser bleibt.",
+  "explanation": "Bei Volumenmangel setzt die Niere Renin frei. Renin spaltet Angiotensinogen zu Angiotensin I, das ACE in Angiotensin II umwandelt. Angiotensin II fördert die Aldosteronfreisetzung, und Aldosteron bewirkt die Rückresorption von Natrium und Wasser.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|14": {
+  "mnemonic": "Starling heißt mehr rein, mehr raus, nie weniger.",
+  "explanation": "Aussage 1 ist richtig: Auch das denervierte Herz passt seine Leistung über den Frank-Starling-Mechanismus an. Aussage 2 ist falsch, denn ein erhöhtes venöses Angebot führt zu einer Zunahme, nicht Abnahme des Schlagvolumens.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "1|15": {
+  "mnemonic": "Die Kleinsten sind die Kapillaren, nicht die Arteriolen.",
+  "explanation": "Aussage 1 ist falsch, denn die kleinsten Blutgefäße sind die Kapillaren. Venenklappen steuern die Flussrichtung vor allem in den Gliedmaßen, Kapillaren gehören zur Mikrozirkulation, herznahe Arterien sind vom elastischen Typ und tiefe Venen liegen zwischen der Muskulatur.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ }
+}

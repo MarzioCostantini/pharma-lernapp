@@ -1,0 +1,139 @@
+{
+ "0|1": {
+  "mnemonic": "Haut ist Schirm und Heizung: Sie schirmt UV-Licht ab und regelt die Wärme.",
+  "explanation": "Die Haut grenzt den Körper gegen schädliche Umwelteinflüsse wie UV-Licht ab und reguliert über Schweißproduktion und Durchblutung die Körpertemperatur. Biolumineszenz, Glykogen- oder Stärkespeicherung gehören nicht zu ihren Aufgaben.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 4",
+  "quote": "Mitregulation von Wasserhaushalt und Körpertemperatur durch Schweißproduktion"
+ },
+ "0|2": {
+  "mnemonic": "Kutis = Ober- plus Lederhaut; obendrauf ein verhorntes Plattenepithel als Panzer.",
+  "explanation": "Oberhaut und Lederhaut bilden zusammen die Kutis, die Epidermis ist ein mehrschichtiges verhorntes Plattenepithel. Keratinozyten bilden Keratin statt Harnstoff, Fußsohlen und Handflächen tragen Leistenhaut, und die Lederhaut besteht aus Papillar- und Retikularschicht.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 7",
+  "quote": "der Oberhaut (Epidermis) und der Lederhaut (Dermis), die als Kutis zusammengefasst werden"
+ },
+ "0|3": {
+  "mnemonic": "Corny Lucy Grüßt Spinnen Bei Papas Riesenrad: corneum, lucidum, granulosum, spinosum, basale, papillare, reticulare.",
+  "explanation": "Die Epidermis besteht von unten nach oben aus basale, spinosum, granulosum, lucidum und corneum; von außen gelesen also umgekehrt. Darunter folgt die Lederhaut mit Papillarschicht oben und Retikularschicht unten.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 8",
+  "quote": "liegen in der Oberhaut in fünf Lagen"
+ },
+ "0|4": {
+  "mnemonic": "Langer Merkel wohnt oben: Langerhans- und Merkel-Zellen sitzen in der Epidermis.",
+  "explanation": "In Stachel- und Körnerzellschicht liegen die Langerhans-Zellen als Immunzellen, die Basalzellschicht enthält die berührungsempfindlichen Merkel-Zellen. Fibroblasten gehören zum Bindegewebe der Dermis, Erythrozyten ins Blut, Blastozysten in die Embryonalentwicklung.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 11",
+  "quote": "Sie enthält außerdem die berührungsempfindlichen Merkel-Zellen"
+ },
+ "0|5": {
+  "mnemonic": "An der Basis wird gebaut: Die Basalzellschicht ist die Zellfabrik der Haut.",
+  "explanation": "Die Basalzellschicht sitzt auf der Basalmembran und besteht aus sich ständig teilenden Zellen. Die neuen Zellen wandern Richtung Oberfläche, verhornen und werden als Hornschicht abgeschilfert.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 11",
+  "quote": "aus sich ständig teilenden Zellen, wobei sich die neu gebildeten Zellen"
+ },
+ "0|6": {
+  "mnemonic": "Anhangsgebilde stechen durch: Haare, Nägel, Drüsen. Melanozyten und Subkutis bleiben drinnen.",
+  "explanation": "Hautanhangsgebilde entstehen in der Haut und durchstoßen die Oberfläche; dazu zählen Haare, Nägel und Hautdrüsen, auch die Brustdrüse als umgebildete Hautdrüse. Melanozyten sind Pigmentzellen der Epidermis, die Subkutis ist eine Hautschicht.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 18",
+  "quote": "werden in der Haut gebildet, durchstoßen aber die Hautoberfläche."
+ },
+ "0|7": {
+  "mnemonic": "Haar = Zopf aus toten Hornzellen, Nagel = Schutzschild der Fingerkuppe.",
+  "explanation": "Ein Haar besteht aus vielen ineinander verflochtenen, abgestorbenen und verhornten Zellen; Nägel geben den Tastballen Widerlager und schützen die Finger- und Zehenenden. Schweiß wird sympathisch gesteuert, Talgdrüsen sezernieren holokrin, und Duftdrüsen sind bei Frauen stärker ausgebildet.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 21",
+  "quote": "Anatomisch gesehen besteht ein Haar aus vielen ineinander"
+ },
+ "0|8": {
+  "mnemonic": "Pacini liebt Party-Vibes: spürt Vibration, wird aber schnell müde (rasch adaptierend).",
+  "explanation": "Vater-Pacini-Lamellenkörperchen in der Unterhaut sind Mechanorezeptoren für Druck und Vibration. Sie adaptieren sehr rasch und melden daher vor allem Änderungen, nicht Dauerreize; mit Chemo- oder Thermorezeption und freien Nervenendigungen haben sie nichts zu tun.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 13",
+  "quote": "enthält spezielle Druck- und Vibrations-"
+ },
+ "0|9": {
+  "mnemonic": "Talg hört auf Hormone, Schweiß auf Nerven; der saure Mantel hält Keime klein.",
+  "explanation": "Talgdrüsen werden vor allem durch Androgene gesteuert, Schweißdrüsen durch das vegetative (sympathische) Nervensystem. Der saure pH-Wert der Hautoberfläche hemmt pathogene Keime. Melanin stammt aus Melanozyten, die Epidermis enthält freie Nervenendigungen und wird aus der Dermis per Diffusion versorgt.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|10": {
+  "mnemonic": "Jedes Haar hat Papille als Futterstelle und Talgdrüse als Ölkännchen.",
+  "explanation": "Talgdrüsen münden an den Haarfollikel, und an der Haarwurzel sitzt eine bindegewebige Papille mit Blutgefäßen. Der Mensch hat etwa 100.000 Kopfhaare, nicht eine Million; Schweißdrüsen am Kopfhaar münden nicht in den Follikel.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 24",
+  "quote": "befinden sich an die Haarfollikel gebunden in der Lederhaut"
+ },
+ "0|11": {
+  "mnemonic": "Lanugo = Lange vor der Geburt: Flaum im Bauch, dann vom Vellushaar abgelöst.",
+  "explanation": "Lanugohaare sind feine, unpigmentierte Flaumhaare, die nur beim Fetus gebildet werden. Sie werden größtenteils schon vor der Geburt durch Vellushaare ersetzt, letzte Reste fallen kurz nach der Geburt aus.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 23",
+  "quote": "Sie fallen i.d.R. kurz nach der"
+ },
+ "0|12": {
+  "mnemonic": "Papille füttert die Matrix, Schweiß säuert die Flora.",
+  "explanation": "Die Haarpapille enthält Blutgefäße, die die Haarmatrix ernähren. Das saure Sekret der ekkrinen Schweißdrüsen prägt den Säureschutzmantel und damit die Hautflora; gegen Abscherung wirkt eher die Retikularschicht, und der M. arrector pili entleert die Talgdrüse.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 26",
+  "quote": "Enthält Blutgefäße zur Versorgung des wachsenden Haares"
+ },
+ "0|13": {
+  "mnemonic": "Duftdrüse: frisch geruchlos und nicht sauer, erst Bakterien machen den Mief.",
+  "explanation": "Duftdrüsen sind apokrine Drüsen mit weiten alveolären Endstücken in Achsel, Genital- und Brustwarzenregion. Ihr Sekret ist neutral bis leicht alkalisch und zunächst geruchlos; der unangenehme Geruch entsteht erst durch bakteriellen Abbau. Daher sind c und e falsch.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|14": {
+  "mnemonic": "Epithel benennt man nach der obersten Zellform; Drüsen sind ausgewanderte Epithelzellen.",
+  "explanation": "Epithelien werden nach Schichtzahl und Form der oberflächlichen Zellen benannt, und exokrine Drüsen entstehen aus Epithel. Epithel ist gefäßfrei, sitzt immer auf einer Basalmembran, und bei mehrschichtigem Epithel berührt nur die unterste Lage die Basalmembran.",
+  "origin": "claude",
+  "source": "Fachwissen"
+ },
+ "0|15": {
+  "mnemonic": "Selbst Zwillinge haben verschiedene Fingerabdrücke; die gefäßlose Oberhaut lebt von Diffusion.",
+  "explanation": "Die Blutgefäße der Papillarschicht versorgen die gefäßlose Oberhaut per Diffusion. Papillarleistenmuster sind individuell und nicht rein genetisch festgelegt, selbst eineiige Zwillinge unterscheiden sich. Melanin statt Melatonin entsteht in der Basalschicht, Talgdrüsen sezernieren exokrin, und Wärmeabgabe erfolgt durch Gefäßerweiterung.",
+  "origin": "skript",
+  "source": "Skript: Haut Dr. B. Borchert.pdf, Seite 15",
+  "quote": "enthält Blutgefäße zur Versorgung der Oberhaut"
+ },
+ "1|1": {
+  "mnemonic": "Von außen nach innen: Pflaster-Epithel, zähes Leder, weiches Fettpolster.",
+  "explanation": "Die Epidermis ist geschichtetes, verhornendes Plattenepithel. Die Dermis enthält kollagene und elastische Fasern, die Reißfestigkeit und Elastizität geben, sowie Gefäße und Nerven. Die Subkutis besteht aus lockerem Bindegewebe mit läppchenartigem Fettgewebe.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 11",
+  "quote": "enthält kollagene und elastine Fasern"
+ },
+ "1|2": {
+  "mnemonic": "Fett speichert, Pacini spürt Tempo, Merkel sitzt oben, Leder ist Geflecht, Melanozyten färben.",
+  "explanation": "Das Fett der Subkutis dient als Energiespeicher in Form von Triglyceriden. Vater-Pacini-Körperchen registrieren Vibration, also Beschleunigung; Merkel-Zellen liegen in der Epidermis; geflechtartiges Bindegewebe bildet die Lederhaut; Pigmentzellen sind die Melanozyten.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 13",
+  "quote": "Wärmeschutz, natürliche Stoßdämpfer und Energiespeicher dienen"
+ },
+ "1|3": {
+  "mnemonic": "Oben Meissner, tief Pacini, am Haar Talg und Aufrichter, freie Enden bis in die Oberhaut.",
+  "explanation": "Meissner-Tastkörperchen liegen in den Papillen direkt unter der Epidermis (A), die großen Vater-Pacini-Körperchen tief in der Subkutis (B). Talgdrüse (C) und M. arrector pili (E) hängen am Haarfollikel, die freien Nervenendigungen der Nozizeptoren reichen bis in die Epidermis (D).",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 14",
+  "quote": "In der Lederhaut (Stratum papillare) Wahrnehmung von Druck"
+ },
+ "1|4": {
+  "mnemonic": "Merkel drückt, Ruffini reckt, Meissner merkt die Berührung.",
+  "explanation": "Merkel-Zellen in der Basalschicht registrieren Druck, Ruffini-Körperchen in der Retikularschicht Dehnung. Die Meissner-Tastkörperchen der Papillarschicht sind auf feine Berührung spezialisiert.",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 14",
+  "quote": "In der Oberhaut (Stratum basale) Wahrnehmung von Druck"
+ },
+ "1|5": {
+  "mnemonic": "Je flacher die Nadel, desto oberflächlicher: epikutan auf, intradermal in, subkutan unter der Haut.",
+  "explanation": "Epikutan wird auf die Hautoberfläche aufgetragen (E), intradermal flach in die Lederhaut (D) und subkutan in die Unterhaut (B), wo langsam resorbiert wird. Intravenös zielt die Nadel in ein Gefäß (C), intramuskulär senkrecht bis in den Muskel (A).",
+  "origin": "skript",
+  "source": "Skript: Haut_V2.pdf, Seite 13",
+  "quote": "ist ein bevorzugter Injektionsort für Medikamente, die langsam resorbiert"
+ }
+}
