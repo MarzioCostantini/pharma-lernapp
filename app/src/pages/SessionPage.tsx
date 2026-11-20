@@ -6,7 +6,6 @@ import { isError, pickSmart } from '../lib/srs'
 import { recordAnswer } from '../lib/answer'
 import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
-import { Sheet } from '../components/Sheet'
 import { OriginalImage, SolutionSheet } from '../components/Original'
 import { Icon } from '../components/Icon'
 import type { Mode, Question } from '../lib/types'
@@ -54,27 +53,32 @@ export default function SessionPage() {
   const catalog = sp.get('catalog') ?? undefined
   const n = Number(sp.get('n') ?? (mode === 'exam' ? 30 : 20))
   const { byId } = useContent()
-  const ids = useSessionQueue(mode, { topics, catalog }, n)
-  const [i, setI] = useState(() => Math.max(0, Math.min(Number(sp.get('start') ?? 0), Math.max(0, ids.length - 1))))
-  const [results, setResults] = useState<Record<string, AnswerResult>>({})
+  const initial = useSessionQueue(mode, { topics, catalog }, n)
+  // the queue grows during the session: a wrongly answered question is put back 5 questions later
+  const [ids, setIds] = useState<string[]>(initial)
+  useEffect(() => { if (!ids.length && initial.length) setIds(initial) }, [initial, ids.length])
+  const [i, setI] = useState(() => Math.max(0, Math.min(Number(sp.get('start') ?? 0), Math.max(0, initial.length - 1))))
+  const [results, setResults] = useState<Record<number, AnswerResult>>({}) // by queue position
   const [done, setDone] = useState(false)
-  const [sheetOpen, setSheetOpen] = useState(true)
   const nav = useNavigate()
   const exam = mode === 'exam'
 
   const q: Question | undefined = byId.get(ids[i])
-  const submitted = !!(q && results[q.id])
+  const submitted = !!results[i]
 
   const onSubmit = async (r: AnswerResult) => {
     if (!q) return
-    setResults((x) => ({ ...x, [q.id]: r }))
+    setResults((x) => ({ ...x, [i]: r }))
+    if (!exam && !r.ok) {
+      // wrong: ask again after 5 other questions (or at the end of the block), until it is answered correctly
+      setIds((list) => { const c = [...list]; c.splice(Math.min(i + 6, c.length), 0, q.id); return c })
+    }
     // haptic confirmation on the causal moment (Android; ignored elsewhere). Not in exam mode – no hint there.
     if (!exam) try { navigator.vibrate?.(r.ok ? 12 : [16, 70, 16]) } catch { /* ignore */ }
     await recordAnswer(q.id, r.ok, r.given, mode)
     if (exam) next()
   }
   const next = () => {
-    setSheetOpen(true)
     if (i + 1 >= ids.length) setDone(true)
     else setI((x) => x + 1)
     window.scrollTo({ top: 0 })
@@ -102,9 +106,12 @@ export default function SessionPage() {
     )
 
   if (done) {
-    const answered = ids.filter((id) => results[id])
-    const correct = answered.filter((id) => results[id].ok).length
-    const wrong = answered.filter((id) => !results[id].ok)
+    // score = first attempt per question; repeats only help learning
+    const first = new Map<string, AnswerResult>()
+    ids.forEach((id, pos) => { if (results[pos] && !first.has(id)) first.set(id, results[pos]) })
+    const answered = [...first.keys()]
+    const correct = answered.filter((id) => first.get(id)!.ok).length
+    const wrong = answered.filter((id) => !first.get(id)!.ok)
     return (
       <div className="mx-auto max-w-3xl space-y-6">
         <h1 className="text-2xl font-semibold">{exam ? 'Prüfungsergebnis' : 'Sitzung abgeschlossen'}</h1>
@@ -129,7 +136,7 @@ export default function SessionPage() {
                 <div key={id} className="card space-y-1 p-4 text-sm">
                   <div className="text-xs text-muted">{wq.topic} · {wq.section} · Frage {wq.num}</div>
                   <div className="font-medium">{wq.num}. {wq.text}</div>
-                  <div><span className="text-muted">Deine Antwort: </span><span className="font-semibold text-bad">{results[id].given.join(', ')}</span></div>
+                  <div><span className="text-muted">Deine Antwort: </span><span className="font-semibold text-bad">{first.get(id)!.given.join(', ')}</span></div>
                   <div><span className="text-muted">Lösung: </span><span className="font-semibold text-good">{(wq.solution ?? []).join(', ')}</span></div>
                 </div>
               )
@@ -159,42 +166,30 @@ export default function SessionPage() {
         <button className="press text-sm font-medium text-muted hover:text-ink" onClick={() => setDone(true)}>Beenden</button>
       </div>
       {q && (
-        <div className="card p-5 md:p-8" key={q.id}>
+        <div className="card p-5 md:p-8" key={i}>
           <QuestionView q={q} reveal={!exam} onSubmit={onSubmit} submitted={submitted} />
         </div>
       )}
       {q && submitted && !exam && (
-        sheetOpen ? (
-          <Sheet open onClose={() => setSheetOpen(false)}>
-            <FeedbackBody q={q} r={results[q.id]} />
-            <div className="mt-4 grid grid-cols-[auto_1fr] gap-2">
-              <button className="btn-ghost" onClick={() => setSheetOpen(false)}>Antworten ansehen</button>
-              <button className="btn-primary py-3.5 text-base" onClick={next} autoFocus>
+        <>
+          <div className="fade-in card p-5 md:p-6">
+            <FeedbackBody q={q} r={results[i]} again={!results[i].ok} />
+          </div>
+          <div className="h-20" aria-hidden />
+          <div className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-30 pb-[env(safe-area-inset-bottom)]">
+            <div className="mx-auto max-w-3xl p-3">
+              <button className="btn-primary w-full py-3.5 text-base" onClick={next} autoFocus>
                 {i + 1 >= ids.length ? 'Auswertung' : 'Nächste Frage'} <Icon name="arrow" className="h-4 w-4" />
               </button>
             </div>
-          </Sheet>
-        ) : (
-          <>
-            <div className="h-24" aria-hidden />
-            <div className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-30 pb-[env(safe-area-inset-bottom)]">
-              <div className="mx-auto grid max-w-3xl grid-cols-[auto_1fr] gap-2 p-3">
-                <button className={clsx('btn text-white', results[q.id].ok ? 'bg-good' : 'bg-bad')} onClick={() => setSheetOpen(true)}>
-                  {results[q.id].ok ? '✓' : '✕'} Erklärung
-                </button>
-                <button className="btn-primary py-3.5 text-base" onClick={next}>
-                  {i + 1 >= ids.length ? 'Auswertung' : 'Nächste Frage'} <Icon name="arrow" className="h-4 w-4" />
-                </button>
-              </div>
-            </div>
-          </>
-        )
+          </div>
+        </>
       )}
     </div>
   )
 }
 
-function FeedbackBody({ q, r }: { q: Question; r: AnswerResult }) {
+function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: boolean }) {
   return (
     <div className="space-y-4">
       <div className={clsx('flex items-center gap-3 rounded-2xl px-4 py-3 text-white', r.ok ? 'bg-good' : 'bg-bad')}>
@@ -205,6 +200,7 @@ function FeedbackBody({ q, r }: { q: Question; r: AnswerResult }) {
         </div>
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
+      {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
       {q.explanation && (
         <div className={clsx('space-y-1.5 rounded-2xl p-4', q.explanationConflict ? 'bg-warn-soft' : 'bg-subtle')}>
           <div className="label">Warum?</div>

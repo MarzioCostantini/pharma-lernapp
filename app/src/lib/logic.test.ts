@@ -36,3 +36,16 @@ describe('spaced repetition', () => {
     expect(order[0]).toBe('q')
   })
 })
+
+describe('session order rules', () => {
+  it('holds back questions answered correctly within the last 20 answers', () => {
+    const prog = new Map<string, import('./types').Progress>()
+    const ids = Array.from({ length: 30 }, (_, k) => `q${k}`)
+    // q0 just answered correctly, q1 just answered wrong
+    prog.set('q0', schedule(emptyProgress('q0'), true, 1000))
+    prog.set('q1', schedule(emptyProgress('q1'), false, 1000))
+    const picked = pickSmart(ids, prog, 20, 2000)
+    expect(picked).not.toContain('q0')
+    expect(picked[0]).toBe('q1')
+  })
+})

@@ -85,6 +85,11 @@ export function priority(p: Progress | undefined, now = Date.now()): number {
 
 /** Pick `n` questions for an "Intelligentes Lernen" session. Due/weak first; a little randomness avoids fixed order. */
 export function pickSmart(ids: string[], prog: Map<string, Progress>, n: number, now = Date.now()): string[] {
+  // a question answered correctly within the learner's last 20 answers is held back (comes again only after 20 others)
+  const recent = [...prog.values()].filter((p) => p.lastAnswered).sort((a, b) => (b.lastAnswered ?? 0) - (a.lastAnswered ?? 0)).slice(0, 20)
+  const holdBack = new Set(recent.filter((p) => p.lastResult === 'correct').map((p) => p.qid))
+  const eligible = ids.filter((id) => !holdBack.has(id))
+  if (eligible.length >= n) ids = eligible
   const scored = ids.map((id) => {
     const p = prog.get(id)
     const due = !p || p.seen === 0 || p.due <= now
