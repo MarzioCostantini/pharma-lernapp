@@ -154,31 +154,31 @@ export default function SessionPage() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
-      <div className="flex items-center gap-3">
-        <button onClick={() => nav(-1)} className="press rounded-lg p-1.5 text-muted hover:bg-subtle" aria-label="Zurück"><Icon name="back" /></button>
-        <div className="min-w-0 flex-1">
-          <div className="truncate text-sm font-medium">{title}</div>
-          <div className="mt-1.5 flex items-center gap-3">
-            <Bar parts={[{ value: i + (submitted ? 1 : 0), className: 'bg-accent' }, { value: ids.length - i - (submitted ? 1 : 0), className: 'bg-transparent' }]} />
-            <span className="shrink-0 text-xs tabular-nums text-muted">{i + 1} / {ids.length}</span>
+    <div className="space-y-5">
+      <div className="chrome chrome-top sticky top-0 z-20 -mx-4 px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
+        <div className="mx-auto max-w-5xl space-y-3">
+          <div className="flex items-center gap-3">
+            <button onClick={() => nav(-1)} className="press -ml-1.5 rounded-lg p-1.5 text-ink hover:bg-subtle" aria-label="Schließen"><Icon name="close" /></button>
+            <div className="min-w-0 flex-1 truncate text-[15px] font-bold sm:text-base">{title}</div>
+            <span className="shrink-0 text-sm tabular-nums text-muted">{i + 1} / {ids.length}</span>
+            <button className="press shrink-0 rounded-lg px-2 py-1 text-sm font-semibold text-muted hover:bg-subtle hover:text-ink" onClick={() => setDone(true)}>Beenden</button>
           </div>
+          <QuestionBoxes ids={ids} current={i} results={results} exam={exam} />
         </div>
-        <button className="press text-sm font-medium text-muted hover:text-ink" onClick={() => setDone(true)}>Beenden</button>
       </div>
       {q && (
-        <div className="card p-5 md:p-8" key={i}>
+        <div className="mx-auto max-w-5xl rounded-xl border border-line bg-surface p-4 shadow-[0_1px_2px_rgb(15_32_45/0.04)] sm:p-6 md:p-8" key={i}>
           <QuestionView q={q} reveal={!exam} onSubmit={onSubmit} submitted={submitted} />
         </div>
       )}
       {q && submitted && !exam && (
         <>
-          <div className="fade-in card p-5 md:p-6">
+          <div className="fade-in card mx-auto max-w-5xl p-5 md:p-6">
             <FeedbackBody q={q} r={results[i]} again={!results[i].ok} />
           </div>
           <div className="h-20" aria-hidden />
           <div className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-30 pb-[env(safe-area-inset-bottom)]">
-            <div className="mx-auto max-w-3xl p-3">
+            <div className="mx-auto max-w-5xl p-3">
               <button className="btn-primary w-full py-3.5 text-base" onClick={next} autoFocus>
                 {i + 1 >= ids.length ? 'Auswertung' : 'Nächste Frage'} <Icon name="arrow" className="h-4 w-4" />
               </button>
@@ -193,11 +193,11 @@ export default function SessionPage() {
 function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: boolean }) {
   return (
     <div className="space-y-4">
-      <div className={clsx('flex items-center gap-3 rounded-2xl px-4 py-3 text-white', r.ok ? 'bg-good' : 'bg-bad')}>
-        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/20 text-xl font-bold">{r.ok ? '✓' : '✕'}</span>
+      <div className={clsx('flex items-center gap-3 rounded-xl border-2 px-4 py-3', r.ok ? 'border-good bg-good-soft text-good-ink' : 'border-bad bg-bad-soft text-bad-ink')}>
+        <span className={clsx('flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl font-bold text-white', r.ok ? 'bg-good' : 'bg-bad')}>{r.ok ? '✓' : '✕'}</span>
         <div className="min-w-0">
           <div className="text-lg font-bold">{r.ok ? 'Richtig!' : 'Leider falsch'}</div>
-          <div className="text-sm text-white/90">Lösung laut Lösungsbogen: <b>{(q.solution ?? []).join(', ')}</b></div>
+          <div className="text-sm">Lösung laut Lösungsbogen: <b>{(q.solution ?? []).join(', ')}</b></div>
         </div>
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
@@ -221,6 +221,37 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
         {!q.figure && <OriginalImage q={q} />}
         <SolutionSheet q={q} />
       </div>
+    </div>
+  )
+}
+
+/**
+ * One small box per question of the current session: green = right, red = wrong, grey = still open,
+ * dark outline = current question. Long sessions ("Alle Fragen") are shown in pages of 20 boxes.
+ */
+function QuestionBoxes({ ids, current, results, exam }: { ids: string[]; current: number; results: Record<number, AnswerResult>; exam: boolean }) {
+  const PAGE = 20
+  const paged = ids.length > 40
+  const start = paged ? Math.floor(current / PAGE) * PAGE : 0
+  const end = paged ? Math.min(ids.length, start + PAGE) : ids.length
+  const answered = Object.keys(results).length
+  return (
+    <div className="flex items-center gap-3">
+      <div className={clsx('flex flex-1 items-center', end - start > 24 ? 'gap-[3px]' : 'gap-1 sm:gap-1.5')}
+        role="progressbar" aria-valuemin={0} aria-valuemax={ids.length} aria-valuenow={answered} aria-label={`${answered} von ${ids.length} Fragen beantwortet`}>
+        {ids.slice(start, end).map((_, k) => {
+          const pos = start + k
+          const r = results[pos]
+          return (
+            <span key={pos} title={`Frage ${pos + 1}${r ? (exam ? ' – beantwortet' : r.ok ? ' – richtig' : ' – falsch') : ''}`}
+              className={clsx('h-2.5 min-w-0 flex-1 rounded-full border transition-colors duration-150',
+                r ? (exam ? 'border-ink/50 bg-ink/40' : r.ok ? 'border-good-ink bg-good' : 'border-bad-ink bg-bad') : 'border-transparent bg-line',
+                pos === current && 'border-2 !border-ink',
+                pos === current && !r && 'bg-surface')} />
+          )
+        })}
+      </div>
+      {paged && <span className="shrink-0 text-xs tabular-nums text-muted">{start + 1}–{end}</span>}
     </div>
   )
 }

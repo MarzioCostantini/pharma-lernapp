@@ -14,10 +14,10 @@
   --accent-soft: 224 242 247;
   --good: 22 163 74;          /* strong green */
   --good-ink: 21 128 61;
-  --good-soft: 220 252 231;
+  --good-soft: 221 248 233;   /* #DDF8E9 */
   --bad: 220 38 38;           /* strong red */
   --bad-ink: 185 28 28;
-  --bad-soft: 254 226 226;
+  --bad-soft: 252 228 226;    /* #FCE4E2 */
   --warn: 180 83 9;
   --warn-soft: 254 243 199;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);

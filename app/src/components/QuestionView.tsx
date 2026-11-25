@@ -21,8 +21,8 @@ function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
         <span className="chip bg-accent-soft text-accent">Frage {q.num}</span>
         <span className="min-w-0">{q.topic} · {q.section}</span>
       </div>
-      <h2 className="whitespace-pre-line text-lg font-bold leading-snug md:text-xl">
-        <span className="mr-1.5 text-muted">{q.num}.</span>{q.text}
+      <h2 className="whitespace-pre-line text-[17px] font-semibold leading-snug text-ink md:text-xl">
+        <span className="mr-1">{q.num}.</span>{q.text}
       </h2>
       {(q.hint || counter) && (
         <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm">
@@ -82,12 +82,12 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
           <span className="hidden sm:inline">{chosen.length} von {max} {max === 1 ? 'Antwort' : 'Antworten'} gewählt</span>
         </span>
       )} />
-      <div className="space-y-2.5" role={max > 1 ? 'group' : 'radiogroup'}>
-        {q.columns && (
-          <div lang="de" className="grid gap-2 px-4 pl-[3.25rem] text-[11px] font-semibold leading-tight text-muted sm:text-xs" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
-            {q.columns.map((c) => <span key={c} className="min-w-0 hyphens-auto [overflow-wrap:normal]">{c}</span>)}
-          </div>
-        )}
+      {q.columns && (
+        <div lang="de" className="grid gap-2 px-4 pl-11 text-[11px] font-semibold leading-tight text-muted sm:text-xs" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
+          {q.columns.map((c) => <span key={c} className="min-w-0 hyphens-auto [overflow-wrap:normal]">{c}</span>)}
+        </div>
+      )}
+      <div className={clsx('grid gap-3', !q.columns && 'sm:grid-cols-2 lg:grid-cols-3')} role={max > 1 ? 'group' : 'radiogroup'}>
         {q.options?.map((o) => {
           const picked = chosen.includes(o.l)
           const isSol = sol.has(o.l)
@@ -95,22 +95,21 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
           const locked = !submitted && !picked && full && max > 1
           return (
             <button key={o.l} type="button" onClick={() => toggle(o.l)} aria-pressed={picked} aria-disabled={locked}
+              aria-label={state === 'hit' ? `${o.l}: richtig gewählt` : state === 'wrong' ? `${o.l}: falsch gewählt` : state === 'missed' ? `${o.l}: richtige Antwort, nicht gewählt` : undefined}
               className={clsx(
-                'press flex min-h-[52px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left text-[16px] leading-relaxed',
-                state === 'idle' && 'border-line bg-surface hover:border-accent/40',
-                state === 'picked' && 'border-accent bg-accent-soft',
-                state === 'hit' && 'border-good bg-good text-white',
-                state === 'missed' && 'border-good bg-good-soft text-good-ink',
-                state === 'wrong' && 'border-bad bg-bad text-white',
-                state === 'dim' && 'border-line bg-surface opacity-60',
+                'press flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 px-4 py-3 text-left text-[16px] leading-snug',
+                state === 'idle' && 'border-line bg-surface hover:border-ink/25 hover:bg-bg',
+                state === 'picked' && 'border-accent bg-accent-soft shadow-[0_0_0_3px_rgb(var(--accent)/0.12)]',
+                state === 'hit' && 'border-good bg-good-soft text-good-ink',
+                state === 'missed' && 'border-dashed border-good bg-good-soft text-good-ink',
+                state === 'wrong' && 'border-bad bg-bad-soft text-bad-ink',
+                state === 'dim' && 'border-line bg-surface opacity-55',
                 locked && 'opacity-45',
                 submitted && 'cursor-default active:scale-100',
               )}>
-              <span className={clsx('mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 text-sm font-bold',
-                state === 'hit' || state === 'wrong' ? 'border-white/70 bg-white/15 text-white'
-                  : state === 'missed' ? 'border-good text-good-ink'
-                  : picked ? 'border-accent bg-accent text-white' : 'border-line text-muted')}>
-                {state === 'hit' ? '✓' : state === 'wrong' ? '✕' : o.l}
+              <span className={clsx('w-5 shrink-0 text-center text-[17px] font-bold',
+                state === 'idle' || state === 'dim' ? 'text-ink' : state === 'picked' ? 'text-accent' : '')}>
+                {o.l.toUpperCase()}
               </span>
               {q.columns ? (
                 <span className="grid min-w-0 flex-1 gap-2 font-medium tabular-nums" style={{ gridTemplateColumns: `repeat(${q.columns.length}, minmax(0, 1fr))` }}>
@@ -119,7 +118,9 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
               ) : (
                 <span className="min-w-0 flex-1 font-medium">{o.text || <em className="font-normal opacity-80">(siehe Abbildung im Original)</em>}</span>
               )}
-              {state === 'missed' && <span className="chip shrink-0 bg-good text-white">richtig</span>}
+              {state === 'hit' && <span aria-hidden className="shrink-0 text-lg font-bold">✓</span>}
+              {state === 'wrong' && <span aria-hidden className="shrink-0 text-lg font-bold">✕</span>}
+              {state === 'missed' && <span className="shrink-0 rounded-md bg-good px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">richtig</span>}
             </button>
           )
         })}
@@ -170,14 +171,14 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
           return (
             <button key={n} type="button" disabled={submitted} onClick={() => setOpen(n)}
               className={clsx('press flex min-h-[56px] w-full items-center gap-3 rounded-xl border-2 p-3 text-left disabled:cursor-default',
-                st === 'ok' ? 'border-good bg-good text-white' : st === 'bad' ? 'border-bad bg-bad text-white' : v ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
+                st === 'ok' ? 'border-good bg-good-soft text-good-ink' : st === 'bad' ? 'border-bad bg-bad-soft text-bad-ink' : v ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
               <span className="w-6 shrink-0 font-bold opacity-80">{n}.</span>
               <span className="min-w-0 flex-1 font-medium">{item?.text || <em className="font-normal opacity-80">Position {n} (siehe Abbildung)</em>}</span>
               <span className={clsx('flex h-9 min-w-[2.5rem] shrink-0 items-center justify-center rounded-lg border-2 px-2 text-sm font-bold',
-                st !== 'idle' ? 'border-white/70 bg-white/15' : v ? 'border-accent bg-white text-accent' : 'border-dashed border-line text-muted')}>
+                st === 'ok' ? 'border-good bg-white' : st === 'bad' ? 'border-bad bg-white' : v ? 'border-accent bg-white text-accent' : 'border-dashed border-line text-muted')}>
                 {v ?? 'wählen'}
               </span>
-              {st === 'bad' && <span className="shrink-0 rounded-lg bg-white px-2 py-1 text-sm font-bold text-good-ink">→ {sol.get(n)}</span>}
+              {st === 'bad' && <span className="shrink-0 rounded-lg bg-good px-2 py-1 text-sm font-bold text-white">→ {sol.get(n)}</span>}
             </button>
           )
         })}

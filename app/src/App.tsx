@@ -43,7 +43,7 @@ export default function App() {
   return (
     <div className={clsx('min-h-dvh', !inSession && 'pb-24 md:pb-0')}>
       <UpdateBanner />
-      <header className="chrome chrome-top sticky top-0 z-20">
+      {!inSession && <header className="chrome chrome-top sticky top-0 z-20">
         <div className="mx-auto flex h-14 max-w-5xl items-center gap-4 px-4">
           <NavLink to="/" className="flex shrink-0 items-center gap-2 font-bold">
             <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" className="h-7 w-7" />
@@ -63,9 +63,9 @@ export default function App() {
             <SyncDot />
           </NavLink>
         </div>
-      </header>
+      </header>}
 
-      <main className="mx-auto w-full max-w-5xl px-4 py-5 md:py-8">
+      <main className={clsx('mx-auto w-full max-w-5xl px-4', inSession ? 'pb-6' : 'py-5 md:py-8')}>
         {error ? (
           <div className="card p-6 text-bad">{error}</div>
         ) : loading ? (
