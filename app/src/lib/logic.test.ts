@@ -1,3 +1,4 @@
+import { usedElsewhere } from './scoring'
 import { toBoxes } from './boxes'
 import { describe, expect, it } from 'vitest'
 import { scoreMC, scoreZuordnung } from './scoring'
@@ -56,5 +57,17 @@ describe('toBoxes', () => {
     const ids = ['a', 'b', 'a']
     expect(toBoxes(ids, { 0: false })).toEqual([{ id: 'a', r: false }, { id: 'b', r: undefined }])
     expect(toBoxes(ids, { 0: false, 1: true, 2: true })).toEqual([{ id: 'a', r: true }, { id: 'b', r: true }])
+  })
+})
+
+describe('usedElsewhere', () => {
+  const q = (solution: string[]) => ({ solution }) as Question
+  const given = new Map([[1, 'a'], [2, 'b']])
+  it('locks answers taken by other items, not the own one', () => {
+    expect([...usedElsewhere(q(['1a', '2b', '3c']), given, 1)]).toEqual(['b'])
+    expect([...usedElsewhere(q(['1a', '2b', '3c']), given, 3)]).toEqual(['a', 'b'])
+  })
+  it('locks nothing when the solution reuses a letter', () => {
+    expect(usedElsewhere(q(['1a', '2a', '3b']), given, 3).size).toBe(0)
   })
 })

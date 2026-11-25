@@ -36,3 +36,10 @@ export function zuordnungSlots(q: Question): number[] {
   const fromSol = [...parsePairs(q.solution).keys()]
   return [...new Set([...fromList, ...fromSol])].sort((a, b) => a - b)
 }
+
+/** Answers already assigned to another item. Empty when the Lösungsbogen itself uses a letter more than once. */
+export function usedElsewhere(q: Question, given: Map<number, string>, slot: number | null): Set<string> {
+  const letters = [...parsePairs(q.solution).values()]
+  if (new Set(letters).size < letters.length) return new Set()
+  return new Set([...given].filter(([n]) => n !== slot).map(([, l]) => l))
+}

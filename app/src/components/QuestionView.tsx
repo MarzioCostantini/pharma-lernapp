@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import clsx from 'clsx'
 import type { Question } from '../lib/types'
-import { parsePairs, scoreMC, scoreZuordnung, zuordnungSlots } from '../lib/scoring'
+import { asset } from '../lib/store'
+import { parsePairs, scoreMC, scoreZuordnung, usedElsewhere, zuordnungSlots } from '../lib/scoring'
 import { OriginalImage } from './Original'
 import { Sheet } from './Sheet'
 
@@ -140,6 +141,7 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
   const sol = parsePairs(q.solution)
   const opts = (q.liste2 ?? []).map((x) => ({ l: x.l.toLowerCase(), text: x.text }))
   const complete = slots.every((n) => map.has(n))
+  const used = usedElsewhere(q, map, open)
   const textOf = (l?: string) => opts.find((o) => o.l === l)?.text
 
   const choose = (n: number, l: string) => {
@@ -187,11 +189,12 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
         <button className="btn-primary w-full py-3.5 text-base lg:py-4 lg:text-lg" disabled={!complete} onClick={submit}>Antwort prüfen</button>
       )}
 
-      <Sheet open={open !== null} onClose={() => setOpen(null)} title={open !== null ? `${open}. ${q.liste1?.find((x) => x.n === open)?.text || `Position ${open}`}` : ''}>
+      <Sheet open={open !== null} onClose={() => setOpen(null)} title={open !== null ? `${open}. ${q.liste1?.find((x) => x.n === open)?.text || `Position ${open}`}` : ''}
+        media={q.figure && q.crop ? <img src={asset(q.crop)} alt={`Frage ${q.num} im Original`} className="max-h-[40dvh] w-full rounded-xl border border-line bg-white object-contain md:max-h-[80dvh]" /> : undefined}>
         <div className="space-y-2">
           {opts.map((o) => (
-            <button key={o.l} type="button" onClick={() => open !== null && choose(open, o.l)}
-              className={clsx('press flex min-h-[52px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left',
+            <button key={o.l} type="button" disabled={used.has(o.l)} onClick={() => open !== null && choose(open, o.l)}
+              className={clsx('press flex min-h-[52px] w-full items-start gap-3 rounded-xl border-2 px-4 py-3 text-left disabled:pointer-events-none disabled:cursor-default disabled:bg-subtle disabled:opacity-45',
                 open !== null && map.get(open) === o.l ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
               <span className="font-bold text-muted">{o.l})</span>
               <span className="min-w-0 flex-1 font-medium">{o.text || `Position ${o.l.toUpperCase()} in der Abbildung`}</span>
