@@ -18,10 +18,10 @@ export default function ExamSetup() {
   }
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="max-w-3xl space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Prüfungsmodus</h1>
-        <p className="mt-1 text-muted">Zufällige Originalfragen. Lösungen und Auswertung siehst du erst am Ende.</p>
+        <h1 className="text-[28px] md:text-[34px]">Prüfungsmodus</h1>
+        <p className="mt-1 text-[15px] text-muted">Zufällige Originalfragen. Lösungen und Auswertung siehst du erst am Ende.</p>
       </div>
       <div className="card space-y-4 p-5">
         <div className="flex items-center justify-between">

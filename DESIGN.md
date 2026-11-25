@@ -6,13 +6,20 @@ Design guide for this app, based on the installed skills in `.agents/skills/` (a
 - **Question, option, list and solution texts are shown exactly as in `catalog.json`**: no truncation, no `text-transform`, no automatic correction. Original numbers (`q.num`) are always visible.
 - Extra explanations are always visibly marked "Zusätzliche Erklärung (nicht Teil des Originals)".
 
+## Layout (since 25.11.2026: structure based on StudySmarter, light)
+- Measured with the Replica skill (`.claude/skills/replica-*`), reference screenshots in `replica/screens/` (not in git), tokens in `replica/design/tokens.json` (`contrast.py` → 0 AA errors).
+- Desktop (≥ lg): sidebar on the left (264 px: logo, Start/Themen/Prüfung/Profil, "Zuletzt gelernt", user card at the bottom), content in a bright panel with rounded corners. Phone: slim top bar + bottom bar with 4 tabs.
+- Home: task cards (title → topic, progress bar, "x offen / y % abgeschlossen", highlighted action row with "Lernen starten"); on the right a week calendar + today's goal (20 questions) + Fehlertraining/Prüfung.
+- Topic page: tabs Lernen / Fortschritt / Fragen. Themen page = card grid with a colored top edge and a progress ring.
+- Fonts: Outfit (headings, `font-display`) + Source Sans 3 (body text), both open Google fonts. Accent blue #2264F5. No StudySmarter logos, illustrations, mascots or texts.
+
 ## Color & surfaces
 - Colors only through the tokens in `src/index.css` (`bg`, `surface`, `subtle`, `line`, `ink`, `muted`, `accent`, `good`, `bad`, `warn` + `-soft`). Light and dark mode are defined for each token. Never use raw hex values in components.
-- Calm palette: one accent (muted blue). Green/red only for right/wrong, amber only for "needs review".
+- Calm palette: one accent (blue #2264F5). Green/red only for right/wrong, amber only for "needs review".
 - Header and bottom navigation are translucent material (`.chrome`, blur + saturation). Content scrolls underneath, separated by a hairline shadow, not a hard border. `prefers-reduced-transparency` → solid.
 
 ## Typography
-- System font (`system-ui`, i.e. SF on Apple devices): optical sizing included, no web-font loading.
+- Outfit for headings, Source Sans 3 for body text (Google Fonts).
 - Tracking depends on size: `h1` −0.022em, `h2` −0.012em, body text neutral. Large question text has tight leading, body text 1.5.
 - Numbers in statistics are `tabular-nums`.
 

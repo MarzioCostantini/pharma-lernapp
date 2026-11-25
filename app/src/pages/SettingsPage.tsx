@@ -8,8 +8,8 @@ export default function SettingsPage() {
   const { user, status, lastSync } = useSync()
 
   return (
-    <div className="mx-auto max-w-2xl space-y-6">
-      <h1 className="text-2xl font-bold">Profil</h1>
+    <div className="max-w-2xl space-y-6">
+      <h1 className="text-[28px] md:text-[34px]">Profil</h1>
 
       <section className="card space-y-4 p-5">
         <div className="label">Angemeldet</div>
