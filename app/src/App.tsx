@@ -123,7 +123,7 @@ export default function App() {
     return (
       <div className="app-glow min-h-dvh">
         <UpdateBanner />
-        <main className="mx-auto w-full max-w-5xl px-4 pb-6">{routes}</main>
+        <main className="mx-auto w-full max-w-5xl px-4 pb-6 lg:max-w-none">{routes}</main>
       </div>
     )
 

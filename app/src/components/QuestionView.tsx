@@ -21,17 +21,17 @@ function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
         <span className="chip bg-accent-soft text-accent">Frage {q.num}</span>
         <span className="min-w-0">{q.topic} · {q.section}</span>
       </div>
-      <h2 className="whitespace-pre-line text-[17px] font-semibold leading-snug text-ink md:text-xl">
+      <h2 className="whitespace-pre-line text-[17px] font-semibold leading-snug text-ink md:text-xl lg:text-[28px]">
         <span className="mr-1">{q.num}.</span>{q.text}
       </h2>
       {(q.hint || counter) && (
-        <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm">
+        <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm lg:text-base">
           {/* original "[Anzahl der korrekten Antworten: k]" shown without the brackets */}
           {q.hint && <span className="min-w-0">{q.hint.replace(/^\s*[[(]\s*/, '').replace(/\s*[\])|]\s*$/, '')}</span>}
           {counter}
         </div>
       )}
-      {q.stem && <p className="whitespace-pre-line text-[15px] leading-relaxed">{q.stem}</p>}
+      {q.stem && <p className="whitespace-pre-line text-[15px] leading-relaxed lg:text-lg">{q.stem}</p>}
       {q.figure && <OriginalImage q={q} defaultOpen label="Abbildung ansehen" />}
     </div>
   )
@@ -87,7 +87,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
           {q.columns.map((c) => <span key={c} className="min-w-0 hyphens-auto [overflow-wrap:normal]">{c}</span>)}
         </div>
       )}
-      <div className={clsx('grid gap-3', !q.columns && 'sm:grid-cols-2 lg:grid-cols-3')} role={max > 1 ? 'group' : 'radiogroup'}>
+      <div className={clsx('grid gap-3 lg:gap-4', !q.columns && 'sm:grid-cols-2 lg:grid-cols-3')} role={max > 1 ? 'group' : 'radiogroup'}>
         {q.options?.map((o) => {
           const picked = chosen.includes(o.l)
           const isSol = sol.has(o.l)
@@ -97,7 +97,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
             <button key={o.l} type="button" onClick={() => toggle(o.l)} aria-pressed={picked} aria-disabled={locked}
               aria-label={state === 'hit' ? `${o.l}: richtig gewählt` : state === 'wrong' ? `${o.l}: falsch gewählt` : state === 'missed' ? `${o.l}: richtige Antwort, nicht gewählt` : undefined}
               className={clsx(
-                'press flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 px-4 py-3 text-left text-[16px] leading-snug',
+                'press flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 px-4 py-3 text-left text-[16px] leading-snug lg:min-h-[120px] lg:gap-4 lg:px-5 lg:py-5 lg:text-[21px]',
                 state === 'idle' && 'border-line bg-surface hover:border-ink/25 hover:bg-bg',
                 state === 'picked' && 'border-accent bg-accent-soft shadow-[0_0_0_3px_rgb(var(--accent)/0.12)]',
                 state === 'hit' && 'border-good bg-good-soft text-good-ink',
@@ -107,7 +107,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
                 locked && 'opacity-45',
                 submitted && 'cursor-default active:scale-100',
               )}>
-              <span className={clsx('w-5 shrink-0 text-center text-[17px] font-bold',
+              <span className={clsx('w-5 shrink-0 text-center text-[17px] font-bold lg:text-[22px]',
                 state === 'idle' || state === 'dim' ? 'text-ink' : state === 'picked' ? 'text-accent' : '')}>
                 {o.l.toUpperCase()}
               </span>
@@ -126,7 +126,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
         })}
       </div>
       {!submitted && (
-        <button className="btn-primary w-full py-3.5 text-base" disabled={chosen.length !== max} onClick={submit}>Antwort prüfen</button>
+        <button className="btn-primary w-full py-3.5 text-base lg:py-4 lg:text-lg" disabled={chosen.length !== max} onClick={submit}>Antwort prüfen</button>
       )}
     </div>
   )
@@ -158,7 +158,7 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
       <Header q={q} />
       <div className="space-y-2">
         <div className="label">Liste 2</div>
-        <ul className="space-y-1 rounded-xl bg-subtle p-3 text-[15px]">
+        <ul className="space-y-1 rounded-xl bg-subtle p-3 text-[15px] lg:p-5 lg:text-[19px]">
           {opts.map((o) => <li key={o.l} className="flex gap-2"><span className="font-bold text-muted">{o.l})</span><span className="min-w-0">{o.text || <em className="text-muted">Position {o.l.toUpperCase()} in der Abbildung</em>}</span></li>)}
         </ul>
       </div>
@@ -170,7 +170,7 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
           const st = submitted && reveal ? (sol.get(n) === v ? 'ok' : 'bad') : 'idle'
           return (
             <button key={n} type="button" disabled={submitted} onClick={() => setOpen(n)}
-              className={clsx('press flex min-h-[56px] w-full items-center gap-3 rounded-xl border-2 p-3 text-left disabled:cursor-default',
+              className={clsx('press flex min-h-[56px] w-full items-center gap-3 rounded-xl border-2 p-3 text-left disabled:cursor-default lg:min-h-[72px] lg:px-5 lg:text-[19px]',
                 st === 'ok' ? 'border-good bg-good-soft text-good-ink' : st === 'bad' ? 'border-bad bg-bad-soft text-bad-ink' : v ? 'border-accent bg-accent-soft' : 'border-line bg-surface')}>
               <span className="w-6 shrink-0 font-bold opacity-80">{n}.</span>
               <span className="min-w-0 flex-1 font-medium">{item?.text || <em className="font-normal opacity-80">Position {n} (siehe Abbildung)</em>}</span>
@@ -184,7 +184,7 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
         })}
       </div>
       {!submitted && (
-        <button className="btn-primary w-full py-3.5 text-base" disabled={!complete} onClick={submit}>Antwort prüfen</button>
+        <button className="btn-primary w-full py-3.5 text-base lg:py-4 lg:text-lg" disabled={!complete} onClick={submit}>Antwort prüfen</button>
       )}
 
       <Sheet open={open !== null} onClose={() => setOpen(null)} title={open !== null ? `${open}. ${q.liste1?.find((x) => x.n === open)?.text || `Position ${open}`}` : ''}>
