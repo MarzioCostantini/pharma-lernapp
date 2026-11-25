@@ -1,3 +1,4 @@
+import { toBoxes } from './boxes'
 import { describe, expect, it } from 'vitest'
 import { scoreMC, scoreZuordnung } from './scoring'
 import { emptyProgress, isError, mastery, pickSmart, schedule, DAY } from './srs'
@@ -47,5 +48,13 @@ describe('session order rules', () => {
     const picked = pickSmart(ids, prog, 20, 2000)
     expect(picked).not.toContain('q0')
     expect(picked[0]).toBe('q1')
+  })
+})
+
+describe('toBoxes', () => {
+  it('keeps one box per question and shows the latest answer', () => {
+    const ids = ['a', 'b', 'a']
+    expect(toBoxes(ids, { 0: false })).toEqual([{ id: 'a', r: false }, { id: 'b', r: undefined }])
+    expect(toBoxes(ids, { 0: false, 1: true, 2: true })).toEqual([{ id: 'a', r: true }, { id: 'b', r: true }])
   })
 })

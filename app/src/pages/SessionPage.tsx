@@ -4,6 +4,7 @@ import clsx from 'clsx'
 import { inOriginalOrder, useContent } from '../lib/store'
 import { isError, pickSmart } from '../lib/srs'
 import { recordAnswer } from '../lib/answer'
+import { toBoxes } from '../lib/boxes'
 import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
 import { OriginalImage, SolutionSheet } from '../components/Original'
@@ -66,6 +67,8 @@ export default function SessionPage() {
 
   const q: Question | undefined = byId.get(ids[i])
   const submitted = !!results[i]
+  const boxes = toBoxes(ids, results)
+  const box = boxes.findIndex((b) => b.id === ids[i])
 
   const onSubmit = async (r: AnswerResult) => {
     if (!q) return
@@ -160,10 +163,10 @@ export default function SessionPage() {
           <div className="flex items-center gap-3">
             <button onClick={() => nav(-1)} className="press -ml-1.5 rounded-lg p-1.5 text-ink hover:bg-subtle" aria-label="Schließen"><Icon name="close" /></button>
             <div className="min-w-0 flex-1 truncate text-[15px] font-bold sm:text-base">{title}</div>
-            <span className="shrink-0 text-sm tabular-nums text-muted">{i + 1} / {ids.length}</span>
+            <span className="shrink-0 text-sm tabular-nums text-muted">{box + 1} / {boxes.length}</span>
             <button className="press shrink-0 rounded-lg px-2 py-1 text-sm font-semibold text-muted hover:bg-subtle hover:text-ink" onClick={() => setDone(true)}>Beenden</button>
           </div>
-          <QuestionBoxes ids={ids} current={i} results={results} exam={exam} />
+          <QuestionBoxes boxes={boxes} current={box} exam={exam} />
         </div>
       </div>
       {q && (
@@ -229,21 +232,20 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
  * One small box per question of the current session: green = right, red = wrong, grey = still open,
  * dark outline = current question. Long sessions ("Alle Fragen") are shown in pages of 20 boxes.
  */
-function QuestionBoxes({ ids, current, results, exam }: { ids: string[]; current: number; results: Record<number, AnswerResult>; exam: boolean }) {
+function QuestionBoxes({ boxes, current, exam }: { boxes: { id: string; r?: AnswerResult }[]; current: number; exam: boolean }) {
   const PAGE = 20
-  const paged = ids.length > 40
+  const paged = boxes.length > 40
   const start = paged ? Math.floor(current / PAGE) * PAGE : 0
-  const end = paged ? Math.min(ids.length, start + PAGE) : ids.length
-  const answered = Object.keys(results).length
+  const end = paged ? Math.min(boxes.length, start + PAGE) : boxes.length
+  const answered = boxes.filter((b) => b.r).length
   return (
     <div className="flex items-center gap-3">
       <div className={clsx('flex flex-1 items-center', end - start > 24 ? 'gap-[3px]' : 'gap-1 sm:gap-1.5')}
-        role="progressbar" aria-valuemin={0} aria-valuemax={ids.length} aria-valuenow={answered} aria-label={`${answered} von ${ids.length} Fragen beantwortet`}>
-        {ids.slice(start, end).map((_, k) => {
+        role="progressbar" aria-valuemin={0} aria-valuemax={boxes.length} aria-valuenow={answered} aria-label={`${answered} von ${boxes.length} Fragen beantwortet`}>
+        {boxes.slice(start, end).map(({ id, r }, k) => {
           const pos = start + k
-          const r = results[pos]
           return (
-            <span key={pos} title={`Frage ${pos + 1}${r ? (exam ? ' – beantwortet' : r.ok ? ' – richtig' : ' – falsch') : ''}`}
+            <span key={id} title={`Frage ${pos + 1}${r ? (exam ? ' – beantwortet' : r.ok ? ' – richtig' : ' – falsch') : ''}`}
               className={clsx('h-2.5 min-w-0 flex-1 rounded-full border transition-colors duration-150',
                 r ? (exam ? 'border-ink/50 bg-ink/40' : r.ok ? 'border-good-ink bg-good' : 'border-bad-ink bg-bad') : 'border-transparent bg-line',
                 pos === current && 'border-2 !border-ink',
