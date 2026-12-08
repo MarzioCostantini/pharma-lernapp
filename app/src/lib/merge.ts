@@ -25,7 +25,11 @@ export function mergeProfiles(a: ProfileData, b: ProfileData): ProfileData {
   const prog = new Map<string, Progress>()
   for (const p of [...a.progress, ...b.progress]) {
     const cur = prog.get(p.qid)
-    if (!cur || (p.lastAnswered ?? 0) > (cur.lastAnswered ?? 0) || ((p.lastAnswered ?? 0) === (cur.lastAnswered ?? 0) && p.seen > cur.seen)) prog.set(p.qid, p)
+    const newer = !cur || (p.lastAnswered ?? 0) > (cur.lastAnswered ?? 0) || ((p.lastAnswered ?? 0) === (cur.lastAnswered ?? 0) && p.seen > cur.seen)
+    const win = newer ? p : cur
+    // hiding is not an answer, so it must survive whichever record wins
+    const hiddenUntil = Math.max(p.hiddenUntil ?? 0, cur?.hiddenUntil ?? 0)
+    prog.set(p.qid, hiddenUntil ? { ...win, hiddenUntil } : win)
   }
   const ans = new Map<string, AnswerLog>()
   for (const x of [...a.answers, ...b.answers]) {

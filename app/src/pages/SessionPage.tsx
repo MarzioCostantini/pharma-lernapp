@@ -3,8 +3,8 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import clsx from 'clsx'
 import { inOriginalOrder, useContent } from '../lib/store'
 import { isError, pickSmart } from '../lib/srs'
-import { recordAnswer } from '../lib/answer'
-import { toBoxes } from '../lib/boxes'
+import { hideForToday, recordAnswer } from '../lib/answer'
+import { dropFromQueue, toBoxes } from '../lib/boxes'
 import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
 import { OriginalImage, SolutionSheet } from '../components/Original'
@@ -38,11 +38,13 @@ export function useSessionQueue(mode: Mode, filter: { topics?: string[]; catalog
     [learnable, filter.catalog, (filter.topics ?? []).join('|')],
   )
   if (ref.current === null && pool.length) {
+    // the exam always draws from everything
+    const open = mode === 'exam' ? pool : pool.filter((q) => (progress.get(q.id)?.hiddenUntil ?? 0) <= Date.now())
     let ids: string[]
-    if (mode === 'all') ids = inOriginalOrder(pool).map((q) => q.id)
-    else if (mode === 'errors') ids = shuffle(pool.filter((q) => isError(progress.get(q.id))).map((q) => q.id)).slice(0, n)
+    if (mode === 'all') ids = inOriginalOrder(open).map((q) => q.id)
+    else if (mode === 'errors') ids = shuffle(open.filter((q) => isError(progress.get(q.id))).map((q) => q.id)).slice(0, n)
     else if (mode === 'exam') ids = shuffle(pool.map((q) => q.id)).slice(0, n)
-    else ids = pickSmart(pool.map((q) => q.id), progress, n)
+    else ids = pickSmart(open.map((q) => q.id), progress, n)
     ref.current = ids
   }
   return ref.current ?? []
@@ -88,6 +90,16 @@ export default function SessionPage() {
     window.scrollTo({ top: 0 })
   }
 
+  const hide = async () => {
+    if (!q) return
+    const list = dropFromQueue(ids, i, submitted)
+    const nextPos = submitted ? i + 1 : i
+    if (nextPos >= list.length) setDone(true)
+    else { setIds(list); setI(nextPos) }
+    window.scrollTo({ top: 0 })
+    await hideForToday(q.id)
+  }
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && submitted && !exam) { e.preventDefault(); next() }
@@ -103,7 +115,7 @@ export default function SessionPage() {
       <div className="mx-auto max-w-5xl space-y-4">
         <h1 className="text-2xl font-semibold">{title}</h1>
         <Empty>
-          {mode === 'errors' ? 'Keine offenen Fehler – sehr gut! Fragen, die du falsch beantwortest, landen automatisch hier.' : 'Für diese Auswahl sind keine Fragen verfügbar.'}
+          {mode === 'errors' ? 'Keine offenen Fehler – sehr gut! Fragen, die du falsch beantwortest, landen automatisch hier.' : 'Für diese Auswahl sind keine Fragen verfügbar. Für heute ausgeblendete Fragen kommen morgen wieder.'}
           <div className="mt-4"><Link to="/" className="btn-ghost">Zur Übersicht</Link></div>
         </Empty>
       </div>
@@ -170,8 +182,13 @@ export default function SessionPage() {
         </div>
       </div>
       {q && (
-        <div className="mx-auto max-w-5xl rounded-xl border border-line bg-surface p-4 shadow-[0_1px_2px_rgb(15_32_45/0.04)] sm:p-6 md:p-8 lg:max-w-[1200px] lg:p-10" key={i}>
+        <div className="mx-auto max-w-5xl rounded-xl border border-line bg-surface p-4 shadow-[0_1px_2px_rgb(15_32_45/0.04)] sm:p-6 md:p-8 lg:max-w-[1200px] lg:p-10" key={`${i}-${q.id}`}>
           <QuestionView q={q} reveal={!exam} onSubmit={onSubmit} submitted={submitted} />
+        </div>
+      )}
+      {q && !exam && (
+        <div className="mx-auto !mt-2 flex max-w-5xl justify-end lg:max-w-[1200px]">
+          <button type="button" className="press min-h-[44px] rounded-lg px-3 text-sm font-semibold text-muted hover:bg-subtle hover:text-ink" onClick={hide}>Heute ausblenden</button>
         </div>
       )}
       {q && submitted && !exam && (

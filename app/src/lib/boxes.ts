@@ -4,3 +4,9 @@ export function toBoxes<R>(ids: string[], results: Record<number, R>): { id: str
   ids.forEach((id, pos) => boxes.set(id, results[pos] ?? boxes.get(id)))
   return [...boxes].map(([id, r]) => ({ id, r }))
 }
+
+/** Queue without further copies of the question at `i`; the position itself stays if it was already answered. */
+export function dropFromQueue(ids: string[], i: number, answered: boolean): string[] {
+  const keep = answered ? i + 1 : i
+  return [...ids.slice(0, keep), ...ids.slice(keep).filter((id) => id !== ids[i])]
+}

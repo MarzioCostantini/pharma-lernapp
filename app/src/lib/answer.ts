@@ -11,3 +11,9 @@ export async function recordAnswer(qid: string, ok: boolean, given: string[], mo
   })
   scheduleSync()
 }
+
+export async function hideForToday(qid: string) {
+  const hiddenUntil = new Date().setHours(24, 0, 0, 0) // next local midnight
+  await db.progress.put({ ...((await db.progress.get(qid)) ?? emptyProgress(qid)), hiddenUntil })
+  scheduleSync()
+}

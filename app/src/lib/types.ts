@@ -63,6 +63,7 @@ export interface Progress {
   interval: number // days
   due: number // timestamp
   history: { t: number; ok: boolean }[]
+  hiddenUntil?: number // "Heute ausblenden": not asked before this time
 }
 
 export interface AnswerLog { id?: number; qid: string; t: number; ok: boolean; given: string[]; mode: string }

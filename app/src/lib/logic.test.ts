@@ -1,3 +1,5 @@
+import { dropFromQueue } from './boxes'
+import { emptyProfile, mergeProfiles } from './merge'
 import { usedElsewhere } from './scoring'
 import { toBoxes } from './boxes'
 import { describe, expect, it } from 'vitest'
@@ -69,5 +71,19 @@ describe('usedElsewhere', () => {
   })
   it('locks nothing when the solution reuses a letter', () => {
     expect(usedElsewhere(q(['1a', '2a', '3b']), given, 3).size).toBe(0)
+  })
+})
+
+describe('heute ausblenden', () => {
+  it('removes the question and its repeats, keeps an answered position', () => {
+    const ids = ['a', 'b', 'c', 'b']
+    expect(dropFromQueue(ids, 1, false)).toEqual(['a', 'c'])
+    expect(dropFromQueue(ids, 1, true)).toEqual(['a', 'b', 'c'])
+  })
+  it('survives the merge with an older cloud record', () => {
+    const cloud = { ...emptyProfile('A'), progress: [emptyProgress('q')] }
+    const local = { ...emptyProfile('A'), progress: [{ ...emptyProgress('q'), hiddenUntil: 123 }] }
+    expect(mergeProfiles(cloud, local).progress[0].hiddenUntil).toBe(123)
+    expect(mergeProfiles(local, cloud).progress[0].hiddenUntil).toBe(123)
   })
 })
