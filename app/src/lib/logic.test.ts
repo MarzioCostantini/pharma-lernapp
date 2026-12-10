@@ -3,6 +3,7 @@ import { emptyProfile, mergeProfiles } from './merge'
 import { shuffleOptions, usedElsewhere } from './scoring'
 import { toBoxes } from './boxes'
 import { glossParts } from './gloss'
+import { learnStatus, pickErrors } from './srs'
 import { describe, expect, it } from 'vitest'
 import { scoreMC, scoreZuordnung } from './scoring'
 import { emptyProgress, isError, mastery, pickSmart, schedule, DAY } from './srs'
@@ -117,5 +118,21 @@ describe('glossParts', () => {
   it('prefers the longest form and ignores parts of other words', () => {
     expect(glossParts('Ursachen des Cushing-Syndroms', g, new Set())[0].gloss).toBe('zu viel Cortisol')
     expect(glossParts('Mikrodermatosen', g, new Set()).length).toBe(1)
+  })
+})
+
+describe('learnStatus / pickErrors', () => {
+  const run = (...oks: boolean[]) => oks.reduce((p, ok, i) => schedule(p, ok, 1000 + i), emptyProgress('q'))
+  it('gives exactly one status', () => {
+    expect(learnStatus(undefined)).toBe('neu')
+    expect(learnStatus(run(false))).toBe('falsch')
+    expect(learnStatus(run(false, true))).toBe('falsch') // one right answer is not enough yet
+    expect(learnStatus(run(false, true, true))).toBe('gelernt')
+    expect(learnStatus(run(true))).toBe('gelernt')
+    expect(learnStatus(run(true, false))).toBe('wiederholung')
+  })
+  it('takes only open errors, the most often wrong first, never new questions', () => {
+    const prog = new Map([['a', { ...run(false), qid: 'a' }], ['b', { ...run(false, false, false), qid: 'b' }], ['c', { ...run(true), qid: 'c' }]])
+    expect(pickErrors(['a', 'b', 'c', 'neu'], prog, 10)).toEqual(['b', 'a'])
   })
 })

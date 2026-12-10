@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import clsx from 'clsx'
 import { inOriginalOrder, useContent } from '../lib/store'
-import { isError, pickSmart } from '../lib/srs'
+import { pickErrors, pickSmart } from '../lib/srs'
 import { hideForToday, recordAnswer } from '../lib/answer'
 import { dropFromQueue, toBoxes } from '../lib/boxes'
 import { shuffleOptions } from '../lib/scoring'
@@ -16,7 +16,8 @@ import type { Mode, Question } from '../lib/types'
 export const MODE_LABEL: Record<Mode, string> = {
   smart: 'Intelligentes Lernen',
   all: 'Alle Fragen',
-  errors: 'Fehlertraining',
+  errors: 'Falsche Fragen wiederholen',
+  new: 'Neue Fragen lernen',
   exam: 'Prüfungsmodus',
 }
 
@@ -43,7 +44,8 @@ export function useSessionQueue(mode: Mode, filter: { topics?: string[]; catalog
     const open = mode === 'exam' ? pool : pool.filter((q) => (progress.get(q.id)?.hiddenUntil ?? 0) <= Date.now())
     let ids: string[]
     if (mode === 'all') ids = inOriginalOrder(open).map((q) => q.id)
-    else if (mode === 'errors') ids = shuffle(open.filter((q) => isError(progress.get(q.id))).map((q) => q.id)).slice(0, n)
+    else if (mode === 'errors') ids = pickErrors(open.map((q) => q.id), progress, n)
+    else if (mode === 'new') ids = shuffle(open.filter((q) => !progress.get(q.id)?.seen).map((q) => q.id)).slice(0, n)
     else if (mode === 'exam') ids = shuffle(pool.map((q) => q.id)).slice(0, n)
     else ids = pickSmart(open.map((q) => q.id), progress, n)
     ref.current = ids
@@ -118,7 +120,7 @@ export default function SessionPage() {
       <div className="mx-auto max-w-5xl space-y-4">
         <h1 className="text-2xl font-semibold">{title}</h1>
         <Empty>
-          {mode === 'errors' ? 'Keine offenen Fehler – sehr gut! Fragen, die du falsch beantwortest, landen automatisch hier.' : 'Für diese Auswahl sind keine Fragen verfügbar. Für heute ausgeblendete Fragen kommen morgen wieder.'}
+          {mode === 'errors' ? 'Keine offenen Fehler – sehr gut! Fragen, die du falsch beantwortest, landen automatisch hier.' : mode === 'new' ? 'Alle Fragen sind gelernt. Ab jetzt kannst du dich ganz auf deine Fehler konzentrieren.' : 'Für diese Auswahl sind keine Fragen verfügbar. Für heute ausgeblendete Fragen kommen morgen wieder.'}
           <div className="mt-4"><Link to="/" className="btn-ghost">Zur Übersicht</Link></div>
         </Empty>
       </div>
@@ -164,7 +166,7 @@ export default function SessionPage() {
         )}
         <div className="flex flex-wrap gap-3">
           <button className="btn-primary" onClick={() => nav(0)}>Neue Runde</button>
-          {wrong.length > 0 && <Link to="/lernen?mode=errors" className="btn-outline">Fehlertraining</Link>}
+          {wrong.length > 0 && <Link to={`/lernen?mode=errors${topics.map((t) => `&topic=${encodeURIComponent(t)}`).join('')}${catalog ? `&catalog=${catalog}` : ''}`} className="btn-outline">Falsche Fragen wiederholen</Link>}
           <Link to="/" className="btn-ghost">Übersicht</Link>
         </div>
       </div>

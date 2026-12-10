@@ -76,4 +76,4 @@ export interface ReviewDecision {
   t: number
 }
 
-export type Mode = 'smart' | 'all' | 'errors' | 'exam'
+export type Mode = 'smart' | 'all' | 'errors' | 'new' | 'exam'

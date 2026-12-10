@@ -103,3 +103,35 @@ export function isError(p?: Progress | null): boolean {
   // "Fehlertraining": answered wrong at least once and not yet recovered (fewer than 2 correct in a row since)
   return !!p && p.wrong > 0 && (p.lastResult === 'wrong' || p.streak < 2)
 }
+
+export type LearnStatus = 'neu' | 'falsch' | 'gelernt' | 'wiederholung'
+
+/**
+ * Exactly one status per question:
+ *  neu – never answered · falsch – wrong, never right before that error
+ *  wiederholung – was right once, then wrong again · gelernt – answered, no open error
+ */
+export function learnStatus(p?: Progress | null): LearnStatus {
+  if (!p || p.seen === 0) return 'neu'
+  if (!isError(p)) return 'gelernt'
+  const lastWrong = p.history.map((h) => h.ok).lastIndexOf(false)
+  const rightBefore = lastWrong > 0 ? p.history.slice(0, lastWrong).some((h) => h.ok) : p.correct > p.history.filter((h) => h.ok).length
+  return rightBefore ? 'wiederholung' : 'falsch'
+}
+
+/** Error training order: often wrong, wrong several times in a row, wrong recently → earlier. */
+export function errorPriority(p: Progress, now = Date.now()): number {
+  let run = 0
+  for (let i = p.history.length - 1; i >= 0 && !p.history[i].ok; i--) run++
+  const recent = p.history.filter((h) => !h.ok && now - h.t < 28 * DAY).length
+  return p.wrong * 10 + run * 15 + recent * 5 - p.streak * 10
+}
+
+export function pickErrors(ids: string[], prog: Map<string, Progress>, n: number, now = Date.now()): string[] {
+  return ids
+    .filter((id) => isError(prog.get(id)))
+    .map((id) => ({ id, s: errorPriority(prog.get(id)!, now) + Math.random() * 6 }))
+    .sort((a, b) => b.s - a.s)
+    .slice(0, n)
+    .map((x) => x.id)
+}

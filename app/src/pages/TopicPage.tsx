@@ -2,7 +2,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom'
 import clsx from 'clsx'
 import { inOriginalOrder, useContent } from '../lib/store'
 import { computeStats, pct } from '../lib/stats'
-import { isError, mastery } from '../lib/srs'
+import { isError, learnStatus, mastery } from '../lib/srs'
 import { Bar, MasteryChip, masteryColors } from '../components/ui'
 import { Icon } from '../components/Icon'
 
@@ -25,6 +25,8 @@ export default function TopicPage() {
   const s = computeStats(qs, progress)
   const enc = encodeURIComponent(name)
   const errors = qs.filter((q) => isError(progress.get(q.id))).length
+  const learned = qs.filter((q) => learnStatus(progress.get(q.id)) !== 'neu').length
+  const allLearned = qs.length > 0 && learned === qs.length
   const done = s.total ? Math.round((s.byMastery.sicher / s.total) * 100) : 0
 
   return (
@@ -65,7 +67,6 @@ export default function TopicPage() {
                     { value: cs.byMastery.unsicher, className: masteryColors.unsicher }, { value: cs.byMastery.neu, className: 'bg-transparent' },
                   ]} />
                   <div className="flex flex-wrap gap-2">
-                    <Link to={`/lernen?mode=smart&catalog=${c.id}`} className="btn-primary min-h-[38px] py-1.5 text-sm">Lernen starten</Link>
                     <Link to={`/lernen?mode=all&catalog=${c.id}`} className="btn-white min-h-[38px] py-1.5 text-sm">Alle {cq.length} in Originalreihenfolge</Link>
                   </div>
                 </div>
@@ -73,25 +74,27 @@ export default function TopicPage() {
             })}
           </div>
 
-          <aside className="space-y-3 lg:sticky lg:top-4">
-            <h2 className="text-lg">Als Nächstes</h2>
-            <div className="card space-y-2 p-3">
-              <Link to={`/lernen?mode=smart&topic=${enc}`} className="press flex items-center gap-3 rounded-xl bg-accent px-3 py-3 text-white active:scale-[0.99]">
-                <Icon name="spark" className="h-5 w-5" />
-                <span className="flex-1 font-semibold">Intelligent lernen</span>
-                <Icon name="right" className="h-4 w-4" />
-              </Link>
-              <Link to={`/lernen?mode=all&topic=${enc}`} className="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-subtle">
-                <Icon name="list" className="h-5 w-5 text-muted" />
-                <span className="flex-1 text-[15px] font-medium">Alle Fragen (Originalreihenfolge)</span>
-                <Icon name="right" className="h-4 w-4 text-muted" />
-              </Link>
-              <Link to={`/lernen?mode=errors&topic=${enc}`} className="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-subtle">
-                <Icon name="redo" className="h-5 w-5 text-muted" />
-                <span className="flex-1 text-[15px] font-medium">Fehlertraining</span>
-                <span className={clsx('text-sm tabular-nums', errors ? 'font-semibold text-bad-ink' : 'text-muted')}>{errors}</span>
-              </Link>
-            </div>
+          <aside className="order-first space-y-3 lg:sticky lg:top-4 lg:order-none">
+            <h2 className="text-lg">Lernen</h2>
+            <Link to={`/lernen?mode=errors&topic=${enc}`} className={clsx('card press flex items-center gap-3 p-4', !errors && 'pointer-events-none opacity-60')} aria-disabled={!errors}>
+              <Icon name="redo" className={clsx('h-6 w-6', errors ? 'text-bad' : 'text-muted')} />
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold">Falsche Fragen wiederholen</span>
+                <span className="block text-sm text-muted">{errors ? `${errors} offene ${errors === 1 ? 'Fehlerfrage' : 'Fehlerfragen'}` : 'Keine offenen Fehler'}</span>
+              </span>
+              <span className={clsx('font-display text-2xl font-semibold tabular-nums', errors ? 'text-bad-ink' : 'text-muted')}>{errors}</span>
+            </Link>
+            <Link to={`/lernen?mode=new&topic=${enc}`} className={clsx('card press block space-y-2.5 p-4', allLearned && 'pointer-events-none')} aria-disabled={allLearned}>
+              <span className="flex items-center gap-3">
+                <Icon name={allLearned ? 'check' : 'spark'} className={clsx('h-6 w-6', allLearned ? 'text-good' : 'text-accent')} />
+                <span className="min-w-0 flex-1 font-semibold">Neue Fragen lernen</span>
+                {allLearned
+                  ? <span className="chip bg-good-soft text-good-ink">Abgeschlossen</span>
+                  : <Icon name="right" className="h-4 w-4 text-muted" />}
+              </span>
+              <span className="block text-sm text-muted"><b className="tabular-nums text-ink">{learned} von {qs.length}</b> Fragen gelernt – {qs.length ? Math.round((learned / qs.length) * 100) : 0} %</span>
+              <Bar className="h-2" parts={[{ value: learned, className: allLearned ? 'bg-good' : 'bg-accent', label: 'gelernt' }, { value: qs.length - learned, className: 'bg-transparent', label: 'neu' }]} />
+            </Link>
           </aside>
         </div>
       )}
