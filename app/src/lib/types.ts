@@ -2,7 +2,7 @@
 
 export type QType = 'mc' | 'zuordnung'
 
-export interface Option { l: string; text: string }
+export interface Option { l: string; text: string; orig?: string } // orig: letter in the PDF when the answers are shuffled
 export interface ListItem { n: number; text: string }
 
 export interface Question {

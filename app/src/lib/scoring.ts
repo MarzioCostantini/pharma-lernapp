@@ -43,3 +43,21 @@ export function usedElsewhere(q: Question, given: Map<number, string>, slot: num
   if (new Set(letters).size < letters.length) return new Set()
   return new Set([...given].filter(([n]) => n !== slot).map(([, l]) => l))
 }
+
+const LETTER_REF = /\(([a-e])\)|\b[A-Ea-e]\)|Antwort(en)? [a-eA-E]\b|\b[a-e] und [a-e]\b|\b[a-e], [a-e]\b/
+const STAYS_LAST = /^(alle|keine)\b.*\b(richtig|falsch|genannt)/i
+
+/**
+ * MC answers in a new random order, relabelled a, b, c… by position; the solution moves with them.
+ * Left unshuffled when the order carries meaning: figures, table rows, or an explanation that names letters.
+ */
+export function shuffleOptions(q: Question, rnd = Math.random): Question {
+  const opts = q.options ?? []
+  if (q.type !== 'mc' || q.figure || q.columns || opts.length < 2 || LETTER_REF.test(`${q.explanation ?? ''} ${q.mnemonic ?? ''}`)) return q
+  const last = opts.filter((o) => STAYS_LAST.test(o.text))
+  const rest = opts.filter((o) => !last.includes(o))
+  for (let i = rest.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [rest[i], rest[j]] = [rest[j], rest[i]] }
+  const order = [...rest, ...last]
+  const label = new Map(order.map((o, i) => [o.l, 'abcdefghij'[i]]))
+  return { ...q, options: order.map((o) => ({ ...o, l: label.get(o.l)!, orig: o.l })), solution: q.solution?.map((l) => label.get(l) ?? l) ?? null }
+}

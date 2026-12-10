@@ -5,6 +5,7 @@ import { inOriginalOrder, useContent } from '../lib/store'
 import { isError, pickSmart } from '../lib/srs'
 import { hideForToday, recordAnswer } from '../lib/answer'
 import { dropFromQueue, toBoxes } from '../lib/boxes'
+import { shuffleOptions } from '../lib/scoring'
 import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
 import { OriginalImage, SolutionSheet } from '../components/Original'
@@ -67,7 +68,9 @@ export default function SessionPage() {
   const nav = useNavigate()
   const exam = mode === 'exam'
 
-  const q: Question | undefined = byId.get(ids[i])
+  const raw = byId.get(ids[i])
+  // new answer order for every showing (queue position i), stable while it is on screen
+  const q: Question | undefined = useMemo(() => raw && shuffleOptions(raw), [raw, i])
   const submitted = !!results[i]
   const boxes = toBoxes(ids, results)
   const box = boxes.findIndex((b) => b.id === ids[i])
@@ -217,7 +220,7 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
         <span className={clsx('flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl font-bold text-white', r.ok ? 'bg-good' : 'bg-bad')}>{r.ok ? '✓' : '✕'}</span>
         <div className="min-w-0">
           <div className="text-lg font-bold">{r.ok ? 'Richtig!' : 'Leider falsch'}</div>
-          <div className="text-sm">Lösung laut Lösungsbogen: <b>{(q.solution ?? []).join(', ')}</b></div>
+          <div className="text-sm">{q.options?.[0]?.orig ? 'Richtige Antwort' : 'Lösung laut Lösungsbogen'}: <b>{(q.solution ?? []).join(', ')}</b></div>
         </div>
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}

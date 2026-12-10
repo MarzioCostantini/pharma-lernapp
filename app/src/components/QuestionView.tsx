@@ -5,6 +5,7 @@ import { asset } from '../lib/store'
 import { parsePairs, scoreMC, scoreZuordnung, usedElsewhere, zuordnungSlots } from '../lib/scoring'
 import { OriginalImage } from './Original'
 import { Sheet } from './Sheet'
+import { glossParts, useGlossary, type GlossPart } from '../lib/gloss'
 
 export interface AnswerResult { ok: boolean; given: string[]; detail?: string }
 
@@ -15,7 +16,16 @@ interface Props {
   submitted: boolean
 }
 
+/** Original wording; a short explanation follows each technical term in brackets, visibly set apart. */
+function Glossed({ parts }: { parts: GlossPart[] }) {
+  return <>{parts.map((p, i) => <span key={i}>{p.text}{p.gloss && <span className="font-normal italic text-muted"> ({p.gloss})</span>}</span>)}</>
+}
+
 function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
+  const g = useGlossary()
+  const seen = new Set<string>()
+  const text = glossParts(q.text, g, seen)
+  const stem = q.stem ? glossParts(q.stem, g, seen) : null
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
@@ -23,7 +33,7 @@ function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
         <span className="min-w-0">{q.topic} · {q.section}</span>
       </div>
       <h2 className="whitespace-pre-line text-[17px] font-semibold leading-snug text-ink md:text-xl lg:text-[28px]">
-        <span className="mr-1">{q.num}.</span>{q.text}
+        <span className="mr-1">{q.num}.</span><Glossed parts={text} />
       </h2>
       {(q.hint || counter) && (
         <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm lg:text-base">
@@ -32,7 +42,7 @@ function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
           {counter}
         </div>
       )}
-      {q.stem && <p className="whitespace-pre-line text-[15px] leading-relaxed lg:text-lg">{q.stem}</p>}
+      {stem && <p className="whitespace-pre-line text-[15px] leading-relaxed lg:text-lg"><Glossed parts={stem} /></p>}
       {q.figure && <OriginalImage q={q} defaultOpen label="Abbildung ansehen" />}
     </div>
   )
@@ -61,7 +71,8 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
   }
   const submit = () => {
     const r = scoreMC(q, chosen)
-    onSubmit({ ok: r.ok, given: [...chosen].sort(), detail: r.wrongPicks.length ? `Falsch gewählt: ${r.wrongPicks.join(', ')}` : r.missed.length ? `Nicht gewählt: ${r.missed.join(', ')}` : undefined })
+    // log the letters of the original PDF, so the answer history stays readable whatever order was shown
+    onSubmit({ ok: r.ok, given: chosen.map((l) => q.options?.find((o) => o.l === l)?.orig ?? l).sort(), detail: r.wrongPicks.length ? `Falsch gewählt: ${r.wrongPicks.join(', ')}` : r.missed.length ? `Nicht gewählt: ${r.missed.join(', ')}` : undefined })
   }
 
   useEffect(() => {

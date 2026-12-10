@@ -1,7 +1,8 @@
 import { dropFromQueue } from './boxes'
 import { emptyProfile, mergeProfiles } from './merge'
-import { usedElsewhere } from './scoring'
+import { shuffleOptions, usedElsewhere } from './scoring'
 import { toBoxes } from './boxes'
+import { glossParts } from './gloss'
 import { describe, expect, it } from 'vitest'
 import { scoreMC, scoreZuordnung } from './scoring'
 import { emptyProgress, isError, mastery, pickSmart, schedule, DAY } from './srs'
@@ -85,5 +86,36 @@ describe('heute ausblenden', () => {
     const local = { ...emptyProfile('A'), progress: [{ ...emptyProgress('q'), hiddenUntil: 123 }] }
     expect(mergeProfiles(cloud, local).progress[0].hiddenUntil).toBe(123)
     expect(mergeProfiles(local, cloud).progress[0].hiddenUntil).toBe(123)
+  })
+})
+
+describe('shuffleOptions', () => {
+  const base = { id: 'x', type: 'mc', solution: ['a', 'e'], options: 'abcde'.split('').map((l) => ({ l, text: `T${l}` })) } as unknown as Question
+  it('keeps texts, relabels by position and moves the solution with them', () => {
+    let s = 7
+    const r = shuffleOptions(base, () => ((s = (s * 9301 + 49297) % 233280) / 233280))
+    expect(r.options!.map((o) => o.l)).toEqual(['a', 'b', 'c', 'd', 'e'])
+    expect(r.options!.map((o) => o.text).sort()).toEqual(['Ta', 'Tb', 'Tc', 'Td', 'Te'])
+    const solTexts = r.solution!.map((l) => r.options!.find((o) => o.l === l)!.text).sort()
+    expect(solTexts).toEqual(['Ta', 'Te'])
+  })
+  it('keeps "alle sind richtig" last and leaves letter-referencing explanations alone', () => {
+    const q = { ...base, options: [...base.options!.slice(0, 4), { l: 'e', text: 'alle sind richtig' }] }
+    expect(shuffleOptions(q, () => 0).options!.at(-1)!.text).toBe('alle sind richtig')
+    const e = { ...base, explanation: 'Falsch sind b und d.' }
+    expect(shuffleOptions(e)).toBe(e)
+  })
+})
+
+describe('glossParts', () => {
+  const g = { Dermatosen: 'Hauterkrankungen', 'Cushing-Syndroms': 'zu viel Cortisol', Cushing: 'X' }
+  it('adds the explanation right after the term, once, and leaves the text unchanged', () => {
+    const parts = glossParts('Welche Aussagen zu Dermatosen sind richtig? Dermatosen …', g, new Set())
+    expect(parts.map((p) => p.text).join('')).toBe('Welche Aussagen zu Dermatosen sind richtig? Dermatosen …')
+    expect(parts.filter((p) => p.gloss)).toEqual([{ text: 'Welche Aussagen zu Dermatosen', gloss: 'Hauterkrankungen' }])
+  })
+  it('prefers the longest form and ignores parts of other words', () => {
+    expect(glossParts('Ursachen des Cushing-Syndroms', g, new Set())[0].gloss).toBe('zu viel Cortisol')
+    expect(glossParts('Mikrodermatosen', g, new Set()).length).toBe(1)
   })
 })
