@@ -39,7 +39,7 @@ export default function LibraryPage() {
           <div className="flex items-start gap-3">
             <div className="min-w-0 flex-1">
               <div className="font-display text-[17px] font-semibold leading-snug">{t.name}</div>
-              <div className="text-sm text-muted">{t.catalogs.length} {t.catalogs.length === 1 ? 'Unterthema' : 'Unterthemen'}</div>
+              <div className="text-sm text-muted">{t.questionIds.length} Fragen</div>
             </div>
             <Ring pct={pct} />
           </div>

@@ -46,35 +46,8 @@ export default function TopicPage() {
       </div>
 
       {tab === 'lernen' && (
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start">
-          <div className="min-w-0 space-y-3">
-            <h2 className="text-lg">Unterthemen</h2>
-            {t.catalogs.map((c) => {
-              const cq = qs.filter((q) => q.catalogId === c.id)
-              const cs = computeStats(cq, progress)
-              const cp = cq.length ? Math.round((cs.byMastery.sicher / cq.length) * 100) : 0
-              return (
-                <div key={c.id} className="card space-y-3 p-4">
-                  <div className="flex items-start gap-3">
-                    <div className="min-w-0 flex-1">
-                      <div className="font-display text-[17px] font-semibold">{c.subtopic}</div>
-                      <div className="truncate text-xs text-muted" title={c.qFile}>{c.qFile}</div>
-                    </div>
-                    <span className="shrink-0 text-sm font-semibold tabular-nums text-muted">{cp} %</span>
-                  </div>
-                  <Bar className="h-1.5" parts={[
-                    { value: cs.byMastery.sicher, className: masteryColors.sicher }, { value: cs.byMastery.lernend, className: masteryColors.lernend },
-                    { value: cs.byMastery.unsicher, className: masteryColors.unsicher }, { value: cs.byMastery.neu, className: 'bg-transparent' },
-                  ]} />
-                  <div className="flex flex-wrap gap-2">
-                    <Link to={`/lernen?mode=all&catalog=${c.id}`} className="btn-white min-h-[38px] py-1.5 text-sm">Alle {cq.length} in Originalreihenfolge</Link>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-          <aside className="order-first space-y-3 lg:sticky lg:top-4 lg:order-none">
+        <div className="max-w-xl">
+          <div className="space-y-3">
             <h2 className="text-lg">Lernen</h2>
             <Link to={`/lernen?mode=errors&topic=${enc}`} className={clsx('card press flex items-center gap-3 p-4', !errors && 'pointer-events-none opacity-60')} aria-disabled={!errors}>
               <Icon name="redo" className={clsx('h-6 w-6', errors ? 'text-bad' : 'text-muted')} />
@@ -95,7 +68,7 @@ export default function TopicPage() {
               <span className="block text-sm text-muted"><b className="tabular-nums text-ink">{learned} von {qs.length}</b> Fragen gelernt – {qs.length ? Math.round((learned / qs.length) * 100) : 0} %</span>
               <Bar className="h-2" parts={[{ value: learned, className: allLearned ? 'bg-good' : 'bg-accent', label: 'gelernt' }, { value: qs.length - learned, className: 'bg-transparent', label: 'neu' }]} />
             </Link>
-          </aside>
+          </div>
         </div>
       )}
 
@@ -134,11 +107,11 @@ export default function TopicPage() {
 
       {tab === 'fragen' && (
         <div className="space-y-4">
-          {t.catalogs.map((c) => {
-            const cq = inOriginalOrder(qs.filter((q) => q.catalogId === c.id))
+          {(() => {
+            const cq = inOriginalOrder(qs)
             return (
-              <section key={c.id} className="card overflow-hidden">
-                <div className="border-b border-line px-4 py-3 font-display font-semibold">{c.subtopic} <span className="text-sm font-normal text-muted">· {cq.length} Fragen</span></div>
+              <section className="card overflow-hidden">
+                <div className="border-b border-line px-4 py-3 font-display font-semibold">{name} <span className="text-sm font-normal text-muted">· {cq.length} Fragen</span></div>
                 <ul className="divide-y divide-line">
                   {cq.map((q) => {
                     const p = progress.get(q.id)
@@ -154,7 +127,7 @@ export default function TopicPage() {
                 </ul>
               </section>
             )
-          })}
+          })()}
         </div>
       )}
     </div>
