@@ -1,4 +1,8 @@
+import type { Grade } from './srs'
 import type { Question } from './types'
+
+/** Partly right = at least half of the asked answers or pairs are right. */
+export const toGrade = (ok: boolean, right: number, asked: number): Grade => (ok ? 'good' : right > 0 && right * 2 >= asked ? 'ok' : 'bad')
 
 /** MC: fully correct only if exactly the set of correct letters is chosen. */
 export function scoreMC(q: Question, chosen: string[]): { ok: boolean; wrongPicks: string[]; missed: string[] } {

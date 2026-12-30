@@ -1,8 +1,11 @@
 import type { Progress } from './types'
 
-// Spaced repetition (SM-2 variant, as in Anki) plus a priority score for "Intelligentes Lernen".
-// Goal: spend time on questions that are not yet mastered; show mastered ones rarely; bring back
-// questions that have not been seen for a long time.
+// Spaced repetition with the rules of StudySmarter's "Lernen" mode, observed on 30.12.2026 (see STATUS.md):
+//  learning: wrong → again as the 4th card from now · partly right or first "right" → again at the end of the round
+//            right twice (a wrong or partly right answer in between starts over) → learned, next review in 1 day
+//  review:   right → 1, 3, … days, growing · partly right → grows only a little · wrong → learn it again
+// The growth formula is the SM-2 variant of Anki. It reproduces every interval that was observed (2 / 3 days after
+// a 1-day interval answered one day late); intervals beyond that could not be observed.
 
 export const DAY = 24 * 60 * 60 * 1000
 
@@ -22,27 +25,59 @@ export function emptyProgress(qid: string): Progress {
   }
 }
 
-/** Apply one answer. Correct answers stretch the interval; a wrong answer resets it and lowers the ease. */
-export function schedule(p: Progress, ok: boolean, now = Date.now()): Progress {
+/** bad = wrong, ok = partly right, good = fully right (StudySmarter: Schlecht / OK / Gut) */
+export type Grade = 'bad' | 'ok' | 'good'
+
+export const ROUND = 15 // questions per round
+const LEARNED = 2 // right answers needed until a question counts as learned
+
+const dayStart = (t: number, plusDays = 0) => { const d = new Date(t); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + plusDays); return d.getTime() }
+
+/** 0/1 = still learning, 2 = learned. Records from before this rule set have no step: the last answer decides. */
+export const learnStep = (p: Progress) => p.step ?? (p.lastResult === 'correct' ? LEARNED : 0)
+export const isLearned = (p?: Progress | null) => !!p && p.seen > 0 && learnStep(p) >= LEARNED
+
+/** Apply one answer. Reviews are due from the start of the day. */
+export function schedule(p: Progress, grade: Grade, now = Date.now()): Progress {
+  const ok = grade === 'good'
+  const step = learnStep(p)
   const next: Progress = { ...p, history: [...p.history, { t: now, ok }].slice(-50) }
   next.seen += 1
   next.lastAnswered = now
   next.lastResult = ok ? 'correct' : 'wrong'
-  if (ok) {
-    next.correct += 1
-    next.streak += 1
-    if (next.streak === 1) next.interval = p.wrong > 0 ? 0.5 : 1 // first success after failure: check again soon
-    else if (next.streak === 2) next.interval = 3
-    else next.interval = Math.round(Math.max(p.interval, 1) * next.ease * 10) / 10
-    next.ease = Math.min(3.0, next.ease + 0.1)
-  } else {
-    next.wrong += 1
-    next.streak = 0
-    next.interval = 0 // again in the same session / today
-    next.ease = Math.max(1.3, next.ease - 0.25)
+  if (ok) { next.correct += 1; next.streak += 1 } else { next.wrong += 1; next.streak = 0 }
+
+  if (step < LEARNED || grade === 'bad') {
+    next.step = ok ? step + 1 : 0
+    next.interval = next.step >= LEARNED ? 1 : 0
+    if (step >= LEARNED) next.ease = Math.max(1.3, p.ease - 0.2) // forgotten: later intervals grow more slowly
+    next.due = next.interval ? dayStart(now, next.interval) : now
+    return next
   }
-  next.due = now + next.interval * DAY
+  next.step = LEARNED
+  if (p.due > now) return next // answered before it is due: the planned review stays
+  const ivl = Math.max(1, Math.floor(p.interval))
+  const late = Math.max(0, Math.round((dayStart(now) - dayStart(p.due)) / DAY))
+  const small = Math.max(ivl + 1, Math.floor(ivl * 1.2))
+  if (ok) next.interval = Math.max(small, Math.floor((ivl + late / 2) * p.ease))
+  else { next.interval = small; next.ease = Math.max(1.3, p.ease - 0.15) }
+  next.due = dayStart(now, next.interval)
   return next
+}
+
+/** Where an answered question comes up again in the running round. */
+export type Repeat = 'soon' | 'end' | null
+export function repeatInRound(grade: Grade, after: Progress): Repeat {
+  if (grade === 'bad') return 'soon'
+  return grade === 'ok' || !isLearned(after) ? 'end' : null
+}
+
+/** Put the question at `i` back into the queue: as the 4th question from now, or at the end of the round. */
+export function requeue(ids: string[], i: number, where: Repeat): string[] {
+  if (!where) return ids
+  const c = [...ids]
+  c.splice(where === 'soon' ? Math.min(i + 4, c.length) : c.length, 0, ids[i])
+  return c
 }
 
 export type Mastery = 'neu' | 'unsicher' | 'lernend' | 'sicher'
@@ -62,41 +97,16 @@ export const masteryLabel: Record<Mastery, string> = {
   sicher: 'Sicher',
 }
 
-/**
- * Priority for smart selection (higher = ask sooner).
- *  - wrong answers weigh heavily (error rate + recent failure)
- *  - overdue items rise the longer they are overdue (forgetting)
- *  - long streaks push an item down
- *  - unseen items get a solid base priority so new material keeps flowing in
- */
-export function priority(p: Progress | undefined, now = Date.now()): number {
-  if (!p || p.seen === 0) return 50
-  const errRate = p.wrong / p.seen
-  const overdueDays = (now - p.due) / DAY
-  const since = p.lastAnswered ? (now - p.lastAnswered) / DAY : 999
-  let s = 0
-  s += errRate * 60
-  if (p.lastResult === 'wrong') s += 35
-  s += Math.max(-30, Math.min(40, overdueDays * 8))
-  s -= Math.min(p.streak, 6) * 9
-  if (since > 21) s += 15 // long not seen → back into the cycle
-  return s
-}
+export const isDue = (p?: Progress | null, now = Date.now()) => !!p && p.seen > 0 && p.due <= now
 
-/** Pick `n` questions for an "Intelligentes Lernen" session. Due/weak first; a little randomness avoids fixed order. */
+/** One round of "Intelligentes Lernen": first everything that is due (longest overdue first), otherwise new questions. */
 export function pickSmart(ids: string[], prog: Map<string, Progress>, n: number, now = Date.now()): string[] {
-  // a question answered correctly within the learner's last 20 answers is held back (comes again only after 20 others)
-  const recent = [...prog.values()].filter((p) => p.lastAnswered).sort((a, b) => (b.lastAnswered ?? 0) - (a.lastAnswered ?? 0)).slice(0, 20)
-  const holdBack = new Set(recent.filter((p) => p.lastResult === 'correct').map((p) => p.qid))
-  const eligible = ids.filter((id) => !holdBack.has(id))
-  if (eligible.length >= n) ids = eligible
-  const scored = ids.map((id) => {
-    const p = prog.get(id)
-    const due = !p || p.seen === 0 || p.due <= now
-    return { id, s: priority(p, now) + (due ? 25 : -25) + Math.random() * 8 }
-  })
-  scored.sort((a, b) => b.s - a.s)
-  return scored.slice(0, n).map((x) => x.id)
+  const mixed = ids.map((id) => ({ id, p: prog.get(id), r: Math.random() })).sort((a, b) => a.r - b.r)
+  const byDue = (list: typeof mixed) => list.sort((a, b) => (a.p?.due ?? 0) - (b.p?.due ?? 0))
+  let list = byDue(mixed.filter((x) => isDue(x.p, now)))
+  if (!list.length) list = mixed.filter((x) => !x.p?.seen)
+  if (!list.length) list = byDue(mixed) // everything learned, nothing due: practise what is due next
+  return list.slice(0, n).map((x) => x.id)
 }
 
 export function isError(p?: Progress | null): boolean {

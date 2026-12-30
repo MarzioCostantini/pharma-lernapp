@@ -1,13 +1,13 @@
 import { db } from './db'
-import { emptyProgress, schedule } from './srs'
+import { emptyProgress, schedule, type Grade } from './srs'
 import { scheduleSync } from './sync'
 
-export async function recordAnswer(qid: string, ok: boolean, given: string[], mode: string) {
+export async function recordAnswer(qid: string, grade: Grade, given: string[], mode: string) {
   const now = Date.now()
   await db.transaction('rw', db.progress, db.answers, async () => {
     const cur = (await db.progress.get(qid)) ?? emptyProgress(qid)
-    await db.progress.put(schedule(cur, ok, now))
-    await db.answers.add({ qid, t: now, ok, given, mode })
+    await db.progress.put(schedule(cur, grade, now))
+    await db.answers.add({ qid, t: now, ok: grade === 'good', given, mode })
   })
   scheduleSync()
 }

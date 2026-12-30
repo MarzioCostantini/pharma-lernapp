@@ -2,13 +2,14 @@ import { useEffect, useMemo, useState } from 'react'
 import clsx from 'clsx'
 import type { Question } from '../lib/types'
 import { asset } from '../lib/store'
-import { parsePairs, scoreMC, scoreZuordnung, usedElsewhere, zuordnungSlots } from '../lib/scoring'
+import type { Grade } from '../lib/srs'
+import { parsePairs, scoreMC, scoreZuordnung, toGrade, usedElsewhere, zuordnungSlots } from '../lib/scoring'
 import { OriginalImage } from './Original'
 import { Icon } from './Icon'
 import { Sheet } from './Sheet'
 import { glossParts, useGlossary, type GlossPart } from '../lib/gloss'
 
-export interface AnswerResult { ok: boolean; given: string[]; detail?: string }
+export interface AnswerResult { ok: boolean; grade: Grade; given: string[]; detail?: string }
 
 interface Props {
   q: Question
@@ -82,7 +83,7 @@ function MC({ q, reveal, onSubmit, submitted, narrow }: Props) {
   const submit = () => {
     const r = scoreMC(q, chosen)
     // log the letters of the original PDF, so the answer history stays readable whatever order was shown
-    onSubmit({ ok: r.ok, given: chosen.map((l) => q.options?.find((o) => o.l === l)?.orig ?? l).sort(), detail: r.wrongPicks.length ? `Falsch gewählt: ${r.wrongPicks.join(', ')}` : r.missed.length ? `Nicht gewählt: ${r.missed.join(', ')}` : undefined })
+    onSubmit({ ok: r.ok, grade: toGrade(r.ok, sol.size - r.missed.length, sol.size), given: chosen.map((l) => q.options?.find((o) => o.l === l)?.orig ?? l).sort(), detail: r.wrongPicks.length ? `Falsch gewählt: ${r.wrongPicks.join(', ')}` : r.missed.length ? `Nicht gewählt: ${r.missed.join(', ')}` : undefined })
   }
 
   useEffect(() => {
@@ -174,7 +175,7 @@ function Zuordnung({ q, reveal, onSubmit, submitted }: Props) {
   }
   const submit = () => {
     const r = scoreZuordnung(q, map)
-    onSubmit({ ok: r.ok, given: slots.map((n) => `${n}${map.get(n) ?? '?'}`), detail: r.wrongItems.length ? `Falsch zugeordnet: ${r.wrongItems.join(', ')}` : undefined })
+    onSubmit({ ok: r.ok, grade: toGrade(r.ok, slots.length - r.wrongItems.length, slots.length), given: slots.map((n) => `${n}${map.get(n) ?? '?'}`), detail: r.wrongItems.length ? `Falsch zugeordnet: ${r.wrongItems.join(', ')}` : undefined })
   }
 
   return (

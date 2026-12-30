@@ -26,6 +26,7 @@ export default function TopicPage() {
   const enc = encodeURIComponent(name)
   const errors = qs.filter((q) => isError(progress.get(q.id))).length
   const learned = qs.filter((q) => learnStatus(progress.get(q.id)) !== 'neu').length
+  const nextDue = Math.min(...qs.map((q) => progress.get(q.id)).filter((p) => p?.seen).map((p) => p!.due), Infinity)
   const allLearned = qs.length > 0 && learned === qs.length
   const done = s.total ? Math.round((s.byMastery.sicher / s.total) * 100) : 0
 
@@ -49,6 +50,14 @@ export default function TopicPage() {
         <div className="max-w-xl">
           <div className="space-y-3">
             <h2 className="text-lg">Lernen</h2>
+            <Link to={`/lernen?mode=smart&topic=${enc}`} className={clsx('card press flex items-center gap-3 p-4', !s.due && 'pointer-events-none opacity-60')} aria-disabled={!s.due}>
+              <Icon name="calendar" className={clsx('h-6 w-6', s.due ? 'text-accent' : 'text-muted')} />
+              <span className="min-w-0 flex-1">
+                <span className="block font-semibold">Fällige Fragen wiederholen</span>
+                <span className="block text-sm text-muted">{s.due ? 'heute zu wiederholen' : nextDue < Infinity ? `Nächste Wiederholung: ${new Date(nextDue).toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' })}` : 'Noch nichts gelernt'}</span>
+              </span>
+              <span className={clsx('font-display text-2xl font-semibold tabular-nums', s.due ? 'text-accent' : 'text-muted')}>{s.due}</span>
+            </Link>
             <Link to={`/lernen?mode=errors&topic=${enc}`} className={clsx('card press flex items-center gap-3 p-4', !errors && 'pointer-events-none opacity-60')} aria-disabled={!errors}>
               <Icon name="redo" className={clsx('h-6 w-6', errors ? 'text-bad' : 'text-muted')} />
               <span className="min-w-0 flex-1">

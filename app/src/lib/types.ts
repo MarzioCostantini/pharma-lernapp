@@ -65,6 +65,7 @@ export interface Progress {
   ease: number // SM-2 ease factor
   interval: number // days
   due: number // timestamp
+  step?: number // 0/1 = still learning, 2 = learned (missing in records from before 30.12.2026)
   history: { t: number; ok: boolean }[]
   hiddenUntil?: number // "Heute ausblenden": not asked before this time
 }

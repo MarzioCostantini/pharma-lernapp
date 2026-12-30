@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import clsx from 'clsx'
 import { inOriginalOrder, useContent } from '../lib/store'
-import { pickErrors, pickSmart } from '../lib/srs'
+import { DAY, emptyProgress, isLearned, pickErrors, pickSmart, repeatInRound, requeue, ROUND, schedule, type Repeat } from '../lib/srs'
 import { hideForToday, recordAnswer } from '../lib/answer'
 import { dropFromQueue, toBoxes } from '../lib/boxes'
 import { shuffleOptions } from '../lib/scoring'
@@ -12,7 +12,7 @@ import { OriginalImage, SolutionSheet } from '../components/Original'
 import { HandNotes } from '../components/HandNotes'
 import { Icon } from '../components/Icon'
 import { SourceDot } from '../components/SourceDot'
-import type { Mode, Question } from '../lib/types'
+import type { Mode, Progress, Question } from '../lib/types'
 
 export const MODE_LABEL: Record<Mode, string> = {
   smart: 'Intelligentes Lernen',
@@ -59,14 +59,15 @@ export default function SessionPage() {
   const mode = (sp.get('mode') as Mode) || 'smart'
   const topics = sp.getAll('topic')
   const catalog = sp.get('catalog') ?? undefined
-  const n = Number(sp.get('n') ?? (mode === 'exam' ? 30 : 20))
-  const { byId, notes } = useContent()
+  const n = Number(sp.get('n') ?? (mode === 'exam' ? 30 : ROUND))
+  const { byId, notes, progress } = useContent()
   const initial = useSessionQueue(mode, { topics, catalog }, n)
-  // the queue grows during the session: a wrongly answered question is put back 5 questions later
+  // the queue grows during the session: questions come back until they are learned (rules in lib/srs.ts)
   const [ids, setIds] = useState<string[]>(initial)
   useEffect(() => { if (!ids.length && initial.length) setIds(initial) }, [initial, ids.length])
   const [i, setI] = useState(() => Math.max(0, Math.min(Number(sp.get('start') ?? 0), Math.max(0, initial.length - 1))))
   const [results, setResults] = useState<Record<number, AnswerResult>>({}) // by queue position
+  const [plan, setPlan] = useState<Record<number, Plan>>({}) // what happens next with the answered question
   const [done, setDone] = useState(false)
   const nav = useNavigate()
   const exam = mode === 'exam'
@@ -83,13 +84,16 @@ export default function SessionPage() {
   const onSubmit = async (r: AnswerResult) => {
     if (!q) return
     setResults((x) => ({ ...x, [i]: r }))
-    if (!exam && !r.ok) {
-      // wrong: ask again after 5 other questions (or at the end of the block), until it is answered correctly
-      setIds((list) => { const c = [...list]; c.splice(Math.min(i + 6, c.length), 0, q.id); return c })
+    if (!exam) {
+      const after = schedule(progress.get(q.id) ?? emptyProgress(q.id), r.grade)
+      // "Alle Fragen" goes through the catalog once: only wrong or partly right questions come back
+      const again = mode === 'all' && r.ok ? null : repeatInRound(r.grade, after)
+      setPlan((x) => ({ ...x, [i]: { again, after, left: ids.length - i - 1 } }))
+      setIds((list) => requeue(list, i, again))
     }
     // haptic confirmation on the causal moment (Android; ignored elsewhere). Not in exam mode – no hint there.
     if (!exam) try { navigator.vibrate?.(r.ok ? 12 : [16, 70, 16]) } catch { /* ignore */ }
-    await recordAnswer(q.id, r.ok, r.given, mode)
+    await recordAnswer(q.id, r.grade, r.given, mode)
     if (exam) next()
   }
   const next = () => {
@@ -206,7 +210,7 @@ export default function SessionPage() {
           )}
           {submitted && !exam && (
             <div className="fade-in card mt-5 min-w-0 self-start p-5 md:p-6 lg:p-8">
-              <FeedbackBody q={q} r={results[i]} again={!results[i].ok} />
+              <FeedbackBody q={q} r={results[i]} plan={plan[i]} />
             </div>
           )}
         </div>
@@ -227,18 +231,30 @@ export default function SessionPage() {
   )
 }
 
-function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: boolean }) {
+interface Plan { again: Repeat; after: Progress; left: number }
+
+/** Says when the question comes up again, like the hints below StudySmarter's rating buttons. */
+function planText({ again, after, left }: Plan): string {
+  if (again && left === 0) return 'Diese Frage kommt gleich noch einmal.'
+  if (again === 'soon') return left >= 3 ? 'Diese Frage kommt in 4 Fragen wieder.' : 'Diese Frage kommt am Ende der Runde noch einmal.'
+  if (again === 'end') return after.lastResult === 'correct' ? 'Noch einmal richtig, dann ist die Frage gelernt. Sie kommt am Ende der Runde wieder.' : 'Diese Frage kommt am Ende der Runde noch einmal.'
+  if (!isLearned(after)) return 'Noch einmal richtig, dann ist die Frage gelernt.'
+  const days = Math.max(1, Math.round((after.due - new Date().setHours(0, 0, 0, 0)) / DAY))
+  return `Gelernt. Nächste Wiederholung ${days === 1 ? 'morgen' : `in ${days} Tagen`}.`
+}
+
+function FeedbackBody({ q, r, plan }: { q: Question; r: AnswerResult; plan?: Plan }) {
   return (
     <div className="space-y-4">
       <div className={clsx('flex items-center gap-3 rounded-xl border-2 px-4 py-3', r.ok ? 'border-good bg-good-soft text-good-ink' : 'border-bad bg-bad-soft text-bad-ink')}>
         <span className={clsx('flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-xl font-bold text-white', r.ok ? 'bg-good' : 'bg-bad')}>{r.ok ? '✓' : '✕'}</span>
         <div className="min-w-0">
-          <div className="text-lg font-bold">{r.ok ? 'Richtig!' : 'Leider falsch'}</div>
+          <div className="text-lg font-bold">{r.ok ? 'Richtig!' : r.grade === 'ok' ? 'Teilweise richtig' : 'Leider falsch'}</div>
           <div className="text-sm">{q.options?.[0]?.orig ? 'Richtige Antwort' : 'Lösung laut Lösungsbogen'}: <b>{(q.solution ?? []).join(', ')}</b></div>
         </div>
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
-      {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
+      {plan && <p className="text-sm text-muted">{planText(plan)}</p>}
       {q.mnemonic && (
         <div className="space-y-1.5 rounded-2xl bg-[#fff7ed] p-4">
           <span className="label">Eselsbrücke</span>

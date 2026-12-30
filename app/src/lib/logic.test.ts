@@ -5,9 +5,9 @@ import { toBoxes } from './boxes'
 import { glossParts } from './gloss'
 import { learnStatus, pickErrors } from './srs'
 import { describe, expect, it } from 'vitest'
-import { scoreMC, scoreZuordnung } from './scoring'
-import { emptyProgress, isError, mastery, pickSmart, schedule, DAY } from './srs'
-import type { Question } from './types'
+import { scoreMC, scoreZuordnung, toGrade } from './scoring'
+import { DAY, emptyProgress, isDue, isError, isLearned, mastery, pickSmart, repeatInRound, requeue, schedule, type Grade } from './srs'
+import type { Progress, Question } from './types'
 
 const mc = { id: 'x', type: 'mc', solution: ['a', 'e'], options: 'abcde'.split('').map((l) => ({ l, text: l })) } as unknown as Question
 const z = { id: 'z', type: 'zuordnung', solution: ['1d', '2a', '3b'], liste1: [1, 2, 3].map((n) => ({ n, text: '' })) } as unknown as Question
@@ -25,34 +25,70 @@ describe('scoring', () => {
   })
 })
 
-describe('spaced repetition', () => {
-  it('five correct in a row → long interval, mastered', () => {
-    let p = emptyProgress('q')
-    for (let i = 0; i < 5; i++) p = schedule(p, true, 0)
-    expect(p.interval).toBeGreaterThan(10)
-    expect(mastery(p)).toBe('sicher')
-  })
-  it('1 correct + 2 wrong keeps high priority and counts as error', () => {
-    let p = emptyProgress('q')
-    p = schedule(p, true, 0); p = schedule(p, false, 0); p = schedule(p, false, 0)
-    expect(isError(p)).toBe(true)
-    expect(mastery(p)).toBe('unsicher')
-    const good = [true, true, true, true, true].reduce((acc, ok) => schedule(acc, ok, 0), emptyProgress('g'))
-    const order = pickSmart(['g', 'q'], new Map([['g', good], ['q', p]]), 2, 1 * DAY)
-    expect(order[0]).toBe('q')
-  })
-})
+describe('spaced repetition (StudySmarter rules)', () => {
+  const at = (day: number, h = 18) => new Date(2026, 11, day, h).getTime()
+  const run = (grades: Grade[], t = at(28)) => grades.reduce((p, g) => schedule(p, g, t), emptyProgress('q'))
+  const days = (p: Progress, day: number) => Math.round((p.due - at(day, 0)) / DAY)
 
-describe('session order rules', () => {
-  it('holds back questions answered correctly within the last 20 answers', () => {
-    const prog = new Map<string, import('./types').Progress>()
-    const ids = Array.from({ length: 30 }, (_, k) => `q${k}`)
-    // q0 just answered correctly, q1 just answered wrong
-    prog.set('q0', schedule(emptyProgress('q0'), true, 1000))
-    prog.set('q1', schedule(emptyProgress('q1'), false, 1000))
-    const picked = pickSmart(ids, prog, 20, 2000)
-    expect(picked).not.toContain('q0')
-    expect(picked[0]).toBe('q1')
+  it('learned after two right answers, review the next day', () => {
+    expect(isLearned(run(['good']))).toBe(false)
+    expect(isLearned(run(['good', 'good']))).toBe(true)
+    expect(days(run(['good', 'good']), 28)).toBe(1)
+  })
+  it('a wrong or partly right answer in between starts over', () => {
+    expect(isLearned(run(['good', 'bad', 'good']))).toBe(false)
+    expect(isLearned(run(['good', 'ok', 'good']))).toBe(false)
+    expect(isLearned(run(['good', 'ok', 'good', 'good']))).toBe(true)
+  })
+  it('gives the observed intervals: learned Monday, reviewed Wednesday', () => {
+    const p = run(['good', 'good'])
+    expect(isDue(p, at(28, 23))).toBe(false)
+    expect(isDue(p, at(29, 6))).toBe(true) // the whole day, not 24 hours later
+    expect(schedule(p, 'ok', at(30)).interval).toBe(2)
+    expect(schedule(p, 'good', at(30)).interval).toBe(3)
+  })
+  it('forgotten: learn again with two right answers, back to 1 day, slower growth', () => {
+    const p = schedule(run(['good', 'good']), 'bad', at(30))
+    expect(isLearned(p)).toBe(false)
+    const q = schedule(schedule(p, 'good', at(30)), 'good', at(30))
+    expect([q.interval, days(q, 30)]).toEqual([1, 1])
+    expect(q.ease).toBeLessThan(2.5)
+  })
+  it('intervals keep growing, an early right answer does not move the review', () => {
+    let p = run(['good', 'good']); const seen: number[] = []
+    for (let k = 0; k < 4; k++) { p = schedule(p, 'good', p.due + 1000); seen.push(p.interval) }
+    expect(seen).toEqual([...seen].sort((a, b) => a - b))
+    expect(new Set(seen).size).toBe(4)
+    expect(schedule(p, 'good', p.lastAnswered! + 1000).due).toBe(p.due)
+  })
+  it('keeps old records without a step: last answer right = learned', () => {
+    const old = { ...emptyProgress('q'), seen: 3, correct: 3, streak: 3, lastResult: 'correct' as const, interval: 7.8, due: at(28), lastAnswered: at(20) }
+    expect(isLearned(old)).toBe(true)
+    expect(schedule(old, 'good', at(28)).interval).toBe(17)
+    expect(isLearned({ ...old, lastResult: 'wrong' })).toBe(false)
+  })
+  it('puts questions back like StudySmarter: wrong → 4th from now, otherwise at the end', () => {
+    const ids = ['a', 'b', 'c', 'd', 'e', 'f']
+    expect(requeue(ids, 0, 'soon')).toEqual(['a', 'b', 'c', 'd', 'a', 'e', 'f'])
+    expect(requeue(ids, 0, 'end').at(-1)).toBe('a')
+    expect(requeue(['a', 'b'], 1, 'soon')).toEqual(['a', 'b', 'b'])
+    expect(repeatInRound('good', run(['good']))).toBe('end')
+    expect(repeatInRound('good', run(['good', 'good']))).toBe(null)
+    expect(repeatInRound('bad', run(['bad']))).toBe('soon')
+  })
+  it('a round holds what is due (longest overdue first), else new questions', () => {
+    const due1 = { ...run(['good', 'good'], at(20)), qid: 'd1' }, due2 = { ...run(['good', 'good'], at(25)), qid: 'd2' }, later = { ...run(['good', 'good'], at(30)), qid: 'l' }
+    const prog = new Map([['d1', due1], ['d2', due2], ['l', later]])
+    expect(pickSmart(['l', 'n', 'd2', 'd1'], prog, 15, at(30))).toEqual(['d1', 'd2'])
+    expect(pickSmart(['l', 'n'], prog, 15, at(30))).toEqual(['n'])
+    expect(pickSmart(['l'], prog, 15, at(30))).toEqual(['l'])
+  })
+  it('partly right = at least half', () => {
+    expect([toGrade(true, 2, 2), toGrade(false, 1, 2), toGrade(false, 1, 3), toGrade(false, 0, 1)]).toEqual(['good', 'ok', 'bad', 'bad'])
+  })
+  it('three right answers in a row count as mastered, open errors stay errors', () => {
+    expect(mastery(run(['good', 'good', 'good']))).toBe('sicher')
+    expect(isError(run(['good', 'bad']))).toBe(true)
   })
 })
 
@@ -122,7 +158,7 @@ describe('glossParts', () => {
 })
 
 describe('learnStatus / pickErrors', () => {
-  const run = (...oks: boolean[]) => oks.reduce((p, ok, i) => schedule(p, ok, 1000 + i), emptyProgress('q'))
+  const run = (...oks: boolean[]) => oks.reduce((p, ok, i) => schedule(p, ok ? 'good' : 'bad', 1000 + i), emptyProgress('q'))
   it('gives exactly one status', () => {
     expect(learnStatus(undefined)).toBe('neu')
     expect(learnStatus(run(false))).toBe('falsch')

@@ -9,6 +9,10 @@ Live: https://pharma-lernapp.vercel.app · Repository: github.com/MarzioCostanti
 
 ## App (`app/`)
 - Login mit Benutzername (Großbuchstaben) und Passwort; Lernstand in privatem Vercel-Blob-Speicher, auf allen Geräten gleich.
+- Wiederholung nach den Regeln von StudySmarter („Lernen“, beobachtet am 30.12.2026, Code: `app/src/lib/srs.ts`):
+  - Runde = 15 Fragen, zuerst fällige, sonst neue. Falsch → als 4. Frage danach wieder. Teilweise richtig (mindestens die Hälfte) oder zum ersten Mal richtig → am Ende der Runde wieder.
+  - Zweimal richtig = gelernt, Wiederholung am nächsten Tag. Danach wachsen die Abstände (abgelesen: 2 Tage bei „OK“, 3 bei „Gut“, je einen Tag zu spät wiederholt). Falsch bei der Wiederholung → neu lernen, wieder ab 1 Tag.
+  - Abstände darüber hinaus sind nicht beobachtet, sondern mit der Anki-Formel (SM-2) berechnet, die alle abgelesenen Werte trifft.
 - Lernen: Weiterlernen (Spaced Repetition), Themen, Alle Fragen in Originalreihenfolge, Fehlertraining, Prüfungsmodus.
 - Auswertung grün/rot, Erklärfenster, Originalbild und Lösungsbogen je Frage, Einführungstour nach Registrierung.
 - Nur helles Design, optimiert für Handy, Tablet und PC.
