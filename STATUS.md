@@ -5,6 +5,7 @@ Live: https://pharma-lernapp.vercel.app · Repository: github.com/MarzioCostanti
 ## Inhalte
 - 33 Fragen-/Lösungs-Paare → **1122 Originalfragen** (946 Multiple Choice, 176 Zuordnungen), alle Seite für Seite gegen die Original-PDFs geprüft; Lösungen aus den Lösungsbögen.
 - Kurze Erklärung zu jeder Frage (KI-erstellt, als zusätzliche Erklärung gekennzeichnet, Quelle: Skriptseite oder als „Fachwissen“ markiert).
+- Handschriftliche Notizen (Goodnotes) zu Nervensystem (62 Fragen) und Herz und Kreislauf (57 von 63): `app/public/content/notes/` + `notes.json`, erscheinen erst nach dem Beantworten. Neu erzeugen: `tools/notes/build_notes.py` (Anleitung im Dateikopf).
 
 ## App (`app/`)
 - Login mit Benutzername (Großbuchstaben) und Passwort; Lernstand in privatem Vercel-Blob-Speicher, auf allen Geräten gleich.

@@ -9,6 +9,7 @@ import { shuffleOptions } from '../lib/scoring'
 import { QuestionView, type AnswerResult } from '../components/QuestionView'
 import { Bar, Empty } from '../components/ui'
 import { OriginalImage, SolutionSheet } from '../components/Original'
+import { HandNotes } from '../components/HandNotes'
 import { Icon } from '../components/Icon'
 import { SourceDot } from '../components/SourceDot'
 import type { Mode, Question } from '../lib/types'
@@ -227,6 +228,7 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
       {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
+      <HandNotes q={q} />
       {q.mnemonic && (
         <div className="space-y-1.5 rounded-2xl bg-[#fff7ed] p-4">
           <span className="label">Eselsbrücke</span>

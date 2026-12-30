@@ -45,6 +45,9 @@ export interface CatalogMeta {
   importedAt?: number
 }
 
+/** Images of the user's handwritten notes, by question id (content/notes.json, built by tools/notes/build_notes.py). */
+export type NotesIndex = Record<string, { src: string; w: number; h: number }[]>
+
 export interface ContentBundle {
   generatedAt: string
   catalogs: CatalogMeta[]

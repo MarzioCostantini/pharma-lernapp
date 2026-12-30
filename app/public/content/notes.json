@@ -1,0 +1,835 @@
+{
+"herz-nmg|0|1": [
+{
+"h": 432,
+"src": "notes/herz-nmg-0-1.webp",
+"w": 783
+}
+],
+"herz-nmg|0|10": [
+{
+"h": 406,
+"src": "notes/herz-nmg-0-10.webp",
+"w": 777
+}
+],
+"herz-nmg|0|11": [
+{
+"h": 387,
+"src": "notes/herz-nmg-0-11.webp",
+"w": 812
+}
+],
+"herz-nmg|0|12": [
+{
+"h": 440,
+"src": "notes/herz-nmg-0-12.webp",
+"w": 837
+}
+],
+"herz-nmg|0|13": [
+{
+"h": 304,
+"src": "notes/herz-nmg-0-13.webp",
+"w": 784
+}
+],
+"herz-nmg|0|14": [
+{
+"h": 281,
+"src": "notes/herz-nmg-0-14.webp",
+"w": 858
+}
+],
+"herz-nmg|0|15": [
+{
+"h": 316,
+"src": "notes/herz-nmg-0-15.webp",
+"w": 815
+}
+],
+"herz-nmg|0|17": [
+{
+"h": 362,
+"src": "notes/herz-nmg-0-17.webp",
+"w": 814
+}
+],
+"herz-nmg|0|2": [
+{
+"h": 755,
+"src": "notes/herz-nmg-0-2.webp",
+"w": 887
+}
+],
+"herz-nmg|0|3": [
+{
+"h": 361,
+"src": "notes/herz-nmg-0-3.webp",
+"w": 815
+}
+],
+"herz-nmg|0|5": [
+{
+"h": 563,
+"src": "notes/herz-nmg-0-5.webp",
+"w": 834
+}
+],
+"herz-nmg|0|6": [
+{
+"h": 393,
+"src": "notes/herz-nmg-0-6.webp",
+"w": 793
+}
+],
+"herz-nmg|0|7": [
+{
+"h": 411,
+"src": "notes/herz-nmg-0-7.webp",
+"w": 802
+}
+],
+"herz-nmg|0|8": [
+{
+"h": 280,
+"src": "notes/herz-nmg-0-8.webp",
+"w": 770
+}
+],
+"herz-nmg|0|9": [
+{
+"h": 406,
+"src": "notes/herz-nmg-0-9.webp",
+"w": 814
+}
+],
+"herz-nmg|1|1": [
+{
+"h": 405,
+"src": "notes/herz-nmg-1-1.webp",
+"w": 795
+}
+],
+"herz-nmg|1|10": [
+{
+"h": 342,
+"src": "notes/herz-nmg-1-10.webp",
+"w": 792
+}
+],
+"herz-nmg|1|11": [
+{
+"h": 556,
+"src": "notes/herz-nmg-1-11.webp",
+"w": 826
+}
+],
+"herz-nmg|1|12": [
+{
+"h": 514,
+"src": "notes/herz-nmg-1-12.webp",
+"w": 828
+}
+],
+"herz-nmg|1|13": [
+{
+"h": 904,
+"src": "notes/herz-nmg-1-13.webp",
+"w": 924
+}
+],
+"herz-nmg|1|2": [
+{
+"h": 593,
+"src": "notes/herz-nmg-1-2.webp",
+"w": 868
+}
+],
+"herz-nmg|1|3": [
+{
+"h": 476,
+"src": "notes/herz-nmg-1-3.webp",
+"w": 831
+}
+],
+"herz-nmg|1|5": [
+{
+"h": 339,
+"src": "notes/herz-nmg-1-5.webp",
+"w": 825
+}
+],
+"herz-nmg|1|6": [
+{
+"h": 380,
+"src": "notes/herz-nmg-1-6.webp",
+"w": 849
+}
+],
+"herz-nmg|1|7": [
+{
+"h": 774,
+"src": "notes/herz-nmg-1-7.webp",
+"w": 1242
+}
+],
+"herz-nmg|1|8": [
+{
+"h": 326,
+"src": "notes/herz-nmg-1-8.webp",
+"w": 789
+}
+],
+"herz-nmg|1|9": [
+{
+"h": 460,
+"src": "notes/herz-nmg-1-9.webp",
+"w": 813
+}
+],
+"herz-ppk|0|1": [
+{
+"h": 477,
+"src": "notes/herz-ppk-0-1.webp",
+"w": 871
+}
+],
+"herz-ppk|0|10": [
+{
+"h": 498,
+"src": "notes/herz-ppk-0-10.webp",
+"w": 942
+}
+],
+"herz-ppk|0|11": [
+{
+"h": 718,
+"src": "notes/herz-ppk-0-11.webp",
+"w": 1459
+}
+],
+"herz-ppk|0|12": [
+{
+"h": 321,
+"src": "notes/herz-ppk-0-12.webp",
+"w": 918
+}
+],
+"herz-ppk|0|13": [
+{
+"h": 824,
+"src": "notes/herz-ppk-0-13.webp",
+"w": 1190
+}
+],
+"herz-ppk|0|14": [
+{
+"h": 364,
+"src": "notes/herz-ppk-0-14.webp",
+"w": 1006
+}
+],
+"herz-ppk|0|15": [
+{
+"h": 579,
+"src": "notes/herz-ppk-0-15.webp",
+"w": 991
+}
+],
+"herz-ppk|0|16": [
+{
+"h": 422,
+"src": "notes/herz-ppk-0-16.webp",
+"w": 1018
+}
+],
+"herz-ppk|0|17": [
+{
+"h": 514,
+"src": "notes/herz-ppk-0-17.webp",
+"w": 1179
+}
+],
+"herz-ppk|0|18": [
+{
+"h": 416,
+"src": "notes/herz-ppk-0-18.webp",
+"w": 1012
+}
+],
+"herz-ppk|0|19": [
+{
+"h": 611,
+"src": "notes/herz-ppk-0-19.webp",
+"w": 1102
+}
+],
+"herz-ppk|0|2": [
+{
+"h": 308,
+"src": "notes/herz-ppk-0-2.webp",
+"w": 829
+}
+],
+"herz-ppk|0|20": [
+{
+"h": 557,
+"src": "notes/herz-ppk-0-20.webp",
+"w": 883
+}
+],
+"herz-ppk|0|21": [
+{
+"h": 500,
+"src": "notes/herz-ppk-0-21.webp",
+"w": 794
+}
+],
+"herz-ppk|0|22": [
+{
+"h": 412,
+"src": "notes/herz-ppk-0-22.webp",
+"w": 872
+}
+],
+"herz-ppk|0|23": [
+{
+"h": 495,
+"src": "notes/herz-ppk-0-23.webp",
+"w": 1250
+}
+],
+"herz-ppk|0|24": [
+{
+"h": 250,
+"src": "notes/herz-ppk-0-24.webp",
+"w": 824
+}
+],
+"herz-ppk|0|25": [
+{
+"h": 634,
+"src": "notes/herz-ppk-0-25.webp",
+"w": 907
+}
+],
+"herz-ppk|0|3": [
+{
+"h": 411,
+"src": "notes/herz-ppk-0-3.webp",
+"w": 798
+}
+],
+"herz-ppk|0|4": [
+{
+"h": 570,
+"src": "notes/herz-ppk-0-4.webp",
+"w": 949
+}
+],
+"herz-ppk|0|5": [
+{
+"h": 1162,
+"src": "notes/herz-ppk-0-5.webp",
+"w": 933
+}
+],
+"herz-ppk|0|6": [
+{
+"h": 452,
+"src": "notes/herz-ppk-0-6.webp",
+"w": 1006
+}
+],
+"herz-ppk|0|7": [
+{
+"h": 508,
+"src": "notes/herz-ppk-0-7.webp",
+"w": 988
+}
+],
+"herz-ppk|0|8": [
+{
+"h": 540,
+"src": "notes/herz-ppk-0-8.webp",
+"w": 924
+}
+],
+"herz-ppk|0|9": [
+{
+"h": 561,
+"src": "notes/herz-ppk-0-9.webp",
+"w": 992
+}
+],
+"herz-ppk|1|1": [
+{
+"h": 790,
+"src": "notes/herz-ppk-1-1.webp",
+"w": 1349
+}
+],
+"herz-ppk|1|2": [
+{
+"h": 541,
+"src": "notes/herz-ppk-1-2.webp",
+"w": 848
+}
+],
+"herz-ppk|1|3": [
+{
+"h": 1089,
+"src": "notes/herz-ppk-1-3.webp",
+"w": 882
+}
+],
+"herz-ppk|1|4": [
+{
+"h": 940,
+"src": "notes/herz-ppk-1-4.webp",
+"w": 907
+}
+],
+"herz-ppk|1|5": [
+{
+"h": 222,
+"src": "notes/herz-ppk-1-5.webp",
+"w": 1147
+}
+],
+"nerven-nmg|0|1": [
+{
+"h": 218,
+"src": "notes/nerven-nmg-0-1.webp",
+"w": 1490
+}
+],
+"nerven-nmg|0|10": [
+{
+"h": 211,
+"src": "notes/nerven-nmg-0-10.webp",
+"w": 1513
+}
+],
+"nerven-nmg|0|11": [
+{
+"h": 150,
+"src": "notes/nerven-nmg-0-11.webp",
+"w": 1145
+}
+],
+"nerven-nmg|0|12": [
+{
+"h": 210,
+"src": "notes/nerven-nmg-0-12.webp",
+"w": 1507
+}
+],
+"nerven-nmg|0|13": [
+{
+"h": 217,
+"src": "notes/nerven-nmg-0-13.webp",
+"w": 1253
+}
+],
+"nerven-nmg|0|14": [
+{
+"h": 88,
+"src": "notes/nerven-nmg-0-14.webp",
+"w": 1024
+}
+],
+"nerven-nmg|0|15": [
+{
+"h": 239,
+"src": "notes/nerven-nmg-0-15.webp",
+"w": 1078
+}
+],
+"nerven-nmg|0|16": [
+{
+"h": 430,
+"src": "notes/nerven-nmg-0-16.webp",
+"w": 1507
+}
+],
+"nerven-nmg|0|17": [
+{
+"h": 173,
+"src": "notes/nerven-nmg-0-17.webp",
+"w": 1368
+}
+],
+"nerven-nmg|0|18": [
+{
+"h": 169,
+"src": "notes/nerven-nmg-0-18.webp",
+"w": 1280
+}
+],
+"nerven-nmg|0|19": [
+{
+"h": 160,
+"src": "notes/nerven-nmg-0-19.webp",
+"w": 1454
+}
+],
+"nerven-nmg|0|2": [
+{
+"h": 680,
+"src": "notes/nerven-nmg-0-2.webp",
+"w": 1393
+}
+],
+"nerven-nmg|0|20": [
+{
+"h": 86,
+"src": "notes/nerven-nmg-0-20.webp",
+"w": 1322
+}
+],
+"nerven-nmg|0|21": [
+{
+"h": 378,
+"src": "notes/nerven-nmg-0-21.webp",
+"w": 989
+}
+],
+"nerven-nmg|0|22": [
+{
+"h": 153,
+"src": "notes/nerven-nmg-0-22.webp",
+"w": 1527
+}
+],
+"nerven-nmg|0|3": [
+{
+"h": 444,
+"src": "notes/nerven-nmg-0-3.webp",
+"w": 1021
+}
+],
+"nerven-nmg|0|4": [
+{
+"h": 477,
+"src": "notes/nerven-nmg-0-4.webp",
+"w": 1601
+}
+],
+"nerven-nmg|0|5": [
+{
+"h": 213,
+"src": "notes/nerven-nmg-0-5.webp",
+"w": 1497
+}
+],
+"nerven-nmg|0|6": [
+{
+"h": 228,
+"src": "notes/nerven-nmg-0-6.webp",
+"w": 1435
+}
+],
+"nerven-nmg|0|7": [
+{
+"h": 219,
+"src": "notes/nerven-nmg-0-7.webp",
+"w": 1517
+}
+],
+"nerven-nmg|0|8": [
+{
+"h": 232,
+"src": "notes/nerven-nmg-0-8.webp",
+"w": 1479
+}
+],
+"nerven-nmg|0|9": [
+{
+"h": 225,
+"src": "notes/nerven-nmg-0-9.webp",
+"w": 1447
+}
+],
+"nerven-nmg|1|1": [
+{
+"h": 441,
+"src": "notes/nerven-nmg-1-1.webp",
+"w": 1463
+}
+],
+"nerven-nmg|1|2": [
+{
+"h": 892,
+"src": "notes/nerven-nmg-1-2.webp",
+"w": 1551
+}
+],
+"nerven-nmg|1|3": [
+{
+"h": 669,
+"src": "notes/nerven-nmg-1-3.webp",
+"w": 1230
+}
+],
+"nerven-nmg|1|4": [
+{
+"h": 932,
+"src": "notes/nerven-nmg-1-4.webp",
+"w": 1582
+}
+],
+"nerven-nmg|1|5": [
+{
+"h": 231,
+"src": "notes/nerven-nmg-1-5.webp",
+"w": 1534
+}
+],
+"nerven-nmg|1|6": [
+{
+"h": 241,
+"src": "notes/nerven-nmg-1-6.webp",
+"w": 1503
+}
+],
+"nerven-nmg|1|7": [
+{
+"h": 521,
+"src": "notes/nerven-nmg-1-7.webp",
+"w": 1443
+}
+],
+"nerven-nmg|1|8": [
+{
+"h": 523,
+"src": "notes/nerven-nmg-1-8.webp",
+"w": 949
+}
+],
+"nerven-ppk|0|1": [
+{
+"h": 88,
+"src": "notes/nerven-ppk-0-1.webp",
+"w": 423
+}
+],
+"nerven-ppk|0|10": [
+{
+"h": 424,
+"src": "notes/nerven-ppk-0-10.webp",
+"w": 1477
+}
+],
+"nerven-ppk|0|11": [
+{
+"h": 151,
+"src": "notes/nerven-ppk-0-11.webp",
+"w": 1530
+}
+],
+"nerven-ppk|0|12": [
+{
+"h": 231,
+"src": "notes/nerven-ppk-0-12.webp",
+"w": 1568
+}
+],
+"nerven-ppk|0|13": [
+{
+"h": 228,
+"src": "notes/nerven-ppk-0-13.webp",
+"w": 1482
+}
+],
+"nerven-ppk|0|14": [
+{
+"h": 536,
+"src": "notes/nerven-ppk-0-14.webp",
+"w": 1540
+}
+],
+"nerven-ppk|0|15": [
+{
+"h": 216,
+"src": "notes/nerven-ppk-0-15.webp",
+"w": 1476
+}
+],
+"nerven-ppk|0|16": [
+{
+"h": 541,
+"src": "notes/nerven-ppk-0-16.webp",
+"w": 1590
+}
+],
+"nerven-ppk|0|17": [
+{
+"h": 441,
+"src": "notes/nerven-ppk-0-17.webp",
+"w": 1591
+}
+],
+"nerven-ppk|0|18": [
+{
+"h": 187,
+"src": "notes/nerven-ppk-0-18.webp",
+"w": 1479
+}
+],
+"nerven-ppk|0|19": [
+{
+"h": 230,
+"src": "notes/nerven-ppk-0-19.webp",
+"w": 1459
+}
+],
+"nerven-ppk|0|2": [
+{
+"h": 521,
+"src": "notes/nerven-ppk-0-2.webp",
+"w": 1488
+}
+],
+"nerven-ppk|0|20": [
+{
+"h": 182,
+"src": "notes/nerven-ppk-0-20.webp",
+"w": 1456
+}
+],
+"nerven-ppk|0|21": [
+{
+"h": 438,
+"src": "notes/nerven-ppk-0-21.webp",
+"w": 1581
+}
+],
+"nerven-ppk|0|22": [
+{
+"h": 500,
+"src": "notes/nerven-ppk-0-22.webp",
+"w": 1546
+}
+],
+"nerven-ppk|0|23": [
+{
+"h": 172,
+"src": "notes/nerven-ppk-0-23.webp",
+"w": 1447
+}
+],
+"nerven-ppk|0|24": [
+{
+"h": 234,
+"src": "notes/nerven-ppk-0-24.webp",
+"w": 1378
+}
+],
+"nerven-ppk|0|25": [
+{
+"h": 151,
+"src": "notes/nerven-ppk-0-25.webp",
+"w": 1432
+}
+],
+"nerven-ppk|0|26": [
+{
+"h": 169,
+"src": "notes/nerven-ppk-0-26.webp",
+"w": 1434
+}
+],
+"nerven-ppk|0|27": [
+{
+"h": 154,
+"src": "notes/nerven-ppk-0-27.webp",
+"w": 1515
+}
+],
+"nerven-ppk|0|28": [
+{
+"h": 231,
+"src": "notes/nerven-ppk-0-28.webp",
+"w": 1436
+}
+],
+"nerven-ppk|0|29": [
+{
+"h": 530,
+"src": "notes/nerven-ppk-0-29.webp",
+"w": 1530
+}
+],
+"nerven-ppk|0|3": [
+{
+"h": 372,
+"src": "notes/nerven-ppk-0-3.webp",
+"w": 825
+}
+],
+"nerven-ppk|0|4": [
+{
+"h": 174,
+"src": "notes/nerven-ppk-0-4.webp",
+"w": 1508
+}
+],
+"nerven-ppk|0|5": [
+{
+"h": 258,
+"src": "notes/nerven-ppk-0-5.webp",
+"w": 1471
+}
+],
+"nerven-ppk|0|6": [
+{
+"h": 168,
+"src": "notes/nerven-ppk-0-6.webp",
+"w": 1525
+}
+],
+"nerven-ppk|0|7": [
+{
+"h": 182,
+"src": "notes/nerven-ppk-0-7.webp",
+"w": 1530
+}
+],
+"nerven-ppk|0|8": [
+{
+"h": 201,
+"src": "notes/nerven-ppk-0-8.webp",
+"w": 969
+}
+],
+"nerven-ppk|0|9": [
+{
+"h": 223,
+"src": "notes/nerven-ppk-0-9.webp",
+"w": 1483
+}
+],
+"nerven-ppk|1|1": [
+{
+"h": 604,
+"src": "notes/nerven-ppk-1-1.webp",
+"w": 1191
+}
+],
+"nerven-ppk|1|2": [
+{
+"h": 474,
+"src": "notes/nerven-ppk-1-2.webp",
+"w": 1440
+}
+],
+"nerven-ppk|1|3": [
+{
+"h": 483,
+"src": "notes/nerven-ppk-1-3.webp",
+"w": 1423
+}
+]
+}

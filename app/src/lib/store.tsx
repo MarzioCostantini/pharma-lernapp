@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from './db'
-import type { CatalogMeta, ContentBundle, Progress, Question, ReviewDecision } from './types'
+import type { CatalogMeta, ContentBundle, NotesIndex, Progress, Question, ReviewDecision } from './types'
 
 export interface TopicNode {
   name: string
@@ -20,6 +20,7 @@ interface Ctx {
   progress: Map<string, Progress>
   reviews: Map<string, ReviewDecision>
   generatedAt: string | null
+  notes: NotesIndex
 }
 
 const C = createContext<Ctx | null>(null)
@@ -36,6 +37,7 @@ export function isLearnable(q: Question, r?: ReviewDecision) {
 export function ContentProvider({ children }: { children: ReactNode }) {
   const [base, setBase] = useState<ContentBundle | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [notes, setNotes] = useState<NotesIndex>({})
 
   useEffect(() => {
     fetch(asset('catalog.json'))
@@ -45,6 +47,8 @@ export function ContentProvider({ children }: { children: ReactNode }) {
       })
       .then(setBase)
       .catch((e) => setError(String(e.message ?? e)))
+    // optional extra: learning works without the notes
+    fetch(asset('notes.json')).then((r) => (r.ok ? r.json() : {})).then(setNotes).catch(() => {})
   }, [])
 
   const importedQ = useLiveQuery(() => db.importedQuestions.toArray(), [], [] as Question[])
@@ -78,8 +82,9 @@ export function ContentProvider({ children }: { children: ReactNode }) {
       progress: new Map(progArr.map((p) => [p.qid, p])),
       reviews,
       generatedAt: base?.generatedAt ?? null,
+      notes,
     }
-  }, [base, error, importedQ, importedC, progArr, revArr])
+  }, [base, error, notes, importedQ, importedC, progArr, revArr])
 
   return <C.Provider value={value}>{children}</C.Provider>
 }
