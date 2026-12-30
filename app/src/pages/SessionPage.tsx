@@ -60,7 +60,7 @@ export default function SessionPage() {
   const topics = sp.getAll('topic')
   const catalog = sp.get('catalog') ?? undefined
   const n = Number(sp.get('n') ?? (mode === 'exam' ? 30 : 20))
-  const { byId } = useContent()
+  const { byId, notes } = useContent()
   const initial = useSessionQueue(mode, { topics, catalog }, n)
   // the queue grows during the session: a wrongly answered question is put back 5 questions later
   const [ids, setIds] = useState<string[]>(initial)
@@ -75,6 +75,8 @@ export default function SessionPage() {
   // new answer order for every showing (queue position i), stable while it is on screen
   const q: Question | undefined = useMemo(() => raw && shuffleOptions(raw), [raw, i])
   const submitted = !!results[i]
+  const beside = !exam && !!q && !!notes[q.id]?.length // handwritten notes to the right of the answers (≥ md)
+  const width = beside ? 'max-w-5xl lg:max-w-[1600px]' : 'max-w-5xl lg:max-w-[1200px]'
   const boxes = toBoxes(ids, results)
   const box = boxes.findIndex((b) => b.id === ids[i])
 
@@ -188,23 +190,32 @@ export default function SessionPage() {
         </div>
       </div>
       {q && (
-        <div className="mx-auto max-w-5xl rounded-xl border border-line bg-surface p-4 shadow-[0_1px_2px_rgb(15_32_45/0.04)] sm:p-6 md:p-8 lg:max-w-[1200px] lg:p-10" key={`${i}-${q.id}`}>
-          <QuestionView q={q} reveal={!exam} onSubmit={onSubmit} submitted={submitted} />
-        </div>
-      )}
-      {q && !exam && (
-        <div className="mx-auto !mt-2 flex max-w-5xl justify-end lg:max-w-[1200px]">
-          <button type="button" className="press min-h-[44px] rounded-lg px-3 text-sm font-semibold text-muted hover:bg-subtle hover:text-ink" onClick={hide}>Heute ausblenden</button>
+        <div className={clsx('mx-auto grid gap-x-5', width, beside && 'md:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] md:grid-rows-[auto_auto_1fr]')} key={`${i}-${q.id}`}>
+          <div className={clsx('min-w-0 rounded-xl border border-line bg-surface p-4 shadow-[0_1px_2px_rgb(15_32_45/0.04)] sm:p-6', beside ? 'xl:p-8' : 'md:p-8 lg:p-10')}>
+            <QuestionView q={q} reveal={!exam} onSubmit={onSubmit} submitted={submitted} narrow={beside} />
+          </div>
+          {beside && (
+            <div className={clsx('min-w-0 md:col-start-2 md:row-span-3 md:row-start-1 md:mt-0', submitted && 'mt-3')}>
+              <div className="md:sticky md:top-24 lg:top-28"><HandNotes q={q} submitted={submitted} /></div>
+            </div>
+          )}
+          {!exam && (
+            <div className="mt-2 flex justify-end">
+              <button type="button" className="press min-h-[44px] rounded-lg px-3 text-sm font-semibold text-muted hover:bg-subtle hover:text-ink" onClick={hide}>Heute ausblenden</button>
+            </div>
+          )}
+          {submitted && !exam && (
+            <div className="fade-in card mt-5 min-w-0 self-start p-5 md:p-6 lg:p-8">
+              <FeedbackBody q={q} r={results[i]} again={!results[i].ok} />
+            </div>
+          )}
         </div>
       )}
       {q && submitted && !exam && (
         <>
-          <div className="fade-in card mx-auto max-w-5xl p-5 md:p-6 lg:max-w-[1200px] lg:p-8">
-            <FeedbackBody q={q} r={results[i]} again={!results[i].ok} />
-          </div>
           <div className="h-20" aria-hidden />
           <div className="chrome chrome-bottom fixed inset-x-0 bottom-0 z-30 pb-[env(safe-area-inset-bottom)]">
-            <div className="mx-auto max-w-5xl p-3 lg:max-w-[1200px] lg:px-0">
+            <div className={clsx('mx-auto p-3', !beside && 'lg:px-0', width)}>
               <button className="btn-primary w-full py-3.5 text-base" onClick={next} autoFocus>
                 {i + 1 >= ids.length ? 'Auswertung' : 'Nächste Frage'} <Icon name="arrow" className="h-4 w-4" />
               </button>
@@ -228,7 +239,6 @@ function FeedbackBody({ q, r, again }: { q: Question; r: AnswerResult; again?: b
       </div>
       {!r.ok && r.detail && <p className="text-sm font-medium text-bad-ink">{r.detail}</p>}
       {again && <p className="text-sm text-muted">Diese Frage kommt in 5 Fragen noch einmal – so lange, bis du sie richtig beantwortest.</p>}
-      <HandNotes q={q} />
       {q.mnemonic && (
         <div className="space-y-1.5 rounded-2xl bg-[#fff7ed] p-4">
           <span className="label">Eselsbrücke</span>

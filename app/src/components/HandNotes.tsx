@@ -3,14 +3,23 @@ import { asset, useContent } from '../lib/store'
 import type { Question } from '../lib/types'
 import { Sheet } from './Sheet'
 
-/** The user's own handwritten notes (Goodnotes) for one question. Only render this after the question was answered. */
-export function HandNotes({ q }: { q: Question }) {
+/**
+ * The user's own handwritten notes (Goodnotes) for one question. From md up they sit beside the answers;
+ * the space is reserved before answering, so the answers do not move when the notes appear.
+ */
+export function HandNotes({ q, submitted }: { q: Question; submitted: boolean }) {
   const { notes } = useContent()
   const [zoom, setZoom] = useState<string | null>(null)
   const imgs = notes[q.id]
   if (!imgs?.length) return null
+  if (!submitted)
+    return (
+      <div className="hidden rounded-xl border border-dashed border-line p-6 text-center text-sm text-muted md:block">
+        Deine Notizen erscheinen hier, sobald du geantwortet hast.
+      </div>
+    )
   return (
-    <div className="space-y-2 rounded-2xl border border-line p-4">
+    <div className="fade-in card space-y-2 p-4 md:max-h-[calc(100dvh-13rem)] md:overflow-y-auto">
       <span className="label">Meine Notizen</span>
       {imgs.map((n) => (
         <button key={n.src} type="button" onClick={() => setZoom(n.src)} className="press block w-full overflow-hidden rounded-xl border border-line bg-white" aria-label="Notiz vergrößern">

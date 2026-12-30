@@ -10,6 +10,7 @@ Design guide for this app, based on the installed skills in `.agents/skills/` (a
 - Measured with the Replica skill (`.claude/skills/replica-*`), reference screenshots in `replica/screens/` (not in git), tokens in `replica/design/tokens.json` (`contrast.py` → 0 AA errors).
 - Desktop (≥ lg): sidebar on the left (264 px: logo, Start/Themen/Prüfung/Profil, "Zuletzt gelernt", user card at the bottom), content in a bright panel with rounded corners. Phone: slim top bar + bottom bar with 4 tabs.
 - Home: task cards (title → topic, progress bar, "x offen / y % abgeschlossen", highlighted action row with "Lernen starten"); on the right a week calendar + today's goal (20 questions) + Fehlertraining/Prüfung.
+- Handwritten notes (`HandNotes`): from `md` up to the right of the answers (sticky, space reserved before answering so nothing moves), on the phone directly below the answers. Only visible after "Antwort prüfen", never in exam mode.
 - Topic page: tabs Lernen / Fortschritt / Fragen. Themen page = card grid with a colored top edge and a progress ring.
 - Fonts: Outfit (headings, `font-display`) + Source Sans 3 (body text), both open Google fonts. Accent blue #2264F5. No StudySmarter logos, illustrations, mascots or texts.
 

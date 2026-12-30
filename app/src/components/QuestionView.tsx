@@ -14,6 +14,7 @@ interface Props {
   reveal: boolean // colour the answers after submitting (false in exam mode)
   onSubmit: (r: AnswerResult) => void
   submitted: boolean
+  narrow?: boolean // notes beside the question: fit the answer columns to the card, not to the screen
 }
 
 /** Original wording; a short explanation follows each technical term in brackets, visibly set apart. */
@@ -52,7 +53,7 @@ export function QuestionView(props: Props) {
   return props.q.type === 'mc' ? <MC {...props} /> : <Zuordnung {...props} />
 }
 
-function MC({ q, reveal, onSubmit, submitted }: Props) {
+function MC({ q, reveal, onSubmit, submitted, narrow }: Props) {
   const [chosen, setChosen] = useState<string[]>([])
   useEffect(() => setChosen([]), [q.id])
   // exactly as many answers as the question says ("[Anzahl der korrekten Antworten: k]")
@@ -99,7 +100,7 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
           {q.columns.map((c) => <span key={c} className="min-w-0 hyphens-auto [overflow-wrap:normal]">{c}</span>)}
         </div>
       )}
-      <div className={clsx('grid gap-3 lg:gap-4', !q.columns && 'sm:grid-cols-2 lg:grid-cols-3')} role={max > 1 ? 'group' : 'radiogroup'}>
+      <div className={clsx('grid gap-3 lg:gap-4', !q.columns && (narrow ? 'sm:grid-cols-2 md:grid-cols-[repeat(auto-fit,minmax(min(100%,230px),1fr))] lg:grid-cols-[repeat(auto-fit,minmax(min(100%,360px),1fr))]' : 'sm:grid-cols-2 lg:grid-cols-3'))} role={max > 1 ? 'group' : 'radiogroup'}>
         {q.options?.map((o) => {
           const picked = chosen.includes(o.l)
           const isSol = sol.has(o.l)
@@ -109,7 +110,8 @@ function MC({ q, reveal, onSubmit, submitted }: Props) {
             <button key={o.l} type="button" onClick={() => toggle(o.l)} aria-pressed={picked} aria-disabled={locked}
               aria-label={state === 'hit' ? `${o.l}: richtig gewählt` : state === 'wrong' ? `${o.l}: falsch gewählt` : state === 'missed' ? `${o.l}: richtige Antwort, nicht gewählt` : undefined}
               className={clsx(
-                'press flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 px-4 py-3 text-left text-[16px] leading-snug lg:min-h-[120px] lg:gap-4 lg:px-5 lg:py-5 lg:text-[21px]',
+                'press flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 px-4 py-3 text-left text-[16px] leading-snug lg:gap-4 lg:px-5',
+                narrow ? 'lg:text-[19px]' : 'lg:min-h-[120px] lg:py-5 lg:text-[21px]',
                 state === 'idle' && 'border-line bg-surface hover:border-ink/25 hover:bg-bg',
                 state === 'picked' && 'border-accent bg-accent-soft shadow-[0_0_0_3px_rgb(var(--accent)/0.12)]',
                 state === 'hit' && 'border-good bg-good-soft text-good-ink',
