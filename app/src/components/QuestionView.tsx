@@ -4,6 +4,7 @@ import type { Question } from '../lib/types'
 import { asset } from '../lib/store'
 import { parsePairs, scoreMC, scoreZuordnung, usedElsewhere, zuordnungSlots } from '../lib/scoring'
 import { OriginalImage } from './Original'
+import { Icon } from './Icon'
 import { Sheet } from './Sheet'
 import { glossParts, useGlossary, type GlossPart } from '../lib/gloss'
 
@@ -17,24 +18,32 @@ interface Props {
   narrow?: boolean // notes beside the question: fit the answer columns to the card, not to the screen
 }
 
-/** Original wording; a short explanation follows each technical term in brackets, visibly set apart. */
-function Glossed({ parts }: { parts: GlossPart[] }) {
-  return <>{parts.map((p, i) => <span key={i}>{p.text}{p.gloss && <span className="font-normal italic text-muted"> ({p.gloss})</span>}</span>)}</>
+/** Original wording; on request a short explanation follows each technical term in brackets, visibly set apart. */
+function Glossed({ parts, show }: { parts: GlossPart[]; show: boolean }) {
+  return <>{parts.map((p, i) => <span key={i}>{p.text}{show && p.gloss && <span className="font-normal italic text-muted"> ({p.gloss})</span>}</span>)}</>
 }
 
 function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
   const g = useGlossary()
+  const [explain, setExplain] = useState(false) // off again for every new question
   const seen = new Set<string>()
   const text = glossParts(q.text, g, seen)
   const stem = q.stem ? glossParts(q.stem, g, seen) : null
+  const hasTerms = [...text, ...(stem ?? [])].some((p) => p.gloss)
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
         <span className="chip bg-accent-soft text-accent">Frage {q.num}</span>
         <span className="min-w-0">{q.topic} · {q.section}</span>
+        {hasTerms && (
+          <button type="button" onClick={() => setExplain((x) => !x)} aria-expanded={explain}
+            className="press ml-auto inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2 text-sm font-semibold text-accent hover:bg-accent-soft">
+            <Icon name="book" className="h-4 w-4" />{explain ? 'Fachbegriffe ausblenden' : 'Fachbegriffe erklären'}
+          </button>
+        )}
       </div>
       <h2 className="whitespace-pre-line text-[17px] font-semibold leading-snug text-ink md:text-xl lg:text-[28px]">
-        <span className="mr-1">{q.num}.</span><Glossed parts={text} />
+        <span className="mr-1">{q.num}.</span><Glossed parts={text} show={explain} />
       </h2>
       {(q.hint || counter) && (
         <div className="flex items-baseline justify-between gap-3 text-[13px] font-medium text-muted sm:text-sm lg:text-base">
@@ -43,7 +52,7 @@ function Header({ q, counter }: { q: Question; counter?: React.ReactNode }) {
           {counter}
         </div>
       )}
-      {stem && <p className="whitespace-pre-line text-[15px] leading-relaxed lg:text-lg"><Glossed parts={stem} /></p>}
+      {stem && <p className="whitespace-pre-line text-[15px] leading-relaxed lg:text-lg"><Glossed parts={stem} show={explain} /></p>}
       {q.figure && <OriginalImage q={q} defaultOpen label="Abbildung ansehen" />}
     </div>
   )

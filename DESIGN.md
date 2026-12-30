@@ -4,6 +4,7 @@ Design guide for this app, based on the installed skills in `.agents/skills/` (a
 
 ## Content (has priority over everything else)
 - **Question, option, list and solution texts are shown exactly as in `catalog.json`**: no truncation, no `text-transform`, no automatic correction. Original numbers (`q.num`) are always visible.
+- Short explanations of technical terms in the question are hidden by default; the button "Fachbegriffe erklären" shows them for the current question only.
 - Extra explanations are always visibly marked "Zusätzliche Erklärung (nicht Teil des Originals)".
 
 ## Layout (since 25.11.2026: structure based on StudySmarter, light)
